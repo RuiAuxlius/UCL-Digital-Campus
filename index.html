@@ -24,7 +24,7 @@
     <a href="#walk" data-en="Explore">校园漫游</a>
     <a href="#field" data-en="Experiments">实验室</a>
     <a href="#cinema" data-en="Films &amp; music">影像与音乐</a>
-    <a href="https://github.com/RuiAuxlius/UCL-Digital-Campus/releases" data-en="Downloads">工程下载</a>
+    <a href="https://github.com/RuiAuxlius/UCL-Digital-Campus/blob/main/docs/DOWNLOADS.md" data-en="Downloads">工程下载</a>
   </nav>
   <button id="lang" type="button" aria-label="Switch to English">English</button>
 </header>
@@ -33,26 +33,27 @@
     <h1 id="main-title" class="sr">UCL Digital Campus</h1>
     <div class="frame">
       <figure id="scene" role="tabpanel" aria-labelledby="stop-0" tabindex="0">
-        <img id="cover" src="stills/quad.jpg" fetchpriority="high" alt="雨后的主庭院">
+        <img id="cover" src="guide/stills/quad-lg.webp" srcset="guide/stills/quad-sm.webp 928w, guide/stills/quad-lg.webp 1792w, stills/quad.jpg 3840w" sizes="(max-width: 760px) 100vw, 68vw" fetchpriority="high" alt="雨后的主庭院">
         <figcaption>
-          <div><h2 id="place">Main Quad</h2><p id="blurb" aria-live="polite">雨刚停。从 Gower Street 走到柱廊前，看看风怎样绕过这些石柱。</p></div>
-          <a id="enter" href="20_London/windroom/index.html"><span>去看庭院天气</span><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" /></svg></a>
+          <div><h2 id="place">Main Quad</h2><p id="blurb" aria-live="polite">从 Gower Street 走进主庭院，也可以从穹顶上方俯瞰整片街区。</p></div>
+          <a id="enter" href="guide/campus/index.html#quad"><span>开始三维漫游</span><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" /></svg></a>
         </figcaption>
       </figure>
       <aside>
         <h2 data-en="Where shall we go?">想去哪里？</h2>
         <div role="tablist" aria-label="Campus viewpoints" aria-orientation="vertical" id="places">
-          <button type="button" role="tab" aria-controls="scene" aria-selected="true" id="stop-0"><img src="stills/quad.jpg" alt=""><span>Main Quad</span></button>
-          <button type="button" role="tab" aria-controls="scene" aria-selected="false" id="stop-1" tabindex="-1"><img src="stills/stair.jpg" alt=""><span>Student Centre</span></button>
-          <button type="button" role="tab" aria-controls="scene" aria-selected="false" id="stop-2" tabindex="-1"><img src="20_London/tests/Prints17/3101-C.png" alt=""><span>Jeremy Bentham Room</span></button>
-          <button type="button" role="tab" aria-controls="scene" aria-selected="false" id="stop-3" tabindex="-1"><img src="stills/theatre.jpg" alt=""><span>Bloomsbury Theatre</span></button>
-          <button type="button" role="tab" aria-controls="scene" aria-selected="false" id="stop-4" tabindex="-1"><img src="stills/light.jpg" alt=""><span data-en="Reading rooms">阅览室</span></button>
-          <button type="button" role="tab" aria-controls="scene" aria-selected="false" id="stop-5" tabindex="-1"><img src="stills/east.jpg" alt=""><span>UCL East</span></button>
+          <button type="button" role="tab" aria-controls="scene" aria-selected="true" id="stop-0"><img src="guide/stills/quad-thumb.webp" data-photo="quad" alt=""><span>Main Quad</span></button>
+          <button type="button" role="tab" aria-controls="scene" aria-selected="false" id="stop-1" tabindex="-1"><img src="guide/stills/stair-thumb.webp" data-photo="stair" alt=""><span>Student Centre</span></button>
+          <button type="button" role="tab" aria-controls="scene" aria-selected="false" id="stop-2" tabindex="-1"><img src="guide/stills/bentham-thumb.webp" data-photo="bentham" alt=""><span>Jeremy Bentham Room</span></button>
+          <button type="button" role="tab" aria-controls="scene" aria-selected="false" id="stop-3" tabindex="-1"><img src="guide/stills/theatre-thumb.webp" data-photo="theatre" alt=""><span>Bloomsbury Theatre</span></button>
+          <button type="button" role="tab" aria-controls="scene" aria-selected="false" id="stop-4" tabindex="-1"><img src="guide/stills/light-thumb.webp" data-photo="light" alt=""><span data-en="Reading rooms">阅览室</span></button>
+          <button type="button" role="tab" aria-controls="scene" aria-selected="false" id="stop-5" tabindex="-1"><img src="guide/stills/east-thumb.webp" data-photo="east" alt=""><span>UCL East</span></button>
         </div>
       </aside>
     </div>
     <div class="below">
-      <p data-en="WASD to walk, Shift to run. On touchscreens, slide on the lower left to walk and on the right to look around.">室内用 WASD 行走，Shift 加速。触屏请按住左下方滑动，右侧滑动转头。</p>
+      <p data-en="WASD to walk, Shift to run. On touchscreens, slide on the lower left to walk and on the right to look around.">WASD 移动，Shift 加速。触屏用左下方摇杆移动，右侧滑动转头。</p>
+      <a href="20_London/windroom/index.html" data-en="Weather Room">天气实验</a>
       <a href="20_London/atlas/index.html" data-en="Bloomsbury map">布卢姆斯伯里地图</a>
       <a href="22_Estates/index.html" data-en="Other UCL sites">校址图集</a>
       <a href="20_London/fronts/Details.html#3202" data-en="27 room views">27 个室内机位</a>
@@ -69,10 +70,10 @@
         <li><a href="20_London/windroom/index.html"><span data-en="Interactive wind and heat">风场与传热模拟</span><span>Weather Room</span></a></li>
       </ul>
     </div>
-    <a class="study" href="20_London/observatory/index.html"><img loading="lazy" src="stills/dusk.jpg" alt="Wilkins Building at dusk"></a>
+    <a class="study" href="20_London/observatory/index.html"><img loading="lazy" src="guide/stills/dusk.webp" alt="Wilkins Building at dusk"></a>
   </section>
   <section id="pit">
-    <a class="study" href="20_London/stage/index.html"><img loading="lazy" src="stills/house.jpg" alt="Rows of seats in Bloomsbury Theatre"></a>
+    <a class="study" href="20_London/stage/index.html"><img loading="lazy" src="guide/stills/house.webp" alt="Rows of seats in Bloomsbury Theatre"></a>
     <div class="lab">
       <h2 data-en="Before the curtain">开场之前</h2>
       <p data-en="Compare the open pit with a smaller arrangement. Then listen from the stalls, the circle and the pit. Headphones help.">从观众席往下看，前两排座椅去了哪里？先看完整乐池，再看看舞台向前伸出时的布置。戴上耳机，听听坐在楼座和乐池里有什么区别。</p>
@@ -88,7 +89,7 @@
       <h2 data-en="In the screening room">放映室</h2>
       <p data-en="The films were shot inside the model. Download a cut from GitHub, or listen to the original scores here.">这些影片拍摄于模型中。可以到 GitHub 下载成片，也可以留在这里听原声。</p>
       <div class="screening">
-        <video controls playsinline preload="none" poster="stills/aerial.jpg" src="guide/Open-House.mp4" aria-label="Between Lectures · 课间 · 门里">
+        <video controls playsinline preload="none" poster="guide/stills/aerial.webp" src="guide/Open-House.mp4" aria-label="Between Lectures · 课间 · 门里">
           <track src="guide/zh.vtt" label="中文" srclang="zh" kind="subtitles" default>
           <track src="guide/en.vtt" label="English" srclang="en" kind="subtitles">
         </video>

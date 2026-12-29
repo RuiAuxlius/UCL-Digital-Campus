@@ -28,7 +28,7 @@ const HALLS = {
      "https://atlive-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/ATWEB-NickHareArchitects-UCL-DRGS.pdf#page=2"
     ]
    ],
-   "blend": "https://github.com/RuiAuxlius/UCL-Between-Lectures/releases/tag/v1.0.0",
+   "blend": "https://github.com/RuiAuxlius/UCL-Digital-Campus/releases/download/v1.1.0/UCL-Studios.zip",
    "bytes": 98535124,
    "report": "../logs/Halls16/Mezzanine.json",
    "faces": 1235493,
@@ -196,7 +196,7 @@ const HALLS = {
      "https://www.east2046.com/2026-ucl-market"
     ]
    ],
-   "blend": "https://github.com/RuiAuxlius/UCL-Between-Lectures/releases/tag/v1.0.0",
+   "blend": "https://github.com/RuiAuxlius/UCL-Digital-Campus/releases/download/v1.1.0/UCL-Studios.zip",
    "bytes": 86428278,
    "report": "../logs/Halls16/Windows.json",
    "faces": 1774731,
@@ -370,7 +370,7 @@ const HALLS = {
      "https://registers.camden.gov.uk/RegisterFiles/Licensing/CC/PREMISES%20LICENCE/BLOOMSBURY%20THEATRE/Current%20Plans.pdf#page=5"
     ]
    ],
-   "blend": "https://github.com/RuiAuxlius/UCL-Between-Lectures/releases/tag/v1.0.0",
+   "blend": "https://github.com/RuiAuxlius/UCL-Digital-Campus/releases/download/v1.1.0/UCL-Studios.zip",
    "bytes": 43892792,
    "report": "../logs/Halls16/Circle.json",
    "faces": 1131453,
@@ -621,7 +621,7 @@ const HALLS = {
      "https://www.bloomsburytheatre.com/sites/default/files/2026-05/Our%20Seats.pdf#page=1"
     ]
    ],
-   "blend": "https://github.com/RuiAuxlius/UCL-Between-Lectures/releases/tag/v1.0.0",
+   "blend": "https://github.com/RuiAuxlius/UCL-Digital-Campus/releases/download/v1.1.0/UCL-Studios.zip",
    "bytes": 38553897,
    "report": "../logs/Halls16/Panel.json",
    "faces": 969592,

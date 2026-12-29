@@ -1,4 +1,4 @@
-# Between Lectures · Sources and credits
+# UCL Digital Campus · Sources and credits
 
 An independent interpretation of University College London by [RuiAuxlius](https://github.com/RuiAuxlius). Built with Blender and Codex. This project is unaffiliated with UCL. No endorsement by the university, any represented venue, or any contributor is implied.
 
@@ -25,6 +25,11 @@ An independent interpretation of University College London by [RuiAuxlius](https
 
 This is a visual study. Interior access, people, furnishings, signage, room layouts and daylight are partly inferred. The weather experiments are illustrative. Do not use the model to navigate, plan safety measures, perform a survey or certify building performance.
 
-No blanket licence for the original code, models, music or film is granted here. Third-party materials retain their own terms. Keep this notice with the relevant files.
+## Licences for this release
 
-[Repository and data notes](https://github.com/RuiAuxlius/UCL-Between-Lectures)
+- Original source code © 2026 RuiAuxlius, [MIT licence](https://github.com/RuiAuxlius/UCL-Digital-Campus/blob/main/LICENSE).
+- Original models, renders and films © 2026 RuiAuxlius, [Creative Commons Attribution-NonCommercial 4.0 International](https://creativecommons.org/licenses/by-nc/4.0/). This includes the project's own contributions to the finished soundtracks as incorporated in the films. Credit RuiAuxlius, give the source and licence links and indicate changes. Commercial use of this material requires separate permission.
+- Third-party works, maps, fonts, names and data retain their own terms as listed above. The MIT licence for source code does not relicense artwork or embedded datasets. No additional licence is implied for other standalone material.
+- [Full scope and attribution example](https://github.com/RuiAuxlius/UCL-Digital-Campus/blob/main/LICENSING.md). Please keep the relevant notices with redistributed materials.
+
+[Repository and data notes](https://github.com/RuiAuxlius/UCL-Digital-Campus)

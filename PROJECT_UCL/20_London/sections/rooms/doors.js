@@ -55,7 +55,7 @@ function readyState(){
  el('chapter').textContent='UCL    /    '+item.cn+'      ·      '+(tab?item.views[id][0]:kind==='fly'?'自由飞行':guided?'沿线漫游':'自由步行');
  el('album').href='../../fronts/Details.html#'+(roomDetails.plates.some(p=>p.id===id)?id:item.camera);
  el('model').href='../../../index.html';
- el('studio').href='https://github.com/RuiAuxlius/UCL-Between-Lectures/releases/tag/v1.0.0';
+ el('studio').href='https://github.com/RuiAuxlius/UCL-Digital-Campus/releases/download/v1.1.0/UCL-Studios.zip';
  el('about').textContent=item.name;
  el('scope').textContent=item.basis;
  el('explain').textContent=tab?item.views[id][1]:item.detail;

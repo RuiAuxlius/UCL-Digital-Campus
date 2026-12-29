@@ -2,7 +2,7 @@
 
 [Public edition](../../README.md)　·　[中文版](../../README.zh-CN.md)　·　[Working with this checkout](../../docs/BUILD.md)
 
-从本地的 `../index.html` 进入浏览器漫游。主场景、访客版和成片分别在 [Releases](https://github.com/RuiAuxlius/UCL-Between-Lectures/releases/tag/v1.0.0) 提供。
+从本地的 `../index.html` 进入浏览器漫游。主场景、访客版和成片分别在 [Releases](https://github.com/RuiAuxlius/UCL-Digital-Campus/releases/tag/v1.1.0) 提供。
 
 [勘测与材料](CORE.md)　·　[校园组装](Building016.md)　·　[精修室内](Study017.md)　·　[影片制作](Filming017.md)　·　[配乐](score/Concertino.md)　·　[制作环境](Rebuild.md)
 

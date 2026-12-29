@@ -4,7 +4,7 @@ The film, scene files and browser study have independent entry points. You can s
 
 ## Browser
 
-After downloading and extracting [Open-House.zip](https://github.com/RuiAuxlius/UCL-Between-Lectures/releases/download/v1.0.0/Open-House.zip), open `Open-House/index.html`. The same starting page is at `PROJECT_UCL/index.html` in a checkout. The repository viewer on GitHub displays source code. A local copy runs the experience.
+After downloading and extracting [Open-House.zip](https://github.com/RuiAuxlius/UCL-Digital-Campus/releases/download/v1.1.0/Open-House.zip), open `Open-House/index.html`. The same starting page is at `PROJECT_UCL/index.html` in a checkout. The repository viewer on GitHub displays source code. A local copy runs the experience.
 
 The rooms use WebGL 2 and load one set of geometry at a time. **WASD** walks, **Shift** accelerates, dragging turns, **Space** follows a path, and **C** selects a camera. At the theatre, **T** switches between camera 3209 looking down into the orchestra pit and 3303 with the front seats in place. People are posed in the browser models. The images in the gallery are test renders at their recorded resolutions.
 
@@ -18,9 +18,9 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory PROJECT_UCL
 
 ## Blender
 
-The [release](https://github.com/RuiAuxlius/UCL-Between-Lectures/releases/tag/v1.0.0) distributes Bloomsbury and East as individual files. They use different local origins. Save edits in a working copy. For a small first test, open [Wilkins.blend](../PROJECT_UCL/17_Exports/London/Workshop/Wilkins.blend) from the checkout.
+The [release](https://github.com/RuiAuxlius/UCL-Digital-Campus/releases/tag/v1.1.0) distributes Bloomsbury and East as individual files. They use different local origins. Save edits in a working copy. For a small first test, open [Wilkins.blend](../PROJECT_UCL/17_Exports/London/Workshop/Wilkins.blend) from the checkout.
 
-All 16 published Blender files, including the cast libraries, were reopened using Blender 5.2.5 LTS with automatic script execution disabled. The [check report](blender-checks.json) records object and camera counts, missing image checks and file digests. The public copies have portable path fields. An archival digest from production may differ from the release digest even with matching scenes. Use [SHA256SUMS.txt](SHA256SUMS.txt) when checking release downloads.
+All 16 core Blender files, including the cast libraries, were reopened using Blender 5.2.5 LTS with automatic script execution disabled. The [check report](blender-checks.json) records object and camera counts, missing image checks and file digests. The public copies have portable path fields. An archival digest from production may differ from the release digest even with matching scenes. Use [SHA256SUMS.txt](SHA256SUMS.txt) when checking release downloads.
 
 ## Check a checkout
 
@@ -32,6 +32,18 @@ python3 -B PROJECT_UCL/20_London/score/concerto15.py --check-score
 ```
 
 The first command checks the film timeline, links, render references, browser assets and file digests in this checkout. You can also supply the directory containing the five downloaded release files as a positional argument to verify them. The music check compares the supplied MIDI and score with their generator and instrument metadata. Playing the included M4A needs no sample library. The production commands `--check` and `--play` also require the original instrument samples.
+
+## Build a small campus from source
+
+This example uses the checkout and the Python environment listed below. No release bundle, Mac viewer or Apple Metal renderer is needed. Run from the repository root after installing the Python dependencies.
+
+```sh
+.venv/bin/python -B PROJECT_UCL/20_London/studio.py Quad_Example --proof --quick --no-filming --base core --include gateway --start 980
+```
+
+Open `PROJECT_UCL/20_London/tests/Quad_Example.blend` in Blender. The sample assembles the courtyard terrain, wings, portico, Cruciform, entrance lodges, central buildings and street furniture. Camera 980 looks towards the gate. The sample run produced 1,251,340 unique source faces, 991 instances, 93 collections and 15 packed files. A JSON build report is written in `20_London/logs`. The same proof name is reusable and will overwrite a previous proof. Pick a different name before editing your own version.
+
+The `gateway` module adjusts a base model. With `--base empty` it can supply cameras without the underlying geometry. For district-scale production and later venue changes, follow [the assembly notes](../PROJECT_UCL/20_London/Building016.md).
 
 ## Production source
 

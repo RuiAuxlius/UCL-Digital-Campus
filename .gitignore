@@ -37,3 +37,7 @@ PROJECT_UCL/20_London/survey/*.pbf
 PROJECT_UCL/20_London/tests/*.blend
 PROJECT_UCL/20_London/tests/Rooms17/Web/
 PROJECT_UCL/20_London/logs/*proof*/
+
+PROJECT_UCL/20_London/logs/*_Example.json
+PROJECT_UCL/Distribution/
+downloads/

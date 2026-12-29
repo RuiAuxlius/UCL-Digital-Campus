@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 605" role="group" aria-label="按校址分组的伦敦定位图，真北朝上，诺福克另列">
+    <style>
+      .locator{font:14px -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;fill:#244444}
+      .locator text{font-weight:560}.locator .quiet{fill:#627777;font-size:12px;font-weight:400}
+      .locator .hair{fill:none;stroke:#698983;stroke-width:1.2}
+      .locator .marker{stroke:#f3f1e9;stroke-width:2}
+      .locator a:hover text,.locator a:focus text{fill:#b35128}
+      .locator a:hover path,.locator a:focus path{stroke:#b35128;stroke-width:2}
+      .locator .at{paint-order:stroke;stroke:#f7f6f0;stroke-width:6px;stroke-linejoin:round}
+    </style>
+    <defs><pattern id="locator-grid" width="27" height="27" x="17" y="17" patternUnits="userSpaceOnUse">
+      <path d="M27,0H0V27" fill="none" stroke="#d8dacc" stroke-width=".7"/>
+    </pattern></defs>
+    <g class="locator">
+    <rect width="1120" height="605" fill="#f7f6f0"/>
+    <rect width="1120" height="605" fill="url(#locator-grid)"/>
+    <g fill="none" stroke="#c0c9c0" stroke-dasharray="4 4" stroke-width="1.2">
+      <circle cx="422" cy="422" r="135"/>
+      <circle cx="422" cy="422" r="270"/>
+      <circle cx="422" cy="422" r="405"/>
+    </g>
+    <text x="430" y="282" class="quiet">5 km</text>
+    <text x="430" y="147" class="quiet">10 km</text>
+    <text x="831" y="405" class="quiet">15 km</text>
+    <g transform="translate(50 42)">
+      <text text-anchor="middle" style="font:bold 15px Georgia">N</text>
+      <path fill="#955031" d="M0 6 L-8 39 0 32 8 39Z"/>
+    </g>
+    <g transform="translate(39 566)">
+      <text x="0" y="-13" class="quiet">0</text><text x="135" y="-13" text-anchor="end" class="quiet">5 km</text>
+      <path d="M0 -7V0H135V-7" stroke="#244444" stroke-width="2" fill="none"/>
+      <path d="M27 -6V0M54 -6V0M81 -6V0M108 -6V0" stroke="#244444"/>
+    </g>
+    <g transform="translate(792 44)">
+      <rect width="282" height="127" rx="4" stroke="#d9ccb7" fill="#f6f1e6"/>
+      <text x="22" y="29" class="quiet">NORFOLK　/　独立校址，另列</text>
+    </g>
+    <text x="1081" y="571" class="quiet" text-anchor="end">Wilkins 楼前为原点　·　投影网格 1 km　·　© OpenStreetMap contributors</text>
+<a href="index.html#group-north" aria-label="Bloomsbury North" tabindex="0">
+          <title>Bloomsbury North · 13 张建筑卡</title>
+          <path d="M429.51 417.97 L335.51 390.97" class="hair"/>
+          <circle cx="429.51" cy="417.97" r="5.75" fill="#af572e" class="marker"/>
+          <text x="329.51" y="394.97" text-anchor="end" class="at"><tspan fill="#af572e">01</tspan>　Bloomsbury North</text>
+        </a>
+<a href="index.html#group-east" aria-label="Bloomsbury East" tabindex="0">
+          <title>Bloomsbury East · 13 张建筑卡</title>
+          <path d="M444.12 427.22 L537.12 459.22" class="hair"/>
+          <circle cx="444.12" cy="427.22" r="5.75" fill="#af572e" class="marker"/>
+          <text x="543.12" y="463.22" text-anchor="start" class="at"><tspan fill="#af572e">02</tspan>　Bloomsbury East</text>
+        </a>
+<a href="index.html#group-west" aria-label="Fitzrovia" tabindex="0">
+          <title>Fitzrovia · 9 张建筑卡</title>
+          <path d="M414.96 425.85 L378.96 439.85" class="hair"/>
+          <circle cx="414.96" cy="425.85" r="5.75" fill="#af572e" class="marker"/>
+          <text x="372.96" y="443.85" text-anchor="end" class="at"><tspan fill="#af572e">03</tspan>　Fitzrovia</text>
+        </a>
+<a href="index.html#group-cross" aria-label="King’s Cross" tabindex="0">
+          <title>King’s Cross · 6 张建筑卡</title>
+          <path d="M448.81 405.30 L531.81 372.30" class="hair"/>
+          <circle cx="448.81" cy="405.30" r="5.75" fill="#af572e" class="marker"/>
+          <text x="537.81" y="376.30" text-anchor="start" class="at"><tspan fill="#af572e">04</tspan>　King’s Cross</text>
+        </a>
+<a href="index.html#group-here" aria-label="Here East" tabindex="0">
+          <title>Here East · 1 张建筑卡</title>
+          <path d="M631.07 353.58 L641.07 300.58" class="hair"/>
+          <circle cx="631.07" cy="353.58" r="5.75" fill="#43669a" class="marker"/>
+          <text x="647.07" y="304.58" text-anchor="start" class="at"><tspan fill="#43669a">05</tspan>　Here East</text>
+        </a>
+<a href="index.html#group-stratford" aria-label="Stratford" tabindex="0">
+          <title>Stratford · 1 张建筑卡</title>
+          <path d="M682.36 368.75 L716.36 378.75" class="hair"/>
+          <circle cx="682.36" cy="368.75" r="5.75" fill="#43669a" class="marker"/>
+          <text x="722.36" y="382.75" text-anchor="start" class="at"><tspan fill="#43669a">06</tspan>　Stratford</text>
+        </a>
+<a href="index.html#group-camden" aria-label="Camden Road" tabindex="0">
+          <title>Camden Road · 5 张建筑卡</title>
+          <path d="M417.73 361.49 L368.73 367.49" class="hair"/>
+          <circle cx="417.73" cy="361.49" r="5.75" fill="#1b6660" class="marker"/>
+          <text x="362.73" y="371.49" text-anchor="end" class="at"><tspan fill="#1b6660">07</tspan>　Camden Road</text>
+        </a>
+<a href="index.html#group-cal" aria-label="Caledonian Road" tabindex="0">
+          <title>Caledonian Road · 1 张建筑卡</title>
+          <path d="M450.69 352.10 L474.69 339.10" class="hair"/>
+          <circle cx="450.69" cy="352.10" r="5.75" fill="#1b6660" class="marker"/>
+          <text x="480.69" y="343.10" text-anchor="start" class="at"><tspan fill="#1b6660">08</tspan>　Caledonian Road</text>
+        </a>
+<a href="index.html#group-fortis" aria-label="East Finchley" tabindex="0">
+          <title>East Finchley · 1 张建筑卡</title>
+          <path d="M376.14 223.85 L348.14 207.85" class="hair"/>
+          <circle cx="376.14" cy="223.85" r="5.75" fill="#1b6660" class="marker"/>
+          <text x="342.14" y="211.85" text-anchor="end" class="at"><tspan fill="#1b6660">09</tspan>　East Finchley</text>
+        </a>
+<a href="index.html#group-mill" aria-label="Mill Hill" tabindex="0">
+          <title>Mill Hill · 1 张建筑卡</title>
+          <path d="M218.24 155.61 L242.24 132.61" class="hair"/>
+          <circle cx="218.24" cy="155.61" r="5.75" fill="#1b6660" class="marker"/>
+          <text x="248.24" y="136.61" text-anchor="start" class="at"><tspan fill="#1b6660">10</tspan>　Mill Hill</text>
+        </a>
+<a href="index.html#group-stan" aria-label="Stanmore" tabindex="0">
+          <title>Stanmore · 1 张建筑卡</title>
+          <path d="M96.46 101.74 L125.46 81.74" class="hair"/>
+          <circle cx="96.46" cy="101.74" r="5.75" fill="#1b6660" class="marker"/>
+          <text x="131.46" y="85.74" text-anchor="start" class="at"><tspan fill="#1b6660">11</tspan>　Stanmore</text>
+        </a>
+<a href="index.html#group-free" aria-label="Hampstead" tabindex="0">
+          <title>Hampstead · 2 张建筑卡</title>
+          <path d="M360.76 336.89 L332.76 328.89" class="hair"/>
+          <circle cx="360.76" cy="336.89" r="5.75" fill="#1b6660" class="marker"/>
+          <text x="326.76" y="332.89" text-anchor="end" class="at"><tspan fill="#1b6660">12</tspan>　Hampstead</text>
+        </a>
+<a href="index.html#group-arch" aria-label="Archway" tabindex="0">
+          <title>Archway · 1 张建筑卡</title>
+          <path d="M411.56 296.67 L443.56 276.67" class="hair"/>
+          <circle cx="411.56" cy="296.67" r="5.75" fill="#1b6660" class="marker"/>
+          <text x="449.56" y="280.67" text-anchor="start" class="at"><tspan fill="#1b6660">13</tspan>　Archway</text>
+        </a>
+<a href="index.html#group-old" aria-label="Old Street" tabindex="0">
+          <title>Old Street · 2 张建筑卡</title>
+          <path d="M503.06 414.12 L549.06 403.12" class="hair"/>
+          <circle cx="503.06" cy="414.12" r="5.75" fill="#1b6660" class="marker"/>
+          <text x="555.06" y="407.12" text-anchor="start" class="at"><tspan fill="#1b6660">14</tspan>　Old Street</text>
+        </a>
+<a href="index.html#group-shore" aria-label="Shoreditch" tabindex="0">
+          <title>Shoreditch · 1 张建筑卡</title>
+          <path d="M513.46 430.19 L606.46 432.19" class="hair"/>
+          <circle cx="513.46" cy="430.19" r="5.75" fill="#1b6660" class="marker"/>
+          <text x="612.46" y="436.19" text-anchor="start" class="at"><tspan fill="#1b6660">15</tspan>　Shoreditch</text>
+        </a>
+<a href="index.html#group-may" aria-label="Mayfair" tabindex="0">
+          <title>Mayfair · 1 张建筑卡</title>
+          <path d="M405.72 466.62 L354.72 481.62" class="hair"/>
+          <circle cx="405.72" cy="466.62" r="5.75" fill="#1b6660" class="marker"/>
+          <text x="348.72" y="485.62" text-anchor="end" class="at"><tspan fill="#1b6660">16</tspan>　Mayfair</text>
+        </a>
+<a href="index.html#group-victoria" aria-label="Victoria" tabindex="0">
+          <title>Victoria · 1 张建筑卡</title>
+          <path d="M405.34 515.41 L452.34 527.41" class="hair"/>
+          <circle cx="405.34" cy="515.41" r="5.75" fill="#1b6660" class="marker"/>
+          <text x="458.34" y="531.41" text-anchor="start" class="at"><tspan fill="#1b6660">17</tspan>　Victoria</text>
+        </a>
+<a href="index.html#group-wharf" aria-label="Canary Wharf" tabindex="0">
+          <title>Canary Wharf · 1 张建筑卡</title>
+          <path d="M635.95 481.25 L716.95 508.25" class="hair"/>
+          <circle cx="635.95" cy="481.25" r="5.75" fill="#1b6660" class="marker"/>
+          <text x="722.95" y="512.25" text-anchor="start" class="at"><tspan fill="#1b6660">18</tspan>　Canary Wharf</text>
+        </a>
+<a href="index.html#group-dagenham" aria-label="Dagenham" tabindex="0">
+          <title>Dagenham · 2 张建筑卡</title>
+          <path d="M993.18 353.02 L951.18 324.02" class="hair"/>
+          <circle cx="993.18" cy="353.02" r="5.75" fill="#1b6660" class="marker"/>
+          <text x="945.18" y="328.02" text-anchor="end" class="at"><tspan fill="#1b6660">19</tspan>　Dagenham</text>
+        </a>
+<a href="index.html#group-blakeney" aria-label="Blakeney Point" tabindex="0">
+          <title>Blakeney Point · 1 张建筑卡</title>
+          <path d="M824.00 107.00 L855.00 108.00" class="hair"/>
+          <circle cx="824.00" cy="107.00" r="5.75" fill="#1b6660" class="marker"/>
+          <text x="861.00" y="112.00" text-anchor="start" class="at"><tspan fill="#1b6660">20</tspan>　Blakeney Point</text>
+        </a>
+<text x="860" y="141" class="quiet">距主校区约 178 km</text>
+</g></svg>

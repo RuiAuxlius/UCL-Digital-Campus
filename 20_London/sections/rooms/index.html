@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+ <meta name="theme-color" content="#171816">
+ <title>Open House · UCL 三处室内漫游</title>
+ <link rel="icon" href="../../observatory/mark.svg">
+ <link rel="stylesheet" href="room.css">
+</head>
+<body>
+<svg aria-hidden="true" style="width:0;height:0;position:absolute" xmlns="http://www.w3.org/2000/svg">
+ <symbol id="s-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11.5v5M12 7.5v.05"/></symbol>
+ <symbol id="s-full" viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5m0 6v5h-5m-6 0H4v-5"/></symbol>
+ <symbol id="s-arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+ <symbol id="s-down" viewBox="0 0 24 24"><path d="m6 10 6 6 6-6"/></symbol>
+ <symbol id="s-right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+ <symbol id="s-left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+ <symbol id="s-play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M7 4q0-1 1-.42L21 11.5q.8.5 0 1L8 20.42Q7 21 7 20Z"/></symbol>
+ <symbol id="s-pause" viewBox="0 0 24 24"><path stroke-width="3.6" d="M8.5 5v14m7-14v14"/></symbol>
+ <symbol id="s-home" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 1 5M3 4v7h7"/></symbol>
+ <symbol id="s-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+ <symbol id="s-walk" viewBox="0 0 24 24"><circle cx="14" cy="4" r="2.05"/><path d="m6 12 2-3 4.5-1.5L11 14l4 2 1 5M9 14l-1.5 4L4 20m9-11 3 3h4"/></symbol>
+ <symbol id="s-fly" viewBox="0 0 24 24"><path d="m2 12 19-9-7 19-3-8-9-2ZM11 14 21 3"/></symbol>
+ <symbol id="s-camera" viewBox="0 0 24 24"><path d="M3 7h4l2-3h6l2 3h4a1 1 0 0 1 1 1v11H2V8a1 1 0 0 1 1-1Z"/><circle cx="12" cy="12.7" r="4"/></symbol>
+ <symbol id="s-switch" viewBox="0 0 24 24"><path d="M3 7h17M16 3l4 4-4 4M21 17H4m4 4-4-4 4-4"/></symbol>
+ <symbol id="s-iris" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 .02 0Z"/><path d="M12 3a9 9 0 0 1 0 18Z" fill="currentColor"/></symbol>
+ <symbol id="s-eye" viewBox="0 0 24 24"><path d="M2 12q4-7 10-7t10 7q-4 7-10 7T2 12Z"/><circle cx="12" cy="12" r="3.25"/></symbol>
+ <symbol id="s-scale" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><path d="M8 4v4m7 2v4m-5 2v4" stroke-width="3.6"/></symbol>
+</svg>
+<header>
+ <a class="brand" href="../../fronts/Details.html" title="查看精修图册">
+  <svg class="logo" aria-hidden="true" viewBox="0 0 34 36"><path d="M2 34V14a15 12 0 0 1 30 0v20M8 34V16a11 10 0 0 1 22 0v18M14 34V17a7.5 8 0 0 1 15 0v17M20 34V19a4 6 0 0 1 8 0v15"/></svg>
+  <span>Open <i>House</i></span>
+ </a>
+ <nav aria-label="建筑">
+  <button data-site="Mezzanine" aria-pressed="true">学生中心</button>
+  <button data-site="Windows" aria-pressed="false">边沁厅</button>
+  <button data-site="Circle" aria-pressed="false">剧院</button>
+ </nav>
+ <div id="headtools">
+  <button id="help" title="操作、模型和参考资料" aria-label="操作、模型和参考资料"><svg><use href="#s-info"/></svg><span>指南</span></button>
+  <button id="wide" aria-label="全屏" title="全屏"><svg><use href="#s-full"/></svg></button>
+ </div>
+</header>
+<main id="stage" tabindex="-1">
+ <div id="gate">
+  <canvas id="room" tabindex="0" aria-label="UCL 三维室内。拖动转头，WASD 走动，按住 Shift 加速。"></canvas>
+  <div id="screen" hidden><img id="print" alt="同机位的 Cycles 离线渲染" draggable="false"><div id="curtain"></div>
+  <input id="wipe" type="range" min="0" max="100" value="50" aria-label="离线渲染占比"></div>
+ </div>
+ <div class="filmgrain"></div>
+ <div class="heads">
+  <div class="glass" id="modebox">
+   <button id="walk" aria-pressed="true" title="贴地行走"><svg><use href="#s-walk"/></svg><span>步行</span></button>
+   <button id="fly" aria-pressed="false" title="自由飞行，F"><svg><use href="#s-fly"/></svg><span>飞行</span></button>
+   <button id="photo" aria-pressed="false" title="建筑摄影机，C"><svg><use href="#s-camera"/></svg><span>机位</span></button>
+  </div>
+  <button id="relight" class="glass" hidden><svg><use href="#s-switch"/></svg><span id="swapText"></span></button>
+  <button id="see" class="glass" aria-pressed="false" hidden><svg><use href="#s-iris"/></svg>同机位对照</button>
+  <button id="clean" class="glass" title="隐藏界面，H" aria-label="隐藏界面"><svg><use href="#s-eye"/></svg></button>
+ </div>
+ <div class="reading"><span id="printnote" hidden></span><span id="viewnote" hidden>实时三维</span></div>
+ <div id="cue" aria-live="polite"></div>
+ <div id="stick"><i></i></div>
+ <div class="titles">
+  <div class="titling"><div id="chapter"></div><h1 id="title">Student Centre</h1></div>
+  <button id="plane" title="查看步行范围" aria-label="展开或收起路线平面图" aria-expanded="false"><canvas id="plan" width="384" height="384"></canvas></button>
+ </div>
+ <div id="reveal"><button aria-label="恢复界面" class="glass" id="ui"><svg><use href="#s-eye"/></svg></button></div>
+ <div id="loading" role="status" aria-live="polite"><div><i></i><p id="status">正在准备学生中心…</p><a href="../../fronts/Details.html" hidden id="recovery">打开离线图册 ↗</a></div></div>
+</main>
+
+<footer>
+ <div class="choice">
+  <button id="run" aria-label="自动漫游" title="自动漫游，空格键"><svg><use href="#s-play"/></svg></button>
+  <label id="selection">
+   <span id="label">漫游路线</span><span class="pick"><select id="trip" aria-label="选择漫游路线"></select><select id="camera" hidden aria-label="选择摄影机"></select><svg><use href="#s-down"/></svg></span>
+  </label>
+  <button id="before" aria-label="上一处" title="上一处"><svg><use href="#s-left"/></svg></button>
+  <button id="next" aria-label="下一处" title="下一处"><svg><use href="#s-right"/></svg></button>
+ </div>
+ <div id="hints">
+  <div id="manual"><strong>W A S D</strong> 移动　 拖动转头　 <strong>Shift</strong> 加速</div>
+  <div id="moving" hidden><input id="progress" aria-label="路线进度" type="range" min="0" max="1000" value="0"><output id="metres">0 m</output></div>
+  <span id="format" hidden></span>
+ </div>
+ <div class="rightmost">
+  <button id="return" title="回起点，R" aria-label="回到起点"><svg><use href="#s-home"/></svg></button>
+  <label id="speed" title="画质"><svg><use href="#s-scale"/></svg><select id="quality" aria-label="画质"><option value="auto">自动</option><option value="low">流畅</option><option value="fine">精细</option></select></label>
+ </div>
+</footer>
+<dialog id="guide" aria-labelledby="about">
+ <div class="scroll">
+  <form method="dialog"><button aria-label="关闭"><svg><use href="#s-close"/></svg></button></form>
+  <div class="overline">UCL　 /　 BLOOMSBURY</div>
+  <h2 id="about"></h2>
+  <p id="explain"></p>
+  <div class="links">
+   <a id="album">精修图册<svg><use href="#s-arrow"/></svg></a>
+   <a id="studio">工程下载页<svg><use href="#s-arrow"/></svg></a>
+   <a id="model">漫游首页<svg><use href="#s-arrow"/></svg></a>
+  </div>
+  <h3>怎样走</h3>
+  <div id="commands">
+   <b>W A S D</b><span>走动。按住 Shift 加速，拖动画面转头。</span>
+   <b>空格</b><span>沿当前路线自动走动，再按一次暂停。</span>
+   <b>F</b><span>切换飞行。E 上升，Q 下降，可穿过墙面。</span>
+   <b>C</b><span>查看 Blender 机位。选择同机位对照，拖动分界线比较离线渲染。</span>
+   <b>R　/　H</b><span>回到起点，或隐藏操作栏。Esc 恢复。</span>
+   <b>1　2　3　4</b><span>切换场所。剧院里也可以按 T 比较乐池展开和前排座椅就位的状态。</span>
+   <b>触屏</b><span>在左下方按住滑动来移动，在右边滑动转头。双指捏合变焦。</span>
+  </div>
+  <p id="scope"></p>
+  <details><summary>模型版本与署名</summary>
+   <p id="note"></p>
+   <p>本页使用局部精修工程的可见网格，近处和远处采用两级细节。人物停在取样时刻。玻璃、木纹、织物和体素照明均为浏览器近似。步行边界按模型计算，不作真实场馆导航依据。</p>
+   <p>人物采用 Digital Reality Lab 的 <a href="https://huggingface.co/datasets/digitalrealitylab/HSRD-100">HSRD-100</a>，按 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 使用。PROJECT UCL 进行了服装贴图压缩、模型修补、动作设计和重新照明。位置参考 © OpenStreetMap contributors，Environment Agency 2022 及 OS。<a href="https://github.com/RuiAuxlius/UCL-Digital-Campus/blob/main/PROJECT_UCL/20_London/CORE.md">来源与说明</a></p>
+  </details>
+ </div>
+</dialog>
+<script src="../../fronts/details-index.js"></script>
+<script src="index17.js"></script>
+<script src="echo.js"></script>
+<script src="travel.js"></script>
+<script src="arrival.js"></script>
+<script src="doors.js"></script>
+</body>
+</html>

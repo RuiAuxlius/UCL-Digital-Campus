@@ -1,0 +1,1319 @@
+{
+ "file": "High Windows.blend",
+ "bytes": 86450791,
+ "sha256": "6866c078cec7a15d7f6bf7a06799b9fbeb2b315925dba5d5f81aaf7eaa86185c",
+ "source": "Jeremy Bentham Room.blend",
+ "derived": "cbc6a4c65d6156d4057dc42b581a0f6dcbc7b9db8c5d1784a0bb00dde5c8f255",
+ "hashes": {
+  "tools/edition17.py": "ffce813f4d61445ebc180cd728c865beafa798f2188ad065c782b3bfe6390751",
+  "tools/finder16.py": "abb2a3e074b7526dd68df7097265f2eb7c5729c594e89c2ff41ddffcf7a34434",
+  "tools/refit16.py": "bdc4ec2c583322ccd28cf56624a43117743740e05122260dc2e6fabdc6e23663",
+  "tools/finishes16.py": "3c076ab047e72746525e9e756f44dc3f064bbd3275be6c0c0f205bf86a2b316d",
+  "tools/gordon16.py": "4b1a91b30eba0bebaa591f245eef52f7ae2d869bbb0c0531ce21d400ae1f0e8f",
+  "tools/seats16.py": "ba917fb1a0cc958be24b4a2b26dd0d9a510f608c829d54d10899d179c7e2bbdb",
+  "tools/windows17.py": "032e1410463a9e8663863639b084bc088773b29130318f6abafdf2309a934331",
+  "tools/recess17.py": "69fe2e2387060a80215b7a5f7f8b13f8390191aed6a7cce9d4edb7a775b4943b",
+  "tools/parvis17.py": "ebcfcb9f6cf9dc6e00bca29dfcfecc30a466ee0466164e84ff3cdf8b78232b19",
+  "tools/listeners17.py": "87a8cd6825cdca42000d0ca7c42051f0353f748d31e8b03716fb3c91c819b93e",
+  "tools/lecturetest17.py": "783674448777194f81ce82544b19eda7e620cf650efc8765b2b5786598569e8a",
+  "tools/terrace17.py": "51600f9adbf2aeeee717f952616d1eba2e842f615dc615cefe5d408ddf19a5d2",
+  "tools/lightcourt17.py": "6e8c46c2bb81e0e965c3e72c9f606d2271e487f2f54f50fd2b88899a3c00c413",
+  "tools/masonry16.py": "1f92e66aeffa67237a9da775fb49bb40428b65e4c511fd7b75b6b573ba045754",
+  "tools/forumjoinery16.py": "ba33b2c800ad3f84cc000f800fc139d8d0f3c351bf15ef5a3de56ccc4efe81ed",
+  "tools/interval16.py": "2212505b2c31090a536a9baf0e2013e4f22a122a0e9bf56c94574966f1b61b2b",
+  "tools/stock16.py": "370f2d55dac4d0dbeb0d218a0e176de5fc927cff305f16bce7e174280af918a1",
+  "logs/Halls16/Interval17.json": "f32c74ab8bc89fe4b61828c866709c5b7766a59f0fdca8b10989875ade01de3a",
+  "logs/Halls16/Listeners.json": "74c536a5d9a4f1b40f9eaf4f714ec68e167f432600cfb69ca029df6bf2604e5b",
+  "fronts/terrace17.json": "3d0545eb95a646a6392a15a191a7b84eb0e3d6260e8dbd1421d71c48ffeac259",
+  "fronts/bentham16_arc.json": "5bcd45e1473f63f3d7cce6ff28f94d72f23fe1a1d6a41f7fe670a985da94995f",
+  "fronts/bentham16_references.json": "3fb4795cad52400e8452ff94032297dee894d901986eecd367174e24a75a97bc",
+  "logs/Halls16/Resections.json": "9b4d1afe8a19a9f769cd0fa58e34616348ce0b119bc8e90d91ea1dda2461bb4c",
+  "logs/Halls16/C8/Location2.json": "4771a66253015ff24e96e1d0a3256ea84ab0ac65ec506085e949af6f85989bb2"
+ },
+ "objects": 8128,
+ "lights": 574,
+ "materials": 663,
+ "packed": 32,
+ "faces": 1774731,
+ "fabrication": {
+  "diffusers": {
+   "components": 16,
+   "faces": 3288,
+   "objects": 6
+  },
+  "interval": {
+   "report": "f32c74ab8bc89fe4b61828c866709c5b7766a59f0fdca8b10989875ade01de3a",
+   "seated": 4,
+   "users": 8,
+   "walking": 4
+  },
+  "listeners": {
+   "anchor": 36,
+   "arrangement": {
+    "015032": "JB16 | Chair 1.015",
+    "023017": "JB16 | Chair 1.035",
+    "027025": "JB16 | Chair 1.055",
+    "040023": "JB16 | Chair 1.067",
+    "112018": "JB16 | Chair 1.036"
+   },
+   "credit": "HSRD-100 • Digital Reality Lab • https://huggingface.co/datasets/digitalrealitylab/HSRD-100 • CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ • retopology supplied, texture reduced and relit, rig and props by PROJECT UCL",
+   "report": "74c536a5d9a4f1b40f9eaf4f714ec68e167f432600cfb69ca029df6bf2604e5b"
+  },
+  "materials": {
+   "panel tones": 3,
+   "shell finishes": 3
+  },
+  "returns": {
+   "court windows": 3,
+   "existing bowls": 23
+  },
+  "shells": {
+   "quads": 810,
+   "solid shells": 3
+  },
+  "terrace": {
+   "crown": {
+    "built": 9277,
+    "components": 9684,
+    "faces": 58254,
+    "objects": 21
+   },
+   "detail": {
+    "benches": {
+     "components": 798,
+     "faces": 6332,
+     "objects": 8,
+     "units": [
+      [
+       -30.963,
+       36.093,
+       0.528,
+       0.77,
+       1.486
+      ],
+      [
+       -30.852,
+       38.126,
+       0.769,
+       0.851,
+       1.104
+      ],
+      [
+       -31.04,
+       39.714,
+       0.483,
+       0.689,
+       1.413
+      ],
+      [
+       -30.887,
+       42.529,
+       0.487,
+       0.701,
+       1.702
+      ],
+      [
+       -30.931,
+       44.614,
+       0.779,
+       0.819,
+       1.307
+      ],
+      [
+       -30.852,
+       46.27,
+       0.485,
+       0.712,
+       1.65
+      ],
+      [
+       -30.756,
+       48.124,
+       0.493,
+       0.714,
+       1.58
+      ],
+      [
+       -30.825,
+       50.525,
+       0.776,
+       0.811,
+       1.461
+      ]
+     ]
+    },
+    "lantern": {
+     "components": 211,
+     "faces": 1398,
+     "limits": [
+      -15.464,
+      -12.101,
+      51.085,
+      54.885,
+      0.794,
+      7.733
+     ],
+     "objects": 12
+    },
+    "paving": {
+     "flight": {
+      "components": 316,
+      "faces": 1968,
+      "objects": 15
+     },
+     "going": 0.824,
+     "rise": 0.142,
+     "risers": 2,
+     "stone": {
+      "components": 797,
+      "faces": 4778,
+      "objects": 4
+     }
+    },
+    "planting": {
+     "components": 15816,
+     "faces": 67986,
+     "objects": 12,
+     "trees": 6
+    }
+   },
+   "light": {
+    "angle": 0.136,
+    "irradiance": 3.45,
+    "sun": [
+     -0.5396431684494019,
+     0.3707030117511749,
+     -0.7558865547180176
+    ],
+    "world": 1.36
+   },
+   "lower": {
+    "components": 140,
+    "faces": 936,
+    "objects": 13
+   },
+   "old": {
+    "passage_count": 15,
+    "passage_offset": 1.577666,
+    "screen_removed": 18
+   },
+   "physics": {
+    "components": 17395,
+    "faces": 104554,
+    "lights": 42,
+    "objects": 38,
+    "stacks": 7,
+    "stock": 16539,
+    "storey": 3.3272054
+   },
+   "screen": {
+    "clear_opening": [
+     -28.455203747072602,
+     -24.367464871194382,
+     7.3946046511627905
+    ],
+    "components": 9424,
+    "faces": 56548,
+    "ground_bays": 5,
+    "objects": 22,
+    "paired_bays": 7,
+    "paired_lights": 14,
+    "recess_bricks": 8498
+   }
+  }
+ },
+ "cameras": {
+  "3101": {
+   "id": 3101,
+   "scene": "3101   /   Across the room",
+   "pixels": [
+    3840,
+    2560
+   ],
+   "camera": {
+    "name": "Across the room",
+    "size": [
+     3840,
+     2560
+    ],
+    "ev": 0.061,
+    "eye": [
+     4.92,
+     45.2,
+     2.798
+    ],
+    "basis": [
+     [
+      0.108609874,
+      0.0,
+      0.994084451
+     ],
+     [
+      0.994084451,
+      0.0,
+      -0.108609874
+     ],
+     [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    ],
+    "lens": 27.8,
+    "shift": [
+     0,
+     0.052
+    ],
+    "reference": ""
+   },
+   "range_m": [
+    2.47549,
+    5.00834,
+    9.69194,
+    16.84904,
+    38.96588
+   ],
+   "axis": [
+    "Acoustic pad • jb16Acoustic",
+    11.46407
+   ],
+   "traces": 187,
+   "targets": {
+    "Acoustic pad • jb16Acoustic": 7,
+    "Acoustic pad • jb16Acoustic.001": 1,
+    "Acoustic pad • jb16Acoustic2.001": 2,
+    "Acoustic pad • jb16Acoustic3": 3,
+    "Apron • jb16Chalk": 3,
+    "Cabinet • jb16Carbon": 1,
+    "Collar • jb16Nickel": 1,
+    "Corner return • jb16Lime": 1,
+    "Cross beam • jb16Lime": 1,
+    "Cupped leaf • jb16Olive": 1,
+    "DRL 023017": 4,
+    "DRL 027025": 1,
+    "Edge shadow • jb16Bone": 1,
+    "End return • jb16Lime": 9,
+    "Fanlight pane • jb16Glass": 4,
+    "Flute • jb16PolishedSteel": 1,
+    "Iron fanlight • jb16Cloud": 2,
+    "Lower case • jb16WhiteMetal": 1,
+    "M / Plumb return": 1,
+    "Main pier • jb16Lime": 24,
+    "Maple strip • jb16Floor1": 1,
+    "Maple strip • jb16Floor2": 6,
+    "Maple strip • jb16Floor3": 8,
+    "Maple strip • jb16Floor5": 1,
+    "Maple strip • jb16Floor6": 6,
+    "Maple strip • jb16Floor7": 4,
+    "Mineral tile • jb16Ceiling": 36,
+    "Mineral tile • jb16Chalk": 7,
+    "Radial steel • jb16Chalk": 3,
+    "Radial steel • jb16Cloud": 1,
+    "Rolled lip • jb16Chrome": 1,
+    "Soffit    /    Terrace   1": 3,
+    "Soffit    /    Terrace   2": 3,
+    "Soffit    /    Terrace   3": 3,
+    "Soffit    /    Terrace   4": 4,
+    "Splayed leg • jb16Steel": 1,
+    "Splayed leg • jb16Steel.001": 2,
+    "Splayed leg • jb16Steel.002": 2,
+    "Stacking buffer • jb16Rim": 2,
+    "Stacking buffer • jb16Rim.001": 1,
+    "Step riser • jb16Grommet": 1,
+    "Table frame • jb16WhiteMetal": 1,
+    "Through-grip   /   1": 11,
+    "Through-grip   /   2": 7,
+    "Through-grip   /   3": 1,
+    "Tripod • jb16SatinBlack": 1,
+    "Vacuum bottle • jb16Navy": 1
+   }
+  },
+  "3102": {
+   "id": 3102,
+   "scene": "3102   /   From the platform",
+   "pixels": [
+    3840,
+    1608
+   ],
+   "camera": {
+    "name": "From the platform",
+    "size": [
+     3840,
+     1608
+    ],
+    "ev": 0.061,
+    "eye": [
+     2.7026412,
+     52.42045194,
+     2.77115873
+    ],
+    "basis": [
+     [
+      -0.717827394,
+      0.026466807,
+      0.69571786
+     ],
+     [
+      0.696221109,
+      0.027288169,
+      0.717308527
+     ],
+     [
+      0.0,
+      0.999277171,
+      -0.038014945
+     ]
+    ],
+    "lens": 22.75,
+    "shift": [
+     0.0,
+     0.0
+    ],
+    "reference": "C8, shot 04, frame 36"
+   },
+   "range_m": [
+    3.19955,
+    5.85241,
+    10.69514,
+    16.01477,
+    24.7392
+   ],
+   "axis": [
+    "Acoustic pad • jb16Acoustic3",
+    13.1564
+   ],
+   "traces": 187,
+   "targets": {
+    "Acoustic pad • jb16Acoustic": 3,
+    "Acoustic pad • jb16Acoustic.001": 2,
+    "Acoustic pad • jb16Acoustic2": 5,
+    "Acoustic pad • jb16Acoustic2.001": 3,
+    "Acoustic pad • jb16Acoustic3": 5,
+    "Acoustic pad • jb16Acoustic3.001": 1,
+    "Ceiling • jb16Ceiling": 1,
+    "Corner return • jb16Lime": 18,
+    "Cross beam • jb16Lime": 8,
+    "Cut stone • jb16Crema": 1,
+    "DRL 015032": 1,
+    "DRL 023017": 1,
+    "DRL 027025": 3,
+    "DRL 040023": 2,
+    "DRL 112018": 2,
+    "Decking • jb16Oiled": 1,
+    "Draped coat • jb16Aubergine": 2,
+    "Edge shadow • jb16Bone": 1,
+    "End return • jb16Lime": 3,
+    "Fan bar • jb16Chalk": 1,
+    "Fanlight pane • jb16Glass": 5,
+    "Iron fanlight • jb16Cloud": 2,
+    "Main pier • jb16Lime": 24,
+    "Maple strip • jb16Floor1": 3,
+    "Maple strip • jb16Floor3": 10,
+    "Maple strip • jb16Floor4": 2,
+    "Maple strip • jb16Floor7": 4,
+    "Mineral tile • jb16Ceiling": 14,
+    "Mineral tile • jb16Chalk": 5,
+    "Overlight • jb16Glass": 1,
+    "Pendant stem • jb16Steel": 1,
+    "Reveal • jb16Greige": 1,
+    "Seal • jb16Putty": 2,
+    "Soffit    /    Terrace   1": 1,
+    "Soffit    /    Terrace   2": 2,
+    "Soffit    /    Terrace   3": 3,
+    "Soffit    /    Terrace   4": 3,
+    "Soffit • jb16Lime": 1,
+    "Splayed leg • jb16Steel": 4,
+    "Splayed leg • jb16Steel.002": 1,
+    "Through-grip   /   1": 9,
+    "Through-grip   /   2": 12,
+    "Through-grip   /   3": 2,
+    "White reveal • jb16Chalk": 2,
+    "White skirting • jb16Chalk": 7,
+    "Wire • jb16Pewter": 2
+   }
+  },
+  "3103": {
+   "id": 3103,
+   "scene": "3103   /   At the end of the colonnade",
+   "pixels": [
+    2688,
+    3840
+   ],
+   "camera": {
+    "name": "At the end of the colonnade",
+    "size": [
+     2688,
+     3840
+    ],
+    "ev": -0.288,
+    "eye": [
+     -8.674,
+     39.347,
+     2.691
+    ],
+    "basis": [
+     [
+      0.998080129,
+      0.0,
+      -0.061935904
+     ],
+     [
+      -0.061935904,
+      0.0,
+      -0.998080129
+     ],
+     [
+      0.0,
+      1.0,
+      0.0
+     ]
+    ],
+    "lens": 25.8,
+    "shift": [
+     -0.073,
+     0.113
+    ],
+    "reference": ""
+   },
+   "range_m": [
+    2.36924,
+    2.85827,
+    4.57238,
+    8.1374,
+    15.64539
+   ],
+   "axis": [
+    "Corner return • jb16Lime",
+    15.54681
+   ],
+   "traces": 187,
+   "targets": {
+    "Acoustic pad • jb16Acoustic": 2,
+    "Acoustic pad • jb16Acoustic.001": 3,
+    "Acoustic pad • jb16Acoustic2": 3,
+    "Acoustic pad • jb16Acoustic2.001": 1,
+    "Acoustic pad • jb16Acoustic3": 1,
+    "Apron • jb16Chalk": 2,
+    "Arch • jb16Ivory": 1,
+    "Back • jb16Shell": 1,
+    "Corner return • jb16Lime": 4,
+    "Cross beam • jb16Lime": 4,
+    "Edge shadow • jb16Bone": 2,
+    "End return • jb16Lime": 9,
+    "Fanlight pane • jb16Glass": 5,
+    "Iron fanlight • jb16Cloud": 1,
+    "M / Reeded opaline": 2,
+    "Main pier • jb16Lime": 21,
+    "Maple strip • jb16Floor1": 4,
+    "Maple strip • jb16Floor2": 9,
+    "Maple strip • jb16Floor3": 20,
+    "Maple strip • jb16Floor4": 2,
+    "Maple strip • jb16Floor5": 3,
+    "Maple strip • jb16Floor6": 10,
+    "Maple strip • jb16Floor7": 6,
+    "Mineral tile • jb16Ceiling": 35,
+    "Mineral tile • jb16Chalk": 12,
+    "Radial steel • jb16Chalk": 1,
+    "Recessed fanlight gasket • jb16Pipe": 1,
+    "Running head • jb16Saffron": 1,
+    "Soffit    /    Terrace   1": 11,
+    "Soffit    /    Terrace   2": 3,
+    "Stool frame • jb16Steel": 2,
+    "Table frame • jb16WhiteMetal": 3,
+    "White reveal • jb16Chalk": 1,
+    "Wire • jb16Pewter": 1
+   }
+  },
+  "3104": {
+   "id": 3104,
+   "scene": "3104   /   Wood and bent steel",
+   "pixels": [
+    3840,
+    2400
+   ],
+   "camera": {
+    "name": "Wood and bent steel",
+    "size": [
+     3840,
+     2400
+    ],
+    "ev": -0.009,
+    "eye": [
+     -3.49,
+     39.04,
+     2.39
+    ],
+    "basis": [
+     [
+      0.961905524,
+      0.002481506,
+      -0.27337082
+     ],
+     [
+      -0.273382083,
+      0.008731275,
+      -0.961865896
+     ],
+     [
+      0.0,
+      0.999958803,
+      0.009077061
+     ]
+    ],
+    "lens": 36.0,
+    "shift": [
+     -0.051,
+     0.061
+    ],
+    "reference": ""
+   },
+   "range_m": [
+    1.57115,
+    2.59428,
+    11.23039,
+    17.05429,
+    18.63576
+   ],
+   "axis": [
+    "Slide • jb16Frost",
+    15.59795
+   ],
+   "traces": 187,
+   "targets": {
+    "Acoustic pad • jb16Acoustic": 10,
+    "Acoustic pad • jb16Acoustic.002": 1,
+    "Acoustic pad • jb16Acoustic2.002": 2,
+    "Acoustic pad • jb16Acoustic3.002": 3,
+    "Corner return • jb16Lime": 18,
+    "Cross beam • jb16Lime": 9,
+    "DRL 027025": 1,
+    "DRL 040023": 1,
+    "Diffuse screen • jb16Paper": 4,
+    "Enamel • jb16Whiteboard": 1,
+    "Existing lift enclosure • jb16Lime": 4,
+    "Flange • jb16Carbon": 1,
+    "Flute • jb16PolishedSteel": 1,
+    "Folded seam • jb16Cloth.003": 1,
+    "Inner sleeve • jb16Nickel": 1,
+    "Lighting track • jb16SatinBlack": 1,
+    "Main pier • jb16Lime": 23,
+    "Maple strip • jb16Floor2": 1,
+    "Maple strip • jb16Floor3": 4,
+    "Maple strip • jb16Floor6": 2,
+    "Mineral tile • jb16Ceiling": 19,
+    "Mineral tile • jb16Chalk": 5,
+    "Pendant stem • jb16Steel": 2,
+    "Printed paper • jb16Violet": 4,
+    "Ray • jb16Coral": 1,
+    "Screen border • jb16Carbon": 3,
+    "Slide • jb16Frost": 8,
+    "Soffit    /    Garden   4": 3,
+    "Soffit    /    Terrace   4": 2,
+    "Splayed leg • jb16Steel": 1,
+    "Splayed leg • jb16Steel.002": 2,
+    "Through-grip   /   1": 28,
+    "Through-grip   /   2": 10,
+    "Through-grip   /   3": 9,
+    "Title rule • jb16Cream.001": 1
+   }
+  },
+  "3105": {
+   "id": 3105,
+   "scene": "3105   /   Ticket at the window",
+   "pixels": [
+    2688,
+    3840
+   ],
+   "camera": {
+    "name": "Ticket at the window",
+    "size": [
+     2688,
+     3840
+    ],
+    "ev": -1.06,
+    "eye": [
+     -9.76,
+     45.038,
+     2.874
+    ],
+    "basis": [
+     [
+      0.342102882,
+      -0.624270351,
+      0.702319121
+     ],
+     [
+      0.939662502,
+      0.227278077,
+      -0.255693289
+     ],
+     [
+      -0.0,
+      0.747416353,
+      0.664355925
+     ]
+    ],
+    "lens": 38.336,
+    "shift": [
+     0.013,
+     0.141
+    ],
+    "reference": ""
+   },
+   "range_m": [
+    0.66807,
+    0.74226,
+    1.87167,
+    2.4311,
+    2.76858
+   ],
+   "axis": [
+    "HPL • jb16Shell2",
+    0.97866
+   ],
+   "traces": 187,
+   "targets": {
+    "Aluminium laptop • jb16Steel": 4,
+    "Binding • jb16Maple": 7,
+    "Cover • jb16Sky": 1,
+    "Cupped leaf • jb16Leaf": 1,
+    "Display frame • jb16Black": 1,
+    "Display glass • jb16Screen": 2,
+    "Fan bar • jb16Chalk": 1,
+    "Fanlight pane • jb16Glass": 60,
+    "Flyers • jb16PaleBlue": 1,
+    "HPL • jb16Shell2": 46,
+    "Ink • jb16Navy": 2,
+    "Ink • jb16PaleBlue": 2,
+    "Iron fanlight • jb16Bone": 1,
+    "Iron fanlight • jb16Cloud": 6,
+    "Key • jb16Carbon": 1,
+    "Leaves • jb16Paper.001": 4,
+    "Maple strip • jb16Floor1": 1,
+    "Maple strip • jb16Floor2": 14,
+    "Maple strip • jb16Floor3": 8,
+    "Maple strip • jb16Floor5": 8,
+    "Maple strip • jb16Floor6": 5,
+    "Maple strip • jb16Floor7": 2,
+    "Saucer lip • jb16Walnut": 1,
+    "Saucer • jb16Madder": 1,
+    "Seal • jb16Putty": 2,
+    "Text • jb16Grey": 2,
+    "White reveal • jb16Chalk": 3
+   }
+  },
+  "3106": {
+   "id": 3106,
+   "scene": "3106   /   Books for sale",
+   "pixels": [
+    3840,
+    2560
+   ],
+   "camera": {
+    "name": "Books for sale",
+    "size": [
+     3840,
+     2560
+    ],
+    "ev": -0.061,
+    "eye": [
+     7.91,
+     45.712,
+     2.689
+    ],
+    "basis": [
+     [
+      0.946148102,
+      0.0,
+      -0.323734102
+     ],
+     [
+      -0.323734102,
+      0.0,
+      -0.946148102
+     ],
+     [
+      0.0,
+      1.0,
+      0.0
+     ]
+    ],
+    "lens": 30.231,
+    "shift": [
+     -0.067,
+     0.036
+    ],
+    "reference": "https://www.east2046.com/2026-ucl-market"
+   },
+   "range_m": [
+    2.13443,
+    4.04855,
+    5.10441,
+    6.14478,
+    6.65272
+   ],
+   "axis": [
+    "Lift leaf • jb16Steel",
+    4.89972
+   ],
+   "traces": 187,
+   "targets": {
+    "Acoustic pad • jb16Acoustic": 7,
+    "Acoustic pad • jb16Acoustic3": 8,
+    "Apron • jb16Chalk": 7,
+    "Bead • jb16Ivory": 1,
+    "Cover • jb16Teal.001": 1,
+    "Door • jb16Ivory": 19,
+    "End return • jb16Lime": 2,
+    "Existing lift enclosure • jb16Lime": 26,
+    "Fanlight pane • jb16Glass": 19,
+    "Iron fanlight • jb16Bone": 1,
+    "Iron fanlight • jb16Cloud": 3,
+    "Jacket • jb16Berry": 1,
+    "Jacket • jb16Saffron": 2,
+    "Laminate • jb16Ivory": 8,
+    "Lid • jb16Letter.001": 2,
+    "Lift leaf • jb16Steel": 15,
+    "Main pier • jb16Lime": 18,
+    "Maple strip • jb16Floor2": 1,
+    "Maple strip • jb16Floor3": 5,
+    "Maple strip • jb16Floor4": 1,
+    "Maple strip • jb16Floor6": 2,
+    "Overlight • jb16Glass.001": 3,
+    "Paper • jb16Birch": 3,
+    "Pen pot • jb16WhiteMetal": 1,
+    "Privacy pane • jb16Display": 2,
+    "Recessed fanlight gasket • jb16Pipe": 1,
+    "Reveal • jb16Bone": 22,
+    "Rounded nosing • jb16Chalk": 1,
+    "Stone string • jb16Cill": 1,
+    "Weather bar • jb16Ivory": 2,
+    "White reveal • jb16Chalk": 2
+   }
+  },
+  "3107": {
+   "id": 3107,
+   "scene": "3107   /   Wilkins Terrace",
+   "pixels": [
+    3840,
+    2565
+   ],
+   "camera": {
+    "name": "Wilkins Terrace",
+    "size": [
+     1400,
+     935
+    ],
+    "ev": 0.376,
+    "eye": [
+     -26.3604022,
+     24.5,
+     2.5376909
+    ],
+    "basis": [
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    ],
+    "lens": 22.6315507,
+    "shift": [
+     -0.0335714,
+     0.0660714
+    ],
+    "reference": "https://www.levittbernstein.co.uk/project-stories/wilkins-terrace/"
+   },
+   "range_m": [
+    5.0992,
+    6.15719,
+    30.02328,
+    135.0,
+    135.0
+   ],
+   "axis": [
+    "M / Suspension pocket",
+    33.94746
+   ],
+   "traces": 187,
+   "targets": {
+    "Cornice • trim.002": 2,
+    "East retaining wall • rfLimestone": 5,
+    "Fanlight pane • jb16Glass": 1,
+    "Iron fanlight • jb16Cloud": 1,
+    "Iron post • rfCoal": 2,
+    "Library wall • brick": 4,
+    "Lower seat • rfAlba": 2,
+    "M / Attic stock": 1,
+    "M / Back of the service court": 7,
+    "M / Bricks below cill": 3,
+    "M / Cantilever step": 15,
+    "M / Column ironwork": 1,
+    "M / Combed edge": 10,
+    "M / Corner wall": 1,
+    "M / Coursing": 1,
+    "M / Cut limestone": 14,
+    "M / Dark strip": 1,
+    "M / Dropped floating ceiling": 1,
+    "M / Flat uprights": 2,
+    "M / Folded leaves": 1,
+    "M / Ground glazing": 1,
+    "M / Honed paving": 21,
+    "M / Inset stock": 13,
+    "M / Plumb return": 1,
+    "M / Rebated lining": 1,
+    "M / Recessed daylight": 2,
+    "M / Restraint band": 1,
+    "M / Return to Physics": 2,
+    "M / Seat slats": 1,
+    "M / Shell stone": 4,
+    "M / Stone divider": 1,
+    "M / Stone jamb": 4,
+    "M / Suspension pocket": 1,
+    "M / Trellis": 2,
+    "M / Vitreous enamel": 4,
+    "M / White curtain mullions": 2,
+    "M / Yellow stocks": 7,
+    "M / Yellow stocks • bed": 1,
+    "Radiating stock • jb16Pastel": 1,
+    "Radiating stock • jb16Stock": 1,
+    "Rebate • rfCoal": 1,
+    "Return in stock • stock": 1,
+    "Sky": 29,
+    "Stair rail • rfCoal": 1,
+    "Transom • sash.003": 1,
+    "VF / Basement voussoir": 1,
+    "VF / Crown mouldings": 1,
+    "VF / Lunettes": 1,
+    "VF / Pitched cap": 1,
+    "Well-edge stone • rfAlba": 4
+   }
+  },
+  "3108": {
+   "id": 3108,
+   "scene": "3108   /   Before the lecture",
+   "pixels": [
+    3840,
+    2160
+   ],
+   "camera": {
+    "name": "Before the lecture",
+    "size": [
+     3840,
+     2160
+    ],
+    "ev": 0.123,
+    "eye": [
+     2.393,
+     42.306,
+     2.709
+    ],
+    "basis": [
+     [
+      0.517834077,
+      0.0,
+      0.855481074
+     ],
+     [
+      0.855481074,
+      0.0,
+      -0.517834077
+     ],
+     [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    ],
+    "lens": 28.329,
+    "shift": [
+     0.032,
+     0.007
+    ],
+    "reference": ""
+   },
+   "range_m": [
+    2.43943,
+    4.98105,
+    9.74421,
+    14.86619,
+    17.31764
+   ],
+   "axis": [
+    "Acoustic pad • jb16Acoustic3.001",
+    16.44774
+   ],
+   "traces": 187,
+   "targets": {
+    "Acoustic pad • jb16Acoustic": 3,
+    "Acoustic pad • jb16Acoustic.001": 1,
+    "Acoustic pad • jb16Acoustic.002": 2,
+    "Acoustic pad • jb16Acoustic2.001": 1,
+    "Acoustic pad • jb16Acoustic2.002": 2,
+    "Acoustic pad • jb16Acoustic3": 2,
+    "Acoustic pad • jb16Acoustic3.001": 3,
+    "Corner return • jb16Lime": 7,
+    "Cross beam • jb16Lime": 3,
+    "DRL 023017": 5,
+    "DRL 027025": 1,
+    "DRL 040023": 1,
+    "DRL 112018": 3,
+    "Draped coat • jb16Indigo": 2,
+    "Edge shadow • jb16Bone": 1,
+    "Enamel • jb16Whiteboard": 2,
+    "End return • jb16Lime": 5,
+    "Fanlight pane • jb16Glass": 7,
+    "Folded seam • jb16Cloth": 4,
+    "Foot • jb16Grommet.001": 1,
+    "Foot • jb16Grommet.002": 1,
+    "Iron fanlight • jb16Cloud": 1,
+    "Lighting track • jb16SatinBlack": 1,
+    "Main pier • jb16Lime": 34,
+    "Maple strip • jb16Floor1": 6,
+    "Maple strip • jb16Floor2": 4,
+    "Maple strip • jb16Floor3": 5,
+    "Maple strip • jb16Floor5": 2,
+    "Maple strip • jb16Floor6": 3,
+    "Maple strip • jb16Floor7": 9,
+    "Mineral tile • jb16Ceiling": 9,
+    "Mineral tile • jb16Chalk": 6,
+    "Overlight • jb16Glass": 2,
+    "Painted plinth • jb16Chalk": 2,
+    "Post • jb16Aluminium": 3,
+    "Printed paper • jb16Violet": 3,
+    "Radial steel • jb16Chalk": 1,
+    "Radial steel • jb16Cloud": 1,
+    "Replaceable deck • jb16Silk": 1,
+    "Soffit    /    Terrace   2": 6,
+    "Soffit    /    Terrace   3": 6,
+    "Soffit    /    Terrace   4": 3,
+    "Splayed leg • jb16Steel": 2,
+    "Stacking buffer • jb16Rim.001": 1,
+    "Through-grip   /   1": 11,
+    "Through-grip   /   2": 3,
+    "Through-grip   /   3": 4,
+    "Wire • jb16Pewter": 1
+   }
+  },
+  "3109": {
+   "id": 3109,
+   "scene": "3109   /   Back through the fanlights",
+   "pixels": [
+    3840,
+    2880
+   ],
+   "camera": {
+    "name": "Back through the fanlights",
+    "size": [
+     640,
+     480
+    ],
+    "ev": 0.554,
+    "eye": [
+     -20.78,
+     43.682,
+     2.961
+    ],
+    "basis": [
+     [
+      0.0,
+      -0.0,
+      -1.0
+     ],
+     [
+      -1.0,
+      0.0,
+      -0.0
+     ],
+     [
+      0.0,
+      1.0,
+      -0.0
+     ]
+    ],
+    "lens": 24.81,
+    "shift": [
+     0.0,
+     0.0
+    ],
+    "reference": "https://uclpimedia.com/online/inside-the-jbr-occupation-what-you-need-to-know"
+   },
+   "range_m": [
+    5.99695,
+    6.63099,
+    9.32906,
+    10.63843,
+    18.06332
+   ],
+   "axis": [
+    "Radiating stock • jb16Marl",
+    8.78627
+   ],
+   "traces": 187,
+   "targets": {
+    "Cabinet • jb16Carbon": 1,
+    "Cornice • granite.008": 3,
+    "Cornice • trim.002": 14,
+    "East retaining wall • rfLimestone": 4,
+    "Fan bar • jb16Chalk": 3,
+    "Fanlight pane • jb16Glass": 19,
+    "Iron fanlight • jb16Cloud": 5,
+    "Iron post • rfCoal": 3,
+    "M / Grout bed": 1,
+    "M / Honed paving": 3,
+    "Main pier • jb16Lime": 2,
+    "Mortar bed • jb16Rubble": 1,
+    "Overlight • jb16Glass": 4,
+    "Plinth brick • jb16Honey": 1,
+    "Plinth brick • jb16Marl.001": 1,
+    "Plinth brick • jb16Ochre": 1,
+    "Plinth brick • jb16Ochre.001": 2,
+    "Plinth brick • jb16Stock": 3,
+    "Plinth brick • jb16Stock.001": 2,
+    "Radial steel • jb16Chalk": 1,
+    "Radial steel • jb16Cloud": 3,
+    "Radiating stock • jb16Brown": 1,
+    "Radiating stock • jb16Honey": 3,
+    "Radiating stock • jb16Marl": 5,
+    "Radiating stock • jb16Ochre": 2,
+    "Radiating stock • jb16Pastel": 3,
+    "Radiating stock • jb16Stock": 4,
+    "Radiating stock • jb16Wash": 3,
+    "Skirt • jb16Carbon": 1,
+    "Stair rail • rfCoal": 1,
+    "Stone string • jb16Drip": 4,
+    "Stone string • jb16Pale": 2,
+    "Threshold • jb16Tread": 1,
+    "VF / Blind • rail": 6,
+    "VF / Crown arch": 2,
+    "VF / Crown mouldings": 15,
+    "VF / Damp channels": 2,
+    "VF / Dressed wall": 3,
+    "VF / Folded sheet": 15,
+    "VF / Gauged stock": 7,
+    "VF / Lunettes": 7,
+    "VF / Pad": 4,
+    "VF / Pier": 2,
+    "VF / Pleated blades": 6,
+    "VF / Radial bar": 1,
+    "VF / Round light": 1,
+    "VF / Sill line": 1,
+    "VF / Spokes": 1,
+    "VF / Standing seam": 1,
+    "VF / Traceries": 2,
+    "VF / Voussoirs": 3,
+    "Worn stock • jb16Clinker": 1
+   }
+  }
+ },
+ "checks": {
+  "chairs": 110,
+  "ceiling": 23,
+  "support": {
+   "contacts": 440,
+   "low": 0.5,
+   "high": 0.5
+  },
+  "cast": {
+   "chairs in reach": 18,
+   "body samples": 35,
+   "overlap": 0,
+   "sole samples": 70,
+   "marks": {
+    "015032": {
+     "chair": "JB16 | Chair 1.015",
+     "contacts": [
+      [
+       1.521,
+       2.089
+      ],
+      [
+       1.521,
+       2.089
+      ],
+      [
+       1.521,
+       2.089
+      ],
+      [
+       1.521,
+       2.089
+      ],
+      [
+       1.521,
+       2.089
+      ],
+      [
+       1.521,
+       2.089
+      ],
+      [
+       1.521,
+       2.089
+      ]
+     ],
+     "overlap": []
+    },
+    "023017": {
+     "chair": "JB16 | Chair 1.035",
+     "contacts": [
+      [
+       1.63,
+       1.52
+      ],
+      [
+       1.63,
+       1.52
+      ],
+      [
+       1.63,
+       1.52
+      ],
+      [
+       1.63,
+       1.52
+      ],
+      [
+       1.63,
+       1.52
+      ],
+      [
+       1.63,
+       1.52
+      ],
+      [
+       1.63,
+       1.52
+      ]
+     ],
+     "overlap": []
+    },
+    "027025": {
+     "chair": "JB16 | Chair 1.055",
+     "contacts": [
+      [
+       1.52,
+       1.88
+      ],
+      [
+       1.52,
+       1.88
+      ],
+      [
+       1.52,
+       1.88
+      ],
+      [
+       1.52,
+       1.88
+      ],
+      [
+       1.52,
+       1.88
+      ],
+      [
+       1.52,
+       1.88
+      ],
+      [
+       1.52,
+       1.88
+      ]
+     ],
+     "overlap": []
+    },
+    "040023": {
+     "chair": "JB16 | Chair 1.067",
+     "contacts": [
+      [
+       2.24,
+       2.312
+      ],
+      [
+       2.24,
+       2.312
+      ],
+      [
+       2.24,
+       2.312
+      ],
+      [
+       2.24,
+       2.312
+      ],
+      [
+       2.24,
+       2.312
+      ],
+      [
+       2.24,
+       2.312
+      ],
+      [
+       2.24,
+       2.312
+      ]
+     ],
+     "overlap": []
+    },
+    "112018": {
+     "chair": "JB16 | Chair 1.036",
+     "contacts": [
+      [
+       2.107,
+       2.115
+      ],
+      [
+       2.107,
+       2.115
+      ],
+      [
+       2.107,
+       2.115
+      ],
+      [
+       2.107,
+       2.115
+      ],
+      [
+       2.107,
+       2.115
+      ],
+      [
+       2.107,
+       2.115
+      ],
+      [
+       2.107,
+       2.115
+      ]
+     ],
+     "overlap": []
+    }
+   }
+  },
+  "openings": {
+   "clear": 7,
+   "crown": 8,
+   "blind": 1,
+   "passage": 18,
+   "open lights": 28
+  },
+  "outside": {
+   "threshold": 9,
+   "lower cloister": 20,
+   "walking": 28,
+   "seated": 28
+  }
+ }
+}

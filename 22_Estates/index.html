@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>校址建筑图集 · UCL / 22</title>
+<link rel="stylesheet" href="web/atlas.css">
+<script defer src="web/data.js"></script>
+<script defer src="web/turn.js?v=2"></script>
+<script defer src="web/atlas.js"></script>
+</head>
+<body>
+<header>
+ <a class="brand" href="#endsleigh"><b>UCL</b><span>22</span><em>校址建筑图集</em></a>
+ <nav><a id="gallery" href="#endsleigh">图集</a><a id="geography" href="#region">校址</a><a id="ledger" href="#registry">171 项登记</a><a href="#about" id="about">证据与版本</a></nav>
+ <div class="back"><a href="../index.html">项目首页 ↗</a><a href="../20_London/atlas/index.html">街区图集 ↗</a></div>
+</header>
+<noscript>图集需要本地 JavaScript。也可直接打开 model 中的 GLB 或阅读 <a href="https://github.com/RuiAuxlius/UCL-Digital-Campus/blob/main/PROJECT_UCL/22_Estates/README.md">说明</a>。</noscript>
+<main id="app">
+ <aside>
+  <div class="find">
+   <label for="query">建筑与校址 <small id="num" aria-live="polite"></small></label>
+   <input type="search" id="query" autocomplete="off" placeholder="楼名、中文、A075 或邮编">
+   <div class="filters"><select id="kind" aria-label="建筑用途"></select><select id="site" aria-label="校址分组"></select></div>
+   <div class="chips"><button id="all" class="current">全部</button><button id="gap">原缺项</button><button id="maybe">原候选</button><button id="clear">重置</button></div>
+  </div>
+  <section id="cards" aria-label="选择建筑"></section>
+ </aside>
+ <article id="detail" class="page">
+  <div class="intro">
+   <div><span id="order" class="kicker"></span>
+   <h1 id="name"></h1><span id="cn"></span></div>
+   <div class="arrows"><button id="prev" aria-label="上一张">←</button><button id="next" aria-label="下一张">→</button></div>
+  </div>
+  <div id="plate">
+   <img id="hero" alt="">
+   <canvas id="gl" aria-label="三维视图，可拖动旋转，按住 Shift 拖动平移，滚轮缩放。方向键亦可旋转，Home 复位" tabindex="0" hidden></canvas>
+   <div id="plan" hidden></div>
+   <div class="mode"><button data-mode="photo" class="current">轴测</button><button data-mode="model">三维</button><button data-mode="site">同址</button><button data-mode="plan">轮廓</button></div>
+   <div id="meter" hidden></div>
+   <div id="zoom" hidden><button id="minus" aria-label="缩小">−</button><button id="plus" aria-label="放大">+</button><button id="reset">复位</button></div>
+   <button id="expand" aria-label="展开或缩小图版" aria-pressed="false">⤢</button>
+   <span id="watermark">© OpenStreetMap contributors</span>
+   <div id="hint" role="status"></div>
+  </div>
+  <div class="below">
+    <div class="proof">
+      <h2><span id="grade"></span><span id="era"></span></h2>
+      <p id="note"></p>
+      <div id="address"></div>
+      <div class="local"><a id="asset" download></a><a id="allBlend" download hidden>全卷 Blender</a></div>
+    </div>
+    <div class="stats" id="stats"></div>
+  </div>
+  <details id="sourceList"><summary>证据、轮廓编号与屋顶取样</summary><div id="sourceContent"></div></details>
+  <details id="neighbours"><summary>同一坐标组内的其他建筑</summary><div id="other"></div></details>
+  <footer>独立外观研究 · 窗扇、材质与门洞按资料推定。图示不代表入内许可。<br>© OpenStreetMap contributors · ODbL 1.0 · Environment Agency LiDAR 2022 · OGL v3</footer>
+ </article>
+ <article id="range" class="page" hidden>
+  <div class="kicker">LOCATION KEY / 20 GROUPS</div><h1>从布卢姆斯伯里出发</h1>
+  <p>选取地图中的组名或下方的索引，查看对应的建筑。坐标组有各自的模型原点，括号中的距离是图示中心到主校区原点的直线距离。</p>
+  <div class="scaleNote"><span>主校区坐标</span><span>东校区坐标</span><span>独立坐标</span></div>
+  <div id="keymap"></div>
+  <p><small>每个点取组内各卡首个主体轮廓中心的平均值。距离环只用于定位，圆点不表示入口。右上角的 Norfolk 校址未按图内比例放置。手机可横向滑动。</small></p>
+  <section id="groups"></section>
+ </article>
+ <article id="register" class="page" hidden>
+  <div class="kicker">DIRECTORY / A001 — A171</div><h1>管理地址索引</h1>
+  <p>保留前卷的地址行及原状态。共用外墙、校际宿舍和院内配楼各有不同口径，一行不等于一栋楼。</p>
+  <div class="widefilters"><input type="search" id="rq" aria-label="搜索全部登记" placeholder="地址编号、地名或楼名"><select id="rs" aria-label="本卷对应状态"></select><button id="orphans">原 64 + 5</button><button id="ra">全部</button></div>
+  <div id="matches"></div>
+  <div id="rows"></div>
+ </article>
+ <article id="notes" class="page" hidden>
+  <div class="kicker">FIELD NOTES / 2026 · 12</div><h1>怎样读这套图集</h1>
+  <div id="interpretation"></div>
+  <h2>建筑与场址资料</h2>
+  <div id="sources"></div>
+ </article>
+</main>
+</body></html>

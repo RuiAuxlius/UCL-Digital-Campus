@@ -1,0 +1,60 @@
+{
+ "source": "4045f9bfc6104fdb7c08e7da3fb4a735fe4cb58297496cfa98b0f89c2cd536ef",
+ "camera": 1981,
+ "film": "3c8c60ab95632a6397bfa01be176d3cbe9fc6df704e67a0bc7774ffc41f42bb3",
+ "csv": "446c7aa53fb39f8ef28702b737f314ee508329be58e1b008c43e7fb104c16a69",
+ "camera_path": "f4e0e9d55875bb74307b2b6ff50cb2c1530ee0292e54b3aa6f4ea0c8af1e9b8b",
+ "probes": 8,
+ "samples": 9216,
+ "date": "2026-06-14",
+ "fps": 24,
+ "keys": [
+  "incident_W_m2",
+  "speed_m_s",
+  "outside_C",
+  "rear_in_W_m2",
+  "front_in_W_m2",
+  "direct_W_m2",
+  "indirect_W_m2",
+  "u_m_s",
+  "v_m_s",
+  "w_m_s",
+  "sun_fraction",
+  "hconv_W_m2K"
+ ],
+ "steps": [
+  [
+   1,
+   384,
+   "solar",
+   60
+  ],
+  [
+   385,
+   768,
+   "wind",
+   30
+  ],
+  [
+   769,
+   1152,
+   "temperature",
+   60
+  ]
+ ],
+ "visible": {
+  "quad": 0,
+  "north_bed": 335,
+  "gower": 0,
+  "portico": 1152,
+  "dome": 0,
+  "wilkins": 1152,
+  "north_wing": 0,
+  "south_wing": 0
+ },
+ "checks": [
+  0.0001000000001170065,
+  4.9999081735974116e-06,
+  4.837499982812687e-07
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "master": "UCL_011",
+ "counts": {
+  "footprints": 11808,
+  "institutions": 214,
+  "categories": {
+   "H": 4,
+   "U": 108,
+   "O": 70,
+   "?": 32
+  },
+  "sites": 268,
+  "routes": 224,
+  "landmarks": 21,
+  "parkAndWater": 542,
+  "roadSegments": 13424
+ },
+ "linksIntoSections": 57,
+ "planSections": 31,
+ "trees": 3412,
+ "parts": [
+  "B01",
+  "B02",
+  "B03",
+  "B04",
+  "B05",
+  "B06",
+  "B07",
+  "B08",
+  "B09",
+  "B10",
+  "B11",
+  "B12",
+  "B13",
+  "B14",
+  "B15",
+  "B16",
+  "B17",
+  "B18",
+  "B19",
+  "B20",
+  "B21",
+  "B22",
+  "B23"
+ ],
+ "printKeys": 40,
+ "sha256": {
+  "index.html": "080edc6aaea65b6e2a886c7c79d622bc59479cf0244834a54b961ba95a6481b9",
+  "print.html": "2bf25bdc6d1c1f0d476e5083713f773e3f2f0b6059218a6c507e3a9f7337dd89",
+  "register.json": "440af75e27249383c75c0cf3a66189b5868d35bb7a5114760c20c2c764f020a3",
+  "geometry.json": "12ad92b9a4e37f1c8b5ed76cf4144724d2dfc19943a899d1f4f23b06a514bf80",
+  "institutions.csv": "b51b13d516b4d738447918a1c7d287d30aeea8c5786898f71955f0aab657c195",
+  "plates.json": "47d8de729258f55559bc9629a213f88d8015d4b6adbb7416d71cd9870736c85b",
+  "London.svg": "cd419b80a256d9a47111449709d8cce950518fb4a68e1dc3988062aa5688f47c",
+  "Wilkins.svg": "f3e009e3006413f76c6b00662c16217010851f3d654c7980a1c862d7ec2e6edc",
+  "London.png": "eeb8c6713494312521b808cc369d4c971be4c5eb94b65eebee67c334e64941ed",
+  "Wilkins.png": "bccbfb150993c12bef366eab216f5e23d313f7b229ef1e5a2865834b1b0b52fe"
+ }
+}

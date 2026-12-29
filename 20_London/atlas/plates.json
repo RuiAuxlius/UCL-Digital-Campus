@@ -1,0 +1,673 @@
+{
+ "London": {
+  "frame": [
+   50.0,
+   0.0,
+   3200
+  ],
+  "streets": [
+   "OXFORD STREET",
+   "Bedford Way",
+   "Malet Street",
+   "ALBANY STREET",
+   "WIGMORE STREET",
+   "OAKLEY SQUARE",
+   "PARKWAY",
+   "PENTON RISE",
+   "KINGSWAY",
+   "COPENHAGEN STREET",
+   "ROBERT STREET",
+   "LONG ACRE",
+   "Harley Street",
+   "Weymouth Street",
+   "Grosvenor Street",
+   "Brook Street",
+   "Bedford Place",
+   "CHALTON STREET",
+   "OUTER CIRCLE",
+   "PARK VILLAGE EAST",
+   "INNER CIRCLE",
+   "CHESTER TERRACE",
+   "Redhill Street",
+   "Arlington Road",
+   "Collier Street",
+   "Phoenix Place",
+   "Mornington Terrace",
+   "York Terrace East",
+   "Cromer Street",
+   "Dean Street",
+   "Newman Street",
+   "Granary Street",
+   "Lloyd Baker Street",
+   "Rathbone Place",
+   "Berners Street",
+   "Jockey's Fields",
+   "Huntley Street",
+   "Regal Lane",
+   "Albert Street",
+   "Wynford Road",
+   "Boswell Street",
+   "Gower Place",
+   "Parker Street",
+   "Balfe Street",
+   "Clarkson Row",
+   "Wren Street",
+   "Greek Street",
+   "Thanet Street",
+   "Taviton Street",
+   "King's Terrace",
+   "Lees Place",
+   "Essex Street",
+   "Eagle Street",
+   "William Road",
+   "Jays Street",
+   "Beak Street",
+   "Colonnade"
+  ],
+  "places": [
+   {
+    "id": "p-main-quad",
+    "xy": [
+     1205,
+     1304
+    ],
+    "anchor": [
+     1205,
+     1304
+    ],
+    "cell": "D5",
+    "label": "UCL Main Quad",
+    "zh": "主庭院"
+   },
+   {
+    "id": "m4960726",
+    "xy": [
+     1059,
+     1257
+    ],
+    "anchor": [
+     1059,
+     1257
+    ],
+    "cell": "D4",
+    "label": "University College Hospital",
+    "zh": "大学学院医院"
+   },
+   {
+    "id": "m4960746",
+    "xy": [
+     1195,
+     897
+    ],
+    "anchor": [
+     1195,
+     897
+    ],
+    "cell": "D3",
+    "label": "Euston",
+    "zh": "尤斯顿站"
+   },
+   {
+    "id": "m132318687",
+    "xy": [
+     1511,
+     667
+    ],
+    "anchor": [
+     1511,
+     667
+    ],
+    "cell": "E3",
+    "label": "Francis Crick Institute",
+    "zh": "克里克研究所"
+   },
+   {
+    "id": "m4256246",
+    "xy": [
+     1634,
+     626
+    ],
+    "anchor": [
+     1634,
+     626
+    ],
+    "cell": "F2",
+    "label": "St Pancras International",
+    "zh": "圣潘克拉斯国际站"
+   },
+   {
+    "id": "m260720558",
+    "xy": [
+     1802,
+     626
+    ],
+    "anchor": [
+     1802,
+     626
+    ],
+    "cell": "F2",
+    "label": "King’s Cross",
+    "zh": "国王十字站"
+   },
+   {
+    "id": "m4680891",
+    "xy": [
+     1579,
+     801
+    ],
+    "anchor": [
+     1579,
+     801
+    ],
+    "cell": "E3",
+    "label": "British Library",
+    "zh": "大英图书馆"
+   },
+   {
+    "id": "m132165777",
+    "xy": [
+     1846,
+     1173
+    ],
+    "anchor": [
+     1846,
+     1173
+    ],
+    "cell": "F4",
+    "label": "Chandler House",
+    "zh": "钱德勒楼"
+   },
+   {
+    "id": "m28226880",
+    "xy": [
+     2001,
+     1414
+    ],
+    "anchor": [
+     2001,
+     1414
+    ],
+    "cell": "G5",
+    "label": "Institute of Child Health",
+    "zh": "儿童健康研究所"
+   },
+   {
+    "id": "g4253646",
+    "xy": [
+     1865,
+     1537
+    ],
+    "anchor": [
+     1865,
+     1537
+    ],
+    "cell": "F5",
+    "label": "Queen Square",
+    "zh": "女王广场"
+   },
+   {
+    "id": "g3241371",
+    "xy": [
+     1664,
+     1544
+    ],
+    "anchor": [
+     1664,
+     1544
+    ],
+    "cell": "F5",
+    "label": "Russell Square",
+    "zh": "罗素广场"
+   },
+   {
+    "id": "m-11948662",
+    "xy": [
+     1543,
+     1606
+    ],
+    "anchor": [
+     1543,
+     1606
+    ],
+    "cell": "E6",
+    "label": "Senate House",
+    "zh": "伦敦大学议事楼"
+   },
+   {
+    "id": "m-177044",
+    "xy": [
+     1606,
+     1752
+    ],
+    "anchor": [
+     1606,
+     1752
+    ],
+    "cell": "F6",
+    "label": "British Museum",
+    "zh": "大英博物馆"
+   },
+   {
+    "id": "g4075108",
+    "xy": [
+     2306,
+     1952
+    ],
+    "anchor": [
+     2306,
+     1952
+    ],
+    "cell": "H7",
+    "label": "Lincoln’s Inn Fields",
+    "zh": "林肯律师学院广场"
+   },
+   {
+    "id": "m-2335557",
+    "xy": [
+     2378,
+     2210
+    ],
+    "anchor": [
+     2378,
+     2210
+    ],
+    "cell": "H7",
+    "label": "Royal Courts of Justice",
+    "zh": "皇家法院"
+   },
+   {
+    "id": "m33721672",
+    "xy": [
+     1861,
+     2332
+    ],
+    "anchor": [
+     1861,
+     2332
+    ],
+    "cell": "F8",
+    "label": "Royal Opera House",
+    "zh": "皇家歌剧院"
+   },
+   {
+    "id": "g4253431",
+    "xy": [
+     1444,
+     1787
+    ],
+    "anchor": [
+     1444,
+     1787
+    ],
+    "cell": "E6",
+    "label": "Bedford Square",
+    "zh": "贝德福德广场"
+   },
+   {
+    "id": "m-20292806",
+    "xy": [
+     1026,
+     1655
+    ],
+    "anchor": [
+     982,
+     1611
+    ],
+    "cell": "D6",
+    "label": "Sainsbury Wellcome Centre",
+    "zh": "塞恩斯伯里·韦尔科姆中心"
+   },
+   {
+    "id": "m5022282",
+    "xy": [
+     912,
+     1522
+    ],
+    "anchor": [
+     956,
+     1566
+    ],
+    "cell": "C5",
+    "label": "BT Tower",
+    "zh": "英国电信塔"
+   },
+   {
+    "id": "g4081036",
+    "xy": [
+     510,
+     1302
+    ],
+    "anchor": [
+     510,
+     1302
+    ],
+    "cell": "B5",
+    "label": "Park Square Gardens",
+    "zh": "公园广场花园"
+   }
+  ]
+ },
+ "Wilkins": {
+  "frame": [
+   52.0,
+   20.0,
+   768
+  ],
+  "streets": [
+   "GOWER STREET",
+   "UPPER WOBURN PLACE",
+   "Torrington Place",
+   "Bedford Way",
+   "Malet Street",
+   "Huntley Street",
+   "Gower Place",
+   "Whitfield Street",
+   "Taviton Street",
+   "Endsleigh Street",
+   "Gordon Square",
+   "Tavistock Square",
+   "Flaxman Terrace",
+   "Stephenson Way",
+   "Maple Street",
+   "Ridgmount Gardens",
+   "Starcross Street",
+   "Euston Street",
+   "Fitzroy Street",
+   "University Street",
+   "North Gower Street",
+   "Grafton Way",
+   "Euston Square",
+   "Endsleigh Place",
+   "Chenies Mews",
+   "Thornhaugh Street",
+   "Duke's Road",
+   "Maple Place",
+   "Euston Grove",
+   "Malet Place",
+   "Byng Place",
+   "Tolmers Square"
+  ],
+  "places": [
+   {
+    "id": "p-main-quad",
+    "xy": [
+     961,
+     1312
+    ],
+    "anchor": [
+     961,
+     1312
+    ],
+    "cell": "D5",
+    "label": "Main Quad",
+    "zh": "主庭院"
+   },
+   {
+    "id": "p-wilkins-building",
+    "xy": [
+     1122,
+     1203
+    ],
+    "anchor": [
+     1122,
+     1203
+    ],
+    "cell": "D4",
+    "label": "Wilkins Building",
+    "zh": "威尔金斯主楼"
+   },
+   {
+    "id": "p-main-library",
+    "xy": [
+     1158,
+     1104
+    ],
+    "anchor": [
+     1202,
+     1148
+    ],
+    "cell": "D4",
+    "label": "Main Library",
+    "zh": "主图书馆"
+   },
+   {
+    "id": "p-jeremy-bentham-room",
+    "xy": [
+     1249,
+     995
+    ],
+    "anchor": [
+     1249,
+     1113
+    ],
+    "cell": "D4",
+    "label": "Jeremy Bentham Room",
+    "zh": "边沁厅"
+   },
+   {
+    "id": "p-garden-room",
+    "xy": [
+     1362,
+     1329
+    ],
+    "anchor": [
+     1318,
+     1285
+    ],
+    "cell": "E5",
+    "label": "Garden Room",
+    "zh": "花园厅"
+   },
+   {
+    "id": "p-japanese-garden",
+    "xy": [
+     1233,
+     1253
+    ],
+    "anchor": [
+     1290,
+     1229
+    ],
+    "cell": "E4",
+    "label": "Japanese Garden",
+    "zh": "日本庭园"
+   },
+   {
+    "id": "p-student-centre",
+    "xy": [
+     1394,
+     1169
+    ],
+    "anchor": [
+     1394,
+     1169
+    ],
+    "cell": "E4",
+    "label": "Student Centre",
+    "zh": "学生中心"
+   },
+   {
+    "id": "p-bloomsbury-theatre",
+    "xy": [
+     1337,
+     1034
+    ],
+    "anchor": [
+     1293,
+     1078
+    ],
+    "cell": "E4",
+    "label": "Bloomsbury Theatre",
+    "zh": "布卢姆斯伯里剧院"
+   },
+   {
+    "id": "p-phineas",
+    "xy": [
+     1222,
+     872
+    ],
+    "anchor": [
+     1222,
+     872
+    ],
+    "cell": "D3",
+    "label": "Phineas",
+    "zh": "学生会酒吧"
+   },
+   {
+    "id": "p-bartlett-school-of-architecture",
+    "xy": [
+     1320,
+     765
+    ],
+    "anchor": [
+     1320,
+     765
+    ],
+    "cell": "E3",
+    "label": "The Bartlett",
+    "zh": "巴特利特建筑学院"
+   },
+   {
+    "id": "p-ssees",
+    "xy": [
+     1568,
+     974
+    ],
+    "anchor": [
+     1568,
+     974
+    ],
+    "cell": "E4",
+    "label": "SSEES",
+    "zh": "斯拉夫与东欧研究学院"
+   },
+   {
+    "id": "p-archaeology-library",
+    "xy": [
+     1615,
+     1102
+    ],
+    "anchor": [
+     1615,
+     1102
+    ],
+    "cell": "F4",
+    "label": "Archaeology Library",
+    "zh": "考古图书馆"
+   },
+   {
+    "id": "p-ioe-institute-of-education",
+    "xy": [
+     2442,
+     1794
+    ],
+    "anchor": [
+     2442,
+     1794
+    ],
+    "cell": "H6",
+    "label": "Institute of Education",
+    "zh": "教育学院"
+   },
+   {
+    "id": "p-science-library",
+    "xy": [
+     1336,
+     1679
+    ],
+    "anchor": [
+     1336,
+     1679
+    ],
+    "cell": "E6",
+    "label": "Science Library",
+    "zh": "科学图书馆"
+   },
+   {
+    "id": "p-petrie-museum",
+    "xy": [
+     1282,
+     1617
+    ],
+    "anchor": [
+     1282,
+     1617
+    ],
+    "cell": "E6",
+    "label": "Petrie Museum",
+    "zh": "皮特里埃及考古博物馆"
+   },
+   {
+    "id": "p-grant-museum-of-zoology",
+    "xy": [
+     962,
+     1540
+    ],
+    "anchor": [
+     962,
+     1540
+    ],
+    "cell": "D5",
+    "label": "Grant Museum",
+    "zh": "格兰特动物博物馆"
+   },
+   {
+    "id": "p-cruciform-building",
+    "xy": [
+     864,
+     1376
+    ],
+    "anchor": [
+     864,
+     1376
+    ],
+    "cell": "C5",
+    "label": "Cruciform Building",
+    "zh": "十字楼"
+   },
+   {
+    "id": "p-the-huntley",
+    "xy": [
+     792,
+     1029
+    ],
+    "anchor": [
+     792,
+     1029
+    ],
+    "cell": "C4",
+    "label": "The Huntley",
+    "zh": "学生会酒吧"
+   },
+   {
+    "id": "p-bentham-house",
+    "xy": [
+     1708,
+     532
+    ],
+    "anchor": [
+     1708,
+     532
+    ],
+    "cell": "F2",
+    "label": "Bentham House",
+    "zh": "法学院"
+   },
+   {
+    "id": "p-ramsay-hall",
+    "xy": [
+     53,
+     2020
+    ],
+    "anchor": [
+     53,
+     2020
+    ],
+    "cell": "A7",
+    "label": "Ramsay Hall",
+    "zh": "拉姆齐宿舍"
+   }
+  ]
+ }
+}

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>三个听音位置 · Bloomsbury Theatre</title>
+<link rel="icon" href="../observatory/mark.svg">
+<link rel="stylesheet" href="seats.css">
+</head>
+<body>
+<svg style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+ <symbol id="icon" viewBox="0 0 24 24"><path d="M2 9v6m5 5V4m5 2v12m5-15v18m5-12v6"/></symbol>
+ <symbol id="go" viewBox="0 0 24 24"><path fill="currentColor" d="M7 5 19 12 7 19Z"/></symbol>
+ <symbol id="hold" viewBox="0 0 24 24"><path stroke-width="4" d="M9 6v12m6-12v12"/></symbol>
+ <symbol id="back" viewBox="0 0 24 24"><path d="M4 12h16M11 5l-7 7 7 7"/></symbol>
+ <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M5 17v4h14v-4"/></symbol>
+ <symbol id="headphones" viewBox="0 0 24 24"><path d="M3 14v-2a9 9 0 0 1 18 0v2M3 14h4v7H5a2 2 0 0 1-2-2Zm18 0h-4v7h2a2 2 0 0 0 2-2Z"/></symbol>
+ <symbol id="x" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+</svg>
+<header><a href="../stage/index.html"><svg><use href="#back"/></svg>返回乐池</a><span>UCL　·　BLOOMSBURY THEATRE</span><button id="open">声学说明</button></header>
+<main>
+ <div class="deck">
+  <hgroup><div class="caps"><svg><use href="#icon"/></svg> 听一座剧院</div>
+   <h1>Three <i>Seats</i></h1></hgroup>
+  <p>同一段乐谱，换个位置听。<br>播放时切换座位，音乐从同一拍继续。</p>
+ </div>
+ <section id="choices" aria-label="试听位置">
+  <button data-seat="pit"><span>01</span><b>乐池</b><em>In the pit</em></button>
+  <button data-seat="stalls" aria-pressed="true"><span>02</span><b>池座</b><em>Stalls</em></button>
+  <button data-seat="circle"><span>03</span><b>楼座</b><em>Circle</em></button>
+  <button data-seat="original"><span>AB</span><b>原混音</b><em>Studio mix</em></button>
+ </section>
+ <section class="room">
+  <div class="diagram">
+   <div class="top"><span>剧院纵剖面　<span class="small">A — A</span></span><span class="legend"><i></i>声源　<u></u>听音位置</span></div>
+   <canvas id="plan" aria-label="舞台、乐池、阶梯座席与楼座的中轴剖面投影"></canvas>
+   <div class="mini"><span>观众席</span><span id="projected">剖面投影　·　以真实三维坐标计算距离</span><span>舞台</span></div>
+  </div>
+  <aside>
+   <label for="instrument">查看声源路径</label>
+   <select id="instrument"><option value="grand">大钢琴</option><option value="violin">小提琴</option><option value="cello">大提琴</option><option value="horn">圆号</option><option value="reed">木管</option><option value="viola">中提琴</option><option value="flute">长笛</option><option value="keyboard">键盘</option><option value="drums">打击乐</option></select>
+   <div id="look"><div class="stats"><div><span>空间直距</span><b id="length">—</b></div><div><span>首个反射</span><b id="first">—</b></div></div>
+    <p id="path"></p>
+    <canvas id="trace" aria-label="前 200 毫秒反射能量分布"></canvas>
+    <div class="mini"><span>0 ms</span><span>反射能量</span><span>200 ms</span></div>
+   </div>
+   <p id="studio" hidden>这是原始电影配乐的立体声混音。它有自己的音乐厅混响，不对应剧院里的某一个座位。</p>
+  </aside>
+ </section>
+ <section class="audio">
+  <button id="play" aria-label="开始播放"><svg><use href="#go"/></svg></button>
+  <div class="piece"><b>Before the Call</b><span id="part">开演之前　·　池座</span></div>
+  <div class="bar"><canvas id="envelope" aria-hidden="true"></canvas><input id="time" type="range" min="0" max="42" step=".01" value="0" aria-label="音乐进度"></div>
+  <span class="clock"><b id="stamp">0:00</b> / 0:42</span>
+  <a href="#" id="save" title="下载当前试听版本" aria-label="下载当前试听版本"><svg><use href="#down"/></svg></a>
+ </section>
+ <div class="foot"><span><svg><use href="#headphones"/></svg>建议佩戴耳机，初次播放需解码四条音轨。</span><span>基于建筑模型的近似试听，非剧院实测录音。</span></div>
+ <div class="message"><p id="status" role="status"></p><button id="quiet" hidden>静音看动画</button><button id="retry" hidden>重试声音</button></div>
+</main>
+<dialog id="explain">
+ <button id="dismiss" aria-label="关闭"><svg><use href="#x"/></svg></button>
+ <p class="caps">BLOOMSBURY THEATRE</p>
+ <h2>三个位置有什么不同？</h2>
+ <p>乐池靠近乐手，池座和楼座与钢琴隔着更远的空气。声源被台口挡住时，直达声会变弱。从舞台、包厢和座椅反射的声音会稍晚到达。三份试听做了响度匹配，请比较空间感、音色和乐器的远近。</p>
+ <p>选择乐器只改变图上的声源，保留全体合奏。纵剖面从三维模型中心线提取，座椅和乐器投影到这一平面。线条表示三维直距，虚线表示中间遇到遮挡。图中亮点随原曲音符的起落变化。</p>
+ <p id="method"></p>
+ <p>墙面、地板和织物的吸声系数是估值。没有对实地声场、频率响应和听者耳廓进行标定。声源分配、反射尾音与被挡直达声的滤波用于试听，不能用于声学工程。<a href="https://github.com/RuiAuxlius/UCL-Digital-Campus/blob/main/PROJECT_UCL/20_London/acoustics/README.md">详见制作记录</a>。</p>
+ <a href="../sections/rooms/index.html#3209">在三维中查看乐池 ↗</a>
+</dialog>
+<script src="RecitalHall.js"></script><script src="SeatingAudio.js"></script><script src="seat.js"></script>
+</body></html>

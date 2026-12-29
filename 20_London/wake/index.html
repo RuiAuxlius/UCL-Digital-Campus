@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>风过主院 · Air over the Portico</title>
+<link rel="icon" href="../observatory/mark.svg">
+<link rel="stylesheet" href="air.css">
+</head><body>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="position:absolute;width:0;height:0" aria-hidden="true">
+<symbol id="arr" viewBox="0 0 24 24"><path d="M4 12h15M13 5l7 7-7 7"/></symbol>
+<symbol id="jump" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-4-4 4 4 4-4M5 16v4h14v-4"/></symbol>
+<symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7v.65"/></symbol>
+<symbol id="start" viewBox="0 0 24 24"><path d="m6 4 14 8-14 8z" fill="currentColor"/></symbol>
+<symbol id="hold" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="4" stroke-linecap="square"/></symbol>
+<symbol id="minus" viewBox="0 0 24 24"><path d="M4.5 12h15"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M4.5 12h15M12 4.5v15"/></symbol>
+<symbol id="home" viewBox="0 0 24 24"><path d="M3 15v5h5M3 9V4h5m8 0h5v5m0 6v5h-5"/><circle cx="12" cy="12" r="2.5"/></symbol>
+<symbol id="restart" viewBox="0 0 24 24"><path d="M7 5v14M18 5 9 12l9 7z" fill="currentColor"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></symbol>
+<symbol id="full" viewBox="0 0 24 24"><path d="M9 3H3v6m18 0V3h-6m0 18h6v-6m-18 0v6h6"/></symbol>
+<symbol id="repeat" viewBox="0 0 24 24"><path d="M5 12v-2a4 4 0 0 1 4-4h10l-3-3m3 3-3 3M19 12v2a4 4 0 0 1-4 4H5l3 3m-3-3 3-3"/></symbol>
+</svg>
+<header>
+<a class="brand" href="../../index.html"><img src="../observatory/mark.svg" alt=""><strong>Bloomsbury</strong><span>Field Lab</span></a>
+<nav><a href="../observatory/index.html">日照与传热 <svg><use href="#jump"/></svg></a>
+<a href="https://github.com/RuiAuxlius/UCL-Digital-Campus/releases/download/v1.1.0/UCL-Studies.zip"><span>Blender 工程</span> <svg><use href="#download"/></svg></a>
+<button id="help"><svg><use href="#info"/></svg> 说明</button></nav></header>
+<main>
+<section id="plot" aria-label="主庭院三维风场">
+<canvas id="air" aria-label="拖动旋转，滚轮缩放。点选路径可在旁边读数。" tabindex="0"></canvas>
+<div class="title">
+<div class="eyebrow">MAIN QUADRANGLE <i></i> 01</div>
+<h1>风过主院</h1><p>Air over the Portico</p>
+</div>
+<div class="orient">
+<svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="34"/><circle cx="40" cy="40" r="27" stroke-dasharray="0.7 6.37" stroke-width="4"/>
+<g id="compass"><text x="40" y="22">N</text><path d="M40 27 45 48 40 44 35 48Z"/></g><g id="breeze"><path d="M40 73V56m-4 4 4-5 4 5"/></g></svg>
+<div><b>西南风</b><span>235.7°</span></div></div>
+<div class="view">
+<div role="group" aria-label="机位" data-set="angle">
+<button data-i="0" aria-pressed="true">全院</button><button data-i="1" aria-pressed="false">门楼</button><button data-i="2" aria-pressed="false">柱廊</button><button data-i="3" aria-pressed="false">穹顶</button>
+</div>
+<div class="viewtools" role="group" aria-label="视野">
+<button id="home" aria-label="复位" title="相机复位"><svg><use href="#home"/></svg></button>
+<button id="minusZ" aria-label="缩小"><svg><use href="#minus"/></svg></button>
+<button id="plusZ" aria-label="放大"><svg><use href="#plus"/></svg></button>
+<button id="fullView" aria-label="大画面" title="大画面"><svg><use href="#full"/></svg></button>
+</div></div>
+<div id="tt" hidden>沿线读数</div>
+<div class="legend"><div><span>局部风速</span><small>m/s</small></div>
+<i></i><div><span>0</span><span>2</span><span>4</span><span>6</span><span>8+</span></div></div>
+<div id="state" role="status">载入主院几何和三维速度场…</div>
+</section>
+<aside>
+<div class="miniheading">风洞笔记 <i></i> <small>30 s · 计算回放</small></div>
+<section class="config"><div><span>10 m 参考风速</span><strong>3.78 <em>m/s</em></strong></div>
+<div><span>风场网格</span><strong>1.0 <em>m</em></strong></div></section>
+<section class="cohort">
+<h2>示踪点释放位置</h2>
+<div data-set="level" role="group" aria-label="筛选释放位置">
+<button data-i="-1" aria-pressed="true">全部</button><button data-i="0" aria-pressed="false">铺地</button><button data-i="1" aria-pressed="false">台阶</button><button data-i="2" aria-pressed="false">屋面</button><button data-i="3" aria-pressed="false">穹顶</button>
+</div>
+<div class="switches"><label><input id="grid" type="checkbox">显示求解网格表面</label><label><input id="tail" type="checkbox" checked>留迹</label></div>
+</section>
+<section class="trace">
+<div class="miniheading"><span>跟踪气流</span> <i></i> <button id="next">换一条 <svg><use href="#arr"/></svg></button></div>
+<div class="marker"><span id="ref">—</span><span id="birth">—</span></div>
+<div class="values"><div><span>风速</span><strong id="v">—</strong><em>m/s</em></div><div><span>标高</span><strong id="z">—</strong><em>m</em></div></div>
+<canvas id="chart" aria-label="所选路径的速度随时间变化，点图跳到相应时刻"></canvas>
+<div class="scale"><span id="t0">0 s</span><span id="life">—</span><span id="t1">30 s</span></div>
+</section>
+<p id="hint">拖动旋转，滚轮缩放。点画面中的示踪点，可以读出它在这一段行程中的速度和高度。</p>
+<div class="links"><a id="save" download="trace.csv" title="导出当前连续段的逐帧数据" href="#trace">所选轨迹 <svg><use href="#download"/></svg></a><a href="probes.csv" download>分组 <svg><use href="#download"/></svg></a><a href="audit.json">计算记录 <svg><use href="#jump"/></svg></a></div>
+</aside>
+</main>
+<footer>
+<div class="transport"><button id="restartBtn" aria-label="从头开始"><svg><use href="#restart"/></svg></button>
+<button id="play" aria-label="播放" disabled><svg><use href="#start"/></svg></button>
+<output id="now">00.00</output><span class="slash">/ 30 s</span></div>
+<div class="slider"><input id="clock" type="range" min="0" max="30" step="0.01" value="0" aria-label="模拟秒数"><div><span>0</span><span>5</span><span>10</span><span>15</span><span>20</span><span>25</span><span>30</span></div></div>
+<div class="end"><select id="pace" aria-label="播放速度"><option value=".25">0.25×</option><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option></select>
+<button id="cycle" aria-label="循环播放" aria-pressed="true" title="循环"><svg><use href="#repeat"/></svg></button></div>
+</footer>
+<dialog id="note"><form method="dialog"><button aria-label="关闭"><svg><use href="#close"/></svg></button></form>
+<h2>如何读这三十秒</h2>
+<p>迎风站在高尔街，气流从西南来，朝门廊去。选「铺地」只看较低的释放点，再选「穹顶」。颜色代表局部风速。每个点沿三维速度场移动，线尾画出刚走过的一小段路径。</p>
+<p>按最初的释放高度分组。示踪点可以向上或向下运动。离开范围、触及实体边界或长期停滞时，原路径结束，在空气中另放一个新点。图表只连接同一条路径。点「所选轨迹」可以下载这一段的位置、速度和累计路程。循环播放时从第一个保存时刻重新开始。</p>
+<p>这是一组预计算的条件。模型按主院局部坐标、树冠和简化外壳求解。建筑显示比一米流体网格精细，窄缝附近请切换到求解网格。轨迹按视觉覆盖布点，速度统计只描述这些点。没有现场风速测量或实时天气输入。</p>
+<p>按空格播放或暂停，方向键逐帧移动。需要改边界条件时，在 Mac 上打开 <a href="https://github.com/RuiAuxlius/UCL-Digital-Campus/blob/main/docs/DESKTOP.md">UCL Field Lab</a>。也可以查看<a href="https://github.com/RuiAuxlius/UCL-Digital-Campus/blob/main/PROJECT_UCL/20_London/wake/README.md">实验方法</a>。</p></dialog>
+<script src="portico.js"></script><script src="lattice.js"></script><script src="tracks.js"></script>
+<script src="gpu.js"></script><script src="flight.js"></script>
+</body></html>

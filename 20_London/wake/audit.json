@@ -1,0 +1,97 @@
+{
+ "schema": 1,
+ "n": 1536,
+ "frames": 721,
+ "solver": {
+  "schema": 1,
+  "region": "quad",
+  "warmup": 8192,
+  "air_ms": 3.77999997139,
+  "from": 235.699996948,
+  "dt": 0.0416666679084,
+  "ticks_per_sample": 5,
+  "solver_ticks": 11792,
+  "fluid_s": 98.2666717917,
+  "gpu_s": 124.736793333,
+  "n": [
+   256,
+   192,
+   52
+  ],
+  "spacing": 1,
+  "origin": [
+   -128,
+   -104,
+   0
+  ],
+  "tracers": 1536,
+  "frames": 721,
+  "max_speed": 5.55646181107,
+  "max_sampled_density_deviation": 0.00229597091675,
+  "continuous": 1105018,
+  "reseed": {
+   "solid": 25,
+   "edge": 877,
+   "slow": 0
+  },
+  "alarms": 0
+ },
+ "checks": {
+  "segments": 1105018,
+  "crossings": 0,
+  "surface_nodes": 0,
+  "excessive_steps": 0,
+  "render_splits": 0,
+  "position_error_m": 0.0022414373233914375,
+  "speed_error_ms": 0.0005006790161132812,
+  "longest_step_m": 0.23151573538780212
+ },
+ "cohorts": [
+  {
+   "mean_ms": 0.5789041519165039,
+   "percentile_90_ms": 1.0267876386642456,
+   "highest_ms": 3.8583390712738037,
+   "mean_z": 3.627204656600952,
+   "released": 399
+  },
+  {
+   "mean_ms": 0.8521828055381775,
+   "percentile_90_ms": 1.4088107347488403,
+   "highest_ms": 2.725996255874634,
+   "mean_z": 9.376927375793457,
+   "released": 394
+  },
+  {
+   "mean_ms": 2.4819037914276123,
+   "percentile_90_ms": 4.145213603973389,
+   "highest_ms": 5.2482523918151855,
+   "mean_z": 20.235328674316406,
+   "released": 622
+  },
+  {
+   "mean_ms": 4.814286231994629,
+   "percentile_90_ms": 5.300487995147705,
+   "highest_ms": 5.556461811065674,
+   "mean_z": 31.153331756591797,
+   "released": 1023
+  }
+ ],
+ "origin": [
+  64.0,
+  89.5,
+  0.0
+ ],
+ "factor": [
+  512.0,
+  512.0,
+  1024.0
+ ],
+ "source": "UCL_011",
+ "model_sha256": "4045f9bfc6104fdb7c08e7da3fb4a735fe4cb58297496cfa98b0f89c2cd536ef",
+ "field_sha256": "13f72a9ed0e9344805325d75fbf0eddbd20bda70c07823c3c6c19b0b2b03d166",
+ "program_sha256": "f77db5cf82b734d475b6735bee2b7c6385e1d9efea456c5ea5a219557f5cf63b",
+ "tracer_sha256": "b578b659c7fdadb89c4bbe0cdfd862a7ec1bfdc57165a582421885b51a8438ed",
+ "mask_sha256": "3e133953b72d3327b371f0871247b6c6bee369601ed6a3425fd56bcf62b33097",
+ "raw_sha256": "b5921486b72074fc056b2f140f9818719ecaeeed077efdef24e3661bf5f6507c",
+ "sha256": "ecf37825f5d3a5dbd7250953af7a942048ed0641f10c321db62c761199b0ae74"
+}

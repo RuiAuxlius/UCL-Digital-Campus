@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#15151a">
+<title>Under the Apron · Bloomsbury Theatre 半乐池</title>
+<link rel="stylesheet" href="apron.css"><link rel="icon" href="../observatory/mark.svg">
+</head>
+<body>
+<svg aria-hidden="true" class="symbols"><defs>
+ <symbol id="back" viewBox="0 0 24 24"><path d="M21 12H3m7-7-7 7 7 7"/></symbol>
+ <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+ <symbol id="play" viewBox="0 0 24 24"><path class="filled" d="M6 3L21 12 6 21Z"/></symbol>
+ <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="4" d="M8 4v16m8-16v16"/></symbol>
+ <symbol id="zoom" viewBox="0 0 24 24"><path d="M8 4H4v4M8 20H4v-4m12 4h4v-4M16 4h4v4"/></symbol>
+ <symbol id="key" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M7 5v14m5-14v14m5-14v14M4 11h5m5 0h5"/></symbol>
+ <symbol id="reset" viewBox="0 0 24 24"><path d="M4 3v6h6M4.4 9A8.2 8.2 0 1 1 4 15"/></symbol>
+ <symbol id="volume" viewBox="0 0 24 24"><path d="M4 9h4l6-5v16l-6-5H4ZM17 8q4 4 0 8m3-10q5 6 0 12"/></symbol>
+ <symbol id="mute" viewBox="0 0 24 24"><path d="M4 9h4l6-5v16l-6-5H4Zm13 0 5 6m0-6-5 6"/></symbol>
+ <symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14m-7-7v14"/></symbol>
+ <symbol id="minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+</defs></svg>
+<header>
+ <a href="../../index.html"><svg><use href="#back"/></svg> <span>UCL <i>London</i></span></a>
+ <span class="title">Bloomsbury Theatre</span>
+ <button id="info" aria-haspopup="dialog">布置与声源 <svg><use href="#out"/></svg></button>
+</header>
+<main>
+ <article id="view">
+  <canvas id="gl" aria-label="可转动的三维乐池，可点击琴键试弹，拖动空白处环绕，滚轮缩放"></canvas>
+  <div id="caption"><span class="cap">ORCHESTRA PIT　/　02</span><h1>Under the <i>Apron</i></h1><p>半乐池　·　台口下的十五个席位</p></div>
+  <nav aria-label="选择机位" id="views">
+   <button data-i="0" aria-pressed="true">键盘席</button><button data-i="1" aria-pressed="false">全景</button><button data-i="2" aria-pressed="false">平面</button><button data-i="3" aria-pressed="false">弦乐</button><button data-i="4" aria-pressed="false">管乐</button><button data-i="5" aria-pressed="false">节拍屏</button>
+  </nav>
+  <div class="tools">
+   <button title="放大" aria-label="放大" id="near"><svg><use href="#plus"/></svg></button>
+   <button title="缩小" aria-label="缩小" id="far"><svg><use href="#minus"/></svg></button>
+   <button title="机位复原" aria-label="机位复原" id="reset"><svg><use href="#reset"/></svg></button>
+   <button title="仅看模型" aria-label="仅看模型" id="clean" aria-pressed="false"><svg><use href="#zoom"/></svg></button>
+  </div>
+  <div id="hud"></div>
+  <div id="guide">点击琴键试弹<span>　·　拖动环绕　·　滚轮缩放</span></div>
+  <aside id="status" role="status">载入台口下的三维剖面…</aside>
+ </article>
+ <section id="deck" aria-label="排练控制台">
+  <div class="track">
+   <button id="transport" aria-label="播放原声" disabled><svg><use href="#play"/></svg></button>
+   <div class="trackName"><strong>Borrowed Light</strong><span>室内乐　 / 　80 BPM</span></div>
+   <div class="time"><output id="clock">0:00</output><span> / 1:00</span></div>
+   <div class="tape">
+    <canvas id="score" aria-hidden="true"></canvas>
+    <input type="range" id="time" min="0" max="60" step=".001" value="0" aria-label="乐曲时间">
+   </div>
+   <div class="bar"><span id="bar">01 . 1</span><small id="chord">Dadd9</small></div>
+   <button id="sound" title="开关声音" aria-label="静音" aria-pressed="false"><svg><use href="#volume"/></svg></button>
+   <button id="keysBtn" title="展开或收起琴键" aria-label="展开或收起琴键" aria-pressed="true"><svg><use href="#key"/></svg></button>
+  </div>
+  <div id="manual">
+   <div id="keyboard" aria-label="A0 到 C8，可同时触发多个音"></div>
+   <div class="playing"><output id="note"></output><span id="hint">按 A S D F G H J K 演奏　·　Z / X 切换八度</span><span>沿用原配乐的钢琴采样</span></div>
+  </div>
+ </section>
+</main>
+<dialog id="about">
+ <button id="dismiss" aria-label="关闭">×</button>
+ <div class="cap">BLOOMSBURY THEATRE　 /　 HOUSE NOTES</div>
+ <h2>藏在舞台下的<i>半乐池</i></h2>
+ <p>UCL 的学生制作指南描述了约 15 位乐手坐在台口下的布置。这里保留了观众席的前两排，把台板与前挡幕剖开，露出十四把椅子和一个兼任指挥的键盘席。</p>
+ <p>台口轮廓沿用剧院图纸的双弧线。演出编制、琴位、灯具、计拍屏和工作高度属于本次排练的设计推断，实际演出可能采用其他布置。</p>
+ <p>播放 <i>Borrowed Light</i>，在 20 个小节中观察 198 次触键。六块计拍屏分别显示小节数、拍号内的当前拍和每分钟拍数。左手和右手的音按音高画在进度条上。可以拖到任意一拍，也可以自己加入。</p>
+ <p>点击三维琴键或底部键盘发声。电脑键盘用 A S D F G H J K 弹白键，W E T Y U 弹黑键，Z 和 X 移调一个八度。空格播放或暂停，1 至 6 换机位，R 复位，Esc 退出纯画面。在触屏上可双指缩放。</p>
+ <p class="credit">试弹音色使用 Versilian Studios 的 VSCO 2 Community Edition 立式钢琴录音，按实际音高校正重采样。完整混音另含弦乐、竖琴和钟琴。演奏时使用有线耳机或扬声器可减少延迟。</p>
+ <div class="links"><a href="../stage/index.html">全乐池与升降台 ↗</a><a href="../acoustics/index.html">听席声场 ↗</a><a href="../score/Borrowed%20Light.mid" download>MIDI ↓</a><a href="https://github.com/RuiAuxlius/UCL-Digital-Campus/releases/download/v1.1.0/UCL-Studies.zip" download>Blender ↓</a><a href="https://github.com/RuiAuxlius/UCL-Digital-Campus/blob/main/PROJECT_UCL/20_London/half/README.md">复建与依据 ↗</a></div>
+</dialog>
+<audio preload="metadata" id="music" src="../score/Borrowed%20Light.m4a"></audio>
+<script src="../stage/vectors.js"></script>
+<script src="section.js"></script><script src="piano.js"></script>
+<script src="stage.js"></script><script src="rehearse.js"></script>
+</body></html>

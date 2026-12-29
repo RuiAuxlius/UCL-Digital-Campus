@@ -1,0 +1,596 @@
+{
+ "file": "Mezzanine.blend",
+ "sha256": "9699c386147ee8b15937564abef02264e62ac0583d0f2625f6803de6208ef23b",
+ "bytes": 98630025,
+ "derived": "693a99a3dcce4ca875adb4173c7e0488035d4bb62f4f129b78eab64aeddab870",
+ "diagram": "4b2778e977925d28419187dd2a477efb9c1e11f6ef76364ba87f7de92566618f",
+ "plan": "3edacd243663ba7bd60630eda4b9da5a81d5ca787ec83f9401fdc4d6e03a9c0c",
+ "lens": "212254bf2f50d9b68676027342b0837c97fe1ca9785a2c8ff95fabab95a0d677",
+ "hashes": {
+  "forum16.py": "dfe2d2b6eed7cad5d9dd4d9d933f5c514d05aa145c146b696b61ab4c4519b480",
+  "sidelight16.py": "d49fc10af8b896d10fb194884c15a36a89a34915734559ea7968ba5314b16404",
+  "forumcross16.py": "8e0a2beaa7cbf04421d14836644e3d21c576616b9e3be9d0a127621d473163bc",
+  "forumjoinery16.py": "ba33b2c800ad3f84cc000f800fc139d8d0f3c351bf15ef5a3de56ccc4efe81ed",
+  "forumfit16.py": "e982ed7803f5cca93b832196141b914f6e3350a7e132ee510cde2b65dee3130f",
+  "forumstride16.py": "d1e7c66838d8111a17882447f8c62263a63b22e41df2562ba57f61fbed9c0d33",
+  "forumsection16.py": "abfec3912cc84f3ae45b37bafc7cd34066e4460c20bb2ac8a584a3e98d93ac61",
+  "forumplan16.py": "af4ef1e7520de397d3b4c9eb99294512d1545b609b2620d06aef5561bc830c1d",
+  "masonry16.py": "1f92e66aeffa67237a9da775fb49bb40428b65e4c511fd7b75b6b573ba045754",
+  "finishes16.py": "3c076ab047e72746525e9e756f44dc3f064bbd3275be6c0c0f205bf86a2b316d",
+  "gordon16.py": "4b1a91b30eba0bebaa591f245eef52f7ae2d869bbb0c0531ce21d400ae1f0e8f"
+ },
+ "cameras": {
+  "3001": {
+   "camera": "3001   /   The public stair",
+   "eye": [
+    36.0848,
+    82.3052,
+    1.5745
+   ],
+   "angle_mm": 28.473,
+   "exposure": -0.129,
+   "range_m": [
+    5.9449,
+    10.827,
+    27.6884
+   ],
+   "rays": 77,
+   "intersections": {
+    "Black bench • fcBlack": 1,
+    "Clear glazing • clearPane.001": 1,
+    "DRL 102019.001": 1,
+    "DRL 112018.001": 1,
+    "End band • sc16Flax": 1,
+    "Fair faced pier • concreteFine": 1,
+    "Floor finish • terrazzo": 1,
+    "Handset limestone • fcDove": 2,
+    "Handset limestone • fcIvory": 1,
+    "Handset limestone • fcStone": 8,
+    "Insulated side light • sc16LowIron.001": 1,
+    "Insulated side light • sc16Neutral.001": 1,
+    "Lateral edge • sc16Sawn": 1,
+    "M / Board-formed pier": 11,
+    "M / Double glazed return": 2,
+    "M / Fair-faced soffit": 6,
+    "M / Flank wall": 1,
+    "M / Gallery blade": 1,
+    "M / Ground floor window mullion": 3,
+    "M / Honed facing": 2,
+    "M / Infill": 1,
+    "M / Painted steel blades": 2,
+    "M / Precast coping": 1,
+    "M / Radial glass": 1,
+    "M / Satin highlight": 1,
+    "M / Sawn oak boards": 3,
+    "M / Shadow of the tread": 2,
+    "M / Vertical facing": 3,
+    "M / White fascia": 1,
+    "Prefinished soffit • sc16Frame": 3,
+    "Prefinished soffit • sc16Manganese": 3,
+    "Sapwood streak • sc16Maple": 1,
+    "Slab • concreteFine.003": 6,
+    "Slab • concreteFine.004": 1,
+    "Track • sc16Matte": 1
+   }
+  },
+  "3002": {
+   "camera": "3002   /   Two crossings",
+   "eye": [
+    35.046,
+    69.836,
+    10.034
+   ],
+   "angle_mm": 42.245,
+   "exposure": -0.969,
+   "range_m": [
+    7.9121,
+    8.6458,
+    12.2238
+   ],
+   "rays": 77,
+   "intersections": {
+    "DRL 023017.009": 1,
+    "DRL 027006": 1,
+    "DRL 042003": 1,
+    "Handset limestone • fcDove": 4,
+    "Handset limestone • fcIvory": 2,
+    "Handset limestone • fcStone": 5,
+    "M / Abrasive inset": 4,
+    "M / Board-formed pier": 2,
+    "M / Flank wall": 3,
+    "M / Laminated panels": 1,
+    "M / Oak / rake and return": 2,
+    "M / Precast coping": 2,
+    "M / Rebated leading edge": 8,
+    "M / Running bond at landings": 14,
+    "M / Sawn oak boards": 22,
+    "M / Stepped cap": 1,
+    "M / Stepped flank": 1,
+    "M / Tread tails": 3
+   }
+  },
+  "3003": {
+   "camera": "3003   /   Oak and bronze",
+   "eye": [
+    35.311,
+    71.015,
+    2.715
+   ],
+   "angle_mm": 21.747,
+   "exposure": -0.417,
+   "range_m": [
+    2.4299,
+    6.6479,
+    18.4918
+   ],
+   "rays": 77,
+   "intersections": {
+    "Blade column face • sc16Fossil": 3,
+    "End band • sc16Flax": 1,
+    "Fair faced pier • concreteFine": 1,
+    "Fin edge • sc16Maple": 1,
+    "Full height oak fin • sc16Flax": 1,
+    "Laminated oak • sc16Oak": 1,
+    "M / Board-formed pier": 8,
+    "M / Fair-faced soffit": 3,
+    "M / Flank wall": 10,
+    "M / Folded flush reveal": 1,
+    "M / Low voltage rail": 1,
+    "M / Rebated leading edge": 1,
+    "M / Running bond at landings": 8,
+    "M / Tread tails": 2,
+    "M / Trim to bridge": 1,
+    "M / White fascia": 7,
+    "Prefinished soffit • sc16Frame": 6,
+    "Prefinished soffit • sc16Manganese": 4,
+    "Slab • concreteFine.003": 8,
+    "Slab • concreteFine.004": 4,
+    "Slab • concreteFine.005": 4,
+    "Warm diffuser • opalWarm.002": 1
+   }
+  },
+  "3004": {
+   "camera": "3004   /   At the end of the bench",
+   "eye": [
+    36.373,
+    75.901,
+    1.149
+   ],
+   "angle_mm": 34.624,
+   "exposure": -0.143,
+   "range_m": [
+    1.617,
+    4.9482,
+    22.4202
+   ],
+   "rays": 77,
+   "intersections": {
+    "Book cloth • sc16BlueGrey": 1,
+    "Clear glazing • clearPane.001": 1,
+    "Coffee cup • sc16Paper": 1,
+    "DRL 015032.010": 2,
+    "DRL 102019.001": 2,
+    "Floor finish • terrazzo": 1,
+    "Handset limestone • fcFossil": 3,
+    "M / Board-formed pier": 7,
+    "M / Bullnose edging": 1,
+    "M / Continuous return grip": 1,
+    "M / Gallery concrete": 2,
+    "M / Glass to study room": 3,
+    "M / Glass upper shadow": 1,
+    "M / Ground floor window mullion": 2,
+    "M / Honed facing": 24,
+    "M / Laminated panels": 4,
+    "M / Low spandrel": 1,
+    "M / Oak / rake and return": 1,
+    "M / Painted steel blades": 3,
+    "M / Rebated leading edge": 2,
+    "M / Sawn oak boards": 3,
+    "M / Stair-facing end panel": 3,
+    "M / Stepped flank": 1,
+    "M / Tread tails": 1,
+    "M / Vertical facing": 1,
+    "M / White fascia": 2,
+    "Plant pot • scPaper": 1,
+    "Slab • concreteFine.001": 2
+   }
+  },
+  "3005": {
+   "camera": "3005   /   M to G",
+   "eye": [
+    37.106,
+    63.679,
+    4.619
+   ],
+   "angle_mm": 28.753,
+   "exposure": -0.256,
+   "range_m": [
+    2.3629,
+    9.5177,
+    27.0165
+   ],
+   "rays": 77,
+   "intersections": {
+    "Arm • fcRusset": 1,
+    "Brick base • greybrick": 4,
+    "Cable • fcDark": 1,
+    "Cast recess • sc16Joint": 1,
+    "DRL 042003": 2,
+    "DRL 081004": 1,
+    "Dark frame • fcWine": 1,
+    "Door overlight • sc16Neutral": 2,
+    "Fixed sidescreen • sc16Neutral": 2,
+    "Full-height street glass • sc16LowIron": 2,
+    "Handset limestone • fcFossil": 1,
+    "Handset limestone • fcIvory": 1,
+    "Handset limestone • fcStone": 1,
+    "Honed reveal • sc16Milk": 2,
+    "Laminated oak • sc16Oak": 1,
+    "Lateral edge • sc16Sawn": 1,
+    "Locker door • oakLight": 1,
+    "Lowered counter • sc16Milk": 1,
+    "M / Abrasive inset": 1,
+    "M / Back of the bench": 1,
+    "M / Board-formed pier": 5,
+    "M / Crest": 1,
+    "M / Flank wall": 6,
+    "M / Guard stile": 1,
+    "M / Laminated panels": 1,
+    "M / Painted steel blades": 2,
+    "M / Precast coping": 1,
+    "M / Rebated leading edge": 4,
+    "M / Recessed edge": 1,
+    "M / Running bond at landings": 3,
+    "M / Saddle barrel": 1,
+    "M / Sawn oak boards": 6,
+    "M / Slip strip key": 1,
+    "M / Standard": 2,
+    "M / Tread tails": 2,
+    "M / White fascia": 1,
+    "Precast beam • sc16Fossil": 2,
+    "Precast reveal • sc16Cast": 1,
+    "Slab • concreteFine.003": 2,
+    "Street light • sc16Neutral": 4,
+    "Veneer • fcBoard": 1,
+    "Walk 134 • Student Centre and theatre / DRL 112007": 1
+   }
+  },
+  "3006": {
+   "camera": "3006   /   From Gordon Street",
+   "eye": [
+    33.059,
+    79.178,
+    1.252
+   ],
+   "angle_mm": 21.056,
+   "exposure": -0.228,
+   "range_m": [
+    4.8788,
+    11.1305,
+    23.7382
+   ],
+   "rays": 77,
+   "intersections": {
+    "Adjustable spot • sc16Cast": 1,
+    "Bench return • fcWall": 1,
+    "Blade column face • sc16Fossil": 1,
+    "Bronzed heel • sc16Matte": 2,
+    "Cord • sc16Matte": 1,
+    "DRL 112018.001": 1,
+    "Diffuser • sc16Glow": 1,
+    "End band • sc16Flax": 2,
+    "Fair faced pier • concreteFine": 3,
+    "Fin edge • sc16Maple": 2,
+    "Glass clip • sc16Brushed.001": 1,
+    "Glazing bar • sc16Matte.001": 1,
+    "Handset limestone • fcIvory": 1,
+    "Insulated side light • sc16LowIron.001": 1,
+    "Insulated side light • sc16Neutral.001": 1,
+    "Laminated oak • sc16Oak2": 1,
+    "Lateral edge • sc16Sawn": 1,
+    "M / Board-formed pier": 1,
+    "M / Bullnose edging": 1,
+    "M / Continuous return grip": 1,
+    "M / Fair-faced soffit": 3,
+    "M / Flank wall": 1,
+    "M / Gallery concrete": 2,
+    "M / Glass to study room": 4,
+    "M / Glass upper shadow": 1,
+    "M / Guard stile": 1,
+    "M / Honed facing": 7,
+    "M / Laminated panels": 1,
+    "M / Landing beam": 3,
+    "M / Painted steel blades": 4,
+    "M / Precast coping": 1,
+    "M / Rebated leading edge": 2,
+    "M / Satin highlight": 1,
+    "M / Seat bed": 1,
+    "M / Side pier": 1,
+    "M / Tread tails": 1,
+    "M / Trim to bridge": 1,
+    "M / Vertical facing": 3,
+    "Prefinished soffit • sc16Frame": 1,
+    "Prefinished soffit • sc16Manganese": 2,
+    "Recessed heel • stDark.001": 1,
+    "Slab • concreteFine.001": 1,
+    "Slab • concreteFine.003": 7,
+    "Slab • concreteFine.004": 2
+   }
+  }
+ },
+ "changes": {
+  "adjusted": {
+   "booth hangers": 1,
+   "cables": 3,
+   "columns shortened": 6,
+   "equipment": 8,
+   "flasks": 6,
+   "gallery lamps": 8,
+   "old floor pieces": 2036,
+   "pendant or practical": 10,
+   "unseated ties": 1664,
+   "western booth": 6
+  },
+  "connections": {
+   "bench": 27,
+   "bridge": {
+    "components": 696,
+    "faces": 6316,
+    "objects": 46
+   },
+   "flight": 293,
+   "gate": {
+    "components": 349,
+    "faces": 2868,
+    "objects": 34
+   },
+   "indirect": {
+    "bounce": 15,
+    "palette": 13
+   },
+   "unoccupied": 6
+  },
+  "descent": {
+   "anchor": 36,
+   "calibration": 1138,
+   "report": "f839fcb4027248ccc840777323afd5da06a86520ea88a83ce3e3ad3a5889cad4",
+   "time": 72
+  },
+  "new": {
+   "total": {
+    "components": 2797,
+    "faces": 37142,
+    "objects": 98
+   },
+   "trades": [
+    {
+     "components": 1563,
+     "faces": 11898,
+     "objects": 21
+    },
+    {
+     "components": 599,
+     "faces": 6618,
+     "objects": 22
+    },
+    {
+     "components": 203,
+     "faces": 2946,
+     "objects": 14
+    },
+    {
+     "components": 180,
+     "faces": 8792,
+     "objects": 14
+    },
+    {
+     "components": 252,
+     "faces": 6888,
+     "objects": 27
+    }
+   ]
+  },
+  "readers": [
+   {
+    "before": [
+     32.153,
+     72.8523,
+     1.0591
+    ],
+    "hem": 0.007522,
+    "level": 3,
+    "mesh": "DRL 102019.001",
+    "name": "Rest 29 • Student Centre",
+    "size": 0.952538,
+    "target": [
+     32.557,
+     72.4294,
+     1.3392
+    ]
+   },
+   {
+    "before": [
+     33.394,
+     71.5652,
+     1.5649
+    ],
+    "hem": 0.007536,
+    "level": 3,
+    "mesh": "DRL 015032.010",
+    "name": "Rest 30 • Student Centre",
+    "size": 0.950678,
+    "target": [
+     33.323,
+     72.4294,
+     1.3392
+    ]
+   },
+   {
+    "before": [
+     32.127,
+     68.9991,
+     2.0707
+    ],
+    "hem": 0.007574,
+    "level": 5,
+    "mesh": "DRL 040023.001",
+    "name": "Rest 31 • Student Centre",
+    "size": 0.951874,
+    "target": [
+     34.427,
+     68.1804,
+     2.2063
+    ]
+   },
+   {
+    "before": [
+     33.356,
+     66.4246,
+     3.0824
+    ],
+    "hem": 0.007508,
+    "level": 8,
+    "mesh": "DRL 023017.009",
+    "name": "Rest 32 • Student Centre",
+    "size": 0.950736,
+    "target": [
+     33.807,
+     65.599,
+     3.5071
+    ]
+   },
+   {
+    "level": 8,
+    "mesh": "DRL 027006",
+    "name": "Upper bench • 027006",
+    "size": 0.953025,
+    "target": [
+     32.969,
+     65.59,
+     3.5071
+    ]
+   }
+  ],
+  "removed": {
+   "Honed limestone": 8,
+   "Paired bent rails and bronze sockets": 10,
+   "Paired timber handrails": 8,
+   "Return above the recessed bench": 6,
+   "Running bond and hand-finished margins": 1,
+   "Side returns, cast joints and recessed light": 13,
+   "Six oak reading terraces": 19,
+   "Stair stone and inset edges": 9,
+   "Student 16 • luminaire photometry": 6
+  },
+  "returns": {
+   "adjusted": {
+    "flags": 4,
+    "gallery timbers": 5,
+    "lights": 22,
+    "piers": 1
+   },
+   "fittings": {
+    "components": 310,
+    "faces": 2092,
+    "objects": 20
+   }
+  }
+ },
+ "walk": 282,
+ "contacts": [
+  {
+   "number": 3,
+   "foot_mm": 0.68,
+   "seat_mm": 0.67,
+   "path": [
+    32.557,
+    72.4294,
+    1.3392
+   ],
+   "heel": [
+    32.6848,
+    72.6117,
+    0.9128
+   ]
+  },
+  {
+   "number": 3,
+   "foot_mm": 0.68,
+   "seat_mm": 0.713,
+   "path": [
+    33.323,
+    72.4294,
+    1.3392
+   ],
+   "heel": [
+    33.1689,
+    72.5175,
+    0.9128
+   ]
+  },
+  {
+   "number": 5,
+   "foot_mm": 0.68,
+   "seat_mm": 0.676,
+   "path": [
+    34.427,
+    68.1804,
+    2.2063
+   ],
+   "heel": [
+    34.2522,
+    68.2699,
+    1.78
+   ]
+  },
+  {
+   "number": 8,
+   "foot_mm": 0.681,
+   "seat_mm": 0.682,
+   "path": [
+    33.807,
+    65.599,
+    3.5071
+   ],
+   "heel": [
+    33.8522,
+    65.8335,
+    3.0807
+   ]
+  },
+  {
+   "number": 8,
+   "foot_mm": 0.68,
+   "seat_mm": 0.68,
+   "path": [
+    32.969,
+    65.59,
+    3.5071
+   ],
+   "heel": [
+    33.2122,
+    65.9732,
+    3.0807
+   ]
+  }
+ ],
+ "ground": {
+  "count": {
+   "leading": 105,
+   "inlay": 105,
+   "flag": 105,
+   "oak": 18,
+   "tail": 18,
+   "landing": 24,
+   "crossing": 64
+  },
+  "maximum_mm": 0.2701,
+  "rays": 439,
+  "fail": [],
+  "missed": 0
+ },
+ "objects": 6804,
+ "packed": 43,
+ "faces": 1235493,
+ "materials": 876
+}

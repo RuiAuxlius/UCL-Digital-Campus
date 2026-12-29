@@ -1,0 +1,144 @@
+[
+ {
+  "label": "walk",
+  "view": 2,
+  "key": 13,
+  "ticks": 120,
+  "checkSpeed": 3.8,
+  "warmStill": true
+ },
+ {
+  "label": "sprint",
+  "view": 2,
+  "key": 13,
+  "shift": true,
+  "ticks": 90,
+  "checkSpeed": 8.6
+ },
+ {
+  "label": "breaks",
+  "view": 2,
+  "key": 13,
+  "ticks": 60,
+  "drop": 3,
+  "checkSpeed": 3.8
+ },
+ {
+  "label": "pivot",
+  "view": 2,
+  "key": 124,
+  "ticks": 95
+ },
+ {
+  "label": "portico",
+  "view": 2,
+  "ticks": 60,
+  "warmStill": true
+ },
+ {
+  "label": "enter",
+  "route": 116,
+  "at": 424,
+  "ticks": 108
+ },
+ {
+  "label": "pit",
+  "route": 1215,
+  "at": 48,
+  "ticks": 90
+ },
+ {
+  "label": "rain",
+  "view": 284,
+  "weather": 6,
+  "key": 124,
+  "ticks": 68
+ },
+ {
+  "label": "steps",
+  "route": 116,
+  "at": 1190,
+  "ticks": 72
+ },
+ {
+  "label": "dash",
+  "view": 2,
+  "key": 13,
+  "ticks": 66,
+  "pace": 1,
+  "shift": true,
+  "checkSpeed": 14
+ },
+ {
+  "label": "normal",
+  "view": 2,
+  "key": 13,
+  "ticks": 60,
+  "pace": 2,
+  "checkSpeed": 1.55
+ },
+ {
+  "label": "fine",
+  "view": 2,
+  "key": 13,
+  "ticks": 48,
+  "slow": true,
+  "checkSpeed": 1.32
+ },
+ {
+  "label": "frost",
+  "view": 2,
+  "weather": 8,
+  "key": 13,
+  "ticks": 60,
+  "checkSpeed": 3.8
+ },
+ {
+  "label": "wind",
+  "field": 1,
+  "view": 2,
+  "ticks": 182
+ },
+ {
+  "label": "heat",
+  "field": 2,
+  "view": 2,
+  "ticks": 75,
+  "key": 13,
+  "checkSpeed": 3.8
+ },
+ {
+  "label": "sun",
+  "field": 3,
+  "view": 2,
+  "ticks": 60
+ },
+ {
+  "label": "clear",
+  "field": 0,
+  "view": 2,
+  "ticks": 64
+ },
+ {
+  "label": "study",
+  "view": 2084,
+  "preset": 2,
+  "ticks": 70,
+  "warmStill": true
+ },
+ {
+  "label": "theatre",
+  "route": 1215,
+  "at": 84,
+  "ticks": 75
+ },
+ {
+  "label": "saver",
+  "view": 2,
+  "ticks": 96,
+  "key": 13,
+  "preset": 1,
+  "warmStill": true,
+  "checkSpeed": 3.8
+ }
+]

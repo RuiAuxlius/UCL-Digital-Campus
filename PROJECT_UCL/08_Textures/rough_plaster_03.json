@@ -1,0 +1,32 @@
+[
+  {
+    "file": "rough_plaster_03_Diffuse.jpg",
+    "source": "https://polyhaven.com/a/rough_plaster_03",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "licence": "CC0-1.0",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_plaster_03/rough_plaster_03_diff_1k.jpg",
+    "sha256": "0d4eb2248bbef9637e6a9e6a636e93e3d533f5c434103eaa35f023f51444b81f"
+  },
+  {
+    "file": "rough_plaster_03_Rough.jpg",
+    "source": "https://polyhaven.com/a/rough_plaster_03",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "licence": "CC0-1.0",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_plaster_03/rough_plaster_03_rough_1k.jpg",
+    "sha256": "91eab98aa1dd5efd311dd21f633a0bdf1f115ba5e631a7b1c209b5ba6dd34754"
+  },
+  {
+    "file": "rough_plaster_03_Displacement.jpg",
+    "source": "https://polyhaven.com/a/rough_plaster_03",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "licence": "CC0-1.0",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_plaster_03/rough_plaster_03_disp_1k.jpg",
+    "sha256": "48111c24ef7c0b66b26b26eda35c0b35fa149ec1e5b53a964e83fb4a44a289e2"
+  }
+]

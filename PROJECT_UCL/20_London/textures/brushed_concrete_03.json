@@ -1,0 +1,44 @@
+[
+  {
+    "file": "brushed_concrete_03_Diffuse.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brushed_concrete_03/brushed_concrete_03_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/brushed_concrete_03",
+    "rights": "CC0-1.0",
+    "authors": {
+      "Amal Kumar": "All"
+    },
+    "mm": [
+      2000,
+      2000
+    ],
+    "sha256": "da9b80809dd1e85b17ee58b0f19b130a441308128d0c3e66038317f18926d219"
+  },
+  {
+    "file": "brushed_concrete_03_Rough.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brushed_concrete_03/brushed_concrete_03_rough_1k.jpg",
+    "source": "https://polyhaven.com/a/brushed_concrete_03",
+    "rights": "CC0-1.0",
+    "authors": {
+      "Amal Kumar": "All"
+    },
+    "mm": [
+      2000,
+      2000
+    ],
+    "sha256": "67a2db32e7fdde4a56c2443161972eea0fa6ee6830c9a9b5e451902d4a1b5f2c"
+  },
+  {
+    "file": "brushed_concrete_03_Displacement.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brushed_concrete_03/brushed_concrete_03_disp_2k.jpg",
+    "source": "https://polyhaven.com/a/brushed_concrete_03",
+    "rights": "CC0-1.0",
+    "authors": {
+      "Amal Kumar": "All"
+    },
+    "mm": [
+      2000,
+      2000
+    ],
+    "sha256": "7e3988b017bc9461ab08ac4e3fe822e5121a86ef1afd796e8c3c44963a777932"
+  }
+]

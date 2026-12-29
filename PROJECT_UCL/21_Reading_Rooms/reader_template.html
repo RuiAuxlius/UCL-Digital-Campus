@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="book.svg" type="image/svg+xml">
+<title>Reading Rooms · 五间阅览室</title>
+<style>
+:root{color-scheme:dark;--paper:#f5eddb;--mint:#8bd5bf;--dull:#b7c4c4;--gold:#f5be6c;--line:#34474c;--sky:#10191f;font:15px/1.6 -apple-system,"PingFang SC","Noto Sans CJK SC",sans-serif}
+*{box-sizing:border-box}body{max-width:1490px;margin:auto;background:var(--sky);color:var(--paper);padding:0 clamp(16px,4vw,70px) 35px}button,a,input{touch-action:manipulation}button,input{font:inherit;color:inherit}button,a{text-decoration:none;cursor:pointer}a{color:var(--mint)}:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+header,.meta,.toolbar,.controls,nav,footer,.spread,.mode,.pill,.line{display:flex;align-items:center}header,.toolbar,footer,.line{justify-content:space-between;gap:16px}header{padding:24px 0 15px;border-bottom:1px solid var(--line)}.mono,.meta,.kicker,.toolbar,.tab span,.num,#position{font:12px/1.45 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.05em}
+.brand{font:italic 30px/1.2 Georgia,serif}.meta,.kicker{color:var(--mint)}header .meta{font-size:11px;letter-spacing:.18em}h1{font:normal clamp(24px,3.7vw,46px)/1.17 Georgia,"Songti SC",serif;margin:8px 0 13px}h2{font-size:18px;font-weight:550;line-height:1.5;margin:7px 0}nav{gap:8px;padding:15px 0 20px}button{border:none;background:none;min-height:38px}nav button,.mode button{border-bottom:2px solid var(--line);padding:6px 8px;flex:1;transition:.18s}nav button:hover,.mode button:hover,button:hover{color:var(--gold)}button[aria-pressed=true]{border-color:var(--mint);color:var(--mint)}.tab span{display:inline-block;margin-right:.7em;color:var(--gold)}#summary,#boundary,.fine{font-size:13px;color:var(--dull)}#summary{margin:0 0 15px}.spread{align-items:flex-start;gap:clamp(15px,3vw,44px)}main{flex:1.22;min-width:0}aside{flex:1;min-width:0}.toolbar{padding:0 0 7px;min-height:35px}.toolbar button{font-size:12px;min-height:31px;border-bottom:2px solid var(--line)}.toolbar button[aria-pressed=true]{color:var(--gold);border-color:var(--gold)}
+#plot{width:100%;height:clamp(361px,54vh,692px);background:#19282e;position:relative;overflow:hidden}#plan{display:block;width:100%;height:100%;touch-action:pan-y}#scale{position:absolute;bottom:12px;left:10px;pointer-events:none;color:#efede1;background:#10191fdc;padding:6px 9px;font-size:11px}#meter{border:1.5px solid currentColor;border-top:0;margin-top:3px;height:6px}.number{cursor:pointer}.number:hover circle{stroke:#141D22;stroke-width:3px}.controls{gap:11px;margin-top:11px}.controls button{flex-shrink:0;min-width:65px;border:1px solid var(--mint);color:var(--mint);padding:5px 12px}.controls input{width:100%;min-width:60px;accent-color:var(--gold)}#frame{font-size:12px;white-space:nowrap}#position{margin:7px 0;min-height:20px;color:var(--gold)}#photo{display:block;width:100%;max-height:310px;object-fit:contain;background:#19282e}#snap[hidden],#bar[hidden]{display:none}#caption{margin:.3em 0 1em;font-size:12px;color:var(--dull)}
+.mode{gap:15px}#schedule{padding:6px 0 0;max-height:310px;overflow:auto;scrollbar-width:thin}.entry{display:grid;grid-template-columns:50px minmax(0,1fr);gap:3px;text-align:left;width:100%;border-bottom:1px solid var(--line);padding:10px 2px;line-height:1.35}.entry[aria-pressed=true]{color:var(--gold)}.entry span{grid-column:2}.entry .num{grid-column:1;grid-row:1/3;color:var(--mint)}.entry small{font:11px/1.45 ui-monospace,monospace;color:var(--dull);grid-column:2}.muted{color:var(--dull)}#boundary{border-left:2px solid var(--line);padding:1px 0 1px 12px}footer{align-items:flex-start;flex-wrap:wrap;padding-top:20px;margin-top:24px;border-top:1px solid var(--line)}footer p{margin:0 0 6px;max-width:740px}#actions{margin-top:13px;display:flex;gap:17px;flex-wrap:wrap;font-size:13px}.mini{display:flex;align-items:center;gap:10px;flex-wrap:wrap}strong{font-weight:600}
+@media(max-width:800px){.spread{display:block}header{padding-top:15px}.brand{font-size:25px}nav{overflow-x:auto;scroll-snap-type:x proximity}nav button{min-width:93px;scroll-snap-align:start}.tab span{display:block;margin:0}aside{margin-top:13px}#plot{height:clamp(284px,47vh,550px)}#schedule{max-height:none}aside{display:flex;flex-direction:column}.mode{order:0}#snap{order:3;margin-top:14px}#schedule{order:1}#boundary{order:4}#actions{order:5}footer{margin-top:15px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+#stillMenu{display:flex;align-items:center;gap:7px;margin-bottom:12px;flex-wrap:wrap}
+#stillMenu button{font:12px ui-monospace,monospace;border:1px solid var(--line);padding:0 10px;min-height:33px}
+#stillMenu button[aria-pressed=true]{border-color:var(--mint);color:var(--mint)}
+#caption{margin:.4em 0}#levels{display:flex;flex-wrap:wrap;max-width:70%}
+@media(max-width:800px){#schedule{max-height:24vh}#snap{margin-top:18px}.toolbar{gap:6px}}
+</style>
+<header><div class="brand">Reading Rooms</div><div class="meta">UCL &nbsp; / &nbsp; VOLUME 21</div></header>
+<nav id="tabs" aria-label="场所"></nav>
+<div class="kicker" id="zh"></div>
+<h1 id="title"></h1>
+<p id="summary"></p>
+<div class="spread">
+<main>
+ <div class="toolbar"><div id="levels" aria-label="层面"></div><div class="muted">+Y 朝上　/　米制</div></div>
+ <div id="plot">
+  <svg xmlns="http://www.w3.org/2000/svg" id="plan" role="img" aria-label="模型俯视剖图与摄影机位置"><image id="paper"/><g id="ink"></g></svg>
+  <div id="scale" class="mono">2 m<div id="meter"></div></div>
+ </div>
+ <div id="bar" class="controls">
+  <button type="button" id="play">播放</button>
+  <input type="range" id="slider" min="1" value="1" max="100" step="1" aria-label="步行帧">
+  <div class="mono" id="frame"></div>
+ </div>
+ <div id="position"></div>
+ <div class="fine" id="readout"></div>
+</main>
+<aside>
+ <div id="snap"><img id="photo" alt="当前场地的模型实渲"><div id="caption"></div><div id="stillMenu" aria-label="已渲染机位"></div></div>
+ <div class="mode"><button type="button" id="walks">走线</button><button type="button" id="views">摄影机</button></div>
+ <div id="schedule"></div>
+ <p id="boundary"></p>
+ <div id="actions"><a id="study">证据与取舍 ↗</a><a id="source">馆方资料 ↗</a><a id="locator" target="_blank" rel="noopener">地址定位 ↗</a></div>
+</aside>
+</div>
+<footer class="fine">
+ <div><p>平面由本卷三维网格生成。黑线为模型地坪上 1.31 m 的截面，浅色为下方的家具和铺地投影。楼板变化及层间梯段可能重叠。场地各自设原点，图上方向未按真北旋转。</p>
+ <p>沿线标记逐帧读取相机眼点及水平朝向。切换楼层会暂停，楼梯段的分层由模型高度决定。导览不提供实地导航、实际开放或医疗服务信息。</p></div>
+ <div class="mini"><a href="README.md">本卷说明</a><a href="research/verification.json">网格检查</a><a href="../00_Project_Management/LONDON_REGISTRY.md">原卷登记</a></div>
+</footer>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+'use strict';
+const el=k=>document.getElementById(k), book=JSON.parse(el('data').textContent), all=Object.keys(book);
+let state,site,mode,selected,level,frame,clock=0,request=0;
+function mark(b,on){b.setAttribute('aria-pressed',String(on))}
+function btn(title,fn,cls=''){const b=document.createElement('button');b.type='button';b.textContent=title;b.className=cls;b.onclick=fn;return b}
+function stop(){if(request)cancelAnimationFrame(request);request=0;el('play').textContent='播放'}
+function current(){return state.tracks[selected]}
+function at(){if(mode==='W')return current().keys[frame-current().first];const c=state.meta.cameras[selected];return [...c.eye,Math.atan2(c.eye[0]-c.target[0],c.target[1]-c.eye[1])]}
+function innermost(z){return state.plans.reduce((i,p,j)=>Math.abs(p.z+1.59-z)<Math.abs(z-state.plans[i].z-1.59)?j:i,0)}
+function levelSet(i){level=i;let p=state.plans[i];el('plan').setAttribute('viewBox','0 0 '+p.width+' '+p.height);let paper=el('paper');paper.setAttribute('width',p.width);paper.setAttribute('height',p.height);paper.setAttribute('href',p.image);Array.from(el('levels').children).forEach((b,j)=>mark(b,i===j));document.querySelector('#meter').style.width=(2*p.ppm*Math.min(el('plot').clientWidth/p.width,el('plot').clientHeight/p.height))+'px'}
+function draw(force=false){
+ let p=at(),i=innermost(p[2]);if(level===null||(!force&&i!==level))levelSet(i);
+ let q=state.plans[level],xy=(a,b)=>[(a-q.left)*q.ppm,(q.top-b)*q.ppm],str='',[x,y]=xy(p[0],p[1]),u=Math.max(q.width,q.height)/64;
+ let selectedOn=i===level;
+ if(mode==='W'){
+  let k=current().keys,paths=['',''];for(let h=0;h<k.length;h+=3){let a=k[h],f=innermost(a[2])===level?1:0;paths[f]+=((h>0&&innermost(k[h-3][2])===innermost(k[h][2]))?'L':'M')+xy(a[0],a[1]).join(' ')}
+  paths.forEach((d,j)=>{if(d.length)str+='<path d="'+d+'" fill="none" stroke="#132b30" opacity="'+(j?1:.32)+'" stroke-linejoin="round" stroke-width="'+u*.65+'"/><path d="'+d+'" fill="none" stroke="#f5be6c" stroke-dasharray="'+(j?'none':'7 8')+'" stroke-width="'+u*.31+'"/>'});
+  el('slider').value=frame;el('frame').textContent=frame+' / '+current().last;
+ }else{
+  for(let [k,c] of Object.entries(state.meta.cameras)){
+   if(innermost(c.eye[2])!==level||k===selected)continue;
+   let [a,b]=xy(...c.eye);
+   str+='<g class="number" data-no="'+k+'" transform="translate('+a+','+b+')"><circle r="'+1.58*u+'" fill="#1c3438" stroke="#8bd5bf" stroke-width="2"/><text y="'+u*.37+'" fill="#fff4de" font-size="'+u*1.05+'" text-anchor="middle" font-family="monospace">'+k+'</text></g>';
+  }
+ }
+ if(selectedOn){
+  str+='<g transform="translate('+x+','+y+') rotate('+(-p[3]*180/Math.PI)+') scale('+u+')"><path d="M-1.45 -4 L1.45 -4 0 0Z" fill="#28705d" opacity=".55"/><circle r="1.11" fill="#10191f" stroke="#fff4de" stroke-width=".13"/><path d="M0 -2.6 L.72 .44 0 .02 -.72 .44Z" fill="#ffbd50"/></g>';
+ }
+ el('ink').innerHTML=str;
+ el('position').textContent=(mode==='W'?'W'+(selected+1):'CAM '+selected)+'   ·   '+p.slice(0,3).map(v=>v.toFixed(2)).join(' / ')+' m'+(selectedOn?'':'   ·   此机位在另一层');
+ el('readout').textContent=mode==='W'?current().name:state.meta.cameras[selected].name;
+}
+function choose(k,idx,hash=true){
+ stop();mode=k;selected=idx;level=null;frame=mode==='W'?current().first:0;
+ const id=mode==='C'&&state.gallery[selected]?String(selected):String(state.imageAt);
+ el('photo').src=state.gallery[id];el('photo').alt=state.meta.zh+' · '+state.meta.cameras[id].name;
+ el('caption').textContent=(mode==='C'&&id===selected?'所选机位':'同馆参考图')+'   ·   CAM '+id+'   ·   Blender Cycles';
+ Array.from(el('stillMenu').children).forEach((b,i)=>mark(b,Object.keys(state.gallery)[i]===id));
+ if(hash){let h='#'+site+'/'+(mode==='W'?'W'+(idx+1):idx);if(location.hash!==h){try{history.replaceState(null,'',h)}catch(e){location.hash=h}}}
+ el('bar').hidden=mode!=='W';mark(el('walks'),mode==='W');mark(el('views'),mode==='C');
+ if(mode==='W'){el('slider').min=current().first;el('slider').max=current().last}
+ let menu=el('schedule');menu.replaceChildren();
+ let entries=mode==='W'?state.tracks.map((t,j)=>[j,t]):Object.entries(state.meta.cameras);
+ for(let [j,obj] of entries){
+  let b=btn('',()=>choose(mode,j),'entry'),n=document.createElement('div'),t=document.createElement('span'),detail=document.createElement('small');n.className='num';
+  n.textContent=mode==='W'?'W'+(j+1):j;t.textContent=obj.name.replace(/^L\d+ • /,'');
+  detail.textContent=mode==='W'?obj.first+' — '+obj.last+' f   ·   '+obj.length.toFixed(1)+' m   ·   '+((obj.last-obj.first+1)/state.meta.fps).toFixed(1)+' s':obj.lens+' mm   ·   z '+obj.eye[2].toFixed(2)+' m';
+  mark(b,j===selected);b.append(n,t,detail);menu.append(b);
+ }
+ draw();
+}
+function load(code,anchor='W1'){
+ site=code;state=book[code];let m=state.meta;
+ Array.from(el('tabs').children).forEach((b,i)=>mark(b,all[i]===site));
+ el('zh').textContent=code+'   /   '+m.zh;el('title').textContent=m.title;el('summary').textContent=m.address+'   ·   '+Object.keys(m.cameras).length+' 个机位   ·   '+state.tracks.length+' 条路线';
+ el('levels').replaceChildren();
+ state.plans.forEach((p,j)=>{let b=btn((state.plans.length>1?(j?'一层':'地面层'):'局部平面')+'   '+p.z.toFixed(2)+' m',()=>{stop();levelSet(j);draw(true)});el('levels').append(b)});
+ el('boundary').textContent=state.note;
+ el('study').href='research/'+code+'.md';el('source').href=state.link;
+ let [lon,lat]=m.approximate_lonlat;el('locator').href='https://www.openstreetmap.org/?mlat='+lat+'&mlon='+lon+'#map=17/'+lat+'/'+lon;
+ el('stillMenu').replaceChildren();
+ Object.keys(state.gallery).forEach(id=>{let b=btn('CAM '+id,()=>choose('C',id));b.title=m.cameras[id].name;el('stillMenu').append(b)});
+ if(Object.keys(m.cameras).includes(anchor))choose('C',anchor,false);
+ else choose('W',Math.max(0,Math.min(state.tracks.length-1,Number(anchor.match(/^W(\d+)$/)?.[1]||1)-1)),false)
+}
+function fromHash(){let [k,a]=location.hash.slice(1).split('/');load(all.includes(k)?k:all[0],a)}
+all.forEach(k=>{let b=btn('',()=>{location.hash=k+'/W1'},'tab'),s=document.createElement('span');s.textContent=k;b.append(s,document.createTextNode(book[k].short));el('tabs').append(b)});
+el('walks').onclick=()=>choose('W',0);el('views').onclick=()=>choose('C',Object.keys(state.meta.cameras)[0]);
+el('slider').oninput=()=>{stop();frame=+el('slider').value;draw()};
+el('ink').onclick=e=>{let id=e.target.closest('[data-no]');if(id)choose('C',id.dataset.no)};
+el('play').onclick=()=>{if(request){stop();return}if(frame>=current().last)frame=current().first;clock=performance.now()-(frame-current().first)*1000/state.meta.fps;el('play').textContent='暂停';request=requestAnimationFrame(tick)};
+function tick(now){let n=Math.min(current().last,Math.max(current().first,current().first+Math.floor((now-clock)/1000*state.meta.fps)));if(n!==frame){frame=n;draw()}if(frame>=current().last)stop();else request=requestAnimationFrame(tick)}
+window.addEventListener('hashchange',fromHash);
+window.addEventListener('resize',()=>{levelSet(level);draw(true)});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});
+fromHash();
+</script>
+</html>

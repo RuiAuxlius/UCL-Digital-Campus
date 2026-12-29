@@ -1,0 +1,19 @@
+READING ROOMS
+L06 • L07 • L10 • L14 • L17
+
+Use the Scene menu on the top right to move between the five sites.
+Select a scene, set the timeline to frame 1 and press Spacebar to walk.
+Camera view is Numpad 0. For still cameras use 01 · View.py in the text editor.
+A still selection detaches the timeline cuts for that scene. Set CAMERA to 0
+and run the same text to restore them. No scripts run on file open.
+
+Each model uses a separate local metre datum. L06 depicts a historic arrangement
+before the documented print move. L14 represents the public South Junction service,
+not Kew or the separate IOE reading room. Layouts combine documentary detail with
+inferred dimensions and are incomplete. See research for dates and limitations.
+
+使用右上 Scene 菜单切换地点，时间线设为第 1 帧，空格播放。
+静态机位可在文本 01 · View.py 中选择，CAMERA=0 可恢复同一场景的步行。
+五处模型分别设本地米制原点。公开资料有年代差，各馆仅做局部区域。
+详见同目录研究记录和来源。未在打开工程时自动执行脚本。
+

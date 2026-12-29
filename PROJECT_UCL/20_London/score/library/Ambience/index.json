@@ -1,0 +1,681 @@
+{
+ "schema": 1,
+ "bank": "viewer/build/Soundwalk.ucl",
+ "sha256": "4072053ee55353451965e0ae6bc826f84f1db461b5399f9c027a7fc4bb3ca910",
+ "bytes": 33543112,
+ "stage": "24 kHz stereo",
+ "steps": "48 kHz mono",
+ "sources": [
+  {
+   "id": "0376",
+   "page": "https://bigsoundbank.com/footsteps-shoe-on-parquet-s0376.html",
+   "author": "Joseph SARDIN",
+   "transfer": "https://bigsoundbank.com/UPLOAD/bwf-en/0376.wav",
+   "license": "CC0-1.0",
+   "path": "score/library/Ambience/0376.wav",
+   "sha256": "4e30c3314cb18d7825dab7396f563c9ad9d58b9b9ad0cdbf202e6664ff5f2ee3",
+   "bytes": 3171872
+  },
+  {
+   "id": "0514",
+   "page": "https://bigsoundbank.com/footsteps-shoe-on-concrete-s0514.html",
+   "author": "Joseph SARDIN",
+   "transfer": "https://bigsoundbank.com/UPLOAD/bwf-en/0514.wav",
+   "license": "CC0-1.0",
+   "path": "score/library/Ambience/0514.wav",
+   "sha256": "e424c7d07c7197f0d9aa5e3570de72d2572c1930984a92254013fa5e8fa76397",
+   "bytes": 961932
+  },
+  {
+   "id": "0544",
+   "page": "https://bigsoundbank.com/lecocq-garden-in-clermont-ferrand-s0544.html",
+   "author": "Joseph SARDIN",
+   "transfer": "https://bigsoundbank.com/UPLOAD/bwf-en/0544.wav",
+   "license": "CC0-1.0",
+   "path": "score/library/Ambience/0544.wav",
+   "sha256": "504056a97f0eacdcf50f9d43867415bf6c831605f362694c5efe844e4a713361",
+   "bytes": 27071110
+  },
+  {
+   "id": "0606",
+   "page": "https://bigsoundbank.com/step-shoe-on-stone-staircase-s0606.html",
+   "author": "Joseph SARDIN",
+   "transfer": "https://bigsoundbank.com/UPLOAD/bwf-en/0606.wav",
+   "license": "CC0-1.0",
+   "path": "score/library/Ambience/0606.wav",
+   "sha256": "0a1291ca97d6c63ea00777d20e27ff39cd48093c6a3a0da74dc47b21b9a56bf0",
+   "bytes": 2545950
+  },
+  {
+   "id": "0641",
+   "page": "https://bigsoundbank.com/london-street-s0641.html",
+   "author": "Joseph SARDIN",
+   "transfer": "https://bigsoundbank.com/UPLOAD/bwf-en/0641.wav",
+   "license": "CC0-1.0",
+   "path": "score/library/Ambience/0641.wav",
+   "sha256": "0e057d837f3afa06d2f73fac7f40adb64fc4e6bbc346bc7b9730185a1402dd7b",
+   "bytes": 30308064
+  },
+  {
+   "id": "3576",
+   "page": "https://bigsoundbank.com/birds-in-the-city-2-s3576.html",
+   "author": "Joseph SARDIN",
+   "transfer": "https://bigsoundbank.com/UPLOAD/bwf-en/3576.wav",
+   "license": "CC0-1.0",
+   "path": "score/library/Ambience/3576.wav",
+   "sha256": "5297b264b7aa3df38b05f364549950a8311a9b1e07b0451ae6a3dee399217417",
+   "bytes": 69227276
+  }
+ ],
+ "segments": [
+  {
+   "id": "0641",
+   "kind": 0,
+   "frames": 2688000,
+   "time": 27,
+   "rms": 0.10745
+  },
+  {
+   "id": "3576",
+   "kind": 1,
+   "frames": 3048000,
+   "time": 12,
+   "rms": 0.10387
+  },
+  {
+   "id": "0544",
+   "kind": 2,
+   "frames": 1992000,
+   "time": 47,
+   "rms": 0.10767
+  },
+  {
+   "id": "0514",
+   "kind": 3,
+   "frames": 16320,
+   "time": 0.41,
+   "rms": 0.06074
+  },
+  {
+   "id": "0514",
+   "kind": 3,
+   "frames": 17280,
+   "time": 0.74,
+   "rms": 0.08672
+  },
+  {
+   "id": "0514",
+   "kind": 3,
+   "frames": 17280,
+   "time": 1.11,
+   "rms": 0.05741
+  },
+  {
+   "id": "0514",
+   "kind": 3,
+   "frames": 13920,
+   "time": 1.53,
+   "rms": 0.10059
+  },
+  {
+   "id": "0514",
+   "kind": 3,
+   "frames": 17280,
+   "time": 1.81,
+   "rms": 0.09619
+  },
+  {
+   "id": "0514",
+   "kind": 3,
+   "frames": 13920,
+   "time": 2.23,
+   "rms": 0.10057
+  },
+  {
+   "id": "0514",
+   "kind": 3,
+   "frames": 17280,
+   "time": 2.51,
+   "rms": 0.06634
+  },
+  {
+   "id": "0514",
+   "kind": 3,
+   "frames": 17280,
+   "time": 2.86,
+   "rms": 0.08123
+  },
+  {
+   "id": "0514",
+   "kind": 3,
+   "frames": 17280,
+   "time": 3.22,
+   "rms": 0.08729
+  },
+  {
+   "id": "0514",
+   "kind": 3,
+   "frames": 14880,
+   "time": 3.63,
+   "rms": 0.09644
+  },
+  {
+   "id": "0514",
+   "kind": 3,
+   "frames": 17280,
+   "time": 3.93,
+   "rms": 0.08037
+  },
+  {
+   "id": "0514",
+   "kind": 3,
+   "frames": 14880,
+   "time": 4.34,
+   "rms": 0.09462
+  },
+  {
+   "id": "0514",
+   "kind": 3,
+   "frames": 17280,
+   "time": 4.64,
+   "rms": 0.07577
+  },
+  {
+   "id": "0514",
+   "kind": 3,
+   "frames": 17280,
+   "time": 5.05,
+   "rms": 0.08264
+  },
+  {
+   "id": "0514",
+   "kind": 3,
+   "frames": 12960,
+   "time": 5.45,
+   "rms": 0.10481
+  },
+  {
+   "id": "0514",
+   "kind": 3,
+   "frames": 17280,
+   "time": 5.71,
+   "rms": 0.07823
+  },
+  {
+   "id": "0514",
+   "kind": 3,
+   "frames": 17280,
+   "time": 6.06,
+   "rms": 0.08076
+  },
+  {
+   "id": "0514",
+   "kind": 3,
+   "frames": 16320,
+   "time": 6.47,
+   "rms": 0.08886
+  },
+  {
+   "id": "0514",
+   "kind": 3,
+   "frames": 17280,
+   "time": 6.8,
+   "rms": 0.0721
+  },
+  {
+   "id": "0514",
+   "kind": 3,
+   "frames": 15840,
+   "time": 7.21,
+   "rms": 0.08664
+  },
+  {
+   "id": "0514",
+   "kind": 3,
+   "frames": 17280,
+   "time": 7.53,
+   "rms": 0.06746
+  },
+  {
+   "id": "0514",
+   "kind": 3,
+   "frames": 17280,
+   "time": 7.89,
+   "rms": 0.07825
+  },
+  {
+   "id": "0514",
+   "kind": 3,
+   "frames": 17280,
+   "time": 8.24,
+   "rms": 0.06716
+  },
+  {
+   "id": "0514",
+   "kind": 3,
+   "frames": 17280,
+   "time": 8.61,
+   "rms": 0.08243
+  },
+  {
+   "id": "0514",
+   "kind": 3,
+   "frames": 16320,
+   "time": 8.99,
+   "rms": 0.0784
+  },
+  {
+   "id": "0606",
+   "kind": 4,
+   "frames": 16800,
+   "time": 0.35,
+   "rms": 0.08188
+  },
+  {
+   "id": "0606",
+   "kind": 4,
+   "frames": 17280,
+   "time": 0.69,
+   "rms": 0.06937
+  },
+  {
+   "id": "0606",
+   "kind": 4,
+   "frames": 17280,
+   "time": 1.51,
+   "rms": 0.07465
+  },
+  {
+   "id": "0606",
+   "kind": 4,
+   "frames": 17280,
+   "time": 2.29,
+   "rms": 0.08172
+  },
+  {
+   "id": "0606",
+   "kind": 4,
+   "frames": 17280,
+   "time": 3.06,
+   "rms": 0.07721
+  },
+  {
+   "id": "0606",
+   "kind": 4,
+   "frames": 17280,
+   "time": 3.43,
+   "rms": 0.08114
+  },
+  {
+   "id": "0606",
+   "kind": 4,
+   "frames": 17280,
+   "time": 3.79,
+   "rms": 0.07582
+  },
+  {
+   "id": "0606",
+   "kind": 4,
+   "frames": 17280,
+   "time": 5.95,
+   "rms": 0.08319
+  },
+  {
+   "id": "0606",
+   "kind": 4,
+   "frames": 17280,
+   "time": 6.35,
+   "rms": 0.08411
+  },
+  {
+   "id": "0606",
+   "kind": 4,
+   "frames": 17280,
+   "time": 6.75,
+   "rms": 0.07298
+  },
+  {
+   "id": "0606",
+   "kind": 4,
+   "frames": 17280,
+   "time": 7.54,
+   "rms": 0.0787
+  },
+  {
+   "id": "0606",
+   "kind": 4,
+   "frames": 17280,
+   "time": 8.28,
+   "rms": 0.07777
+  },
+  {
+   "id": "0606",
+   "kind": 4,
+   "frames": 17280,
+   "time": 9.08,
+   "rms": 0.07741
+  },
+  {
+   "id": "0606",
+   "kind": 4,
+   "frames": 16800,
+   "time": 9.48,
+   "rms": 0.10242
+  },
+  {
+   "id": "0606",
+   "kind": 4,
+   "frames": 17280,
+   "time": 9.82,
+   "rms": 0.08564
+  },
+  {
+   "id": "0606",
+   "kind": 4,
+   "frames": 17280,
+   "time": 10.7,
+   "rms": 0.08697
+  },
+  {
+   "id": "0606",
+   "kind": 4,
+   "frames": 17280,
+   "time": 11.23,
+   "rms": 0.0775
+  },
+  {
+   "id": "0606",
+   "kind": 4,
+   "frames": 14880,
+   "time": 11.68,
+   "rms": 0.08951
+  },
+  {
+   "id": "0606",
+   "kind": 4,
+   "frames": 17280,
+   "time": 11.98,
+   "rms": 0.072
+  },
+  {
+   "id": "0606",
+   "kind": 4,
+   "frames": 17280,
+   "time": 12.83,
+   "rms": 0.08231
+  },
+  {
+   "id": "0606",
+   "kind": 4,
+   "frames": 17280,
+   "time": 13.53,
+   "rms": 0.07756
+  },
+  {
+   "id": "0606",
+   "kind": 4,
+   "frames": 17280,
+   "time": 13.91,
+   "rms": 0.09235
+  },
+  {
+   "id": "0606",
+   "kind": 4,
+   "frames": 17280,
+   "time": 14.28,
+   "rms": 0.07751
+  },
+  {
+   "id": "0606",
+   "kind": 4,
+   "frames": 17280,
+   "time": 15.05,
+   "rms": 0.08137
+  },
+  {
+   "id": "0606",
+   "kind": 4,
+   "frames": 15840,
+   "time": 15.51,
+   "rms": 0.06276
+  },
+  {
+   "id": "0606",
+   "kind": 4,
+   "frames": 17280,
+   "time": 15.83,
+   "rms": 0.08117
+  },
+  {
+   "id": "0606",
+   "kind": 4,
+   "frames": 17280,
+   "time": 16.67,
+   "rms": 0.07923
+  },
+  {
+   "id": "0606",
+   "kind": 4,
+   "frames": 17280,
+   "time": 17.95,
+   "rms": 0.07453
+  },
+  {
+   "id": "0606",
+   "kind": 4,
+   "frames": 17280,
+   "time": 18.95,
+   "rms": 0.07435
+  },
+  {
+   "id": "0606",
+   "kind": 4,
+   "frames": 17280,
+   "time": 20.11,
+   "rms": 0.07705
+  },
+  {
+   "id": "0606",
+   "kind": 4,
+   "frames": 17280,
+   "time": 20.72,
+   "rms": 0.08327
+  },
+  {
+   "id": "0606",
+   "kind": 4,
+   "frames": 17280,
+   "time": 21.3,
+   "rms": 0.08864
+  },
+  {
+   "id": "0606",
+   "kind": 4,
+   "frames": 17280,
+   "time": 21.9,
+   "rms": 0.08133
+  },
+  {
+   "id": "0606",
+   "kind": 4,
+   "frames": 17280,
+   "time": 22.51,
+   "rms": 0.08715
+  },
+  {
+   "id": "0606",
+   "kind": 4,
+   "frames": 17280,
+   "time": 23.11,
+   "rms": 0.0869
+  },
+  {
+   "id": "0606",
+   "kind": 4,
+   "frames": 16320,
+   "time": 23.72,
+   "rms": 0.08798
+  },
+  {
+   "id": "0376",
+   "kind": 5,
+   "frames": 12480,
+   "time": 0.76,
+   "rms": 0.25281
+  },
+  {
+   "id": "0376",
+   "kind": 5,
+   "frames": 12480,
+   "time": 1.49,
+   "rms": 0.11372
+  },
+  {
+   "id": "0376",
+   "kind": 5,
+   "frames": 12480,
+   "time": 2.53,
+   "rms": 0.09246
+  },
+  {
+   "id": "0376",
+   "kind": 5,
+   "frames": 12480,
+   "time": 3.31,
+   "rms": 0.09721
+  },
+  {
+   "id": "0376",
+   "kind": 5,
+   "frames": 12480,
+   "time": 3.88,
+   "rms": 0.10967
+  },
+  {
+   "id": "0376",
+   "kind": 5,
+   "frames": 12480,
+   "time": 4.7,
+   "rms": 0.11342
+  },
+  {
+   "id": "0376",
+   "kind": 5,
+   "frames": 12480,
+   "time": 5.8,
+   "rms": 0.10857
+  },
+  {
+   "id": "0376",
+   "kind": 5,
+   "frames": 12480,
+   "time": 6.4,
+   "rms": 0.11765
+  },
+  {
+   "id": "0376",
+   "kind": 5,
+   "frames": 12480,
+   "time": 7.19,
+   "rms": 0.10859
+  },
+  {
+   "id": "0376",
+   "kind": 5,
+   "frames": 12480,
+   "time": 8.01,
+   "rms": 0.11433
+  },
+  {
+   "id": "0376",
+   "kind": 5,
+   "frames": 12480,
+   "time": 8.56,
+   "rms": 0.10111
+  },
+  {
+   "id": "0376",
+   "kind": 5,
+   "frames": 12480,
+   "time": 9.19,
+   "rms": 0.10255
+  },
+  {
+   "id": "0376",
+   "kind": 5,
+   "frames": 12480,
+   "time": 10.03,
+   "rms": 0.09674
+  },
+  {
+   "id": "0376",
+   "kind": 5,
+   "frames": 12480,
+   "time": 10.89,
+   "rms": 0.09218
+  },
+  {
+   "id": "0376",
+   "kind": 5,
+   "frames": 12480,
+   "time": 11.41,
+   "rms": 0.12079
+  },
+  {
+   "id": "0376",
+   "kind": 5,
+   "frames": 12480,
+   "time": 12.01,
+   "rms": 0.1041
+  },
+  {
+   "id": "0376",
+   "kind": 5,
+   "frames": 12480,
+   "time": 12.68,
+   "rms": 0.10098
+  },
+  {
+   "id": "0376",
+   "kind": 5,
+   "frames": 12480,
+   "time": 13.49,
+   "rms": 0.11037
+  },
+  {
+   "id": "0376",
+   "kind": 5,
+   "frames": 12480,
+   "time": 14.0,
+   "rms": 0.11192
+  },
+  {
+   "id": "0376",
+   "kind": 5,
+   "frames": 12480,
+   "time": 14.97,
+   "rms": 0.1107
+  },
+  {
+   "id": "0376",
+   "kind": 5,
+   "frames": 12480,
+   "time": 15.93,
+   "rms": 0.09602
+  },
+  {
+   "id": "0376",
+   "kind": 5,
+   "frames": 12480,
+   "time": 16.51,
+   "rms": 0.11134
+  },
+  {
+   "id": "0376",
+   "kind": 5,
+   "frames": 12480,
+   "time": 17.3,
+   "rms": 0.1114
+  }
+ ]
+}

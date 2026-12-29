@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>两扇门之间 · Between Two Gates  —  UCL Bloomsbury</title>
+<link rel="stylesheet" href="South.css">
+<script defer src="SouthMap.js"></script><script defer src="SouthGuide.js"></script><script defer src="South.js"></script>
+</head>
+<body>
+<main>
+<header>
+  <a class="mark" href="../London.html" title="校园影集">
+   <svg width="36" height="38" viewBox="0 0 36 38" fill="none" stroke="currentColor" stroke-width="1.45" aria-hidden="true">
+   <path d="M1 36h34 M5 35V5h26v30 M2 5h32 M3 2h30 M7 8h22 M11 36V19h14v17 M10 17v-6h16v6z M14 17l4-6 4 6 4-6 M10 11l4 6 4-6 4 6 M9 19h18 M9 22h4 M23 22h4 M18 36V20 M12.5 34L17 29l-4.5-5 M23.5 34L19 29l4.5-5"/>
+   </svg><span>PROJECT UCL<small>BLOOMSBURY　/　015</small></span>
+  </a>
+  <nav><a href="#angles">实景机位</a><a href="#desk">模型与图纸</a><a class="play" href="#film"><svg viewBox="0 0 14 14" width="12" height="12" aria-hidden="true"><path d="M2 1l10 6-10 6Z" fill="currentColor"/></svg>看短片 <span>1′36″</span></a></nav>
+</header>
+<section id="walk">
+ <div class="folio"><h1>Between Two Gates</h1><span>两扇门之间</span><label>同机位对照 &nbsp; / &nbsp; 014 → 015</label></div>
+ <div id="tabs" aria-label="地点"></div>
+ <div id="sheet">
+  <div class="viewer">
+   <div id="frame">
+    <img id="now" alt="新版本" draggable="false" width="1600" height="900">
+    <img id="past" alt="旧版本" draggable="false" width="1600" height="900">
+    <div class="leg"><span>014　旧版</span><span>015　新版</span></div>
+    <i id="rule"><b><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M9 7l-5 5 5 5m6-10 5 5-5 5"/></svg></b></i>
+    <input id="compare" type="range" min="0" max="100" step=".1" value="21" aria-label="向左拖看新版，向右拖看旧版">
+    <div id="problem" hidden></div>
+   </div>
+   <div id="modes">
+    <div class="choice"><button data-cut="100">旧版</button><button data-cut="50">对照</button><button data-cut="0">新版</button></div>
+    <span class="hint">左右拖动分界线</span>
+    <div class="plate"><a id="image" target="_blank" rel="noopener">打开原图 ↗</a><button type="button" id="wide" aria-label="放大对照图" title="放大对照图"><svg height="17" width="17" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 7V1h6m4 0h6v6m0 4v6h-6m-4 0H1v-6"/></svg></button></div>
+   </div>
+  </div>
+  <aside>
+   <div class="note">
+    <div class="kicker"><span id="place"></span><span id="folio"></span></div>
+    <h2 id="english"></h2><h3 id="name"></h3><p id="comment"></p>
+   </div>
+   <div class="mapblock">
+    <div class="labels"><span id="walkno"></span><span id="metres"></span></div>
+    <svg id="map" viewBox="57 -17 198 100" aria-label="此镜头的位置、朝向与关联漫游路线" role="img">
+     <g id="walls"></g>
+     <g id="streets"><path d="M61 73H237 Q243 73 243 67V-14" fill="none" stroke="#cdcec3" stroke-dasharray="2 1" stroke-width=".42"/>
+      <text x="115" y="71.5">GOWER STREET</text><text x="202" y="5.8">MALET PLACE</text>
+      <text x="241" y="54" transform="rotate(-90 241 54)">TORRINGTON PL</text>
+     </g>
+     <g id="names"><text x="87" y="55">Anatomy</text><text x="177" y="59">Darwin</text><text x="170" y="21">Making</text><text x="208" y="32">Engineering</text><text x="129" y="28">Petrie</text><text x="108" y="3.1">Arch</text></g>
+     <polyline id="track" fill="none" stroke="#ae451d" stroke-width="1.42" stroke-linecap="round" stroke-linejoin="round"/>
+     <g id="pin"><path id="arc" fill="#12685e" fill-opacity=".29"/><path d="M0 0v-12" fill="none" stroke="#0e6256" stroke-width=".95"/><circle r="3.02" fill="#0e6256" stroke="#fbfbf2" stroke-width="1.1"/></g>
+     <path d="M70 -9h14m-14 0 6-2-1.4 2 1.4 2Z M215 77h20m-20-2v2m20 0v-2" stroke="currentColor" stroke-width=".7" fill="currentColor"/>
+     <g id="scale"><text x="64" y="-7.4">N</text><text x="201" y="78.7">20 m</text></g>
+    </svg>
+    <div class="source"><span>● 机位 <em>━ 路线</em></span><a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a></div>
+   </div>
+   <div class="metadata"><span id="lens"></span><a id="drawing" target="_blank" rel="noopener">看剖面 ↗</a></div>
+  </aside>
+ </div>
+ <div id="strip"><button id="prev" aria-label="上一机位">←</button><div id="thumbs"></div><button id="next" aria-label="下一机位">→</button></div>
+ <div id="legend"><span id="index" role="status"></span><span><kbd>←</kbd> <kbd>→</kbd> 切换机位　<kbd>1</kbd> 旧版　<kbd>2</kbd> 对照　<kbd>3</kbd> 新版</span></div>
+</section>
+<section id="film">
+ <div class="headline"><h2>两扇门之间</h2><span>01′36″　/　3840 × 2160　/　24 fps</span></div>
+ <div class="cinema">
+  <video id="cut" controls playsinline preload="none" poster="../proofs/South/poster.jpg" aria-label="Between Two Gates 4K 校园短片" src="../video/Between Two Gates 4K.mp4"></video>
+  <div id="program"><div class="kicker">CHAPTERS　/　章节</div>
+   <button data-t="0"><time>00:00</time>South Gate</button>
+   <button data-t="24"><time>00:24</time>Darwin Building</button>
+   <button data-t="48"><time>00:48</time>Institute of Making</button>
+   <button data-t="72"><time>01:12</time>Malet Place</button>
+   <p>原创配乐 <i>Lanterns</i>　<a href="../score/Lanterns.m4a">单独听 ↗</a></p>
+   <a href="../video/Between Two Gates 4K.mp4">打开 4K 影片 ↗</a>
+   <a href="../video/Footsteps.html">全程跟走 03′04″ ↗</a>
+   <a class="bills" href="../video/Share/index.html"><img src="../video/Share/UCL Tall.jpg" width="54" height="96" alt="" loading="lazy"><span>48 秒竖版 ↗<small>发布文案、封面和配乐</small></span></a>
+  </div>
+ </div>
+</section>
+<section id="angles">
+ <div class="headline"><h2>从照片的位置看</h2><span>BLENDER CYCLES　/　2520 – 2528</span></div>
+ <p class="intro">九个镜头按照片中的位置、透视和裁切范围估算。点击渲染图看大图，点出处打开原始资料。工程里能单独移动每台相机。 <a class="measured" href="Registration.html">把照片叠在渲染上 ↗</a></p>
+ <div id="reference"></div>
+</section>
+<section id="desk">
+ <div class="headline"><h2>在模型里走一遍</h2><span>UCL LONDON　/　3.8</span></div>
+ <div class="bench">
+  <article><h3>键盘漫游</h3>
+   <p>打开 Explore 里的 UCL London，按 G 搜索图旁的四位数机位或路线。WASD 移动，按住 Shift 跑，站在南门外或 Malet Place 街口按 U 开关门。按 Z 换速度，L 换画质。</p>
+   <a href="../viewer/Playback.md">操作说明 ↗</a>
+  </article>
+  <article><h3>Blender 工程</h3>
+   <p>南区工程包含整段步行空间。打开文本编辑器里的「02 / Set camera.py」，将 SHOT 设为 2500，运行后沿街走到另一扇门。</p>
+   <a href="../../17_Exports/London/Workshop/Between Two Gates.blend">独立南区 ↗</a><a href="../../17_Exports/London/Workshop/Between Two Gates Edit.blend">横版剪辑 ↗</a><a href="../../17_Exports/London/Workshop/Refrain Edit.blend">竖版剪辑 ↗</a><a href="../../10_Master_Scenes/UCL_015.blend">整校 ↗</a>
+  </article>
+  <article><h3>平面与剖面</h3><div id="drawings"></div>
+  <a href="South.md">资料出处与还原范围 ↗</a></article>
+ </div>
+</section>
+<footer><span>PROJECT UCL　/　BLOOMSBURY　　015</span><a href="#walk">回到机位 ↑</a></footer>
+</main></body></html>

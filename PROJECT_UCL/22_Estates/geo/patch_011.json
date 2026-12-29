@@ -1,0 +1,549 @@
+{
+ "incoming": "UCL_011",
+ "note": "Optional filtering only in a separate build. Never hide whole tiles. Read README first.",
+ "feature": "source_osm",
+ "domains": [
+  "FACE",
+  "POINT"
+ ],
+ "sites": {
+  "north": [
+   51517604,
+   1050325492,
+   -18858628,
+   800107582,
+   40770436,
+   1361142036,
+   1361142037,
+   1361142039,
+   51517083,
+   368973625,
+   40253193,
+   107005572,
+   51517611,
+   368973626,
+   51517614,
+   40253196,
+   40253197,
+   40253198
+  ],
+  "cross": [
+   53368756,
+   145337583,
+   107021626,
+   136629911,
+   99166486,
+   136629917,
+   329182078
+  ],
+  "east": [
+   -11105020,
+   132165780,
+   807373762,
+   800183923,
+   800183924,
+   172577743,
+   40916592,
+   34019128,
+   1394960086,
+   132165777,
+   102258945,
+   804688239,
+   32882967,
+   81405890
+  ],
+  "west": [
+   116933217,
+   402061427,
+   40836227,
+   40836223,
+   750589882,
+   116815549,
+   87071672,
+   218592867,
+   148588630
+  ]
+ },
+ "by_signed_osm": {
+  "51517604": {
+   "card": "endsleigh",
+   "site": "north",
+   "tile": "E0·N1",
+   "district_z": [
+    0.0,
+    17.89
+   ],
+   "match": "direct"
+  },
+  "1050325492": {
+   "card": "cubitt",
+   "site": "north",
+   "tile": "E0·N1",
+   "district_z": [
+    0.0,
+    9.24
+   ],
+   "match": "direct"
+  },
+  "-18858628": {
+   "card": "gardens",
+   "site": "north",
+   "tile": "E0·N2",
+   "district_z": [
+    -1.417,
+    17.643
+   ],
+   "match": "direct"
+  },
+  "800107582": {
+   "card": "gardens",
+   "site": "north",
+   "tile": "E0·N2",
+   "district_z": [
+    -1.243,
+    40.697
+   ],
+   "match": "direct"
+  },
+  "40770436": {
+   "card": "woburn",
+   "site": "north",
+   "tile": "E0·N0",
+   "district_z": [
+    0.0,
+    23.87
+   ],
+   "match": "host-overlap"
+  },
+  "1361142036": {
+   "card": "tavistock",
+   "site": "north",
+   "tile": "E0·N1",
+   "district_z": [
+    0.0,
+    17.97
+   ],
+   "match": "direct"
+  },
+  "1361142037": {
+   "card": "tavistock",
+   "site": "north",
+   "tile": "E0·N1",
+   "district_z": [
+    0.0,
+    18.65
+   ],
+   "match": "direct"
+  },
+  "1361142039": {
+   "card": "tavistock",
+   "site": "north",
+   "tile": "E0·N1",
+   "district_z": [
+    0.0,
+    19.48
+   ],
+   "match": "direct"
+  },
+  "51517083": {
+   "card": "bma",
+   "site": "north",
+   "tile": "E0·N1",
+   "district_z": [
+    0.0,
+    26.43
+   ],
+   "match": "direct"
+  },
+  "53368756": {
+   "card": "camley",
+   "site": "cross",
+   "tile": "W4·N3",
+   "district_z": [
+    -2.008,
+    28.442
+   ],
+   "match": "direct"
+  },
+  "145337583": {
+   "card": "wicklow",
+   "site": "cross",
+   "tile": "E0·N3",
+   "district_z": [
+    -14.325,
+    -4.095
+   ],
+   "match": "direct"
+  },
+  "107021626": {
+   "card": "ear",
+   "site": "cross",
+   "tile": "E0·N3",
+   "district_z": [
+    -11.63,
+    0.38
+   ],
+   "match": "direct"
+  },
+  "136629911": {
+   "card": "frances",
+   "site": "cross",
+   "tile": "E1·N3",
+   "district_z": [
+    -9.267,
+    4.673
+   ],
+   "match": "direct"
+  },
+  "-11105020": {
+   "card": "stone",
+   "site": "east",
+   "tile": "E1·N1",
+   "district_z": [
+    0.0,
+    22.99
+   ],
+   "match": "direct"
+  },
+  "132165780": {
+   "card": "wakefield",
+   "site": "east",
+   "tile": "E1·N2",
+   "district_z": [
+    -5.4,
+    20.3
+   ],
+   "match": "direct"
+  },
+  "807373762": {
+   "card": "emerald",
+   "site": "east",
+   "tile": "E2·N2",
+   "district_z": [
+    -3.789,
+    9.251
+   ],
+   "match": "direct"
+  },
+  "800183923": {
+   "card": "montague",
+   "site": "east",
+   "tile": "E2·N0",
+   "district_z": [
+    0.0,
+    17.88
+   ],
+   "match": "direct"
+  },
+  "800183924": {
+   "card": "montague",
+   "site": "east",
+   "tile": "E2·N0",
+   "district_z": [
+    0.0,
+    19.31
+   ],
+   "match": "direct"
+  },
+  "172577743": {
+   "card": "ormond",
+   "site": "east",
+   "tile": "E2·N1",
+   "district_z": [
+    -0.764,
+    14.626
+   ],
+   "match": "direct"
+  },
+  "40916592": {
+   "card": "russell",
+   "site": "east",
+   "tile": "E1·N1",
+   "district_z": [
+    0.0,
+    22.39
+   ],
+   "match": "direct"
+  },
+  "34019128": {
+   "card": "botnar",
+   "site": "east",
+   "tile": "E2·N2",
+   "district_z": [
+    -6.924,
+    12.826
+   ],
+   "match": "direct"
+  },
+  "116933217": {
+   "card": "green",
+   "site": "west",
+   "tile": "W1·S1",
+   "district_z": [
+    0.0,
+    7.39
+   ],
+   "match": "direct"
+  },
+  "402061427": {
+   "card": "mortimer",
+   "site": "west",
+   "tile": "E0·S1",
+   "district_z": [
+    0.0,
+    14.78
+   ],
+   "match": "direct"
+  },
+  "1394960086": {
+   "card": "aberdeen",
+   "site": "east",
+   "tile": "E1·N2",
+   "district_z": [
+    -0.657,
+    14.183
+   ],
+   "match": "direct"
+  },
+  "368973625": {
+   "card": "bidborough",
+   "site": "north",
+   "tile": "W1·N2",
+   "district_z": [
+    -2.796,
+    15.564
+   ],
+   "match": "direct"
+  },
+  "40253193": {
+   "card": "campbell",
+   "site": "north",
+   "tile": "E0·N0",
+   "district_z": [
+    0.0,
+    19.32
+   ],
+   "match": "direct"
+  },
+  "132165777": {
+   "card": "chandler",
+   "site": "east",
+   "tile": "E1·N2",
+   "district_z": [
+    -4.84,
+    11.42
+   ],
+   "match": "direct"
+  },
+  "40836227": {
+   "card": "charles",
+   "site": "west",
+   "tile": "E0·S2",
+   "district_z": [
+    -0.189,
+    20.291
+   ],
+   "match": "direct"
+  },
+  "40836223": {
+   "card": "courtauld",
+   "site": "west",
+   "tile": "E0·S2",
+   "district_z": [
+    0.0,
+    23.9
+   ],
+   "match": "direct"
+  },
+  "107005572": {
+   "card": "euston",
+   "site": "north",
+   "tile": "W1·N1",
+   "district_z": [
+    0.0,
+    19.94
+   ],
+   "match": "direct"
+  },
+  "102258945": {
+   "card": "holborn",
+   "site": "east",
+   "tile": "E3·N1",
+   "district_z": [
+    -9.265,
+    18.165
+   ],
+   "match": "direct"
+  },
+  "804688239": {
+   "card": "queen",
+   "site": "east",
+   "tile": "E2·N1",
+   "district_z": [
+    -0.074,
+    30.296
+   ],
+   "match": "direct"
+  },
+  "51517611": {
+   "card": "gordon",
+   "site": "north",
+   "tile": "E0·N0",
+   "district_z": [
+    0.0,
+    16.39
+   ],
+   "match": "direct"
+  },
+  "99166486": {
+   "card": "lighthill",
+   "site": "cross",
+   "tile": "E0·N4",
+   "district_z": [
+    -2.292,
+    16.588
+   ],
+   "match": "direct"
+  },
+  "368973626": {
+   "card": "dodgson",
+   "site": "north",
+   "tile": "W1·N2",
+   "district_z": [
+    -4.619,
+    17.791
+   ],
+   "match": "direct"
+  },
+  "136629917": {
+   "card": "langton",
+   "site": "cross",
+   "tile": "E1·N3",
+   "district_z": [
+    -10.089,
+    7.321
+   ],
+   "match": "direct"
+  },
+  "329182078": {
+   "card": "langton",
+   "site": "cross",
+   "tile": "E2·N3",
+   "district_z": [
+    -10.246,
+    10.194
+   ],
+   "match": "direct"
+  },
+  "750589882": {
+   "card": "maple",
+   "site": "west",
+   "tile": "W1·S1",
+   "district_z": [
+    0.0,
+    25.82
+   ],
+   "match": "direct"
+  },
+  "116815549": {
+   "card": "prankerd",
+   "site": "west",
+   "tile": "W1·N0",
+   "district_z": [
+    0.0,
+    13.08
+   ],
+   "match": "direct"
+  },
+  "51517614": {
+   "card": "rubin",
+   "site": "north",
+   "tile": "E0·N1",
+   "district_z": [
+    0.0,
+    5.4
+   ],
+   "match": "direct"
+  },
+  "87071672": {
+   "card": "schafer",
+   "site": "west",
+   "tile": "W2·S1",
+   "district_z": [
+    -0.01,
+    17.43
+   ],
+   "match": "direct"
+  },
+  "218592867": {
+   "card": "shropshire",
+   "site": "west",
+   "tile": "E0·S1",
+   "district_z": [
+    0.0,
+    21.05
+   ],
+   "match": "direct"
+  },
+  "40253196": {
+   "card": "taviton",
+   "site": "north",
+   "tile": "E0·N0",
+   "district_z": [
+    0.0,
+    18.17
+   ],
+   "match": "direct"
+  },
+  "40253197": {
+   "card": "taviton",
+   "site": "north",
+   "tile": "E0·N0",
+   "district_z": [
+    0.0,
+    18.04
+   ],
+   "match": "direct"
+  },
+  "40253198": {
+   "card": "taviton",
+   "site": "north",
+   "tile": "E0·N0",
+   "district_z": [
+    0.0,
+    17.58
+   ],
+   "match": "direct"
+  },
+  "32882967": {
+   "card": "wolfson",
+   "site": "east",
+   "tile": "E1·N2",
+   "district_z": [
+    -5.599,
+    0.361
+   ],
+   "match": "direct"
+  },
+  "81405890": {
+   "card": "zayed",
+   "site": "east",
+   "tile": "E2·N2",
+   "district_z": [
+    -6.63,
+    7.76
+   ],
+   "match": "direct"
+  },
+  "148588630": {
+   "card": "ninety",
+   "site": "west",
+   "tile": "E0·S1",
+   "district_z": [
+    0.0,
+    22.54
+   ],
+   "match": "direct"
+  }
+ }
+}

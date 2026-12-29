@@ -1,0 +1,593 @@
+{
+ "source_london": {
+  "source": "https://download.geofabrik.de/europe/united-kingdom/england/greater-london/greater-london-261214.osm.pbf",
+  "index": "https://download.geofabrik.de/europe/united-kingdom/england/greater-london/index.html",
+  "sha256": "316b926efeeb68bde91664ecb89bfc472c1e3a3c579cc49ad3bcbe84e94c2a64",
+  "license": "© OpenStreetMap contributors · ODbL 1.0 via Geofabrik",
+  "output": "london.json.gz",
+  "ways": 48250,
+  "relations": 201
+ },
+ "transform": {
+  "url": "https://cdn.proj.org/uk_os_OSTN15_NTv2_OSGBtoETRS.tif",
+  "bounds": null,
+  "sha256": "5d6ed64d2119952c4c559fa1fccbc594b6520fc3ec3ef2fc10be13202c4384fa"
+ },
+ "tiles": {
+  "centre": {
+   "bounds": [
+    528120,
+    180800,
+    531120,
+    183800
+   ],
+   "inputs": [
+    {
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-surface-model-last-return-dsm-1m/wcs?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=9ba4d5ac-d596-445a-9056-dae3ddec0178__Lidar_Composite_Elevation_LZ_DSM_1m&format=image/tiff&subset=E(528120,531120)&subset=N(180800,183800)",
+     "bounds": [
+      528120,
+      180800,
+      531120,
+      183800
+     ],
+     "sha256": "c23715ea5d5befa7de0d8cfe4ee9378ceb501245e5018bf559fe321911b96acc"
+    },
+    {
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-terrain-model-dtm-1m/wcs?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=13787b9a-26a4-4775-8523-806d13af58fc__Lidar_Composite_Elevation_DTM_1m&format=image/tiff&subset=E(528120,531120)&subset=N(180800,183800)",
+     "bounds": [
+      528120,
+      180800,
+      531120,
+      183800
+     ],
+     "sha256": "f9e0ea8a1b25bb0f34f6a46b90b46bc57cbe33c02be92b800b232374cd80f07c"
+    }
+   ]
+  },
+  "here": {
+   "bounds": [
+    537080,
+    184820,
+    537410,
+    185220
+   ],
+   "inputs": [
+    {
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-surface-model-last-return-dsm-1m/wcs?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=9ba4d5ac-d596-445a-9056-dae3ddec0178__Lidar_Composite_Elevation_LZ_DSM_1m&format=image/tiff&subset=E(537080,537410)&subset=N(184820,185220)",
+     "bounds": [
+      537080,
+      184820,
+      537410,
+      185220
+     ],
+     "bytes": 538019,
+     "sha256": "297bc307ee8624cdb8da261f8ba56e9de16a6742c77d08b6fdbc8aafd837f9b3"
+    },
+    {
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-terrain-model-dtm-1m/wcs?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=13787b9a-26a4-4775-8523-806d13af58fc__Lidar_Composite_Elevation_DTM_1m&format=image/tiff&subset=E(537080,537410)&subset=N(184820,185220)",
+     "bounds": [
+      537080,
+      184820,
+      537410,
+      185220
+     ],
+     "bytes": 538019,
+     "sha256": "400a34ee6cf96b55e870c69adbbe582f124b08f1fff9a33def6e0089ad61d62f"
+    }
+   ]
+  },
+  "camden": {
+   "bounds": [
+    529100,
+    184400,
+    529500,
+    184650
+   ],
+   "inputs": [
+    {
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-surface-model-last-return-dsm-1m/wcs?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=9ba4d5ac-d596-445a-9056-dae3ddec0178__Lidar_Composite_Elevation_LZ_DSM_1m&format=image/tiff&subset=E(529100,529500)&subset=N(184400,184650)",
+     "bounds": [
+      529100,
+      184400,
+      529500,
+      184650
+     ],
+     "bytes": 410019,
+     "sha256": "e97c65a43c65a5e69a9683bbdb6bbc4e034d03501d7fcb2073d074a842197e23"
+    },
+    {
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-terrain-model-dtm-1m/wcs?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=13787b9a-26a4-4775-8523-806d13af58fc__Lidar_Composite_Elevation_DTM_1m&format=image/tiff&subset=E(529100,529500)&subset=N(184400,184650)",
+     "bounds": [
+      529100,
+      184400,
+      529500,
+      184650
+     ],
+     "bytes": 410019,
+     "sha256": "30822acbdc8125a6b799635d40561b062138cc6eb12a379273819422c498207c"
+    }
+   ]
+  },
+  "pearl": {
+   "bounds": [
+    550510,
+    185360,
+    550720,
+    185480
+   ],
+   "inputs": [
+    {
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-surface-model-last-return-dsm-1m/wcs?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=9ba4d5ac-d596-445a-9056-dae3ddec0178__Lidar_Composite_Elevation_LZ_DSM_1m&format=image/tiff&subset=E(550510,550720)&subset=N(185360,185480)",
+     "bounds": [
+      550510,
+      185360,
+      550720,
+      185480
+     ],
+     "bytes": 213427,
+     "sha256": "a3c91cabca4c50325bb2a6d956846417c857c3fad51a814729b72525f5ce62b6"
+    },
+    {
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-terrain-model-dtm-1m/wcs?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=13787b9a-26a4-4775-8523-806d13af58fc__Lidar_Composite_Elevation_DTM_1m&format=image/tiff&subset=E(550510,550720)&subset=N(185360,185480)",
+     "bounds": [
+      550510,
+      185360,
+      550720,
+      185480
+     ],
+     "bytes": 213427,
+     "sha256": "6c433f1d93ef29783dffaaae7a5849179eddd8167c1923a84ffe5bcbc62993a4"
+    }
+   ]
+  },
+  "fortis": {
+   "bounds": [
+    527620,
+    189520,
+    527750,
+    189640
+   ],
+   "inputs": [
+    {
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-surface-model-last-return-dsm-1m/wcs?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=9ba4d5ac-d596-445a-9056-dae3ddec0178__Lidar_Composite_Elevation_LZ_DSM_1m&format=image/tiff&subset=E(527620,527750)&subset=N(189520,189640)",
+     "bounds": [
+      527620,
+      189520,
+      527750,
+      189640
+     ],
+     "bytes": 131507,
+     "sha256": "24832813edd3e69b5702e78edb892534dfd24980830432d7ac28274b4cfd069d"
+    },
+    {
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-terrain-model-dtm-1m/wcs?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=13787b9a-26a4-4775-8523-806d13af58fc__Lidar_Composite_Elevation_DTM_1m&format=image/tiff&subset=E(527620,527750)&subset=N(189520,189640)",
+     "bounds": [
+      527620,
+      189520,
+      527750,
+      189640
+     ],
+     "bytes": 131507,
+     "sha256": "c930750071b9a092b28c82e8cf7ad6e8384fa2a64faeca58df9633d2e8d00550"
+    }
+   ]
+  },
+  "camley": {
+   "bounds": [
+    529620,
+    183640,
+    529820,
+    183880
+   ],
+   "inputs": [
+    {
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-surface-model-last-return-dsm-1m/wcs?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=9ba4d5ac-d596-445a-9056-dae3ddec0178__Lidar_Composite_Elevation_LZ_DSM_1m&format=image/tiff&subset=E(529620,529820)&subset=N(183640,183880)",
+     "bounds": [
+      529620,
+      183640,
+      529820,
+      183880
+     ],
+     "bytes": 200099,
+     "sha256": "1c0ae8012118bd29acb245440d43ff26264ae9a7d3b214d0fefbe6d0364fca74"
+    },
+    {
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-terrain-model-dtm-1m/wcs?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=13787b9a-26a4-4775-8523-806d13af58fc__Lidar_Composite_Elevation_DTM_1m&format=image/tiff&subset=E(529620,529820)&subset=N(183640,183880)",
+     "bounds": [
+      529620,
+      183640,
+      529820,
+      183880
+     ],
+     "bytes": 200099,
+     "sha256": "fca6e2c2df81a42a5dc58cae502b1f45c41864599462f025f6b4f6ed68ffeb7c"
+    }
+   ]
+  },
+  "caledonian": {
+   "bounds": [
+    530470,
+    184830,
+    530640,
+    184980
+   ],
+   "inputs": [
+    {
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-surface-model-last-return-dsm-1m/wcs?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=9ba4d5ac-d596-445a-9056-dae3ddec0178__Lidar_Composite_Elevation_LZ_DSM_1m&format=image/tiff&subset=E(530470,530640)&subset=N(184830,184980)",
+     "bounds": [
+      530470,
+      184830,
+      530640,
+      184980
+     ],
+     "bytes": 203187,
+     "sha256": "746e5854d4c02963013e7ddc4abadf4b87ac95467ccc1cbbfbae9bbaaf58509d"
+    },
+    {
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-terrain-model-dtm-1m/wcs?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=13787b9a-26a4-4775-8523-806d13af58fc__Lidar_Composite_Elevation_DTM_1m&format=image/tiff&subset=E(530470,530640)&subset=N(184830,184980)",
+     "bounds": [
+      530470,
+      184830,
+      530640,
+      184980
+     ],
+     "bytes": 203187,
+     "sha256": "9800f4a9d0fa900d7637d71e6c6102d5dfd821f31122ce9a75347eb1e193e14c"
+    }
+   ]
+  },
+  "royalfree": {
+   "bounds": [
+    527050,
+    185210,
+    527520,
+    185560
+   ],
+   "inputs": [
+    {
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-surface-model-last-return-dsm-1m/wcs?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=9ba4d5ac-d596-445a-9056-dae3ddec0178__Lidar_Composite_Elevation_LZ_DSM_1m&format=image/tiff&subset=E(527050,527520)&subset=N(185210,185560)",
+     "bounds": [
+      527050,
+      185210,
+      527520,
+      185560
+     ],
+     "bytes": 1307059,
+     "sha256": "0e8821de2fbb24bea6e690d9722b9b8cc52cf8068cac52bfcefe74893f0c4fa4"
+    },
+    {
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-terrain-model-dtm-1m/wcs?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=13787b9a-26a4-4775-8523-806d13af58fc__Lidar_Composite_Elevation_DTM_1m&format=image/tiff&subset=E(527050,527520)&subset=N(185210,185560)",
+     "bounds": [
+      527050,
+      185210,
+      527520,
+      185560
+     ],
+     "bytes": 1307059,
+     "sha256": "ab5edc05928786d0fbfa26836e81872b999afed9a20521e27833ca4fbc594a72"
+    }
+   ]
+  },
+  "stanmore": {
+   "bounds": [
+    517160,
+    193790,
+    517320,
+    193910
+   ],
+   "inputs": [
+    {
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-surface-model-last-return-dsm-1m/wcs?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=9ba4d5ac-d596-445a-9056-dae3ddec0178__Lidar_Composite_Elevation_LZ_DSM_1m&format=image/tiff&subset=E(517160,517320)&subset=N(193790,193910)",
+     "bounds": [
+      517160,
+      193790,
+      517320,
+      193910
+     ],
+     "bytes": 82339,
+     "sha256": "fe1b882af1df6dae4d281250e2469e9b66831826c8a3fdc47f3000f6cc3477ea"
+    },
+    {
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-terrain-model-dtm-1m/wcs?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=13787b9a-26a4-4775-8523-806d13af58fc__Lidar_Composite_Elevation_DTM_1m&format=image/tiff&subset=E(517160,517320)&subset=N(193790,193910)",
+     "bounds": [
+      517160,
+      193790,
+      517320,
+      193910
+     ],
+     "bytes": 82339,
+     "sha256": "095066b8ea1c93bc40a9127e9af79a6d73e3d48f72030ee7c1b4c7e8ace1a815"
+    }
+   ]
+  },
+  "wilton": {
+   "bounds": [
+    528970,
+    178770,
+    529100,
+    178920
+   ],
+   "inputs": [
+    {
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-surface-model-last-return-dsm-1m/wcs?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=9ba4d5ac-d596-445a-9056-dae3ddec0178__Lidar_Composite_Elevation_LZ_DSM_1m&format=image/tiff&subset=E(528970,529100)&subset=N(178770,178920)",
+     "bounds": [
+      528970,
+      178770,
+      529100,
+      178920
+     ],
+     "bytes": 295363,
+     "sha256": "e3cca1df4f711b181d66994effdebfdefb11e253bbe9fd0f2fb232108ea5d674"
+    },
+    {
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-terrain-model-dtm-1m/wcs?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=13787b9a-26a4-4775-8523-806d13af58fc__Lidar_Composite_Elevation_DTM_1m&format=image/tiff&subset=E(528970,529100)&subset=N(178770,178920)",
+     "bounds": [
+      528970,
+      178770,
+      529100,
+      178920
+     ],
+     "bytes": 295363,
+     "sha256": "81a49f47f948d5b5017e3ce1f424754678922d84601897967afc501b41456716"
+    }
+   ]
+  },
+  "whittington": {
+   "bounds": [
+    528840,
+    186760,
+    529260,
+    187140
+   ],
+   "inputs": [
+    {
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-surface-model-last-return-dsm-1m/wcs?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=9ba4d5ac-d596-445a-9056-dae3ddec0178__Lidar_Composite_Elevation_LZ_DSM_1m&format=image/tiff&subset=E(528840,529260)&subset=N(186760,187140)",
+     "bounds": [
+      528840,
+      186760,
+      529260,
+      187140
+     ],
+     "bytes": 1278387,
+     "sha256": "8bd654b3f134efe400d0da0e358b2fa3dfd905156f66bb16ea8ecad079910284"
+    },
+    {
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-terrain-model-dtm-1m/wcs?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=13787b9a-26a4-4775-8523-806d13af58fc__Lidar_Composite_Elevation_DTM_1m&format=image/tiff&subset=E(528840,529260)&subset=N(186760,187140)",
+     "bounds": [
+      528840,
+      186760,
+      529260,
+      187140
+     ],
+     "bytes": 1278387,
+     "sha256": "fe4849c8e042d0b85cc76a3fe49a89db0010b5f32cd5d131a34466b47f6a62f9"
+    }
+   ]
+  },
+  "millhill": {
+   "bounds": [
+    521730,
+    191910,
+    521870,
+    192030
+   ],
+   "inputs": [
+    {
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-surface-model-last-return-dsm-1m/wcs?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=9ba4d5ac-d596-445a-9056-dae3ddec0178__Lidar_Composite_Elevation_LZ_DSM_1m&format=image/tiff&subset=E(521730,521870)&subset=N(191910,192030)",
+     "bounds": [
+      521730,
+      191910,
+      521870,
+      192030
+     ],
+     "bytes": 74147,
+     "sha256": "9d6cae8fd6b0245fd7fb42bb7e709f66170a25f5b3d70015acb61002564efcd8"
+    },
+    {
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-terrain-model-dtm-1m/wcs?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=13787b9a-26a4-4775-8523-806d13af58fc__Lidar_Composite_Elevation_DTM_1m&format=image/tiff&subset=E(521730,521870)&subset=N(191910,192030)",
+     "bounds": [
+      521730,
+      191910,
+      521870,
+      192030
+     ],
+     "bytes": 74147,
+     "sha256": "bff8a61c5fbf12939474d6259b649b0e801486ac3b2f20289b16ed9c6f372243"
+    }
+   ]
+  },
+  "albemarle": {
+   "bounds": [
+    528950,
+    180560,
+    529070,
+    180690
+   ],
+   "inputs": [
+    {
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-surface-model-last-return-dsm-1m/wcs?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=9ba4d5ac-d596-445a-9056-dae3ddec0178__Lidar_Composite_Elevation_LZ_DSM_1m&format=image/tiff&subset=E(528950,529070)&subset=N(180560,180690)",
+     "bounds": [
+      528950,
+      180560,
+      529070,
+      180690
+     ],
+     "bytes": 131507,
+     "sha256": "58086a9dd97b3d26acfb7b3e5952321b3975b81426303739cf450be482dc3f94"
+    },
+    {
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-terrain-model-dtm-1m/wcs?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=13787b9a-26a4-4775-8523-806d13af58fc__Lidar_Composite_Elevation_DTM_1m&format=image/tiff&subset=E(528950,529070)&subset=N(180560,180690)",
+     "bounds": [
+      528950,
+      180560,
+      529070,
+      180690
+     ],
+     "bytes": 131507,
+     "sha256": "88496903f86a8a2302da3a4f4d59c5ef67a14f7db9de9ea4624d8ea9a3755f62"
+    }
+   ]
+  },
+  "oldstreet": {
+   "bounds": [
+    532420,
+    182540,
+    532710,
+    182800
+   ],
+   "inputs": [
+    {
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-surface-model-last-return-dsm-1m/wcs?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=9ba4d5ac-d596-445a-9056-dae3ddec0178__Lidar_Composite_Elevation_LZ_DSM_1m&format=image/tiff&subset=E(532420,532710)&subset=N(182540,182800)",
+     "bounds": [
+      532420,
+      182540,
+      532710,
+      182800
+     ],
+     "bytes": 1180099,
+     "sha256": "184565869b58714218fc636611985dc5f8e2532387f46e80a7ffc3464205d830"
+    },
+    {
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-terrain-model-dtm-1m/wcs?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=13787b9a-26a4-4775-8523-806d13af58fc__Lidar_Composite_Elevation_DTM_1m&format=image/tiff&subset=E(532420,532710)&subset=N(182540,182800)",
+     "bounds": [
+      532420,
+      182540,
+      532710,
+      182800
+     ],
+     "bytes": 1180099,
+     "sha256": "1d0edf392391777558ee9f868df24374fcd5e2d643d23c1f13cbdf92b52bf799"
+    }
+   ]
+  },
+  "wilson": {
+   "bounds": [
+    532880,
+    182000,
+    533040,
+    182150
+   ],
+   "inputs": [
+    {
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-surface-model-last-return-dsm-1m/wcs?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=9ba4d5ac-d596-445a-9056-dae3ddec0178__Lidar_Composite_Elevation_LZ_DSM_1m&format=image/tiff&subset=E(532880,533040)&subset=N(182000,182150)",
+     "bounds": [
+      532880,
+      182000,
+      533040,
+      182150
+     ],
+     "bytes": 184755,
+     "sha256": "ddca4beb4ac8f855787308e275dfbfc2d0525fd6d1a2ae37ad91cdb201181f0c"
+    },
+    {
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-terrain-model-dtm-1m/wcs?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=13787b9a-26a4-4775-8523-806d13af58fc__Lidar_Composite_Elevation_DTM_1m&format=image/tiff&subset=E(532880,533040)&subset=N(182000,182150)",
+     "bounds": [
+      532880,
+      182000,
+      533040,
+      182150
+     ],
+     "bytes": 184755,
+     "sha256": "ecc2eb6195d5db7aa3e702010c6430bd23cd7e3e05e423cd7d67514a516b1934"
+    }
+   ]
+  },
+  "stratford": {
+   "bounds": [
+    539080,
+    184440,
+    539240,
+    184580
+   ],
+   "inputs": [
+    {
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-surface-model-last-return-dsm-1m/wcs?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=9ba4d5ac-d596-445a-9056-dae3ddec0178__Lidar_Composite_Elevation_LZ_DSM_1m&format=image/tiff&subset=E(539080,539240)&subset=N(184440,184580)",
+     "bounds": [
+      539080,
+      184440,
+      539240,
+      184580
+     ],
+     "bytes": 92579,
+     "sha256": "f1af820265b9ebeb5d99c97fc623aab76b78d978f13e00a2828963cff8a1334d"
+    },
+    {
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-terrain-model-dtm-1m/wcs?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=13787b9a-26a4-4775-8523-806d13af58fc__Lidar_Composite_Elevation_DTM_1m&format=image/tiff&subset=E(539080,539240)&subset=N(184440,184580)",
+     "bounds": [
+      539080,
+      184440,
+      539240,
+      184580
+     ],
+     "bytes": 92579,
+     "sha256": "d4f4a542b3666bdb606f23fb515c01af9fb54861a1f9d5c4427c98cc51435cdd"
+    }
+   ]
+  },
+  "canary": {
+   "bounds": [
+    537460,
+    180220,
+    537640,
+    180390
+   ],
+   "inputs": [
+    {
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-surface-model-last-return-dsm-1m/wcs?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=9ba4d5ac-d596-445a-9056-dae3ddec0178__Lidar_Composite_Elevation_LZ_DSM_1m&format=image/tiff&subset=E(537460,537640)&subset=N(180220,180390)",
+     "bounds": [
+      537460,
+      180220,
+      537640,
+      180390
+     ],
+     "bytes": 248243,
+     "sha256": "a193e02473fe8150b40b1b4e9fb1a9d2bad6cc46c079981858942116e64f51aa"
+    },
+    {
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-terrain-model-dtm-1m/wcs?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=13787b9a-26a4-4775-8523-806d13af58fc__Lidar_Composite_Elevation_DTM_1m&format=image/tiff&subset=E(537460,537640)&subset=N(180220,180390)",
+     "bounds": [
+      537460,
+      180220,
+      537640,
+      180390
+     ],
+     "bytes": 248243,
+     "sha256": "47a1060bfeca489447b2b8272c29a1e73d2921c0f2182f69b265e337345119d5"
+    }
+   ]
+  },
+  "blakeney": {
+   "bounds": [
+    599730,
+    345835,
+    599875,
+    345965
+   ],
+   "inputs": [
+    {
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-surface-model-last-return-dsm-1m/wcs?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=9ba4d5ac-d596-445a-9056-dae3ddec0178__Lidar_Composite_Elevation_LZ_DSM_1m&format=image/tiff&subset=E(599730,599875)&subset=N(345835,345965)",
+     "bounds": [
+      599730,
+      345835,
+      599875,
+      345965
+     ],
+     "bytes": 295363,
+     "sha256": "7098c457595419ba0cda74e10579f4b47dcfb91f24262b79e5c01658a590a2fe"
+    },
+    {
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-terrain-model-dtm-1m/wcs?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=13787b9a-26a4-4775-8523-806d13af58fc__Lidar_Composite_Elevation_DTM_1m&format=image/tiff&subset=E(599730,599875)&subset=N(345835,345965)",
+     "bounds": [
+      599730,
+      345835,
+      599875,
+      345965
+     ],
+     "bytes": 295363,
+     "sha256": "cafb18fdf2996c475bcb74c1ff65800b4ff9d5c54e16c963009e1d8608db0c1c"
+    }
+   ]
+  }
+ },
+ "overlaps": []
+}

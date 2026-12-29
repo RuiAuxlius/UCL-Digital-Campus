@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UCL · Bloomsbury / 浅色印刷图集</title>
+<style>
+*{box-sizing:border-box}
+html,body,figure{margin:0;padding:0}
+body{background:#e6e4dc;color:#1b343a;font:15px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+main,header{width:min(100%,1480px);padding:22px 28px 0;margin:auto}
+h1{font:normal 32px Georgia,serif;margin:0}
+p{margin:9px 0 0}
+nav{display:flex;gap:1.2rem;align-items:center;flex-wrap:wrap}
+a,button{color:#195d56}
+a:hover,button:hover{color:#953600}
+button{margin-left:auto;padding:9px 17px;background:#fffdf6;cursor:pointer;border:1px solid #afbbb6;font:inherit;border-radius:4px}
+img{width:100%;height:auto;display:block;box-shadow:0 4px 11px #1d383322}
+figcaption{display:flex;gap:19px;align-items:center;flex-wrap:wrap;padding:12px 0 24px;color:#365255}
+figcaption a:first-of-type{margin-left:auto}
+@media(max-width:660px){
+ main,header{padding:14px 13px 0}
+ h1{font-size:23px;flex-basis:100%}nav{gap:8px}figcaption{gap:12px;font-size:13px}figcaption span{flex-basis:100%}
+}
+@page{size:420mm 297mm;margin:0}
+@media print{
+ html,body,main,figure{width:420mm;margin:0;padding:0}
+ body{background:white}
+ header,figcaption{display:none}
+ figure{height:297mm;page-break-after:always;break-after:page;overflow:hidden}
+ figure:last-child{page-break-after:auto;break-after:auto}
+ img{width:420mm;height:297mm;box-shadow:none}
+}
+</style>
+</head>
+<body>
+<header>
+<nav><h1>UCL · Field atlas</h1><a href="index.html">返回互动地图</a><a href="../London.html">摄影图册</a><button onclick="window.print()">打印两页</button></nav>
+<p>选 A3 横向、100% 原始大小、无边距，关闭页眉页脚。打印适应纸张会改变标称比例，请以图中米制标尺核对。打开单张 SVG 可点选编号，跳回互动地图。</p>
+</header>
+<main>
+<figure><img width="4200" height="2970" alt="伦敦布卢姆斯伯里周边街区与城市定位点" src="London.svg"><figcaption><span>01　伦敦街区　/　1 : 12 500　·　500 m 标尺长 40 mm</span><a href="London.svg">打开 SVG</a><a href="London.png">深色 PNG</a><a href="index.html#city">城市地标</a></figcaption></figure>
+<figure><img width="4200" height="2970" alt="布卢姆斯伯里校区与重点模型视点" src="Wilkins.svg"><figcaption><span>02　校园场景　/　1 : 3 000　·　100 m 标尺长 33.33 mm</span><a href="Wilkins.svg">打开 SVG</a><a href="Wilkins.png">深色 PNG</a><a href="index.html#campus">校园视点</a></figcaption></figure>
+</main>
+</body>
+</html>

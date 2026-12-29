@@ -1,0 +1,44 @@
+[
+  {
+    "file": "brown_brick_02_Diffuse.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_brick_02/brown_brick_02_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/brown_brick_02",
+    "rights": "CC0-1.0",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "mm": [
+      1000,
+      1000
+    ],
+    "sha256": "3571224a3600ae2b22d32d091ca002f6074c11206b803caa9f532a3f9d943c3d"
+  },
+  {
+    "file": "brown_brick_02_Rough.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_brick_02/brown_brick_02_rough_1k.jpg",
+    "source": "https://polyhaven.com/a/brown_brick_02",
+    "rights": "CC0-1.0",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "mm": [
+      1000,
+      1000
+    ],
+    "sha256": "4f76762b9ae52f3d411e9902a2064bdba3de1eaf5c852df98b930716eaa7e17c"
+  },
+  {
+    "file": "brown_brick_02_Displacement.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_brick_02/brown_brick_02_disp_2k.jpg",
+    "source": "https://polyhaven.com/a/brown_brick_02",
+    "rights": "CC0-1.0",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "mm": [
+      1000,
+      1000
+    ],
+    "sha256": "7f7118c6be1534197ae6bc144ffde61d70a6cf334651bd6d7a03c9036693508f"
+  }
+]

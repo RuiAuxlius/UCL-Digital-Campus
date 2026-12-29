@@ -1,0 +1,262 @@
+{
+  "source": {
+    "path": "tests/Theatre16-VS-08-115.jpg",
+    "sha256": "94c412a25e6ae21cf28a27e01bf4b7243bfc767025431722c1107e626bbf7d99",
+    "url": "https://www.bloomsburytheatre.com/sites/default/files/2026-01/Bloomsbury%20Theatre%20Visual%20Story.pdf#page=8"
+  },
+  "seat_guide": {
+    "path": "tests/HouseReview17/Our-Seats.pdf",
+    "sha256": "f0967f93ad9099d9b14f8d3f3832520da190bb845a752d8b23fd1956fe3a5713",
+    "url": "https://www.bloomsburytheatre.com/sites/default/files/2026-05/Our%20Seats.pdf"
+  },
+  "plan": {
+    "path": "tests/Before15/circle16.pdf",
+    "sha256": "cc3055c2195c7a6a5442f391a2aaf62ef2a4592a0e49e0a4f56c9345ec35aef2",
+    "url": "https://registers.camden.gov.uk/RegisterFiles/Licensing/CC/PREMISES%20LICENCE/BLOOMSBURY%20THEATRE/Current%20Plans.pdf#page=5"
+  },
+  "role": "Four optional swivel pivots per side. Approximate photo-based locations, relative to the C8 origin. The lower pair is closer to the stage. The terminal platform is left clear as on the photograph.",
+  "basis": "Fit to the top centres of four red backs on page 8. Existing y coordinates on the second group would leave one pivot near a stair edge. No stair width or clearance certification is implied.",
+  "clearance_order": [
+    "distance to last riser of this group",
+    "distance to next first riser",
+    "distance to floor return",
+    "distance to wall"
+  ],
+  "hardware": "Round foot, single pedestal and outer cheek panels, see Our Seats page 2. Rotation is a visual estimate.",
+  "negative_x": {
+    "seats": [
+      {
+        "xyz_local_m": [
+          -7.635,
+          -6.319,
+          6.328
+        ],
+        "angle_rad": 1.8416,
+        "centre_clearance": [
+          0.595,
+          1.412,
+          0.477,
+          0.973
+        ],
+        "image_top": [
+          476.4,
+          306.0
+        ],
+        "seat_top_m": [
+          -7.82,
+          -6.37,
+          7.238
+        ]
+      },
+      {
+        "xyz_local_m": [
+          -7.611,
+          -5.643,
+          6.328
+        ],
+        "angle_rad": 1.7316,
+        "centre_clearance": [
+          1.246,
+          0.739,
+          0.442,
+          1.01
+        ],
+        "image_top": [
+          504.8,
+          303.5
+        ],
+        "seat_top_m": [
+          -7.801,
+          -5.674,
+          7.238
+        ]
+      },
+      {
+        "xyz_local_m": [
+          -7.45,
+          -3.781,
+          5.908
+        ],
+        "angle_rad": 1.5816,
+        "centre_clearance": [
+          0.573,
+          1.441,
+          0.388,
+          0.848
+        ],
+        "image_top": [
+          579.1,
+          315.7
+        ],
+        "seat_top_m": [
+          -7.642,
+          -3.783,
+          6.818
+        ]
+      },
+      {
+        "xyz_local_m": [
+          -7.116,
+          -2.974,
+          5.908
+        ],
+        "angle_rad": 1.4716,
+        "centre_clearance": [
+          1.418,
+          0.574,
+          0.375,
+          0.863
+        ],
+        "image_top": [
+          616.4,
+          314.9
+        ],
+        "seat_top_m": [
+          -7.307,
+          -2.955,
+          6.818
+        ]
+      }
+    ],
+    "old_clearance": {
+      "min_centre_spacing_m": 0.601,
+      "nearest_riser_m": 0.157,
+      "nearest_front_m": 0.147,
+      "nearest_wall_m": 0.817
+    },
+    "proposed_clearance": {
+      "min_centre_spacing_m": 0.676,
+      "nearest_riser_m": 0.573,
+      "nearest_front_m": 0.375,
+      "nearest_wall_m": 0.848
+    },
+    "photo_back_top_xy_px": [
+      [
+        476,
+        313
+      ],
+      [
+        505,
+        309
+      ],
+      [
+        581,
+        319
+      ],
+      [
+        617,
+        318
+      ]
+    ],
+    "photo_residuals_px": [
+      [
+        0.4,
+        -7.0
+      ],
+      [
+        -0.2,
+        -5.5
+      ],
+      [
+        -1.9,
+        -3.3
+      ],
+      [
+        -0.6,
+        -3.1
+      ]
+    ]
+  },
+  "positive_x": {
+    "seats": [
+      {
+        "xyz_local_m": [
+          7.635,
+          -6.319,
+          6.328
+        ],
+        "angle_rad": 4.4416,
+        "centre_clearance": [
+          0.586,
+          1.401,
+          0.494,
+          0.979
+        ],
+        "seat_top_m": [
+          7.82,
+          -6.37,
+          7.238
+        ]
+      },
+      {
+        "xyz_local_m": [
+          7.611,
+          -5.643,
+          6.328
+        ],
+        "angle_rad": 4.5516,
+        "centre_clearance": [
+          1.239,
+          0.728,
+          0.456,
+          1.016
+        ],
+        "seat_top_m": [
+          7.801,
+          -5.674,
+          7.238
+        ]
+      },
+      {
+        "xyz_local_m": [
+          7.45,
+          -3.781,
+          5.908
+        ],
+        "angle_rad": 4.7016,
+        "centre_clearance": [
+          0.58,
+          1.435,
+          0.413,
+          0.849
+        ],
+        "seat_top_m": [
+          7.642,
+          -3.783,
+          6.818
+        ]
+      },
+      {
+        "xyz_local_m": [
+          7.116,
+          -2.974,
+          5.908
+        ],
+        "angle_rad": 4.8116,
+        "centre_clearance": [
+          1.425,
+          0.57,
+          0.399,
+          0.862
+        ],
+        "seat_top_m": [
+          7.307,
+          -2.955,
+          6.818
+        ]
+      }
+    ],
+    "old_clearance": {
+      "min_centre_spacing_m": 0.601,
+      "nearest_riser_m": 0.164,
+      "nearest_front_m": 0.174,
+      "nearest_wall_m": 0.821
+    },
+    "proposed_clearance": {
+      "min_centre_spacing_m": 0.676,
+      "nearest_riser_m": 0.57,
+      "nearest_front_m": 0.399,
+      "nearest_wall_m": 0.849
+    }
+  }
+}

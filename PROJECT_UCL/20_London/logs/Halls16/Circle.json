@@ -1,0 +1,2375 @@
+{
+ "file": "Circle Slips.blend",
+ "bytes": 43893701,
+ "sha256": "ed85f2501d8a4b92f4e862622a178ca4582ca748a1ade93e8c4c5c7d1fbc63ec",
+ "source": "Horseshoe.blend",
+ "derived": "778edafd0275fe23bfdf8989bf02a6c9bff7233cd317b4f11676e8b6283abdc9",
+ "hashes": {
+  "tools/edition17.py": "ffce813f4d61445ebc180cd728c865beafa798f2188ad065c782b3bfe6390751",
+  "tools/finder16.py": "abb2a3e074b7526dd68df7097265f2eb7c5729c594e89c2ff41ddffcf7a34434",
+  "tools/refit16.py": "bdc4ec2c583322ccd28cf56624a43117743740e05122260dc2e6fabdc6e23663",
+  "tools/finishes16.py": "3c076ab047e72746525e9e756f44dc3f064bbd3275be6c0c0f205bf86a2b316d",
+  "tools/gordon16.py": "4b1a91b30eba0bebaa591f245eef52f7ae2d869bbb0c0531ce21d400ae1f0e8f",
+  "tools/seats16.py": "ba917fb1a0cc958be24b4a2b26dd0d9a510f608c829d54d10899d179c7e2bbdb",
+  "tools/riser17.py": "3660b1bc7f0808b9857f273396d044e789ab966736c066633d5b678481dabc3d",
+  "tools/stock16.py": "370f2d55dac4d0dbeb0d218a0e176de5fc927cff305f16bce7e174280af918a1",
+  "tools/letterpress16.py": "c7cb8aa82f2e91a907e14c9099333dd55c33f1ed4b446b4500e5b8ec6ad354dc",
+  "tools/promenade17.py": "5996dbe63ac4bc57610efde91af03bbe00b60f19e55e7a65d67659475cd64777",
+  "tools/silk17.py": "ca87961282de5857c728d090d7b385ac6f6075eec7a4745150841583f5f018a1",
+  "tools/soundhouse17.py": "b72dee0d7ef8a76a5a7f70ea4c1b73f448588a333b2925f22e5f82734fd7ac2e",
+  "tools/portal17.py": "48dbac7f37a0634372a2b6e73f4d1807d975267ce5f4ae370dced653bdd9f5f3",
+  "tools/circle17.py": "6bd6a2e898d6ac085ef838d08ed4afdfca6c4428a097ae5fb0841e6f79be609f",
+  "tools/gallery17.py": "2990bba76790aed9ae035614958c6f2c1afb655ec518eecabb4da2f9863abef7",
+  "tools/chairs17.py": "165e820d1cbb4663ac12cae7ef9f913d17ffee17755259b05ff77bf0c206005f",
+  "tools/seating16.py": "5ff06da2e0b2137503058e46479eac561f0636c750ee56b353a20d4af90a79cb",
+  "tools/forumjoinery16.py": "ba33b2c800ad3f84cc000f800fc139d8d0f3c351bf15ef5a3de56ccc4efe81ed",
+  "tools/masonry16.py": "1f92e66aeffa67237a9da775fb49bb40428b65e4c511fd7b75b6b573ba045754",
+  "logs/Halls16/C8/Letterpress.json": "69c52ba5d17f04eb3e4157c85f7b3f83262f225463e88ff2e97f89f2d601b570",
+  "logs/Halls16/C8/Location3.json": "75d6b5cdb4efbf88b639a254b049d674b56d66a3ef90a969f27db69c75fdf438",
+  "fronts/theatre16_arc.json": "41f4c57c14949915a8b5f59c2e9321cc6e4c6578ba146efde9a7e9b43e04a67c",
+  "logs/Halls16/C8/TheatreCamera.json": "c35dee9879214fab9e03cb87057654aa5b761132bf6970138feee0483d939bf4",
+  "tests/HouseReview17/Slips.json": "67c3648bdfeba3294fc443e27cf6bcfb1e11e03af91c5633b0662cb996c60dcd",
+  "tests/HouseReview17/Drops.json": "336f8fb4bcb705ed52c2aa22d3f9b45db052d1fc4398c8f54e3bbfa050de3017",
+  "tests/HouseReview17/Pivots.json": "01dacba4736d1d1919f378f9b7196d6eca85691adcec98a48e536ed3d1ed833a",
+  "tests/HouseReview17/Portal.json": "85fdb5703d727fe9abc936d5dac77e9d028c4c3d120274e30136ca2e472368b1",
+  "tests/HouseReview17/Sound.json": "ccd3b69bf22a6db9b92a3d99a6346e472150fe457904353271a7f1292a9a5a0c",
+  "tests/HouseReview17/Light.json": "a931cba11abee3a27c6267508fea80a30c9477a8813b415049143565ddadad27",
+  "tests/HouseReview17/CircleCamera.json": "4c40542c48eac519a9c4a6f828fca57737e01f298325fbccba3f346c39268883",
+  "tests/HouseReview17/Landing.json": "fc503f4d4fc56414bebde7d919d0f332d52f7ed0e5906f6554ffc8f293334f71",
+  "logs/Halls16/C8/Horseshoe.json": "215b99217f3843135617b6d713e705e5ae4983749988f9f65b1aab97524dee98"
+ },
+ "objects": 3606,
+ "lights": 266,
+ "materials": 426,
+ "packed": 11,
+ "faces": 1131453,
+ "fabrication": {
+  "aisles": {
+   "anchors": {
+    "blocks": [
+     28,
+     29,
+     30,
+     31,
+     31,
+     31,
+     31,
+     31,
+     31,
+     30,
+     9,
+     10,
+     9,
+     10,
+     14,
+     14,
+     14,
+     14,
+     13,
+     13,
+     12,
+     12,
+     13,
+     13
+    ],
+    "components": 3078,
+    "faces": 23212,
+    "objects": 6,
+    "shoes": 497
+   },
+   "fittings": {
+    "components": 116,
+    "faces": 2300,
+    "objects": 13
+   },
+   "row": {
+    "ends": [
+     {
+      "components": 14,
+      "faces": 116,
+      "objects": 8
+     },
+     {
+      "components": 14,
+      "faces": 116,
+      "objects": 8
+     },
+     {
+      "components": 14,
+      "faces": 116,
+      "objects": 8
+     },
+     {
+      "components": 14,
+      "faces": 116,
+      "objects": 8
+     }
+    ],
+    "removed_vertices": 864
+   }
+  },
+  "gallery": {
+   "flutes": {
+    "fittings": 72,
+    "reed": 360,
+    "timber": 360
+   },
+   "main": {
+    "components": 5,
+    "faces": 970,
+    "objects": 3,
+    "stations": [
+     [
+      -1.15,
+      -11.818216,
+      7.582
+     ],
+     [
+      -1.15,
+      -11.678216,
+      7.582
+     ],
+     [
+      -1.15,
+      -11.661576,
+      7.583109
+     ],
+     [
+      -1.15,
+      -11.647154,
+      7.586438
+     ],
+     [
+      -1.15,
+      -11.634951,
+      7.591984
+     ],
+     [
+      -1.15,
+      -11.624966,
+      7.59975
+     ],
+     [
+      -1.15,
+      -11.617201,
+      7.609734
+     ],
+     [
+      -1.15,
+      -11.611654,
+      7.621938
+     ],
+     [
+      -1.15,
+      -11.608326,
+      7.636359
+     ],
+     [
+      -1.15,
+      -11.607216,
+      7.653
+     ],
+     [
+      -1.15,
+      -11.607216,
+      7.697
+     ],
+     [
+      -1.148891,
+      -11.607216,
+      7.713641
+     ],
+     [
+      -1.145562,
+      -11.607216,
+      7.728063
+     ],
+     [
+      -1.140016,
+      -11.607216,
+      7.740266
+     ],
+     [
+      -1.13225,
+      -11.607216,
+      7.75025
+     ],
+     [
+      -1.122266,
+      -11.607216,
+      7.758016
+     ],
+     [
+      -1.110062,
+      -11.607216,
+      7.763563
+     ],
+     [
+      -1.095641,
+      -11.607216,
+      7.766891
+     ],
+     [
+      -1.079,
+      -11.607216,
+      7.768
+     ],
+     [
+      1.079,
+      -11.607216,
+      7.768
+     ],
+     [
+      1.095641,
+      -11.607216,
+      7.766891
+     ],
+     [
+      1.110062,
+      -11.607216,
+      7.763563
+     ],
+     [
+      1.122266,
+      -11.607216,
+      7.758016
+     ],
+     [
+      1.13225,
+      -11.607216,
+      7.75025
+     ],
+     [
+      1.140016,
+      -11.607216,
+      7.740266
+     ],
+     [
+      1.145562,
+      -11.607216,
+      7.728063
+     ],
+     [
+      1.148891,
+      -11.607216,
+      7.713641
+     ],
+     [
+      1.15,
+      -11.607216,
+      7.697
+     ],
+     [
+      1.15,
+      -11.607216,
+      7.653
+     ],
+     [
+      1.15,
+      -11.608326,
+      7.636359
+     ],
+     [
+      1.15,
+      -11.611654,
+      7.621938
+     ],
+     [
+      1.15,
+      -11.617201,
+      7.609734
+     ],
+     [
+      1.15,
+      -11.624966,
+      7.59975
+     ],
+     [
+      1.15,
+      -11.634951,
+      7.591984
+     ],
+     [
+      1.15,
+      -11.647154,
+      7.586438
+     ],
+     [
+      1.15,
+      -11.661576,
+      7.583109
+     ],
+     [
+      1.15,
+      -11.678216,
+      7.582
+     ],
+     [
+      1.15,
+      -11.818216,
+      7.582
+     ]
+    ]
+   },
+   "negative": {
+    "floor": {
+     "components": 211,
+     "faces": 1385,
+     "objects": 11
+    },
+    "front": {
+     "components": 648,
+     "faces": 5162,
+     "objects": 23
+    },
+    "mark": [
+     [
+      -7.636596,
+      -7.508875,
+      6.608
+     ],
+     [
+      -7.697939,
+      -7.235783,
+      6.468
+     ],
+     [
+      -7.748649,
+      -6.960618,
+      6.328
+     ],
+     [
+      -7.929628,
+      -4.853093,
+      6.188
+     ],
+     [
+      -7.8809,
+      -4.577928,
+      6.048
+     ],
+     [
+      -7.821551,
+      -4.306993,
+      5.908
+     ],
+     [
+      -7.010188,
+      -2.378625,
+      5.768
+     ],
+     [
+      -6.857619,
+      -2.143718,
+      5.628
+     ],
+     [
+      -6.694512,
+      -1.906737,
+      5.488
+     ]
+    ],
+    "stats": {
+     "lamps": 11,
+     "rails": 3,
+     "slats": 155,
+     "treads": 9
+    },
+    "wall": {
+     "components": 778,
+     "faces": 8008,
+     "objects": 14
+    }
+   },
+   "old": {
+    "replaced": 8,
+    "side": 24
+   },
+   "positive": {
+    "floor": {
+     "components": 211,
+     "faces": 1385,
+     "objects": 11
+    },
+    "front": {
+     "components": 623,
+     "faces": 4994,
+     "objects": 23
+    },
+    "mark": [
+     [
+      7.638584,
+      -7.496344,
+      6.608
+     ],
+     [
+      7.695692,
+      -7.223252,
+      6.468
+     ],
+     [
+      7.791956,
+      -6.956298,
+      6.328
+     ],
+     [
+      7.923061,
+      -4.865793,
+      6.188
+     ],
+     [
+      7.874339,
+      -4.590628,
+      6.048
+     ],
+     [
+      7.817146,
+      -4.315458,
+      5.908
+     ],
+     [
+      7.010442,
+      -2.372233,
+      5.768
+     ],
+     [
+      6.862193,
+      -2.135253,
+      5.628
+     ],
+     [
+      6.7034,
+      -1.90458,
+      5.488
+     ]
+    ],
+    "stats": {
+     "lamps": 11,
+     "rails": 3,
+     "slats": 146,
+     "treads": 9
+    },
+    "wall": {
+     "components": 745,
+     "faces": 7698,
+     "objects": 14
+    }
+   },
+   "repositioned": {
+    "aisle arms": 10,
+    "numbering and shields": 15,
+    "shifted": 132
+   },
+   "rests": [
+    [
+     -1,
+     0,
+     14,
+     9.86007,
+     21.8
+    ],
+    [
+     -1,
+     1,
+     14,
+     7.31284,
+     13.85
+    ],
+    [
+     -1,
+     2,
+     13,
+     7.03245,
+     19.46
+    ],
+    [
+     -1,
+     3,
+     12,
+     6.75093,
+     27.28
+    ],
+    [
+     -1,
+     4,
+     13,
+     18.70688,
+     24.75
+    ],
+    [
+     1,
+     0,
+     14,
+     9.88493,
+     21.48
+    ],
+    [
+     1,
+     1,
+     14,
+     7.27145,
+     14.34
+    ],
+    [
+     1,
+     2,
+     13,
+     7.01584,
+     17.0
+    ],
+    [
+     1,
+     3,
+     12,
+     6.72528,
+     25.98
+    ],
+    [
+     1,
+     4,
+     13,
+     18.67404,
+     22.35
+    ]
+   ],
+   "upper": {
+    "baluster": {
+     "components": 52,
+     "faces": 3140,
+     "objects": 5
+    },
+    "centre": {
+     "components": 250,
+     "faces": 1526,
+     "objects": 9
+    },
+    "platforms": {
+     "components": 1416,
+     "faces": 10776,
+     "objects": 6
+    },
+    "walls": {
+     "components": 866,
+     "faces": 10096,
+     "objects": 9
+    }
+   }
+  },
+  "light": {
+   "added": [
+    "Spill / Splay -1 0",
+    "Spill / Splay -1 1",
+    "Spill / Splay -1 2",
+    "Spill / Splay -1 3",
+    "Spill / Splay -1 4",
+    "Spill / Splay -1 5",
+    "Spill / Splay -1 6",
+    "Finder / Circle -1 0",
+    "Finder / Circle -1 1",
+    "Finder / Circle -1 2",
+    "Finder / Circle -1 3",
+    "Finder / Circle -1 4",
+    "Spill / Splay 1 0",
+    "Spill / Splay 1 1",
+    "Spill / Splay 1 2",
+    "Spill / Splay 1 3",
+    "Spill / Splay 1 4",
+    "Spill / Splay 1 5",
+    "Spill / Splay 1 6",
+    "Finder / Circle 1 0",
+    "Finder / Circle 1 1",
+    "Finder / Circle 1 2",
+    "Finder / Circle 1 3",
+    "Finder / Circle 1 4"
+   ],
+   "changed": {
+    "pearls": 24,
+    "recital": 15
+   },
+   "reflected": {
+    "eyes": 21,
+    "glass": 24,
+    "plates": {
+     "components": 72,
+     "faces": 1584,
+     "objects": 3
+    },
+    "reflectors": 8,
+    "rings": 84,
+    "wash": 16
+   }
+  },
+  "portal": {
+   "angle": 37.798,
+   "arrays": 7,
+   "batches": [
+    "Timber proscenium • weWalnut",
+    "Veneer • weTeak",
+    "Veneer • weCedar",
+    "Line array • weCharcoal"
+   ],
+   "beam": {
+    "components": 59,
+    "faces": 354,
+    "objects": 5
+   },
+   "brass": 164,
+   "faces": {
+    "components": 306,
+    "faces": 2588,
+    "objects": 24
+   },
+   "splays": [
+    {
+     "centreline_m": 2.043858,
+     "returns": 18,
+     "ribs": 49
+    },
+    {
+     "centreline_m": 2.043858,
+     "returns": 18,
+     "ribs": 49
+    }
+   ],
+   "tower": 16,
+   "wear": 80,
+   "width": 9.13
+  },
+  "seats": {
+   "520": 41,
+   "550": 91,
+   "guide": "https://www.bloomsburytheatre.com/sites/default/files/2026-05/Our%20Seats.pdf#page=2",
+   "numbers and shields": 10,
+   "prototypes": 29,
+   "regular": 26,
+   "rotating CS": 8,
+   "rotating GS": 16,
+   "slip plaques": 48,
+   "stalls 520": 210,
+   "stalls 550": 131,
+   "tall": 106
+  },
+  "sound": {
+   "cabinet": [
+    [
+     "HALO-C",
+     0.0,
+     -2.19,
+     10.96,
+     0.0,
+     0.492,
+     0.4,
+     0.216
+    ],
+    [
+     "HALO-C",
+     0.0,
+     -2.19,
+     10.74,
+     0.0,
+     0.492,
+     0.4,
+     0.216
+    ],
+    [
+     "HALO-C",
+     0.0,
+     -2.19,
+     10.52,
+     0.0,
+     0.492,
+     0.4,
+     0.216
+    ],
+    [
+     "HALO-C",
+     0.0,
+     -2.19,
+     10.3,
+     0.0,
+     0.492,
+     0.4,
+     0.216
+    ],
+    [
+     "HALO-C",
+     0.0,
+     -2.19,
+     10.08,
+     0.0,
+     0.492,
+     0.4,
+     0.216
+    ],
+    [
+     "HALO-C",
+     0.0,
+     -2.19,
+     9.86,
+     0.0,
+     0.492,
+     0.4,
+     0.216
+    ],
+    [
+     "HALO-C",
+     0.0,
+     -2.19,
+     9.64,
+     0.0,
+     0.492,
+     0.4,
+     0.216
+    ],
+    [
+     "HALO-C",
+     -5.84,
+     -1.73,
+     4.84,
+     0.79,
+     0.492,
+     0.4,
+     0.216
+    ],
+    [
+     "HALO-C",
+     -5.84,
+     -1.73,
+     4.62,
+     0.79,
+     0.492,
+     0.4,
+     0.216
+    ],
+    [
+     "HALO-C",
+     -5.84,
+     -1.73,
+     4.4,
+     0.79,
+     0.492,
+     0.4,
+     0.216
+    ],
+    [
+     "HALO-C",
+     5.84,
+     -1.73,
+     4.84,
+     -0.79,
+     0.492,
+     0.4,
+     0.216
+    ],
+    [
+     "HALO-C",
+     5.84,
+     -1.73,
+     4.62,
+     -0.79,
+     0.492,
+     0.4,
+     0.216
+    ],
+    [
+     "HALO-C",
+     5.84,
+     -1.73,
+     4.4,
+     -0.79,
+     0.492,
+     0.4,
+     0.216
+    ],
+    [
+     "EMS-118",
+     -6.899,
+     -1.85,
+     2.6675,
+     0.26,
+     0.59,
+     0.65,
+     0.635
+    ],
+    [
+     "EMS-118",
+     7.207,
+     -2.789,
+     2.6675,
+     -0.023,
+     0.59,
+     0.65,
+     0.635
+    ],
+    [
+     "EMS-61",
+     -1.787,
+     -2.3890058,
+     3.2915,
+     -0.0894693,
+     0.368,
+     0.208,
+     0.195
+    ],
+    [
+     "EMS-61",
+     -4.91,
+     -1.8569318,
+     3.2915,
+     -0.2480354,
+     0.368,
+     0.208,
+     0.195
+    ],
+    [
+     "EMS-129",
+     -6.21,
+     -1.955,
+     9.024,
+     0.617,
+     0.38,
+     0.364,
+     0.622
+    ],
+    [
+     "EMS-81X",
+     -8.05,
+     -5.41,
+     9.022,
+     0.216,
+     0.262,
+     0.261,
+     0.462
+    ],
+    [
+     "EMS-61",
+     1.787,
+     -2.3890058,
+     3.2915,
+     0.0894693,
+     0.368,
+     0.208,
+     0.195
+    ],
+    [
+     "EMS-61",
+     4.91,
+     -1.8569318,
+     3.2915,
+     0.2480354,
+     0.368,
+     0.208,
+     0.195
+    ],
+    [
+     "EMS-129",
+     6.21,
+     -1.955,
+     9.024,
+     -0.617,
+     0.38,
+     0.364,
+     0.622
+    ],
+    [
+     "EMS-81X",
+     8.05,
+     -5.41,
+     9.022,
+     -0.216,
+     0.262,
+     0.261,
+     0.462
+    ]
+   ],
+   "counts": {
+    "EMS-118": 2,
+    "EMS-129": 2,
+    "EMS-61": 4,
+    "EMS-81X": 2,
+    "HALO-C": 13
+   },
+   "note": "Suggested visual placements only. No rigging, load, installation or acoustic calculations. These dark silhouettes in the photograph are consistent with the three flown HALO-C elements beneath each low slip, seven at centre and a floor cabinet on each side. The exact equipment locations are not published. A centre array may be partly occluded at its upper edge. The stage-floor monitor inventory need not be present in full.",
+   "source": "https://www.bloomsburytheatre.com/sites/default/files/2026-08/Technical%20specifications%20rev%20K%20June%202026%20%28003%29.pdf#page=9"
+  },
+  "ticket": {
+   "angle": 2.877706764285239,
+   "area_mm2": 10406.90273,
+   "centre": [
+    -5.486627109412449,
+    69.60825544187887,
+    3.0306271
+   ],
+   "distinct": 1,
+   "faces": 3448,
+   "flat": 1464,
+   "holes": 25,
+   "rest": [
+    3.025712,
+    3.0345631
+   ],
+   "support": [
+    [
+     "Ch 20 • Velvet back",
+     968
+    ]
+   ],
+   "vertices": 1936,
+   "walls": 520
+  }
+ },
+ "cameras": {
+  "3201": {
+   "id": 3201,
+   "scene": "3201   /   From the circle",
+   "pixels": [
+    3840,
+    2880
+   ],
+   "camera": {
+    "name": "From the circle",
+    "size": [
+     1080,
+     810
+    ],
+    "ev": 0.346,
+    "eye": [
+     5.88246585,
+     61.23792092,
+     10.40410437
+    ],
+    "basis": [
+     [
+      0.498059205,
+      -0.295189264,
+      0.815352885
+     ],
+     [
+      0.867127867,
+      0.16398446,
+      -0.470317296
+     ],
+     [
+      0.005127413,
+      0.941261066,
+      0.337640807
+     ]
+    ],
+    "lens": 26.786304,
+    "shift": [
+     0.01488016,
+     0.03307289
+    ],
+    "reference": "https://www.bloomsburytheatre.com/sites/default/files/2026-01/Bloomsbury%20Theatre%20Visual%20Story.pdf#page=8"
+   },
+   "range_m": [
+    1.0013,
+    1.49406,
+    12.50023,
+    20.59845,
+    27.46399
+   ],
+   "axis": [
+    "C8 • Backing • bt16Black",
+    20.36823
+   ],
+   "traces": 187,
+   "targets": {
+    "Access deck • bt16Rack": 1,
+    "Acoustic raft • wePlaster": 2,
+    "Acrylic panel • pitShield": 1,
+    "Barrel • rigChoke": 1,
+    "Black • rigBlack": 7,
+    "Bridge pin • pianoGold": 1,
+    "C8 • Backing • bt16Black": 9,
+    "C8 • Capping • bt16Gold": 5,
+    "C8 • Casing • bt16Chestnut": 3,
+    "C8 • Closed slats • bt16Casing": 2,
+    "C8 • Column • bt16Ecru": 1,
+    "C8 • Emergency sign • bt16Rack": 4,
+    "C8 • Fascia return • bt16Brass": 1,
+    "C8 • Heel and loom • bt16Lead": 1,
+    "C8 • Rail • bt16Rim": 1,
+    "C8 • Rear lining • bt16Pepper": 1,
+    "C8 • Seat number • bt16Shell.015": 1,
+    "C8 • Timber flutes • bt16Heart.001": 1,
+    "C8 • Veneer lay • bt16Alder": 1,
+    "C8 • Wool on rake • bt16Pepper": 1,
+    "Cabinet • bt16Rack": 1,
+    "Ch 01 • Lacquered back": 1,
+    "Ch 02 • Lacquered back": 1,
+    "Ch 02 • Rubbed top return": 1,
+    "Ch 03 • Lacquered back": 6,
+    "Ch 03 • Velvet back": 6,
+    "Ch 04 • Lacquered back": 1,
+    "Ch 04 • Velvet back": 3,
+    "Ch 05 • Lacquered back": 14,
+    "Ch 05 • Rubbed top return": 1,
+    "Ch 05 • Velvet back": 2,
+    "Ch 07 • Lacquered back": 2,
+    "Ch 08 • Back fixing": 1,
+    "Ch 08 • Lacquered back": 4,
+    "Ch 08 • Velvet armpad": 1,
+    "Ch 11 • Back fixing": 1,
+    "Ch 11 • Lacquered back": 11,
+    "Ch 11 • Rubbed top return": 1,
+    "Ch 11 • Top welt": 1,
+    "Ch 11 • Velvet back": 1,
+    "Ch 15 • Back fixing": 1,
+    "Ch 15 • Lacquered back": 5,
+    "Ch 15 • Velvet back": 1,
+    "Ch 18 • Lacquered back": 1,
+    "Clamp • rigBody": 2,
+    "Curved foundation • orFrame": 1,
+    "First lift • apron • weDance": 2,
+    "Float coat • bt16Cloud": 10,
+    "Fly rear wall • weNearBlack": 1,
+    "Gathered tabs • rigVelour": 1,
+    "Grey marley • orLino": 1,
+    "Hung frame • bt16Rim": 2,
+    "M / Aisle plate.003": 1,
+    "M / Black blade": 2,
+    "M / Brass edge": 1,
+    "M / Fluted slip": 1,
+    "M / High lining": 4,
+    "M / Pencil trim": 2,
+    "M / Pier": 1,
+    "M / Pressed black panel": 6,
+    "M / Pressed black panel.002": 2,
+    "M / Re-laid radial tier": 4,
+    "M / Rear angle.003": 1,
+    "M / Splayed wood flutes": 5,
+    "Orchestra drape • orPocket": 1,
+    "Polished lid veneer • pianoforte": 1,
+    "Return wall • weMask.001": 5,
+    "Stage floor • weDance": 5,
+    "Toe of C • weWear": 1,
+    "Velvet armpad • bt16Crimson.002": 1,
+    "Wedge • weCharcoal": 1,
+    "Wool leg • rigBlack": 6,
+    "Wool leg • rigWing": 2,
+    "Yoke • bt16Zinc": 1
+   }
+  },
+  "3202": {
+   "id": 3202,
+   "scene": "3202   /   End of row E",
+   "pixels": [
+    3840,
+    2880
+   ],
+   "camera": {
+    "name": "End of row E",
+    "size": [
+     1080,
+     810
+    ],
+    "ev": 0.353,
+    "eye": [
+     6.27962157,
+     61.41983225,
+     10.32268324
+    ],
+    "basis": [
+     [
+      0.405363321,
+      -0.436450473,
+      0.803238173
+     ],
+     [
+      0.914023719,
+      0.208435219,
+      -0.348016379
+     ],
+     [
+      -0.015531211,
+      0.875251818,
+      0.483418077
+     ]
+    ],
+    "lens": 26.257874,
+    "shift": [
+     0.08027927,
+     0.16296296
+    ],
+    "reference": "https://www.bloomsburytheatre.com/sites/default/files/2026-01/Bloomsbury%20Theatre%20Visual%20Story.pdf#page=8"
+   },
+   "range_m": [
+    1.29399,
+    1.87539,
+    12.9312,
+    20.64785,
+    28.1653
+   ],
+   "axis": [
+    "C8 • Rail • bt16Rim",
+    20.48564
+   ],
+   "traces": 187,
+   "targets": {
+    "Acrylic panel • pitShield": 1,
+    "Barrel • rigChoke": 1,
+    "Black • rigBlack": 3,
+    "C8 • Backing • bt16Black": 7,
+    "C8 • Capping • bt16Gold": 3,
+    "C8 • Casing • bt16Chestnut": 1,
+    "C8 • Column • bt16Ecru": 1,
+    "C8 • Emergency sign • bt16Rack": 4,
+    "C8 • Fin • bt16Casing": 1,
+    "C8 • Fin • bt16Lacquer": 1,
+    "C8 • Folded edge • bt16Baffle": 1,
+    "C8 • Lighting boom • bt16Rack": 1,
+    "C8 • Rail • bt16Rim": 2,
+    "C8 • Rear return • bt16Rack": 1,
+    "C8 • Seat number • bt16Shell": 1,
+    "C8 • Veneer lay • bt16Cedar": 1,
+    "C8 • Veneer lay • bt16Grain": 1,
+    "C8 • Wool on rake • bt16Pepper": 1,
+    "Cabinet • bt16Rack": 1,
+    "Cantilever • bt16Lacquer": 1,
+    "Ch 01 • Lacquered back": 1,
+    "Ch 02 • Lacquered back": 2,
+    "Ch 02 • Velvet back": 2,
+    "Ch 03 • Back fixing": 1,
+    "Ch 03 • Lacquered back": 1,
+    "Ch 03 • Velvet back": 5,
+    "Ch 04 • Lacquered back": 2,
+    "Ch 05 • Lacquered back": 9,
+    "Ch 05 • Rubbed top return": 1,
+    "Ch 05 • Velvet back": 3,
+    "Ch 07 • Lacquered back": 3,
+    "Ch 08 • Lacquered back": 4,
+    "Ch 08 • Rubbed top return": 1,
+    "Ch 08 • Velvet back": 1,
+    "Ch 11 • Back fixing": 1,
+    "Ch 11 • Lacquered back": 8,
+    "Ch 11 • Velvet back": 4,
+    "Ch 15 • Lacquered back": 1,
+    "Ch 15 • Velvet back": 1,
+    "Ch 27 • Lacquered back": 1,
+    "Ch 29 • Velvet back": 1,
+    "Clamp • rigBody": 2,
+    "End • bt16Rim": 1,
+    "First lift • apron • weDance": 4,
+    "Float coat • bt16Cloud": 11,
+    "Fly rear wall • weNearBlack": 2,
+    "Front rail foot • orDado": 1,
+    "Gathered tabs • rigVelour": 3,
+    "M / Aisle plate.003": 2,
+    "M / Aisle toe.003": 1,
+    "M / Black blade": 1,
+    "M / Dark nosing": 2,
+    "M / Fluted slip": 1,
+    "M / High lining": 5,
+    "M / Leading angle.003": 1,
+    "M / Narrow bands": 2,
+    "M / Pencil trim": 1,
+    "M / Perforated grille": 2,
+    "M / Pier": 1,
+    "M / Pressed black panel": 5,
+    "M / Pressed black panel.002": 3,
+    "M / Raised bent rail": 1,
+    "M / Re-laid radial tier": 20,
+    "M / Rear angle.003": 1,
+    "M / Small quirk": 2,
+    "M / Splayed wood flutes": 4,
+    "M / Tall string": 1,
+    "M / Tread backing.001": 1,
+    "PA grille • bt16Mesh": 1,
+    "Polished lid veneer • pianoforte": 1,
+    "Return wall • weMask.001": 3,
+    "Stage floor • weDance": 5,
+    "Velvet armpad • bt16Crimson.002": 1,
+    "Wool leg • rigBlack": 6,
+    "Wool leg • rigWing": 2
+   }
+  },
+  "3203": {
+   "id": 3203,
+   "scene": "3203   /   Across the stalls",
+   "pixels": [
+    3840,
+    2559
+   ],
+   "camera": {
+    "name": "Across the stalls",
+    "size": [
+     1400,
+     933
+    ],
+    "ev": 0.426,
+    "eye": [
+     4.72328082,
+     68.37588397,
+     4.15373468
+    ],
+    "basis": [
+     [
+      -0.599691559,
+      0.089409536,
+      0.795220705
+     ],
+     [
+      0.799601612,
+      0.027537966,
+      0.599899094
+     ],
+     [
+      0.031737939,
+      0.99561418,
+      -0.088006295
+     ]
+    ],
+    "lens": 21.106523127559328,
+    "shift": [
+     -0.022793365097728002,
+     -0.07364714350917963
+    ],
+    "reference": "https://www.bloomsburytheatre.com/sites/default/files/2026-01/Bloomsbury%20Theatre%20Visual%20Story.pdf#page=7"
+   },
+   "range_m": [
+    0.86668,
+    1.66896,
+    5.55436,
+    16.5193,
+    19.71402
+   ],
+   "axis": [
+    "Ch 19 • Velvet back",
+    5.11448
+   ],
+   "traces": 187,
+   "targets": {
+    "Barrel • rigChoke": 1,
+    "C8 • Backing • bt16Black": 11,
+    "C8 • Capping • bt16Gold": 1,
+    "C8 • Casing • bt16Chestnut": 1,
+    "C8 • Closed slats • bt16Casing": 1,
+    "C8 • Emergency sign • bt16Rack": 4,
+    "C8 • Fascia return • bt16Brass": 1,
+    "C8 • Fin • bt16Lacquer": 5,
+    "C8 • Green lens • bt16Teal": 1,
+    "C8 • Lining • bt16Veneer": 1,
+    "C8 • Rail • bt16Rim": 5,
+    "C8 • Shadow baffle • bt16Black": 3,
+    "C8 • Sweep • bt16Casing": 1,
+    "C8 • Sweep • bt16Dusk": 1,
+    "C8 • Sweep • bt16Plaster": 16,
+    "C8 • Timber flutes • bt16Bole.001": 1,
+    "C8 • Timber flutes • bt16Cedar.001": 1,
+    "C8 • Timber flutes • bt16Chestnut.001": 2,
+    "C8 • Timber flutes • bt16Grain.001": 1,
+    "C8 • Veneer lay • bt16Cedar": 1,
+    "C8 • Wool on rake • bt16Pepper": 9,
+    "Ch 03 • Velvet back": 1,
+    "Ch 16 • Lacquered back": 2,
+    "Ch 16 • Shell button": 1,
+    "Ch 16 • Velvet back": 9,
+    "Ch 17 • Back fixing": 2,
+    "Ch 17 • Lacquered back": 6,
+    "Ch 17 • Velvet back": 7,
+    "Ch 18 • Arm mount": 1,
+    "Ch 18 • Button cap": 1,
+    "Ch 18 • Lacquered back": 13,
+    "Ch 18 • Velvet back": 21,
+    "Ch 19 • Velvet back": 9,
+    "Ch 20 • Velvet back": 1,
+    "Ch 21 • Velvet back": 3,
+    "Ch 22 • Velvet back": 1,
+    "Ch 23 • Arm mount": 1,
+    "Ch 23 • Velvet back": 4,
+    "Ch 24 • Lacquered back": 3,
+    "Ch 24 • Top welt": 1,
+    "Ch 24 • Velvet armpad": 1,
+    "Ch 24 • Velvet back": 5,
+    "Ch 25 • Bolt": 1,
+    "Ch 25 • Lacquered back": 1,
+    "Ch 25 • Velvet back": 3,
+    "Float coat • bt16Cloud": 3,
+    "M / Pressed black panel": 2,
+    "M / Pressed black panel.002": 2,
+    "M / Reeded edge": 1,
+    "M / Seat runner": 1,
+    "M / Tread backing.001": 12
+   }
+  },
+  "3204": {
+   "id": 3204,
+   "scene": "3204   /   Orchestra pit",
+   "pixels": [
+    3840,
+    2160
+   ],
+   "camera": {
+    "name": "Orchestra pit",
+    "size": [
+     3840,
+     2160
+    ],
+    "ev": 0.449,
+    "eye": [
+     -8.428,
+     68.109,
+     8.23
+    ],
+    "basis": [
+     [
+      0.518762022,
+      0.554748437,
+      -0.650492226
+     ],
+     [
+      -0.854918689,
+      0.336619639,
+      -0.394716675
+     ],
+     [
+      0.0,
+      0.760881981,
+      0.648890291
+     ]
+    ],
+    "lens": 29.42,
+    "shift": [
+     0.026,
+     0.041
+    ],
+    "reference": ""
+   },
+   "range_m": [
+    5.82141,
+    7.4685,
+    10.0726,
+    14.74596,
+    16.75851
+   ],
+   "axis": [
+    "Grey marley • orLino",
+    11.62649
+   ],
+   "traces": 187,
+   "targets": {
+    "Acrylic panel • pitShield": 4,
+    "C8 • Backing • bt16Black": 2,
+    "C8 • Contrast strip • bt16Rim": 1,
+    "C8 • Emergency sign • bt16Rack": 1,
+    "C8 • Fin • bt16Lacquer": 2,
+    "C8 • Veneer lay • bt16Alder": 1,
+    "C8 • Veneer lay • bt16Cedar": 1,
+    "C8 • Wool on rake • bt16Pepper": 25,
+    "Cable housing • bt16Rack": 1,
+    "Cantilever • bt16Lacquer": 1,
+    "Catch • msBlack": 1,
+    "Ch 16 • Lacquered back": 2,
+    "Ch 16 • Velvet armpad": 1,
+    "Ch 16 • Velvet back": 2,
+    "Ch 17 • Lacquered back": 1,
+    "Ch 17 • Velvet armpad": 2,
+    "Ch 17 • Velvet back": 2,
+    "Ch 18 • Lacquered back": 1,
+    "Ch 20 • Velvet back": 1,
+    "Ch 21 • Back fixing": 1,
+    "Ch 21 • Lacquered back": 1,
+    "Ch 21 • Velvet back": 2,
+    "Ch 22 • Arm mount": 1,
+    "Ch 22 • Back fixing": 1,
+    "Ch 22 • Velvet back": 1,
+    "Ch 23 • Velvet back": 5,
+    "Ch 24 • Back fixing": 2,
+    "Ch 24 • Velvet back": 2,
+    "Crowned spruce soundboard • pianoCedar": 1,
+    "Drum mat • pitFelt": 2,
+    "Face rail • orShadow": 1,
+    "First lift • apron • weDance": 24,
+    "Fold • bt16Crimson": 1,
+    "Foot ring • msPewter": 1,
+    "Front rail foot • orDado": 2,
+    "Grey marley • orLino": 29,
+    "Grille • weWear": 1,
+    "Hoop • pkLinenCloth": 1,
+    "Leg lining • rigBlack": 1,
+    "Lift carpet • orLino": 10,
+    "M / Seat runner": 2,
+    "M / Small quirk": 1,
+    "Manuscript • bt16Paper": 1,
+    "Orchestra drape • orPocket": 2,
+    "Piano case • pkBlackSteel": 1,
+    "Pit step • orBaffle": 1,
+    "Plate casting • pianoGold": 1,
+    "Polished lid veneer • pianoforte": 1,
+    "Pressed leather shell • psLeather": 1,
+    "Profile • orRolled": 1,
+    "Profile • pianoforte": 1,
+    "Return wall • weMask.001": 1,
+    "Seat pad • msFelt": 1,
+    "Shade • msBlack": 1,
+    "Stage floor • weDance": 20,
+    "Top bevel • pianoBezel": 1,
+    "Tray • msBlack": 2,
+    "Vertical rear absorption • orPocket": 3,
+    "Wedge • weCharcoal": 2,
+    "White top sheet • msVellum": 1
+   }
+  },
+  "3205": {
+   "id": 3205,
+   "scene": "3205   /   House lights",
+   "pixels": [
+    3840,
+    1608
+   ],
+   "camera": {
+    "name": "House lights",
+    "size": [
+     3840,
+     1608
+    ],
+    "ev": 0.382,
+    "eye": [
+     -1.994,
+     60.219,
+     10.283
+    ],
+    "basis": [
+     [
+      0.999999506,
+      -0.000312781,
+      0.000943841
+     ],
+     [
+      0.000994318,
+      0.314568523,
+      -0.949234247
+     ],
+     [
+      -0.0,
+      0.949234716,
+      0.314568679
+     ]
+    ],
+    "lens": 24.98,
+    "shift": [
+     0.0,
+     -0.034
+    ],
+    "reference": ""
+   },
+   "range_m": [
+    4.81918,
+    12.164,
+    15.99119,
+    24.0572,
+    25.21863
+   ],
+   "axis": [
+    "Crowned spruce soundboard • pianoCedar",
+    17.41589
+   ],
+   "traces": 187,
+   "targets": {
+    "Absorption • bt16Mask": 1,
+    "Acrylic panel • pitShield": 2,
+    "Black • rigBlack": 20,
+    "C8 • Backing • bt16Black": 3,
+    "C8 • Capping • bt16Gold": 7,
+    "C8 • Emergency sign • bt16Rack": 5,
+    "C8 • Fascia return • bt16Bronze.001": 1,
+    "C8 • Fin • bt16Casing": 2,
+    "C8 • Fin • bt16Lacquer": 3,
+    "C8 • Heel and loom • bt16Lead": 2,
+    "C8 • Lighting boom • bt16Rack": 3,
+    "C8 • Rail • bt16Rim": 3,
+    "C8 • Rear lining • bt16Pepper": 2,
+    "Crowned spruce soundboard • pianoCedar": 1,
+    "Curved foundation • orFrame": 1,
+    "First lift • apron • weDance": 7,
+    "Gathered tabs • rigVelour": 8,
+    "Grey marley • orLino": 2,
+    "Lid top • pianoMatte": 1,
+    "Lift carpet • orLino": 5,
+    "M / Birch case.004": 1,
+    "M / Bottom return": 1,
+    "M / Door leaf": 6,
+    "M / Fascia foot": 2,
+    "M / Fascia foot.001": 3,
+    "M / Fluted slip": 3,
+    "M / Fluted slip.001": 4,
+    "M / Gallery expansion joint": 1,
+    "M / Gallery expansion joint.001": 1,
+    "M / Level handrail": 2,
+    "M / Level handrail.001": 2,
+    "M / Pressed black panel": 11,
+    "M / Pressed black panel.001": 11,
+    "M / Reeded edge": 1,
+    "M / Small quirk": 1,
+    "M / Splayed wood flutes": 13,
+    "M / Turned ribs": 2,
+    "Orchestra drape • orPocket": 2,
+    "Padded inner edge • orShadow": 1,
+    "Piano case • pkBlackSteel": 1,
+    "Piping • pkTolexCloth": 2,
+    "Pressed chair back • msPad": 2,
+    "Profile • orRolled": 1,
+    "Public stair • weSlate": 1,
+    "Shade • msBlack": 1,
+    "Spun cymbal • pkBellBrass": 1,
+    "Stage floor • weDance": 14,
+    "Toe of C • weWear": 1,
+    "Underbelly • pianoforte": 1,
+    "Vertical rear absorption • orPocket": 4,
+    "Wedge • weCharcoal": 2,
+    "White top sheet • msVellum": 5,
+    "Wool leg • rigBlack": 4
+   }
+  },
+  "3206": {
+   "id": 3206,
+   "scene": "3206   /   Looking up",
+   "pixels": [
+    3840,
+    2560
+   ],
+   "camera": {
+    "name": "Looking up",
+    "size": [
+     3840,
+     2560
+    ],
+    "ev": 0.36,
+    "eye": [
+     1.267,
+     76.071,
+     4.012
+    ],
+    "basis": [
+     [
+      -0.914804514,
+      0.09040599,
+      0.393648902
+     ],
+     [
+      0.403896894,
+      0.204764654,
+      0.891593369
+     ],
+     [
+      0.0,
+      0.974627207,
+      -0.223834328
+     ]
+    ],
+    "lens": 24.94,
+    "shift": [
+     -0.053,
+     -0.041
+    ],
+    "reference": ""
+   },
+   "range_m": [
+    2.29951,
+    6.47371,
+    14.10587,
+    19.68804,
+    135.0
+   ],
+   "axis": [
+    "C8 • Sweep • bt16Plaster",
+    14.04626
+   ],
+   "traces": 187,
+   "targets": {
+    "Access deck • bt16Rack": 1,
+    "Acoustic raft • wePlaster": 3,
+    "Barrel • rigChoke": 3,
+    "Barrel • rigGel": 2,
+    "Bent bar • orBaffle": 1,
+    "C8 • Backing • bt16Black": 9,
+    "C8 • Booth glazing • bt16Mirror": 2,
+    "C8 • Capping • bt16Gold": 1,
+    "C8 • Casing • bt16Chestnut": 1,
+    "C8 • Column • bt16Ecru": 1,
+    "C8 • Emergency sign • bt16Rack": 3,
+    "C8 • Fascia return • bt16Brass": 1,
+    "C8 • Fillet • bt16Veneer.001": 1,
+    "C8 • Fin • bt16Casing": 5,
+    "C8 • Fin • bt16Lacquer": 7,
+    "C8 • Gather • bt16Mask": 1,
+    "C8 • Lighting boom • bt16Rack": 3,
+    "C8 • Lining • bt16Amberwood": 1,
+    "C8 • Rail • bt16Rim": 2,
+    "C8 • Shadow baffle • bt16Black": 2,
+    "C8 • Sound desk cloth • bt16Black": 1,
+    "C8 • Sweep • bt16Dusk": 1,
+    "C8 • Sweep • bt16Plaster": 12,
+    "C8 • Timber flutes • bt16Alder.001": 2,
+    "C8 • Timber flutes • bt16Bole.001": 1,
+    "C8 • Timber flutes • bt16Chestnut.001": 3,
+    "C8 • Timber flutes • bt16Grain.001": 1,
+    "C8 • Top line • bt16Rack": 1,
+    "C8 • Veneer lay • bt16Alder": 1,
+    "Cabinet • bt16Rack": 1,
+    "Cable housing • bt16Rack": 1,
+    "Ch 02 • Velvet back": 1,
+    "Ch 03 • Velvet back": 1,
+    "Ch 04 • Velvet back": 2,
+    "Ch 05 • Velvet back": 2,
+    "Ch 08 • Lacquered back": 1,
+    "Ch 16 • Lacquered back": 2,
+    "Ch 16 • Rubbed top return": 1,
+    "Ch 16 • Velvet back": 1,
+    "Ch 17 • Lacquered back": 1,
+    "Ch 17 • Velvet back": 1,
+    "Ch 18 • Lacquered back": 1,
+    "Ch 18 • Velvet back": 1,
+    "Ch 19 • Lacquered back": 2,
+    "Ch 19 • Velvet back": 7,
+    "Ch 20 • Velvet armpad": 1,
+    "Ch 21 • Lacquered back": 1,
+    "Ch 21 • Velvet back": 5,
+    "Ch 22 • Back fixing": 1,
+    "Ch 22 • Lacquered back": 2,
+    "Ch 22 • Velvet back": 7,
+    "Ch 23 • Velvet back": 1,
+    "Ch 24 • Lacquered back": 1,
+    "Ch 24 • Velvet back": 4,
+    "First lift • apron • weDance": 10,
+    "Float coat • bt16Cloud": 21,
+    "Folded fabric • bt16Dust": 1,
+    "Folded fabric • bt16Felt": 7,
+    "Foot • orRolled": 1,
+    "Front rail foot • orDado": 1,
+    "Grille • weWear": 1,
+    "Loom • bt16PVC": 1,
+    "M / Fluted slip": 1,
+    "M / Lip": 1,
+    "M / Pressed black panel": 2,
+    "M / Pressed black panel.002": 2,
+    "M / Tread backing.001": 4,
+    "M / Upper brass": 1,
+    "Padded inner edge • orShadow": 1,
+    "Plate • bt16Rim": 1,
+    "Port • weNearBlack": 2,
+    "Sky": 5,
+    "Vertical welt • bt16Mask": 2
+   }
+  },
+  "3207": {
+   "id": 3207,
+   "scene": "3207   /   Counterfoil",
+   "pixels": [
+    3840,
+    2560
+   ],
+   "camera": {
+    "name": "Counterfoil",
+    "size": [
+     3840,
+     2560
+    ],
+    "ev": -1.31,
+    "eye": [
+     -5.35603407,
+     69.86008335,
+     3.32135746
+    ],
+    "basis": [
+     [
+      -0.881424403,
+      -0.332331973,
+      0.335628489
+     ],
+     [
+      0.472325124,
+      -0.620177703,
+      0.626329461
+     ],
+     [
+      0.0,
+      0.710587839,
+      0.703608502
+     ]
+    ],
+    "lens": 46.132,
+    "shift": [
+     0.0,
+     0.0
+    ],
+    "reference": "C8 at frame 17"
+   },
+   "range_m": [
+    0.33748,
+    0.35266,
+    0.42497,
+    0.5856,
+    0.73587
+   ],
+   "axis": [
+    "C8  /  Stalls     •     film prop",
+    0.4145
+   ],
+   "traces": 187,
+   "targets": {
+    "C8  /  Stalls     •     film prop": 18,
+    "Ch 18 • Velvet back": 3,
+    "Ch 20 • Back fixing": 7,
+    "Ch 20 • Lacquered back": 2,
+    "Ch 20 • Velvet back": 157
+   }
+  },
+  "3208": {
+   "id": 3208,
+   "scene": "3208   /   From the strings",
+   "pixels": [
+    3840,
+    2160
+   ],
+   "camera": {
+    "name": "From the strings",
+    "size": [
+     3840,
+     2160
+    ],
+    "ev": -0.146,
+    "eye": [
+     -0.294,
+     72.229,
+     2.597
+    ],
+    "basis": [
+     [
+      0.210298408,
+      -0.100858127,
+      0.972420803
+     ],
+     [
+      0.977637243,
+      0.021695474,
+      -0.209176306
+     ],
+     [
+      -0.0,
+      0.994664237,
+      0.103165185
+     ]
+    ],
+    "lens": 24.393,
+    "shift": [
+     0.058,
+     -0.095
+    ],
+    "reference": ""
+   },
+   "range_m": [
+    2.02586,
+    2.77575,
+    4.27466,
+    7.99455,
+    11.97268
+   ],
+   "axis": [
+    "Drum mat • pitFelt",
+    6.06401
+   ],
+   "traces": 187,
+   "targets": {
+    "Absorption • bt16Mask": 3,
+    "Acrylic panel • pitShield": 6,
+    "Batten • msBlack": 1,
+    "Beam flange • orBaffle": 10,
+    "Bent bar • orBaffle": 1,
+    "Bowed stick • psBow": 1,
+    "Button • psEbony": 1,
+    "C8 • Backing • bt16Black": 3,
+    "C8 • Casing • bt16Chestnut": 2,
+    "C8 • Emergency sign • bt16Rack": 4,
+    "C8 • Folded edge • bt16Baffle": 1,
+    "C8 • Rail • bt16Rim": 1,
+    "Carved spruce table • psCello": 2,
+    "Catch • msBlack": 1,
+    "Ch 16 • Velvet back": 1,
+    "Ch 18 • Lacquered back": 1,
+    "Clamp • msEnamel": 1,
+    "Curved foundation • orFrame": 12,
+    "Drum mat • pitFelt": 1,
+    "Face rail • orShadow": 1,
+    "First lift • apron • weDance": 11,
+    "Grey marley • orLino": 37,
+    "Joint strip • orRolled": 1,
+    "Lift carpet • orLino": 27,
+    "Lip • msEnamel": 1,
+    "Orchestra drape • orPocket": 3,
+    "Padded grip • psSatin": 1,
+    "Pressed chair back • msEnamel": 1,
+    "Pressed chair back • msPad": 4,
+    "Pressed leather shell • psLeather": 1,
+    "Recess • bt16Shadow": 4,
+    "Ribs • pkMahoganyWood": 1,
+    "Seat pad • msFelt": 6,
+    "Slotted lining • bt16Rack": 4,
+    "Threshold trim • orPlate": 1,
+    "Tray • msBlack": 6,
+    "Tripod • msEnamel": 3,
+    "Tripod • msEnamel.001": 1,
+    "Tubular leg • msEnamel": 6,
+    "Unvarnished lining • psInterior": 1,
+    "Velvet cradle • psVelvet": 1,
+    "Vertical rear absorption • orPocket": 6,
+    "Vertical rear absorption • orScrim": 2,
+    "Vertical welt • bt16Mask": 3,
+    "Well bed • orBaffle": 1
+   }
+  },
+  "3209": {
+   "id": 3209,
+   "scene": "3209   /   Both lifts",
+   "pixels": [
+    3840,
+    2040
+   ],
+   "camera": {
+    "name": "Both lifts",
+    "size": [
+     3840,
+     2040
+    ],
+    "ev": 0.079,
+    "eye": [
+     -2.005,
+     66.251,
+     9.223
+    ],
+    "basis": [
+     [
+      0.999999988,
+      -0.000109898,
+      0.000105373
+     ],
+     [
+      0.000152253,
+      0.721808318,
+      -0.692093006
+     ],
+     [
+      -0.0,
+      0.692093014,
+      0.721808327
+     ]
+    ],
+    "lens": 20.794,
+    "shift": [
+     -0.001,
+     0.016
+    ],
+    "reference": ""
+   },
+   "range_m": [
+    6.47395,
+    7.64047,
+    10.63262,
+    12.27857,
+    17.21708
+   ],
+   "axis": [
+    "Seat pad • msFelt",
+    10.85188
+   ],
+   "traces": 187,
+   "targets": {
+    "Acrylic panel • pitShield": 1,
+    "Angled lower string • orDado": 1,
+    "Birch lining • pkMapleWood": 1,
+    "Bridge pin • pianoGold": 1,
+    "C8 • Backing • bt16Black": 2,
+    "C8 • Emergency sign • bt16Rack": 3,
+    "C8 • Fin • bt16Casing": 4,
+    "C8 • Seat number • bt16Shell": 1,
+    "C8 • Wool on rake • bt16Pepper": 19,
+    "Catch • msBlack": 1,
+    "Ch 17 • Velvet back": 1,
+    "Ch 18 • Lacquered back": 1,
+    "Ch 18 • Velvet back": 2,
+    "Ch 19 • Lacquered back": 1,
+    "Ch 20 • Lacquered back": 1,
+    "Ch 21 • Lacquered back": 2,
+    "Ch 21 • Velvet armpad": 1,
+    "Ch 21 • Velvet back": 2,
+    "Ch 22 • Lacquered back": 2,
+    "Ch 22 • Velvet back": 2,
+    "Ch 23 • Velvet back": 1,
+    "Ch 24 • Velvet back": 2,
+    "Cloth spine • msEbony": 1,
+    "Contrast nosing • weBrass": 1,
+    "Crowned spruce soundboard • pianoCedar": 1,
+    "Drum mat • pitFelt": 1,
+    "First lift • apron • weDance": 18,
+    "Floor board • weWear": 1,
+    "Front rail foot • orDado": 4,
+    "Gathered tabs • rigVelour": 4,
+    "Grey marley • orLino": 22,
+    "Joint strip • orRolled": 2,
+    "Lift carpet • orLino": 5,
+    "M / Birch case.003": 1,
+    "M / Birch case.004": 1,
+    "M / Cradle.001": 1,
+    "M / Cradle.002": 1,
+    "M / Door leaf": 5,
+    "M / End stop": 1,
+    "M / Fascia foot": 1,
+    "M / Fascia foot.001": 1,
+    "M / Fluted slip": 2,
+    "M / Fluted slip.001": 1,
+    "M / Hardwood edge": 1,
+    "M / Hardwood edge.001": 1,
+    "M / Kick edge": 2,
+    "M / Level handrail": 1,
+    "M / Level handrail.001": 1,
+    "M / Perforated grille.005": 1,
+    "M / Perforated grille.006": 1,
+    "M / Reeded edge.001": 1,
+    "M / Slips end return.001": 1,
+    "M / Splayed wood flutes": 5,
+    "Orchestra drape • orPocket": 3,
+    "Piano case • pkBlackSteel": 1,
+    "Pit step • orBaffle": 1,
+    "Powered box • pitBlack": 1,
+    "Pressed chair back • msPad": 1,
+    "Public stair • weSlate": 1,
+    "Seat pad • msFelt": 2,
+    "Spare compartment • psRoyal": 1,
+    "Stage floor • weDance": 17,
+    "Toe of C • weWear": 3,
+    "Tray • msBlack": 3,
+    "Tubing • pkNickelSteel.001": 1,
+    "Tufted leather • pianoBench": 1,
+    "Vertical rear absorption • orPocket": 6,
+    "White top sheet • msVellum": 1,
+    "Wool leg • rigBlack": 2
+   }
+  },
+  "3210": {
+   "id": 3210,
+   "scene": "3210   /   The conductor",
+   "pixels": [
+    2688,
+    3840
+   ],
+   "camera": {
+    "name": "The conductor",
+    "size": [
+     2688,
+     3840
+    ],
+    "ev": -0.439,
+    "eye": [
+     -2.207,
+     70.478,
+     2.848
+    ],
+    "basis": [
+     [
+      0.956999248,
+      0.172133759,
+      -0.233500337
+     ],
+     [
+      -0.290090397,
+      0.567863949,
+      -0.77031039
+     ],
+     [
+      0.0,
+      0.80492267,
+      0.593379723
+     ]
+    ],
+    "lens": 29.61,
+    "shift": [
+     -0.016,
+     0.189
+    ],
+    "reference": ""
+   },
+   "range_m": [
+    0.51799,
+    0.72221,
+    2.639,
+    5.8434,
+    14.80719
+   ],
+   "axis": [
+    "Pivot • msFold",
+    0.68274
+   ],
+   "traces": 187,
+   "targets": {
+    "Absorption • bt16Mask": 7,
+    "Apron flashing • orShadow": 6,
+    "Beam flange • orBaffle": 5,
+    "Bent outer rim • pianoforte": 3,
+    "Binder • msCover": 2,
+    "Black • rigBlack": 2,
+    "Cable trough • orFrame": 1,
+    "Catch • msBlack": 1,
+    "Clamp • msEnamel": 1,
+    "Cloth spine • msEbony": 1,
+    "Connecting bar • psGun": 1,
+    "Curved foundation • orFrame": 14,
+    "Door plate • orRolled": 3,
+    "Face rail • orShadow": 15,
+    "Grey marley • orLino": 46,
+    "Keybed • pianoforte": 1,
+    "Lift carpet • orLino": 6,
+    "Lip plate • orRolled": 1,
+    "Lip • msEnamel": 2,
+    "Lip • pkSlateSteel": 2,
+    "M / Birch case.006": 1,
+    "M / Expanded steel.006": 1,
+    "Mat seam • orBaffle": 1,
+    "Moulded step • pianoBezel": 1,
+    "Piano case • pkBlackSteel": 2,
+    "Pivot • msFold": 1,
+    "Recess • bt16Shadow": 3,
+    "Seat pad • msFelt": 2,
+    "Shade • msBlack": 4,
+    "Slotted lining • bt16Rack": 3,
+    "Soft tape • msPad": 2,
+    "Toe • pkBellBrass": 1,
+    "Tray bead • msPipe": 1,
+    "Tray • msBlack": 6,
+    "Tripod • msEnamel": 2,
+    "Tubing • pkGreyRubber": 1,
+    "Underbelly • pianoforte": 3,
+    "Undercase brace • pianoProp": 1,
+    "Velvet cradle • psVelvet": 2,
+    "Wheel index • pkIvory": 1,
+    "White top sheet • msVellum": 24,
+    "Wool leg • rigBlack": 3,
+    "Wool leg • rigWing": 1
+   }
+  }
+ },
+ "checks": {
+  "support": {
+   "seats": {
+    "stalls": 341,
+    "tall": 106,
+    "standard": 26,
+    "revolving": 24
+   },
+   "supports": {
+    "stalls": 1023,
+    "tall": 318,
+    "standard": 78,
+    "revolving": 120
+   },
+   "measurements": 1539,
+   "max_mm": 0.0005,
+   "sizes": {
+    "Chair   /   Regular   520   16": [
+     -0.2635,
+     -0.150986,
+     0.003,
+     0.291,
+     0.240625,
+     0.90985
+    ],
+    "Chair   /   Regular   520   17": [
+     -0.2635,
+     -0.150986,
+     0.003,
+     0.291,
+     0.240625,
+     0.90985
+    ],
+    "Chair   /   Regular   550   18": [
+     -0.2635,
+     -0.150986,
+     0.003,
+     0.291,
+     0.240625,
+     0.90985
+    ],
+    "Chair   /   Regular   550   19": [
+     -0.2635,
+     -0.150986,
+     0.003,
+     0.291,
+     0.240625,
+     0.90985
+    ],
+    "Chair   /   Regular   550   20": [
+     -0.2635,
+     -0.270101,
+     0.003,
+     0.291,
+     0.240625,
+     0.90985
+    ],
+    "Chair   /   Regular   550   21": [
+     -0.2635,
+     -0.150986,
+     0.003,
+     0.291,
+     0.240625,
+     0.90985
+    ],
+    "Chair   /   Regular   550   22": [
+     -0.2635,
+     -0.150986,
+     0.003,
+     0.291,
+     0.240625,
+     0.90985
+    ],
+    "Chair   /   Regular   520   23": [
+     -0.2635,
+     -0.150986,
+     0.003,
+     0.291,
+     0.240625,
+     0.90985
+    ],
+    "Chair   /   Regular   520   24": [
+     -0.2635,
+     -0.150986,
+     0.003,
+     0.291,
+     0.240625,
+     0.90985
+    ],
+    "Chair   /   Regular   520   25": [
+     -0.2635,
+     -0.270101,
+     0.003,
+     0.291,
+     0.240625,
+     0.90985
+    ],
+    "Chair   /   Tall   520   01": [
+     -0.2635,
+     -0.150986,
+     0.003,
+     0.291,
+     0.276625,
+     1.011112
+    ],
+    "Chair   /   Tall   550   02": [
+     -0.2635,
+     -0.150986,
+     0.003,
+     0.291,
+     0.276625,
+     1.011112
+    ],
+    "Chair   /   Tall   550   03": [
+     -0.2635,
+     -0.150986,
+     0.003,
+     0.291,
+     0.276625,
+     1.011112
+    ],
+    "Chair   /   Tall   550   04": [
+     -0.2635,
+     -0.150986,
+     0.003,
+     0.291,
+     0.276625,
+     1.011112
+    ],
+    "Chair   /   Tall   550   05": [
+     -0.2635,
+     -0.150986,
+     0.003,
+     0.291,
+     0.276625,
+     1.011112
+    ],
+    "Chair   /   Tall   520   06": [
+     -0.2635,
+     -0.150986,
+     0.003,
+     0.291,
+     0.276625,
+     1.011112
+    ],
+    "Chair   /   Tall   520   07": [
+     -0.2635,
+     -0.150986,
+     0.003,
+     0.291,
+     0.276625,
+     1.011112
+    ],
+    "Chair   /   Tall   520   08": [
+     -0.2635,
+     -0.150986,
+     0.003,
+     0.291,
+     0.276625,
+     1.011112
+    ],
+    "Chair   /   Regular   520   09": [
+     -0.2635,
+     -0.150986,
+     0.003,
+     0.291,
+     0.276625,
+     0.911112
+    ],
+    "Chair   /   Regular   520   10": [
+     -0.2635,
+     -0.150986,
+     0.003,
+     0.291,
+     0.276625,
+     0.911112
+    ],
+    "Chair   /   Regular   520   11": [
+     -0.2635,
+     -0.150986,
+     0.003,
+     0.291,
+     0.276625,
+     0.911112
+    ],
+    "Chair   /   Regular   550   12": [
+     -0.2635,
+     -0.150986,
+     0.003,
+     0.291,
+     0.276625,
+     0.911112
+    ],
+    "Chair   /   Regular   550   13": [
+     -0.2635,
+     -0.150986,
+     0.003,
+     0.291,
+     0.276625,
+     0.911112
+    ],
+    "Chair   /   Regular   550   14": [
+     -0.2635,
+     -0.150986,
+     0.003,
+     0.291,
+     0.276625,
+     0.911112
+    ],
+    "Chair   /   Regular   520   15": [
+     -0.2635,
+     -0.150986,
+     0.003,
+     0.291,
+     0.276625,
+     0.911112
+    ],
+    "Chair   /   Rotating   550   27": [
+     -0.291,
+     -0.150986,
+     0.154,
+     0.291,
+     0.240625,
+     0.90985
+    ],
+    "Chair   /   Rotating   550   29": [
+     -0.291,
+     -0.150986,
+     0.154,
+     0.291,
+     0.240625,
+     0.90985
+    ],
+    "Chair   /   Rotating   550   26": [
+     -0.291,
+     -0.150986,
+     0.154,
+     0.291,
+     0.240625,
+     0.90985
+    ],
+    "Chair   /   Rotating   550   28": [
+     -0.291,
+     -0.150986,
+     0.154,
+     0.291,
+     0.240625,
+     0.90985
+    ]
+   }
+  },
+  "pivots": {
+   "poses": 120,
+   "intersections": [],
+   "triangles": 111449,
+   "angles_deg": [
+    -4,
+    -2,
+    0,
+    2,
+    4
+   ],
+   "pivots": 24
+  },
+  "rig": {
+   "poses": 48,
+   "controls": 24,
+   "labels": 48,
+   "maximum_delta": 7.6e-06
+  },
+  "paths": {
+   "tested": 978,
+   "deviation_mm": 0.00026,
+   "missing": []
+  },
+  "jamb": {
+   "lower": [
+    [
+     1916,
+     469,
+     4.565,
+     14.726
+    ],
+    [
+     1916,
+     471,
+     4.565,
+     14.726
+    ]
+   ],
+   "clear_m": 9.13
+  },
+  "sound": {
+   "cabinets": 23,
+   "bounds_check": true,
+   "triangles": 332291,
+   "near": [
+    0.005782,
+    0.005782,
+    0.007,
+    0.007,
+    0.012,
+    0.012,
+    0.163894,
+    0.165439,
+    0.199,
+    0.199,
+    0.356614,
+    0.356614,
+    0.358962,
+    0.358962,
+    0.462939,
+    0.463333,
+    0.954728,
+    0.955056,
+    0.962438,
+    0.997953,
+    1.019187,
+    1.047168,
+    1.111108
+   ],
+   "overlap": []
+  }
+ }
+}

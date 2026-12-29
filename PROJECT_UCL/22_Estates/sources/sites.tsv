@@ -1,0 +1,21 @@
+# site|中文名称|English|reference frame or anchor|grid offset|preview longitude|latitude
+north|布卢姆斯伯里 · 排屋与宿舍|Bloomsbury North|Bloomsbury|0|0
+east|布卢姆斯伯里 · 广场东侧|Bloomsbury East|Bloomsbury|0|0
+west|菲茨罗维亚 · 城市曲面|Fitzrovia|Bloomsbury|0|0
+cross|国王十字至彭顿街|King’s Cross|Bloomsbury|0|0
+here|奥林匹克公园 · 广播中心|Here East|UCL East|0|0
+stratford|斯特拉特福 · 罗姆福德路|Stratford|UCL East|0|0
+camden|卡姆登路 109 号|Camden Road|independent|-0.1362|51.54494
+cal|卡利多尼安路|Caledonian Road|independent|-0.11840|51.54793
+fortis|东芬奇利|East Finchley|independent|-0.15817|51.59062
+mill|米尔山 · 观象台|Mill Hill|independent|-0.24232|51.61332
+stan|斯坦莫尔|Stanmore|independent|-0.30742|51.63127
+free|汉普斯特德 · 皇家自由医院|Hampstead|independent|-0.16596|51.55299
+arch|拱门区|Archway|independent|-0.13927|51.56638
+old|老街 · 眼科医院|Old Street|independent|-0.09042|51.52734
+shore|肖迪奇|Shoreditch|independent|-0.08489|51.52193
+may|梅费尔|Mayfair|independent|-0.14238|51.50981
+victoria|维多利亚|Victoria|independent|-0.14269|51.49369
+wharf|金丝雀码头|Canary Wharf|independent|-0.01952|51.50493
+dagenham|达格纳姆|Dagenham|independent|0.17076|51.54755
+blakeney|诺福克海岸|Blakeney Point|independent|0.974295|52.97330

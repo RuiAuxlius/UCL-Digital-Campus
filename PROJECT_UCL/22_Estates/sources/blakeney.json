@@ -1,0 +1,34 @@
+{
+  "id": 1339470697,
+  "version": "1",
+  "tags": {
+    "building": "yes",
+    "name": "Francis Wall Oliver Research Centre",
+    "operator": "University College London"
+  },
+  "coords": [
+    [
+      0.9742928,
+      52.9733648
+    ],
+    [
+      0.9742194,
+      52.9732677
+    ],
+    [
+      0.9742935,
+      52.9732434
+    ],
+    [
+      0.9743695,
+      52.9733457
+    ],
+    [
+      0.9742928,
+      52.9733648
+    ]
+  ],
+  "retrieved": "2026-12-16",
+  "url": "https://api.openstreetmap.org/api/0.6/map?bbox=0.9720,52.9725,0.9755,52.9745",
+  "license": "© OpenStreetMap contributors, ODbL 1.0"
+}

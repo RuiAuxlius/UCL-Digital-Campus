@@ -1,0 +1,63 @@
+{
+ "book": "Reading Rooms.blend",
+ "sha256": "d6a070b6e8f1f3c8ab64554ff67a60f11c26633ebd1fecc7b5065dc6df4dbaf0",
+ "cameras": 47,
+ "rooms": 5,
+ "walks": 14,
+ "frames": 6223,
+ "texts": [
+  "00 · Reading Rooms.txt",
+  "01 · View.py",
+  "02 · Scenes.json"
+ ],
+ "version": "5.2.5 LTS",
+ "linked_libraries": 0,
+ "scenes": {
+  "L06": {
+   "frame_end": 1193,
+   "objects": 647,
+   "walks": 3,
+   "cameras": 8,
+   "endpoint_error_m": 4.76e-07,
+   "current": "L06 W1 / L06 • Vitrines and the joint collections",
+   "still_switch_test": 601
+  },
+  "L07": {
+   "frame_end": 1279,
+   "objects": 989,
+   "walks": 3,
+   "cameras": 10,
+   "endpoint_error_m": 6.13e-07,
+   "current": "L07 W1 / L07 • Green approach to the reading room",
+   "still_switch_test": 701
+  },
+  "L10": {
+   "frame_end": 1632,
+   "objects": 1456,
+   "walks": 3,
+   "cameras": 10,
+   "endpoint_error_m": 8.59e-07,
+   "current": "L10 W1 / L10 • From the library entrance to Pod A",
+   "still_switch_test": 1001
+  },
+  "L14": {
+   "frame_end": 704,
+   "objects": 260,
+   "walks": 2,
+   "cameras": 9,
+   "endpoint_error_m": 4.8e-07,
+   "current": "L14 W1 / L14 • Malet Place to the arch",
+   "still_switch_test": 1401
+  },
+  "L17": {
+   "frame_end": 1415,
+   "objects": 823,
+   "walks": 3,
+   "cameras": 10,
+   "endpoint_error_m": 8.88e-07,
+   "current": "L17 W1 / L17 • Main room to quiet study",
+   "still_switch_test": 1701
+  }
+ },
+ "missing_assets": 0
+}

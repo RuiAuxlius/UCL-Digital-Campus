@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Before the Call · Bloomsbury Theatre 乐池</title>
+<link rel="icon" href="../observatory/mark.svg">
+<link rel="stylesheet" href="theatre.css?v=2823aa6c">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+ <symbol id="up" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+ <symbol id="back" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></symbol>
+ <symbol id="play" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M6 3.7a.7.7 0 0 1 1-.6l13.9 8.3a.72.72 0 0 1 0 1.2L7 20.9a.7.7 0 0 1-1-.6Z"/></symbol>
+ <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="4" d="M8 4v16m8-16v16"/></symbol>
+ <symbol id="again" viewBox="0 0 24 24"><path d="M4 3v7h7M4.4 9.3a8.23 8.23 0 1 1-.27 4.57"/></symbol>
+ <symbol id="home" viewBox="0 0 24 24"><path d="M9 4H4v5M15 4h5v5M4 15v5h5M15 20h5v-5"/><circle cx="12" cy="12" r="3.7"/></symbol>
+ <symbol id="zoom" viewBox="0 0 24 24"><path d="M3 8V3h6m6 0h6v5M3 16v5h6m6 0h6v-5"/></symbol>
+ <symbol id="sound" viewBox="0 0 24 24"><path d="M4 9H2v6h3l6 5V4L5 9ZM15 8a6 6 0 0 1 0 8M18 4a10.7 10.7 0 0 1 0 16"/></symbol>
+ <symbol id="silent" viewBox="0 0 24 24"><path d="M4 9H2v6h3l6 5V4L5 9ZM15 9l6 6m-6 0 6-6"/></symbol>
+</defs></svg>
+<header><a class="back" href="../London.html"><svg><use href="#back"/></svg>校园影集</a>
+<div class="identity"><small>PROJECT UCL</small><span>Bloomsbury Theatre</span></div>
+<button id="help">图纸与说明 <svg><use href="#up"/></svg></button></header>
+<main>
+<section id="console" aria-label="乐池三维模型">
+<div class="theatre">
+ <div class="vessel">
+ <div class="canvas" tabindex="0" aria-label="三维视图。拖动旋转，滚轮缩放，按住 Shift 拖动平移。">
+  <canvas id="stage" width="1280" height="720"></canvas>
+  <svg id="gauges" preserveAspectRatio="none" aria-hidden="true"></svg>
+  <video id="cinema" muted playsinline preload="none" hidden aria-label="《开演之前》成片"></video>
+  <div class="state"><i></i><span id="cueTitle">乐队入位</span></div>
+  <div id="tools"><button id="switchFilm" aria-keyshortcuts="C" title="同一时刻切换成片与三维模型 (C)" aria-pressed="false">看成片</button><button title="回到选定视角 (R)" aria-label="回到选定视角" id="reset"><svg><use href="#home"/></svg></button><button id="full" title="放大视图" aria-label="放大视图"><svg><use href="#zoom"/></svg></button></div>
+  <div id="message" aria-live="polite"></div>
+  <div class="loading" role="status"><span id="loading">正在装入乐池、座椅及琴键…</span><span id="fallback" hidden><a href="../video/Before%20the%20Call.mp4">看短片</a>　<a href="../../17_Exports/London/Workshop/Orchestra.blend">打开工程</a></span></div>
+ </div>
+ <div class="lensbar">
+  <div class="quick"><button data-view="2080" aria-pressed="true">全景</button><button data-view="cut">剖面</button><button data-view="plan">俯视</button><button data-view="2081">乐池内</button></div>
+  <select id="camera" aria-label="切换相机"><option value="2080">2080　舞台与乐池</option></select>
+ </div>
+ </div>
+ <aside>
+ <div class="notes">
+ <small>ORCHESTRA PIT</small>
+ <h1>Before the <i>Call</i></h1>
+ <p id="about">台唇下的空间给了乐队。沿着右侧楼梯下去，指挥站在两排谱架之间。</p>
+ </div>
+ <div class="chapters" aria-label="换场阶段">
+  <button data-cue="36"><span>01</span><span>前排就座</span><span>545 席</span></button>
+  <button data-cue="214"><span>02</span><span>平台下降</span><span>空池</span></button>
+  <button data-cue="420" aria-pressed="true"><span>03</span><span>乐队入位</span><span>17 席</span></button>
+ </div>
+ <div class="depths">
+ <div><label for="lift">平台下降量</label><strong id="depth">1.196 <span>m</span></strong></div>
+ <input id="lift" type="range" min="0" max="1196" step="1" value="1196" aria-label="空台下降量，毫米">
+ <p class="two"><span>观众席标高</span><span>乐池标高</span></p>
+ </div>
+ <div class="legend">
+ <div><span>池口宽度</span><b>12.77 m</b></div>
+ <div><span>观众席</span><b id="seats">497</b></div>
+ <div><span>乐队席</span><b id="band">17</b></div>
+ </div>
+ </aside>
+</div>
+<div class="deck">
+ <div class="transport">
+  <button id="go" aria-label="从头播放配乐" title="播放或暂停 (空格)"><svg><use href="#play"/></svg></button>
+  <button id="rewind" aria-label="回到开头" title="回到开头"><svg><use href="#again"/></svg></button>
+  <div class="time"><b id="now">00:17</b> <span>/</span> 00:42</div>
+ </div>
+ <div class="tape">
+  <svg id="events" viewBox="0 0 1008 62" preserveAspectRatio="none" aria-hidden="true"></svg>
+  <input id="film" type="range" aria-label="配乐与场景时间线" min="1" max="1008" value="420" step="1">
+  <span id="cursor"></span>
+ </div>
+ <div class="sound">
+  <label><input type="checkbox" id="follow" checked>随乐运镜</label>
+  <button id="volume" aria-label="静音"><svg><use href="#sound"/></svg></button>
+ </div>
+</div>
+</section>
+<div class="guide"><p id="gestures"><span>拖动</span> 旋转　 <span>滚轮</span> 缩放　 <span>Shift ＋ 拖动</span> 平移</p><p id="credit">钢琴声部 · 76 次击键　/　42 秒</p></div>
+<p class="explain">按 C 可在同一时间点切换成片与三维视图。　<a href="../half/index.html">台口下的半乐池与可演奏键盘 ↗</a>　<a href="../acoustics/index.html">听听乐池、池座和楼座的区别 ↗</a>　这是一段舞台换场演示。池口弧线按公开图纸重建，台面高差、升降速度与乐器摆放为创作推定。前排移除与乐队布置通过换景完成。</p>
+</main>
+<audio preload="metadata" id="music" src="../acoustics/mix/Screen.m4a"></audio>
+<dialog id="info">
+ <button id="close" aria-label="关闭">×</button>
+ <small>BLOOMSBURY THEATRE</small>
+ <h2>怎样走进乐池</h2>
+ <p>选「剖面」后拖动下降量，观察第二台面相对舞台和前排的高度。调节时只显示空平台。再选「乐队入位」，从下拉菜单挑一台相机，坐到电子键盘旁或检查双页谱架。</p>
+ <p>播放键从头演出。关掉「随乐运镜」即可自己选角度看换场。拖动视图也会接管镜头，音乐与机构继续前进。图中可拖动的小竖线按音高、触键时刻绘制。选 2055 观察舞台三角钢琴的琴键，乐池里的电子键盘是另一件乐器。</p>
+ <p>舞台前的两排 A 与 B 共 48 个可拆位置。全场演示按 545 席计，最外侧四席是否启用会影响总数。撤去两排后，模型保留 497 个观众席，乐队布置另设 17 张椅子。</p>
+ <p>池口与台唇的曲率参考 2018 年改造图纸。舞台、观众席与乐池台面的相对标高来自图纸和技术资料的综合推定。模型不包含真实机电设备或操作控制。</p>
+ <div class="links"><a href="../research/Pit.md">资料与推定</a><a href="../../17_Exports/London/Workshop/Orchestra.blend">剧场工程</a><a href="../../17_Exports/London/Workshop/Before%20the%20Call.blend">镜头工程</a><a href="../score/Before%20the%20Call.mid">MIDI</a><a href="../score/Before%20the%20Call.m4a">原配乐</a><a href="../video/Before%20the%20Call.mp4">短片</a></div>
+</dialog>
+<script src="vectors.js?v=c8297a4b"></script><script src="shaders.js?v=675cd988"></script><script src="render.js?v=1e490f61"></script>
+<script src="manifest.js"></script><script src="geometry.b64.js"></script><script src="desk.js?v=ff688a6c"></script>
+</body></html>

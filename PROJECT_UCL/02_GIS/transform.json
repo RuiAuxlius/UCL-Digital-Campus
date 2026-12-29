@@ -1,0 +1,24 @@
+{
+  "source": "© OpenStreetMap contributors, ODbL 1.0",
+  "attribution": "https://www.openstreetmap.org/copyright",
+  "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-0.1360,51.5223,-0.1300,51.5268",
+  "snapshot_sha256": "97fae4f0074a7e847f7b36b35d255cf5b2d48f8f7c7845168e208d09e95d47b3",
+  "units": "metres, local ground plane, no elevation data",
+  "wgs84_lon_lat": [
+    -0.13369609291339069,
+    51.52466016234983
+  ],
+  "metres_per_degree": [
+    69403.0345748078,
+    111258.30405011785
+  ],
+  "x_bearing_from_true_north_deg": 145.7,
+  "y_bearing_from_true_north_deg": 55.7,
+  "true_north_xy": [
+    -0.8260982944957639,
+    0.5635260489375714
+  ],
+  "origin_description": "Portico front shaft row centre, inferred at x=-0.2,y=-6.5 relative to mapped threshold",
+  "geographic_grid": "WGS 84 / local linearized east–north, rotated to Wilkins axis. Not EPSG:27700.",
+  "uncertainty": "C for locations estimated from OSM. Numeric precision does not establish positional accuracy."
+}

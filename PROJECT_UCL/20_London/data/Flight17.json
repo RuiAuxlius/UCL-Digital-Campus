@@ -1,0 +1,22 @@
+{
+ "schema": 1,
+ "source": "4045f9bfc6104fdb7c08e7da3fb4a735fe4cb58297496cfa98b0f89c2cd536ef",
+ "camera": 1817,
+ "packet": "1799",
+ "interval": [
+  1297,
+  1440
+ ],
+ "guard_m": 2.4,
+ "bounds": "df4dbdb6d6eaf98a713c03ab375ab3f0b91dce87090637a45902034f7e821e43",
+ "triangles": 260691261,
+ "route": "eaa5e0345c84855be4894682140890668e69afc902efa6ad1c7d1f8d413fa5e4",
+ "filter": "4e914cdfda50c55e3152a71a4f3c27313430d2505f23b9dee1ba13d240097dc7",
+ "policy": "19 poses, 704 x 314, face depth, 3 px and 5.6% margins. State 2 retained. Restore roots, siblings, lighting, seasonal controls and paired elevations.",
+ "states": [
+  49349,
+  14836,
+  11539
+ ],
+ "mask": "fcec3ae63aa0f81423ef8c95fdb110e88dbc1991638901ef734d55a78469120f"
+}

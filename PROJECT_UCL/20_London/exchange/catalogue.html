@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UCL · 伦敦校园模型分区</title>
+<style>
+:root{--background:#f6f5ef;--paper:#fffefb;--ink:#202f30;--muted:#536461;--light:#a7b3ad;--line:#d9dbd1;--brand:#146458;--soft:#e1efe8;--hot:#9e4a29;--round:11px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--background);color:var(--ink);font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+main,header,footer{max-width:1440px;margin:auto;padding:0 clamp(16px,4.2vw,64px)}
+header{display:flex;align-items:center;gap:24px;border-bottom:1px solid var(--line);min-height:83px;justify-content:space-between}
+.logo{font:normal 34px/1.1 Georgia,"Times New Roman",serif;letter-spacing:-.05em}.logo small{font:500 13px/1.2 -apple-system,sans-serif;letter-spacing:.12em;margin-left:16px}
+nav{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:12px 19px;padding-block:12px}
+nav a{white-space:nowrap}
+a{color:var(--brand);text-underline-offset:4px;overflow-wrap:anywhere}
+nav a{text-decoration:none;font-size:14px}
+nav a:hover{text-decoration:underline}
+.intro{padding:30px 0 24px;display:flex;align-items:flex-end;justify-content:space-between;gap:16px}
+h1,h2,h3,h4,p{margin:0}h1{font-size:clamp(26px,2.93vw,44px);font-weight:595;line-height:1.32;letter-spacing:-.026em}
+.intro p,.note{color:var(--muted);margin-top:7px}
+.num,.small,code,.tiny,.id{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.num{color:var(--brand);font-size:17px;white-space:nowrap;text-align:right}
+.small{font-size:12px;letter-spacing:.068em;line-height:1.55;color:var(--muted)}
+.layout{display:grid;grid-template-columns:minmax(275px,30%) 1fr;gap:22px;align-items:start}
+aside,article,section{border:1px solid var(--line);border-radius:var(--round);background:var(--paper);overflow:hidden}
+aside{position:sticky;top:14px}
+input,button,select{font:inherit;color:inherit}
+button,select,.action{display:inline-flex;align-items:center;justify-content:center;gap:6px;cursor:pointer;border-radius:7px;background:var(--paper);border:1px solid var(--line);padding:7px 12px;line-height:1.45;font-size:14px;text-decoration:none}
+button:hover,select:hover,.action:hover{border-color:var(--brand);color:var(--brand);background:var(--soft)}
+:focus-visible{outline:3px solid #cf813b;outline-offset:1px}
+.filters{padding:15px 15px 11px;border-bottom:1px solid var(--line)}
+.search{width:100%;border:1px solid var(--line);background:var(--background);padding:10px 13px;border-radius:7px;letter-spacing:.01em}
+.tabs{display:flex;gap:3px;margin:12px -3px 0}.tabs button{border:0;padding:6px 9px;flex:1;white-space:nowrap;font-size:13px}
+.tabs button[aria-pressed=true]{background:var(--soft);color:var(--brand);font-weight:600}
+#list{overflow:auto;max-height:calc(100vh - 215px);min-height:164px;scrollbar-width:thin;padding:5px}
+.row{display:flex;width:100%;align-items:center;text-align:left;justify-content:flex-start;gap:11px;padding:12px 10px;border:0;border-radius:7px;font-size:14px}
+.row .title{flex:1;overflow:hidden;text-overflow:ellipsis}
+.row .id{letter-spacing:.04em;color:var(--muted);font-size:12px}
+.row[aria-current=true]{background:var(--brand);color:#fff}
+.row[aria-current=true] .id{color:#d4e9db}
+.row .end{font-size:13px}
+.row:not([aria-current=true]) .end{color:var(--brand)}
+#detail{min-width:0}
+.head{padding:22px 25px 18px;display:flex;justify-content:space-between;gap:12px;align-items:center}
+.label{display:flex;align-items:center;gap:10px;color:var(--brand);font-weight:580}
+.label em{background:var(--soft);border-radius:5px;font-size:14px;padding:3px 7px;font-style:normal}
+h2{margin-top:7px;font-size:clamp(20px,2vw,30px);font-weight:600;line-height:1.34}
+.subtitle{font-family:Georgia,"Times New Roman",serif;font-size:16px;line-height:1.4;color:var(--muted);margin-top:3px}
+.action.strong{background:var(--brand);color:white;border-color:var(--brand);white-space:nowrap;font-weight:550;padding:10px 16px}
+.action.strong:hover{background:#084c41}
+figure{margin:0;position:relative;display:flex;align-items:center;justify-content:center;background:#f6f5ef;min-height:245px;border:solid var(--line);border-width:1px 0}
+figure img{display:block;max-width:98%;max-height:430px;width:auto;height:auto;object-fit:contain;mix-blend-mode:multiply}
+figure button{border:0;padding:8px;background:none;width:100%;min-height:250px;display:flex}
+figure button:hover{background:none}
+figcaption{position:absolute;bottom:7px;right:12px;pointer-events:none;color:var(--muted);font-size:11px;letter-spacing:.04em;background:#f6f5efcc;border-radius:4px;padding:2px 5px}
+.meta{padding:16px 25px 19px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:0 -10px 13px}
+.facts div{padding:0 10px;border-left:1px solid var(--line)}
+.facts div:first-child{border:none}.facts dt{font-size:13px;color:var(--muted);margin-bottom:1px}
+.facts dd{font-size:clamp(15px,1.4vw,19px);font-weight:520;font-variant-numeric:tabular-nums;margin:0}
+.note{font-size:14px}
+.pair{display:flex;gap:9px;align-items:center;flex-wrap:wrap;margin-top:14px;font-size:13px}
+.pair .small{margin-right:auto}.pair button{font-size:13px;padding:5px 9px}
+.pair .chosen{background:var(--soft);border-color:var(--soft);color:var(--brand)}
+details{border-top:1px solid var(--line);font-size:14px;padding:0 25px}
+summary{cursor:pointer;padding:12px 0;color:var(--brand);font-weight:550}
+details ul{max-height:270px;overflow:auto;margin:2px 0 17px;padding-left:20px;word-break:break-word}
+details p{padding-bottom:15px}
+.tiny{font-size:11px;line-height:1.6;word-break:break-all}
+section{margin-top:18px;padding:21px 25px}
+section h3{font-weight:600;font-size:19px}
+#picks{min-height:34px}
+#picks:empty:before{content:"还未选择分区。可以使用下面的组合。";color:var(--muted)}
+#picks button{background:var(--soft);border-color:transparent;color:var(--brand)}
+#presets{margin:14px 0 10px}
+#presets button{font-size:13px;padding:5px 8px}
+#recipe{background:#223533;color:#f1f5f0;padding:14px 16px;display:block;line-height:1.62;font-size:13px;margin:12px 0;border-radius:8px;white-space:pre-wrap;word-break:break-word}
+#recipe[hidden]{display:none}
+.status{font-size:13px;color:var(--muted)}
+#total{margin-left:auto;font-variant-numeric:tabular-nums}
+dialog{border:1px solid var(--line);border-radius:11px;padding:10px;background:var(--background);max-width:95vw}
+dialog::backdrop{background:#132e2bd4}dialog img{display:block;width:100%;max-height:82vh;object-fit:contain}
+dialog button{float:right}
+footer{margin:32px auto 44px;color:var(--muted);font-size:12px}
+footer p{margin:6px 0}
+@media(max-width:845px){.layout{grid-template-columns:1fr;gap:12px}aside{position:static}#list{max-height:210px;min-height:85px}.row{padding:9px}.intro{padding:19px 0;display:block}.num{text-align:left;margin-top:6px}.logo small{display:none}.head{padding:17px 16px;align-items:flex-start;flex-wrap:wrap}.meta,section{padding:16px}details{padding:0 16px}figure img{max-height:365px}nav{gap:10px}header{min-height:62px}nav a{font-size:12px}}
+@media(max-width:470px){.facts{grid-template-columns:1fr 1fr;row-gap:8px}.facts div:nth-child(3){border:none}#total{margin-left:0}body{font-size:14px}.logo{font-size:28px}.pair{gap:7px}.pair .small{width:100%}figure img{max-height:266px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">UCL <small>LONDON &nbsp; / &nbsp; glTF 2.0</small></div>
+ <nav aria-label="文件"><a href="../../20_London/London.html">摄影图册</a><a href="../../20_London/atlas/index.html">校园地图</a><a href="../../20_London/exchange/README.md">使用说明</a><a href="Field/README.md">轻量模型</a><a href="index.json">分区清单</a><a href="khronos.json">校验报告</a></nav>
+</header>
+<main>
+ <div class="intro"><div><h1>伦敦校园模型分区</h1><p>按地点查看模型，选取需要的文件。所有分区都用米计量，保留原有位置。</p></div><div id="amount" class="num"></div></div>
+ <div class="layout">
+  <aside aria-label="检索">
+   <div class="filters">
+    <input class="search" type="search" aria-label="搜索场所或构件" id="q" placeholder="搜索楼名、部件或编号">
+    <div class="tabs" id="tabs"></div>
+   </div>
+   <div id="list"></div>
+  </aside>
+  <div id="detail">
+   <article>
+    <div class="head">
+     <div><div class="small label"><em id="code"></em><span id="campus"></span></div><h2 id="heading"></h2><p class="subtitle" id="sub"></p></div>
+     <a class="action strong" href="#" id="download" download>取用 GLB</a>
+    </div>
+    <figure><button id="zoom" type="button" title="放大轴测图"><img id="plate" alt=""></button><figcaption>按当前 GLB 生成 · 点击放大</figcaption></figure>
+    <div class="meta">
+     <dl class="facts" id="stats"></dl>
+     <p id="note" class="note"></p>
+     <p id="calibrate" class="note" hidden><a id="anchor" href="Field/align.html">在模型上定位 8 处角点，配准手持扫描件</a></p>
+     <div class="pair" id="related"></div>
+    </div>
+    <details><summary id="parts"></summary><ul id="contents"></ul></details>
+    <details><summary>材质、坐标与校验</summary><p id="facts"></p><p class="tiny" id="digest"></p></details>
+   </article>
+   <section>
+    <h3>组合分区</h3>
+    <p class="note">可以把各文件导入同一个三维场景。需要单一文件时，在项目根目录运行下方命令，保留模型的实例结构。</p>
+    <div class="pair" id="picks"></div>
+    <div class="pair" id="presets"></div>
+    <label id="eastOnly" class="note" hidden><input id="local" type="checkbox"> 使用 UCL East 工程的本地原点</label>
+    <code id="recipe" hidden></code>
+    <div class="pair"><button id="copy" type="button">复制命令</button><button id="clear" type="button">清空</button><span id="total"></span></div>
+    <p class="status" id="status" role="status"></p>
+   </section>
+  </div>
+ </div>
+</main>
+<footer>
+ <p><a href="Field/align.html">现场扫描配准</a>　把实测角点与建筑模型并排对照，计算旋转、平移及独立检查偏差。</p>
+ <p>轴测图由交付的三角网格直接绘制，展示组件范围。分区单独查看时，有些窗列、树木或内饰会缺少相邻的墙体和地面。光照、雨景和人物动画请在 Blender 工程中查看。</p>
+ <p>这是独立的建筑研究。建筑细部与室内布置包含推断，不能用于现场导航或工程测量。两校区之间没有连续街区，平面位置按地理原点近似换算，地面高程各自归零。</p>
+ <p>© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · ODbL 1.0　© Environment Agency 2022　Contains OS data © Crown copyright and database right · OGL 3.0　Poly Haven · CC0　Shippori Mincho · <a href="OFL.txt">OFL 1.1</a>　NASA/GSFC · Earth Observatory · NOAA CPC</p>
+</footer>
+<dialog id="modal"><button id="close" type="button">关闭</button><img id="full" alt=""></dialog>
+<script id="assets" type="application/json">___EXCHANGE_DATA___</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), data=JSON.parse($('assets').textContent);
+const all=new Map(data.parts.map(r=>[r.id,r]));
+const regions={B:'BLOOMSBURY',E:'UCL EAST',L:'LONDON'};
+const money=n=>(n/1e6).toFixed(1)+' MB', int=n=>(n||0).toLocaleString('en-GB');
+const searchText=q=>q.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f’'\s.,|·—–_-]/g,'');
+const searchable=new Map(data.parts.map(r=>[r.id,searchText([r.id,r.part,r.cn,r.note,r.title,...r.collections].join(' '))]));
+const choice=new Set();
+let area='',current=location.hash.slice(1).toUpperCase();
+if(!all.has(current))current=all.has('B01')?'B01':all.has('E02')?'E02':data.parts[0].id;
+function button(label,fn,cls=''){
+ const b=document.createElement('button');b.type='button';b.className=cls;b.textContent=label;b.onclick=fn;return b;
+}
+function textNode(tag,label,cls=''){
+ const a=document.createElement(tag);a.textContent=label;a.className=cls;return a;
+}
+$('amount').textContent=all.size+' 份  /  '+money(data.parts.reduce((t,r)=>t+r.bytes,0));
+const categories=[['','全部'],['B','主校区'],['E','东校区'],['L','城景']].filter(([k])=>[...all.keys()].some(c=>c.startsWith(k)));
+function rows(){
+ const query=searchText($('q').value);
+ for(const item of $('tabs').children)item.setAttribute('aria-pressed',String(item.dataset.zone===area));
+ let filtered=data.parts.filter(r=>r.id.startsWith(area)&&searchable.get(r.id).includes(query));
+ $('list').replaceChildren();
+ for(let r of filtered){
+  let b=button('',()=>select(r.id),'row');
+  b.setAttribute('aria-current',String(r.id===current));
+  b.append(textNode('span',r.id,'id'),textNode('span',r.cn,'title'),textNode('span',choice.has(r.id)?'✓':'','end'));
+  $('list').append(b);
+ }
+ if(!filtered.length)$('list').append(textNode('p','没有结果，请调整关键词或地区。','note'));
+ return filtered;
+}
+function filter(){
+ let ls=rows();
+ if(ls.length&&!ls.some(r=>r.id===current))select(ls[0].id);
+}
+for(let [k,title] of categories){
+ const b=button(title,()=>{area=k;filter();});b.dataset.zone=k;$('tabs').append(b);
+}
+function select(id,link=false){
+ if(link){area='';$('q').value='';}
+ if(!all.has(id))return;
+ current=id;const r=all.get(id);
+ try{history.replaceState(null,'','#'+id);}catch{}
+ $('code').textContent=id;$('campus').textContent=regions[id[0]];
+ $('heading').textContent=r.cn;$('sub').textContent=r.title;
+ $('download').href=r.file;$('download').download=r.file;$('download').textContent='取用 GLB · '+money(r.bytes);
+ $('plate').src=r.image;$('plate').alt=r.cn+'三维轴测图';
+ $('note').textContent=r.note;
+ $('calibrate').hidden=!['B06','E02'].includes(id);
+ $('anchor').href='Field/align.html#'+(id==='B06'?'garden':'east');
+ $('parts').textContent='查看 '+r.collections.length+' 个组件路径';
+ $('contents').replaceChildren(...r.collections.map(t=>textNode('li',t)));
+ $('facts').textContent='含 '+int(r.materials)+' 种材质与 '+int(r.images)+' 幅内嵌纹理。glTF 采用 Y 轴向上，包围范围约为 '+r.boundsGlTF.map(p=>'('+p.map(x=>x.toFixed(2)).join(', ')+')').join(' 至 ')+' 米。Khronos glTF Validator '+r.validator+' 校验无错误和警告。';
+ $('digest').textContent='SHA-256  '+r.sha256;
+ $('stats').replaceChildren();
+ for(let [name,n] of [['存储三角形',r.triangles],['场景三角形',r.placedTriangles],['网格实例',r.instances],['几何字标',r.labels]]){
+  const cell=document.createElement('div');cell.append(textNode('dt',name),textNode('dd',int(n)));$('stats').append(cell);
+ }
+ $('related').replaceChildren();
+ const near=r.related.filter(n=>all.has(n));if(near.length){
+  $('related').append(textNode('span','邻接分区','small'));
+  for(let n of near){let b=button(n,()=>select(n,true));b.title=all.get(n).cn;$('related').append(b);}
+ }
+ $('related').append(button(choice.has(id)?'从组合移除':'加入组合',()=>toggle(id),choice.has(id)?'chosen':''));
+ rows();if(link){const b=$('list').querySelector('[aria-current=true]');if(b)$('list').scrollTop=Math.max(0,b.offsetTop-$('list').offsetTop-70);}
+}
+function toggle(id){if(choice.has(id))choice.delete(id);else choice.add(id);selected();select(current);}
+function selected(){
+ const picked=[...choice].sort(),east=picked.length&&picked.every(x=>x.startsWith('E'));
+ $('status').textContent='';$('picks').replaceChildren();
+ for(let k of picked){const b=button(k+' ×',()=>toggle(k));b.title=all.get(k).cn;$('picks').append(b);}
+ $('eastOnly').hidden=!east;
+ $('recipe').hidden=!picked.length;
+ $('recipe').textContent=picked.length?'.venv/bin/python PROJECT_UCL/20_London/exchange/combine.py '+picked.join(' ')+(east&&$('local').checked?' --local-east':'')+' -o UCL_'+picked.join('_')+'.glb':'';
+ $('total').textContent=picked.length+' 份 · '+money(picked.reduce((t,k)=>t+all.get(k).bytes,0));
+ $('copy').disabled=$('clear').disabled=!picked.length;
+ if(picked.length&&Math.max(...picked.map(k=>all.get(k).placedTriangles))>4e7)$('status').textContent='含较多树木或重复实例。请保留共享网格，以减少内存需求。';
+}
+for(let [title,names] of [['主庭','B01 B02 B03 B04'],['图书馆与餐厅','B01 B02 B05 B06 B07'],['酒吧与教学楼','B11 B12 B13 B14'],['博物馆与花园','B21 B22 B23 L01'],['伦敦外围','L01 L02 L03 L04 L05 L06'],['东校区','E01 E02 E03']]){
+ let ids=names.split(' ');if(ids.every(k=>all.has(k)))$('presets').append(button(title,()=>{choice.clear();for(const k of ids)choice.add(k);selected();select(ids[0],true);}));
+}
+$('copy').onclick=async()=>{
+ try{await navigator.clipboard.writeText($('recipe').textContent);$('status').textContent='命令已复制。';}
+ catch{const r=document.createRange();r.selectNodeContents($('recipe'));const s=getSelection();s.removeAllRanges();s.addRange(r);$('status').textContent='已选中命令，请按 ⌘C 或 Ctrl+C 复制。';}
+};
+$('clear').onclick=()=>{choice.clear();selected();select(current);};
+$('local').onchange=selected;$('q').oninput=filter;
+$('zoom').onclick=()=>{$('full').src=$('plate').src;$('full').alt=$('plate').alt;$('modal').showModal();};
+$('close').onclick=()=>$('modal').close();
+window.addEventListener('hashchange',()=>select(location.hash.slice(1).toUpperCase(),true));
+selected();select(current,true);
+</script>
+</body>
+</html>

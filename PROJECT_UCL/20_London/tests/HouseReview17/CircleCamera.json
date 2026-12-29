@@ -1,0 +1,724 @@
+{
+  "title": "Bloomsbury Theatre • Circle E, aisle looking across to the opposite slips",
+  "sources": [
+    {
+      "path": "tests/we_story.pdf",
+      "sha256": "de14db91d8d84f4e214d87ebf624d42b8e36b52b59e5c871f40dda25fda11e4e",
+      "url": "https://www.bloomsburytheatre.com/sites/default/files/2026-01/Bloomsbury%20Theatre%20Visual%20Story.pdf"
+    },
+    {
+      "path": "tests/Theatre16-VS-08-115.jpg",
+      "sha256": "94c412a25e6ae21cf28a27e01bf4b7243bfc767025431722c1107e626bbf7d99",
+      "url": "https://www.bloomsburytheatre.com/sites/default/files/2026-01/Bloomsbury%20Theatre%20Visual%20Story.pdf#page=8"
+    },
+    {
+      "path": "tests/Theatre16-VS-07-104.jpg",
+      "sha256": "746aca2da23b790f94f1b59077a75f7edee0d4ac2eae6e6b11a6a1ed33a46790",
+      "url": "https://www.bloomsburytheatre.com/sites/default/files/2026-01/Bloomsbury%20Theatre%20Visual%20Story.pdf#page=7"
+    },
+    {
+      "path": "tests/HouseReview17/Our-Seats.pdf",
+      "sha256": "f0967f93ad9099d9b14f8d3f3832520da190bb845a752d8b23fd1956fe3a5713",
+      "url": "https://www.bloomsburytheatre.com/sites/default/files/2026-05/Our%20Seats.pdf"
+    },
+    {
+      "path": "tests/Before15/circle16.pdf",
+      "sha256": "cc3055c2195c7a6a5442f391a2aaf62ef2a4592a0e49e0a4f56c9345ec35aef2",
+      "url": "https://registers.camden.gov.uk/RegisterFiles/Licensing/CC/PREMISES%20LICENCE/BLOOMSBURY%20THEATRE/Current%20Plans.pdf#page=5"
+    }
+  ],
+  "origin_m": [
+    -2.018,
+    75.457,
+    0.0
+  ],
+  "convention": "q = [x,y,z,azimuth,pitch,roll,f_px,cx,cy] per fronts/rays16.py. Basis columns are right, up, back. Pixel origin top left. Horizontal fit. For Blender use eye (world), basis, lens and shift. 3840 x 2880 preserves the framing.",
+  "method": "Robust least squares with soft priors in circle17.py. Six XY controls from the nearest stalls door and three opposite row letters, 16 shortest distances to the visible outside brass rail, six horizontal coordinates of the slip ends. No vertical slip measurement in the solve. Model dimensions are estimated too. Reprojection residuals quantify photographic agreement only.",
+  "usage": "Use architecture for measuring the return. It leaves the foreground E plate displaced. Use composition for the existing 13-seat half-block if the E seat is in shot. This gives more weight to the foreground at some cost to the opposite ABC markers. Do not change seat counts from one photo.",
+  "architecture": {
+    "size": [
+      1080,
+      810
+    ],
+    "eye": [
+      5.88246585,
+      61.23792092,
+      10.40410437
+    ],
+    "basis": [
+      [
+        0.4980592052,
+        -0.2951892638,
+        0.8153528847
+      ],
+      [
+        0.867127867,
+        0.1639844605,
+        -0.4703172961
+      ],
+      [
+        0.0051274134,
+        0.9412610665,
+        0.3376408067
+      ]
+    ],
+    "focal_px": 803.58911,
+    "principal": [
+      523.9294,
+      440.7187
+    ],
+    "sensor_width_mm": 36.0,
+    "lens": 26.786304,
+    "shift": [
+      0.01488016,
+      0.03307289
+    ],
+    "q_local": [
+      7.9004658545,
+      -14.2190790757,
+      10.4041043725,
+      2.6183866602,
+      -0.3444093868,
+      0.0054473332,
+      803.5891137636,
+      523.9294230187,
+      440.7187198799
+    ],
+    "q_world": [
+      5.8824658545,
+      61.2379209243,
+      10.4041043725,
+      2.6183866602,
+      -0.3444093868,
+      0.0054473332,
+      803.5891137636,
+      523.9294230187,
+      440.7187198799
+    ],
+    "target_at_12m_world": [
+      -3.90177,
+      66.88173,
+      6.35241
+    ],
+    "controls": [
+      {
+        "name": "head 0-a",
+        "xyz_local_m": [
+          -9.30145,
+          -6.92888,
+          4.898
+        ],
+        "xy_photo_px": [
+          433,
+          400
+        ],
+        "projected_px": [
+          429.3,
+          395.34
+        ],
+        "error_px": 5.949,
+        "weight": 1.0
+      },
+      {
+        "name": "head 0-b",
+        "xyz_local_m": [
+          -8.84249,
+          -5.3909,
+          4.898
+        ],
+        "xy_photo_px": [
+          496,
+          395
+        ],
+        "projected_px": [
+          494.83,
+          391.38
+        ],
+        "error_px": 3.809,
+        "weight": 1.0
+      },
+      {
+        "name": "pull 0",
+        "xyz_local_m": [
+          -9.10359,
+          -6.15045,
+          3.688
+        ],
+        "xy_photo_px": [
+          465,
+          445
+        ],
+        "projected_px": [
+          463.16,
+          439.87
+        ],
+        "error_px": 5.446,
+        "weight": 1.0
+      },
+      {
+        "name": "A shield",
+        "xyz_local_m": [
+          -0.63282,
+          -12.5578,
+          7.17
+        ],
+        "xy_photo_px": [
+          274,
+          464
+        ],
+        "projected_px": [
+          266.76,
+          463.72
+        ],
+        "error_px": 7.245,
+        "weight": 1.0
+      },
+      {
+        "name": "B shield",
+        "xyz_local_m": [
+          -0.63285,
+          -13.39968,
+          7.73375
+        ],
+        "xy_photo_px": [
+          184,
+          427
+        ],
+        "projected_px": [
+          177.6,
+          427.09
+        ],
+        "error_px": 6.4,
+        "weight": 1.0
+      },
+      {
+        "name": "C shield",
+        "xyz_local_m": [
+          -0.63287,
+          -14.22885,
+          8.2975
+        ],
+        "xy_photo_px": [
+          76,
+          386
+        ],
+        "projected_px": [
+          76.29,
+          384.68
+        ],
+        "error_px": 1.353,
+        "weight": 1.0
+      },
+      {
+        "name": "E shield, first foreground arm",
+        "xyz_local_m": [
+          7.1475,
+          -13.42171,
+          9.425
+        ],
+        "xy_photo_px": [
+          296,
+          642
+        ],
+        "projected_px": [
+          713.56,
+          786.98
+        ],
+        "error_px": 442.008,
+        "weight": 0.0
+      }
+    ],
+    "door_and_ABC_rmse_px": 5.398,
+    "edge_u_observed": [
+      471.0,
+      553.0,
+      555.0,
+      648.0,
+      649.0,
+      736.0
+    ],
+    "edge_u_fit_undropped": [
+      460.84,
+      553.986,
+      551.361,
+      651.366,
+      650.37,
+      740.723
+    ],
+    "edge_u_rmse_px": 5.049,
+    "rail_photo_px": [
+      [
+        460.0,
+        301.0
+      ],
+      [
+        428.0,
+        307.0
+      ],
+      [
+        378.0,
+        320.0
+      ],
+      [
+        343.0,
+        337.0
+      ],
+      [
+        321.0,
+        355.0
+      ],
+      [
+        310.0,
+        372.0
+      ],
+      [
+        308.0,
+        391.0
+      ],
+      [
+        316.0,
+        411.0
+      ],
+      [
+        458.0,
+        502.0
+      ],
+      [
+        518.0,
+        524.0
+      ],
+      [
+        612.0,
+        553.0
+      ],
+      [
+        702.0,
+        576.0
+      ],
+      [
+        790.0,
+        593.0
+      ],
+      [
+        897.0,
+        608.0
+      ],
+      [
+        974.0,
+        617.0
+      ],
+      [
+        1068.0,
+        622.0
+      ]
+    ],
+    "unsigned_rail_trace_residuals_px": [
+      2.864,
+      3.016,
+      3.985,
+      3.21,
+      3.715,
+      6.523,
+      4.9,
+      3.026,
+      0.816,
+      0.529,
+      1.494,
+      0.417,
+      0.273,
+      0.093,
+      1.498,
+      1.329
+    ],
+    "rail_curve_rmse_px": 2.963,
+    "revised_slip_top_v_differences_px": [
+      1.84,
+      0.12,
+      -0.69,
+      1.08,
+      0.41,
+      2.83
+    ]
+  },
+  "composition": {
+    "size": [
+      1080,
+      810
+    ],
+    "eye": [
+      6.54031945,
+      61.82417393,
+      10.35104664
+    ],
+    "basis": [
+      [
+        0.4055765646,
+        -0.3005731404,
+        0.8632284967
+      ],
+      [
+        0.9140332768,
+        0.1407280386,
+        -0.3804455126
+      ],
+      [
+        -0.0071287507,
+        0.9433193555,
+        0.3318098469
+      ]
+    ],
+    "focal_px": 777.30083,
+    "principal": [
+      480.1137,
+      442.7827
+    ],
+    "sensor_width_mm": 36.0,
+    "lens": 25.910028,
+    "shift": [
+      0.05545024,
+      0.03498399
+    ],
+    "q_local": [
+      8.558319448,
+      -13.6328260664,
+      10.3510466444,
+      2.7264793759,
+      -0.3382214687,
+      -0.0075569477,
+      777.3008299903,
+      480.1137395105,
+      442.7827071387
+    ],
+    "q_world": [
+      6.540319448,
+      61.8241739336,
+      10.3510466444,
+      2.7264793759,
+      -0.3382214687,
+      -0.0075569477,
+      777.3008299903,
+      480.1137395105,
+      442.7827071387
+    ],
+    "target_at_12m_world": [
+      -3.81842,
+      66.38952,
+      6.36933
+    ],
+    "controls": [
+      {
+        "name": "head 0-a",
+        "xyz_local_m": [
+          -9.30145,
+          -6.92888,
+          4.898
+        ],
+        "xy_photo_px": [
+          433,
+          400
+        ],
+        "projected_px": [
+          437.78,
+          396.89
+        ],
+        "error_px": 5.706,
+        "weight": 1.0
+      },
+      {
+        "name": "head 0-b",
+        "xyz_local_m": [
+          -8.84249,
+          -5.3909,
+          4.898
+        ],
+        "xy_photo_px": [
+          496,
+          395
+        ],
+        "projected_px": [
+          500.16,
+          394.27
+        ],
+        "error_px": 4.223,
+        "weight": 1.0
+      },
+      {
+        "name": "pull 0",
+        "xyz_local_m": [
+          -9.10359,
+          -6.15045,
+          3.688
+        ],
+        "xy_photo_px": [
+          465,
+          445
+        ],
+        "projected_px": [
+          469.52,
+          439.86
+        ],
+        "error_px": 6.846,
+        "weight": 1.0
+      },
+      {
+        "name": "A shield",
+        "xyz_local_m": [
+          -0.63282,
+          -12.5578,
+          7.17
+        ],
+        "xy_photo_px": [
+          274,
+          464
+        ],
+        "projected_px": [
+          254.96,
+          449.97
+        ],
+        "error_px": 23.656,
+        "weight": 1.0
+      },
+      {
+        "name": "B shield",
+        "xyz_local_m": [
+          -0.63285,
+          -13.39968,
+          7.73375
+        ],
+        "xy_photo_px": [
+          184,
+          427
+        ],
+        "projected_px": [
+          174.48,
+          414.24
+        ],
+        "error_px": 15.917,
+        "weight": 1.0
+      },
+      {
+        "name": "C shield",
+        "xyz_local_m": [
+          -0.63287,
+          -14.22885,
+          8.2975
+        ],
+        "xy_photo_px": [
+          76,
+          386
+        ],
+        "projected_px": [
+          85.58,
+          374.07
+        ],
+        "error_px": 15.302,
+        "weight": 1.0
+      },
+      {
+        "name": "E shield, first foreground arm",
+        "xyz_local_m": [
+          7.1475,
+          -13.42171,
+          9.425
+        ],
+        "xy_photo_px": [
+          296,
+          642
+        ],
+        "projected_px": [
+          299.7,
+          646.03
+        ],
+        "error_px": 5.472,
+        "weight": 0.72
+      }
+    ],
+    "door_and_ABC_rmse_px": 13.81,
+    "edge_u_observed": [
+      471.0,
+      553.0,
+      555.0,
+      648.0,
+      649.0,
+      736.0
+    ],
+    "edge_u_fit_undropped": [
+      463.24,
+      554.434,
+      552.357,
+      650.547,
+      649.993,
+      739.387
+    ],
+    "edge_u_rmse_px": 3.834,
+    "rail_photo_px": [
+      [
+        460.0,
+        301.0
+      ],
+      [
+        428.0,
+        307.0
+      ],
+      [
+        378.0,
+        320.0
+      ],
+      [
+        343.0,
+        337.0
+      ],
+      [
+        321.0,
+        355.0
+      ],
+      [
+        310.0,
+        372.0
+      ],
+      [
+        308.0,
+        391.0
+      ],
+      [
+        316.0,
+        411.0
+      ],
+      [
+        458.0,
+        502.0
+      ],
+      [
+        518.0,
+        524.0
+      ],
+      [
+        612.0,
+        553.0
+      ],
+      [
+        702.0,
+        576.0
+      ],
+      [
+        790.0,
+        593.0
+      ],
+      [
+        897.0,
+        608.0
+      ],
+      [
+        974.0,
+        617.0
+      ],
+      [
+        1068.0,
+        622.0
+      ]
+    ],
+    "unsigned_rail_trace_residuals_px": [
+      9.006,
+      8.538,
+      8.008,
+      5.111,
+      2.383,
+      1.212,
+      4.336,
+      6.388,
+      4.962,
+      5.583,
+      4.089,
+      1.44,
+      0.512,
+      2.191,
+      4.695,
+      5.944
+    ],
+    "rail_curve_rmse_px": 5.292,
+    "revised_slip_top_v_differences_px": [
+      6.9,
+      6.69,
+      5.21,
+      8.01,
+      6.91,
+      10.07
+    ]
+  },
+  "central_guard": {
+    "observed_ends_px": [
+      [
+        334,
+        390
+      ],
+      [
+        416,
+        447
+      ]
+    ],
+    "parameters": [
+      "half_width",
+      "offset_positive_y",
+      "height_above_U"
+    ],
+    "least_squares_m": [
+      1.207,
+      0.254,
+      1.009
+    ],
+    "least_squares_residuals_px": [
+      1.99,
+      -2.53,
+      -1.58,
+      2.01
+    ],
+    "proposed_m": [
+      1.15,
+      0.211,
+      1.02
+    ],
+    "proposed_residuals_px": [
+      -0.98,
+      -1.62,
+      -9.18,
+      0.07
+    ],
+    "note": "Centre of the horseshoe only. The short raised brass guard projects beyond the adjacent railing and returns via bent end tubes. The 2018 plan has detail breaks near x=±1.11 m. A 2-point fit constrains only an approximate symmetrical return."
+  },
+  "sensitivity_to_main_rail_inset": [
+    {
+      "assumed_main_rail_inset_m": 0.1,
+      "q_local": [
+        7.661509,
+        -14.280549,
+        10.293326,
+        2.59412,
+        -0.316,
+        0.005138,
+        794.145246,
+        536.471179,
+        420.372097
+      ],
+      "rail_px": 1.68,
+      "estimated_drop_m": 0.4262,
+      "estimate_first_floor_drop_m": 0.3883
+    },
+    {
+      "assumed_main_rail_inset_m": 0.2,
+      "q_local": [
+        7.422522,
+        -14.32227,
+        10.176865,
+        2.572277,
+        -0.284021,
+        0.00334,
+        782.641353,
+        547.497613,
+        397.874215
+      ],
+      "rail_px": 1.559,
+      "estimated_drop_m": 0.4392,
+      "estimate_first_floor_drop_m": 0.3741
+    }
+  ]
+}

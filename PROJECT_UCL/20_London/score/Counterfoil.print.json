@@ -1,0 +1,67 @@
+{
+ "name": "Counterfoil",
+ "script": "82f665402aee06b5253c1d84fe00bc729b51873c4e39bf327bc4f837fbc76fa2",
+ "levels": {
+  "i": -16.6,
+  "range": 4.3,
+  "tp": -3.1
+ },
+ "aac": {
+  "i": -16.6,
+  "range": 4.4,
+  "tp": -3.1
+ },
+ "sha256": "2a41893664c5faa76d2bd39242e50bd984d626c08d7582602596bbbe699aba4a",
+ "preview": "9f6386a8eff90eb0bd3c4c90477f2549cf4f419ea2514aade23e72a373349a2b",
+ "performance": "c3e59d4d4f05f475ad6531fff2374fb42c7eabfccb6691a3c4d7252e8a3a9024",
+ "midi": "805c860db668339091a806bd19507fc1b66943eac9255543e4e91a94f005ecf1",
+ "score": "300d08972f55746cdc3ccd5b71553b60de9f7e1ed67ac429ab26f0d5631411f8",
+ "frames": 576,
+ "samples": 1152000,
+ "unique": 39,
+ "events": 136,
+ "rms": [
+  -21.932,
+  -20.602,
+  -18.989,
+  -17.507,
+  -19.188,
+  -17.202,
+  -18.571,
+  -22.132
+ ],
+ "cues": [
+  [
+   1,
+   "Gordon Street"
+  ],
+  [
+   73,
+   "Oak steps"
+  ],
+  [
+   145,
+   "The invitation"
+  ],
+  [
+   217,
+   "Jeremy Bentham Room"
+  ],
+  [
+   289,
+   "Window desk"
+  ],
+  [
+   361,
+   "Box office"
+  ],
+  [
+   433,
+   "The rake"
+  ],
+  [
+   505,
+   "Stalls C8"
+  ]
+ ]
+}

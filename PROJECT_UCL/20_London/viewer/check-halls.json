@@ -1,0 +1,92 @@
+[
+ {
+  "label": "sc-plate",
+  "view": 2601,
+  "weather": 0,
+  "key": 32,
+  "ticks": 74
+ },
+ {
+  "label": "sc-drops",
+  "view": 2602,
+  "weather": 6,
+  "key": 32,
+  "ticks": 81
+ },
+ {
+  "label": "sc-entry",
+  "route": 99,
+  "at": 48,
+  "key": 13,
+  "ticks": 89,
+  "ground": true
+ },
+ {
+  "label": "sc-forum",
+  "route": 99,
+  "at": 310,
+  "key": 13,
+  "ticks": 67,
+  "ground": true
+ },
+ {
+  "label": "sc-stair",
+  "route": 100,
+  "at": 166,
+  "key": 13,
+  "ticks": 76,
+  "ground": true
+ },
+ {
+  "label": "sc-high",
+  "view": 2605,
+  "weather": 0,
+  "key": 32,
+  "ticks": 76
+ },
+ {
+  "label": "jbr-window",
+  "view": 2640,
+  "weather": 0,
+  "key": 32,
+  "ticks": 72
+ },
+ {
+  "label": "jbr-lobby",
+  "route": 95,
+  "at": 531,
+  "key": 13,
+  "ticks": 83,
+  "ground": true
+ },
+ {
+  "label": "theatre-foyer",
+  "route": 114,
+  "at": 375,
+  "key": 13,
+  "ticks": 69,
+  "ground": true
+ },
+ {
+  "label": "theatre-row",
+  "view": 2679,
+  "weather": 3,
+  "key": 32,
+  "ticks": 69
+ },
+ {
+  "label": "theatre-stage",
+  "view": 2678,
+  "weather": 2,
+  "key": 32,
+  "ticks": 80
+ },
+ {
+  "label": "theatre-well",
+  "route": 1215,
+  "at": 46,
+  "key": 13,
+  "ticks": 70,
+  "ground": true
+ }
+]

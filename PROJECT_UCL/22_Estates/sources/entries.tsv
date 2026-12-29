@@ -1,0 +1,65 @@
+# key|site|ids|english|title|kind|grade|age|references|note
+broadcast|here|075|Here East · Broadcast Centre|原奥运转播中心|教学|B|2012 转播中心，2018 教学改造|HERE EBL HB FRIT|8–9 East Bay Lane 的校址位于原转播中心。按整座场馆外皮建模，暖色门跨指示 UCL 所在街面。OSM 的校名区只作街面参考，不能替代 6,200 m² 改造面积。
+endsleigh|north|047 101|John Adams Hall · 13–23 Endsleigh Street|恩兹利街十一联排|宿舍|A|约 1825，1964 起分批改为宿舍|JA SOL339 RES|名录与 Historic England 1078299 对齐。按共用外壳表现 13 至 23 号，14 号有独立铁架篷，15–23 号属宿舍。13 号只随同一排立面出现。
+cubitt|north|046|9–11 Endsleigh Gardens|三座相连的库比特住宅|宿舍|A|19 世纪初|EG SOL332|街名、门牌、宿舍用途相符。住宿页与设施表邮编末字母不同，不移动至共用接待处所在的 John Adams。
+gardens|north|023|Garden Halls · Cartwright Gardens|花园宿舍与休斯帕里塔|宿舍|B|2016 立面改造|GDN|校方列名与 OSM 宿舍用地吻合。按宿舍主体外环、内院及塔楼分别取样，西立面参照设计单位的浅色砖造和折转墙面。此为伦敦大学校际宿舍。
+woburn|north|148|Warburg Institute · Slade Studios|沃伯格研究所与斯莱德画室|教学|B|1958，1990 起有斯莱德画室|SOL360 MAP|画室位于沃伯格上层，南段面向 Woburn Square。取外包络并校核共同院落，叠置的 Warburg 轮廓不再建第二栋。与主楼北翼 Slade 分开。
+tavistock|north|155|31, 34 & 35 Tavistock Square|塔维斯托克广场西排屋|教学|A|约 1825–26|TV MAP U26|31 号由地图门牌锚定，34 号有 DPU 地图点，35 号按 Jill Dando Institute 校图与楼名交叉核对。32–33 号保持空白，未补造连片房屋。
+bma|north|154|BMA House · Tavistock House|英国医学会楼临广场部分|合用|B|1913–14、1923–25 及后续扩建|BMA BMAC|名录 13 号与 Camden 的 BMA House 相同。OSM 机构标记和 Tavistock House 南入口均落在此街面翼楼。仅示承载地址的外观，后院各房间归属未定。
+camley|cross|019|103 Camley Street · Urbanest|卡姆利街混合楼体|合用|B|2014 起启用|CML CAM23 CMS CMA CMP|103C 为混合开发内的校方地址。地图给住宅侧 103B，按砖造外墙与金属窗墙交替、约 4–12 层的分翼高程变化建模，不推断独立 C 栋。
+wicklow|cross|167|44 Wicklow Street · MechSpace|威克洛街机械教学空间|教学|A|竣工年未核|U26|44 号校名节点 n13584996154 落在所选封闭轮廓内，按其折角与屋面建模。与对街的耳科教学区分开。
+ear|cross|043 044 168|Ear Institute · Gray’s Inn Road / Wicklow|格雷律师学院路与威克洛街交角|教学|C|2021–23 规划资料中的西端建筑|EAR WIC OLD NUM|旧校录分别列 334–336、75、77。现表 334–336 行地址又写 332。Camden 图示院所在旧医院西端，本卡仅提供西端共用街廓形体，不分配三个门牌的具体边界。
+frances|cross|052|Frances Gardner House|弗朗西斯加德纳宿舍|宿舍|A|2004 启用|FG RES WU144|OSM name 为 Frances Quarter，同一轮廓 addr:housename 明列 Frances Gardner House，与 Wren Street 宿舍页相符。两段屋面高度以高程栅格分层。
+stone|east|014|40 Bernard Street|伯纳德街四十号|合用|B|2023 院系迁入记录|BER|校方登记这处办公地址，街面三个 40 号商户点位于同一围合体。按街角与内院整体表现，不表示全楼由 UCL 占用。
+wakefield|east|080|1 Wakefield Street|韦克菲尔德街一号|教学|A|竣工年未核|U26|OSM 具 Institute of Neurology 楼名的五层翼楼临 Wakefield Street。与对面的 2 号 Chandler House 分开。
+emerald|east|095|23–29 Emerald Street|翡翠街教育学院用房|教学|A|竣工年未核|U26|街名、门牌范围和邮编均与记录吻合。仅取狭长街面外壳。
+montague|east|117|Montague House · 10 & 11|蒙塔古街双宅|合用|A|约 1803–06|MON|设施行标题只写 11，地址包括 10 与 11。两者均在 Historic England 1322130 范围内，按两个地图轮廓和共墙表现。
+ormond|east|126|Ormond House|奥蒙德楼|合用|A|竣工年未核|U26|楼名及 Boswell Street 26–27 直接匹配，地图与校录邮编末位不同。校方只登记部分楼层。
+russell|east|140|Russell Square House|罗素广场楼|合用|B|竣工年未核|RSH OLD|10–12 号在 9 号与 Bloomsbury Mansions 13–16 之间。邮区落在同一八层街廓，地图未独立拆分，故只表现承载楼体。
+botnar|east|163|Camelia Botnar Building|卡梅利娅博特纳楼|医疗|B|竣工年未核|U26|名录为 85 Lamb’s Conduit Street。OSM 同街 Camelia Botnar Laboratories，邮编与名录有异。仅匹配街面楼体，并与南侧近名 Octav Botnar Wing 区分。
+green|west|072|62–64 Hampstead Road|汉普斯特德路药房街角|合用|A|竣工年未核|GLP|NHS 公示门牌对应 Greenlight Pharmacy，地图为 Green Light Pharmacy，白色抹灰的四层街角建筑。无室内归属推断。
+mortimer|west|119|Mortimer Market Centre|莫蒂默市场中心|医疗|B|竣工年未核|U26|OSM 地块 w1114959177 为机构范围，实体采用其内主要楼体。地图注明 Capper Street，校录沿用市场名及另一邮编。
+ifor|camden|078|Ifor Evans Hall|艾弗埃文斯宿舍|宿舍|A|1968 启用，后扩建|CAM SOL47|按公寓名、109 Camden Road 及宿舍页定位，保留围合内院与低层、较高翼楼之间的变化。
+max|camden|111|Max Rayne House|马克斯雷恩宿舍|宿舍|A|1970 启用|MX SOL47 WU118|校录、住宿页及地图楼名一致。按狭长分翼主体建模，与同址其他四栋分开。
+ann|camden|005|Ann Stephenson House|安斯蒂芬森宿舍|宿舍|A|竣工年未核|CAM|校方住宿页列为 109 号院内五栋之一，地图同名，保留斜向开间和凹折。
+neil|camden|122|Neil Sharp House|尼尔夏普宿舍|宿舍|A|竣工年未核|CAM|109 号院内同名建筑，轮廓与屋面高度区别于东侧 Ann Stephenson House。
+denys|camden|038|Denys Holland House|丹尼斯霍兰宿舍|宿舍|B|竣工年未核|CAM|地图以 Denys Holland Lodge 标注，住宿页称 House。位于同一宿舍院，保留名称差异。
+bernard|fortis|012|Bernard Johnson House|伯纳德约翰逊宿舍|宿舍|A|竣工年未核|BEN|按 78 Fortis Green、住宿页与地图同名同邮编建筑识别，保留三层尺度。
+caledonian|cal|123|New Hall · 465 Caledonian Road|卡利多尼安路新宿舍|宿舍|A|19 世纪末仓库街面，2013 宿舍|CAL NEW NEWH|同址官方宿舍与地图关系一致。保留庭院开口，以三层旧式砖拱街面和较高的退后住宅区分改造时期。
+goldsmid|victoria|054|Goldsmid House · Wilton Plaza|金斯米德宿舍|宿舍|A|2008|GLD R08|夏季住宿页写 24–36，FM 表写 34–36。地图有两片同名宿舍，一片同时具有 SW1V 1HU。只画这两片，不把整座广场当作宿舍。
+canada|wharf|022|One Canada Square|加拿大广场一号|合用|A|1991|PEL|整座塔楼作为地标背景。名录中的两层并非两栋楼，模型保留 235 m 公称高度、50 层节奏和金属棱锥顶。
+pearl|dagenham|128|PEARL|达格纳姆实验教学楼|教学|A|2022 获奖报道|PEA CAV CORTEN PCASE|同名街面形体，按地图长边及校方约十米高的空间制作折板和太阳能屋面。复合高程与公布净高不符，不以旧回波直接推断檐口。
+cave|dagenham|024|CAVE|达格纳姆配楼|教学|B|见 2024 校方项目册|CAV|OSM 与相邻项目同名配套楼，按公开轮廓做外部示意。复合高程有效点覆盖不足，外高取近似值。
+ocular|old|087 089 090 091|Institute of Ophthalmology · Bath Street|眼科研究所巴斯街楼群|医疗|B|1992 新楼启用|U26 OC92|四项均指向 11–43 Bath Street。同址 OSM 学院共用一个连续外壳；无法从街面确定 Ashton、讲堂和各分期的边界。
+moorfields|old|118|Moorfields Eye Hospital · City Road|城市路眼科医院|医疗|A|1899 迁入，后续扩建|MEH OC92|取 162 City Road 的医院主体外环和两处内院，保留临街弧形转向。全院地块不作建筑轮廓。
+wilson|shore|170|69 Wilson Street · IDEALondon|威尔逊街六十九号|合用|A|竣工年未核|U26|地图标有 69 Wilson Street 与 IDEA London，立面浅灰、浅绿色屋顶沿用地图材质标签。只表示街址。
+solar|stratford|149|Solar House · Romford Road|罗姆福德路太阳楼|合用|A|竣工年未核|OLD|按 1–9 Romford Road 与邮编匹配六层办公楼，不与邻近 1A 酒店混同。使用东校区坐标。
+royal|free|137|Royal Free Hospital|皇家自由医院|医疗|B|1974 主楼启用|U26 R74|医院范围和公示名称相符。模型分开塔楼与部分裙楼屋面，未推断 UCL 专属区域。
+pears|free|129|Pears Building|皮尔斯楼|医疗|A|2021|POND|Pond Street 的同名建筑，按 Hopkins 项目核对倾斜街面和体量，外部开间以示意为准。
+whittington|arch|166|Whittington Hospital|惠廷顿医院|医疗|B|竣工年未核|U26|采用同名医院主体多面轮廓，保留六个内院。名录的 Highgate Wing 暂不单独划界，亦不代表整院由校方使用。
+orthopaedics|stan|093|Institute of Orthopaedics · Stanmore|斯坦莫尔骨科教学区|医疗|A|竣工年未核|U26|按 OSM 学院同名复合外壳和名录院址建立两段低矮街景体量，未将医院主楼替代为该学院。
+albemarle|may|138|The Royal Institution|皇家研究院|合用|A|1799 改造，1838 另建正立面|RI|门牌及机构同名。以 13 开间、通高附柱和三层构图表现 21 Albemarle Street 街面，校方只使用部分房间。
+observatory|mill|116|UCL Observatory · Mill Hill|米尔山天文台|教学|B|1929 起，后续有扩建|ULO|院名、历史资料与地图的三段外壳对应，按弧墙和高程估计观测圆顶。三座外壳和观测设施数量不可等同。
+aberdeen|east|001|Aberdeen Mansions|肯顿街公寓|宿舍|B|竣工年未核|FM|沿用前卷同名轮廓。管理表只列一套住宅，图集只表现整栋临街外观。
+bidborough|north|015|Bidborough House|比德伯勒办公楼|合用|A|竣工年未核|FM|38–50 号与办公楼名均匹配，保留与相邻的 John Dodgson 宿舍之间的高度差。
+campbell|north|020|Campbell House East|坎贝尔东宿舍|宿舍|A|19 世纪联排，2008 完成翻修|RES SOL339 R08|按 Taviton Street 5–10 号合并宿舍轮廓，重点表现临街联排；西楼沿用前卷。
+chandler|east|028|Chandler House|钱德勒楼|教学|A|19 世纪，前医院楼|CHA|校图 2 号和地图同名大学楼，历史用途参馆史。高窗和屋面玻璃作年代提示，未重建室内。
+charles|west|030|Charles Bell House|查尔斯贝尔楼|教学|B|2016 改造报道|U26 CBR|OSM 楼名与 67–73 号相同，地图街道标签记为 Foley Street，FM 表列 Riding House Street。按共用楼体而非入口核对。
+courtauld|west|035|Courtauld Building|考陶尔德楼|教学|B|1926，2018 再启用|CRT CRC AGL|前卷对应楼名一致，地图门牌为转角另一侧 Cleveland Street 33。参改造项目说明加强近街窗跨，不推断内部使用范围。
+euston|north|049|169 Euston Road|尤斯顿路一六九号|合用|A|1999 设计，2021 起为 UCL 办公|U26 SOL332|大学用途、门牌和街名直接相符。按伦敦建筑史记述的六层构图，五层墙身上另起一层折坡屋顶。
+holborn|east|076|90 High Holborn|霍尔本高街九十号|合用|A|竣工年未核|FM|沿用门牌匹配的多层办公楼体，整栋只作街面载体。
+queen|east|083|33 Queen Square|女王广场三十三号|医疗|B|竣工年未核|FM|临广场同门牌办公轮廓，高程代表整栋而不表示各研究机构的楼层分配。
+gordon|north|096|55–59 Gordon Square|戈登广场教育学院排屋|教学|A|19 世纪排屋，具体年未核|MAP|沿用地图 55–59 的连续联排轮廓，以五组门窗和栏杆示意单元节奏。
+lighthill|cross|100|James Lighthill House|詹姆斯莱特希尔宿舍|宿舍|A|1998|SOL48 JLH|校方明确另有门房，图集只绘 Penton Rise 3 号的主体，不将门房挂接到未经核对的相邻轮廓。
+dodgson|north|102|John Dodgson House|约翰道奇森宿舍|宿舍|A|1996 由办公楼改造|RES SOL48|Bidborough Street 24–36 号与同名宿舍对应，保留较密的横向办公楼开间。
+langton|cross|105|Langton Close|兰顿宿舍|宿舍|A|1994 改作宿舍|SOL48 RES|按 Wren Street 的两段同名宿舍轮廓建模，早期用途见伦敦建筑史。与北侧 Frances Gardner 分开。
+maple|west|109|Maple House|枫树楼|合用|A|竣工年未核|U26|依大学用途与同名街角轮廓表现体量，不据楼名分配内部房间。
+prankerd|west|131|Prankerd House|普兰克德楼|宿舍|B|竣工年未核|FM|地图同名楼体覆盖 North Gower Street 195–201 号，校录写 195。按整段外壳示意。
+rubin|north|139|Rubin Building|鲁宾楼|教学|A|19 世纪街区，年代参名录|TV U26|塔维斯托克 29–30 号与 Rubin Building 同名轮廓相符。与 31、34、35 号保持真实街距。
+schafer|west|143|Schafer House|谢弗宿舍|宿舍|A|1995|SOL48 RES|宿舍与 168–182 Drummond Street 地图楼名一致。保留转角，楼面按七层建模。
+shropshire|west|146|Shropshire House|什罗普郡楼|合用|A|竣工年未核|U26|Capper Street 2–20 号、邮编及楼名吻合，依六层节奏与折面外墙补绘。
+taviton|north|156|2–4 Taviton Street|塔维顿街三宅|教学|A|19 世纪联排，具体年未核|MAP|街名与三个相邻门牌吻合，保留独立屋面、墙垛和共墙边界。
+wolfson|east|165|Wolfson Centre · Mecklenburgh Square|梅克伦堡广场沃尔夫森中心|医疗|A|竣工年未核|U26|采用临广场的同名两层教学楼外壳，区别于眼科 Wolfson。
+zayed|east|171|Zayed Centre|扎耶德中心|医疗|A|2020 报告已收录|ZAY|取 20 Guilford Street 同名高程轮廓，按 GOSH 外景资料表现密排通高竖片、玻璃带与后退基座。
+lifeboat|blakeney|016|Francis Wall Oliver Research Centre|布莱克尼旧救生艇棚|教学|A|1862，1910 用于 UCL 野外研究|FWO BLA BAH|旧站是黑色木板建筑。OSM 标有校名和 Francis Wall Oliver 名称，与相邻 1898 年的蓝色游客地标区分。依南山墙、实测高程及窄长轮廓重建外形。
+ninety|west|159|90 Tottenham Court Road|托特纳姆宫路九十号|合用|A|竣工年未核|U26|沿用旧编号对应的六层办公街面，以门牌和道路锚定。

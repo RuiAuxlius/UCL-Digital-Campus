@@ -1,0 +1,17 @@
+{
+ "source": "https://atlive-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/ATWEB-NickHareArchitects-UCL-DRGS.pdf#page=2",
+ "sha256": "5d88754bd81d72905b677a9365388dff17d218c9b8fc7faa9299a491c11ff337",
+ "photo": "https://cdn.nicholashare.co.uk/uploads/downloads/689-UCL_StudentCentre_reduced.pdf?v=1554134871#page=5",
+ "public": "https://www.ucl.ac.uk/estates/case-studies/2021/jun/ucl-student-centre",
+ "chart": "Nicholas Hare Architects / Architecture Today, sheet 2. Graphics in elevation. Counts include the short edge adjacent to the floor buildup.",
+ "candidates": 24,
+ "risers": 21,
+ "lower": 9,
+ "upper": 12,
+ "landing_in_goings": 10.00222,
+ "top_to_bottom_in_goings": 29.00222,
+ "local_pitch_to_rise": 1.96922,
+ "last_line_as_fraction": 0.58371,
+ "regular_pitch_variation": 0.01341,
+ "limitation": "The drawing is a schematic environmental section. Equalise the final rise in the study, retain the existing G and M datums, and round the landing ratio. Dimensions are design estimates."
+}

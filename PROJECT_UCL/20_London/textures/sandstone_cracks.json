@@ -1,0 +1,44 @@
+[
+  {
+    "file": "sandstone_cracks_Diffuse.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sandstone_cracks/sandstone_cracks_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/sandstone_cracks",
+    "rights": "CC0-1.0",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "mm": [
+      2000,
+      2000
+    ],
+    "sha256": "6d3f99604c85a818277150db784ac66e67a4d91ddc255dabf61b3e956564090d"
+  },
+  {
+    "file": "sandstone_cracks_Rough.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/sandstone_cracks/sandstone_cracks_rough_1k.jpg",
+    "source": "https://polyhaven.com/a/sandstone_cracks",
+    "rights": "CC0-1.0",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "mm": [
+      2000,
+      2000
+    ],
+    "sha256": "4995b3ce148ceef48ea3bc0b83a8799fd0bf38e00c75677ff2de857a7d4cbdbb"
+  },
+  {
+    "file": "sandstone_cracks_Displacement.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sandstone_cracks/sandstone_cracks_disp_2k.jpg",
+    "source": "https://polyhaven.com/a/sandstone_cracks",
+    "rights": "CC0-1.0",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "mm": [
+      2000,
+      2000
+    ],
+    "sha256": "6cfefa6461a06c2c8ddc8a4fbb56df9a0aab34db4b5c5b3429d0dc039c058158"
+  }
+]

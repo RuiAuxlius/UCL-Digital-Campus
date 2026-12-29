@@ -1,0 +1,26 @@
+{
+ "Mezzanine": {
+  "file": "Mezzanine.glb",
+  "sha256": "641604cb98f43a7bed93a00b3f7d8d53584a022f28dc84413710d4326751411b",
+  "metadata": "b927c65f39e47f43434ad609d26073add83b5b455cc9f79da771e318648c5e40",
+  "source": "9699c386147ee8b15937564abef02264e62ac0583d0f2625f6803de6208ef23b"
+ },
+ "Windows": {
+  "file": "High Windows.glb",
+  "sha256": "a5f1cac28f7e7fe91a34a4963d1bd840edd33ae6b576dced71e93fc9cc43a5c9",
+  "metadata": "b163180df5289ca1409cb8163e18f779fc8890f68bf2dc7862935ebfb9775594",
+  "source": "6866c078cec7a15d7f6bf7a06799b9fbeb2b315925dba5d5f81aaf7eaa86185c"
+ },
+ "Circle": {
+  "file": "Circle Slips.glb",
+  "sha256": "c40145c5ea785911f857f017529f80e2487e60545f3a5a663ba9975efb5f29ae",
+  "metadata": "c952ce5e03d87ae2551a3cef41236ff12ac13f33fe6ed4fbfaaa84ac1189984b",
+  "source": "ed85f2501d8a4b92f4e862622a178ca4582ca748a1ade93e8c4c5c7d1fbc63ec"
+ },
+ "Panel": {
+  "file": "House Lights.glb",
+  "sha256": "079bd10213e484a2678aa6801cb7b7aa63b6c0947a74bde3f39494ed3ef194f2",
+  "metadata": "e0f9ba2b91b16a36dd4a5caf776c69beb81ad6875827624a7566cd356db68614",
+  "source": "c84e71b555affe2bb99d88aeb9f20dd40ce5d6b3f50a3572ecbec09ec17f8525"
+ }
+}

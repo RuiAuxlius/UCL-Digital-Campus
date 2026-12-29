@@ -1,0 +1,196 @@
+{
+  "counts": {
+    "vertices": 97422,
+    "faces": 85168,
+    "triangles": 149196
+  },
+  "batches": 253,
+  "groups": {
+    "01 Five stone arches • Gordon Street": {
+      "vertices": 12634,
+      "faces": 11483,
+      "triangles": 20060
+    },
+    "02 Gower Place • masonry returns": {
+      "vertices": 11846,
+      "faces": 9675,
+      "triangles": 18020
+    },
+    "03 Six bays • white sliding sashes": {
+      "vertices": 8720,
+      "faces": 7002,
+      "triangles": 13688
+    },
+    "04 Canted bays • keyed corner bands": {
+      "vertices": 7792,
+      "faces": 6432,
+      "triangles": 12024
+    },
+    "05 Stone balcony • cast scrolls and steel outriggers": {
+      "vertices": 12026,
+      "faces": 8352,
+      "triangles": 19448
+    },
+    "06 Footbridge • cranked handrails and areaway": {
+      "vertices": 7197,
+      "faces": 6399,
+      "triangles": 11443
+    },
+    "07 Entrances • lettering and street plates": {
+      "vertices": 8470,
+      "faces": 9997,
+      "triangles": 12416
+    },
+    "08 Dentil cornice • iron balustrade": {
+      "vertices": 3484,
+      "faces": 2480,
+      "triangles": 5492
+    },
+    "09 Pediment and alternating dormer heads": {
+      "vertices": 1338,
+      "faces": 973,
+      "triangles": 2068
+    },
+    "20 Number 25 • threshold": {
+      "vertices": 1236,
+      "faces": 836,
+      "triangles": 2036
+    },
+    "21 Recessed door mat and display cases": {
+      "vertices": 3154,
+      "faces": 2535,
+      "triangles": 4248
+    },
+    "22 Hanger to café • tiled public floor": {
+      "vertices": 720,
+      "faces": 540,
+      "triangles": 1080
+    },
+    "23 Welcome • birch and orange": {
+      "vertices": 3504,
+      "faces": 4001,
+      "triangles": 6204
+    },
+    "24 Welcome area • corridor": {
+      "vertices": 3349,
+      "faces": 3501,
+      "triangles": 4967
+    },
+    "25 Mathematics • lift lobby": {
+      "vertices": 10552,
+      "faces": 9948,
+      "triangles": 13830
+    },
+    "26 Corridor coffers • opal strips": {
+      "vertices": 1400,
+      "faces": 1014,
+      "triangles": 2172
+    }
+  },
+  "zero_area": {},
+  "replacement_keys": {
+    "exact_names": 59,
+    "collections": [
+      "Union",
+      "07 Ribbed footbridge and kerb",
+      "07 Students’ Union portal"
+    ]
+  },
+  "old_route_count": 359,
+  "ground_corridors": [
+    310,
+    312,
+    313,
+    314,
+    395,
+    1023,
+    1092,
+    1094
+  ],
+  "test_radius_m": 0.26,
+  "clearance_m": {
+    "Cafe 310": {
+      "clear_radius": 1.3427,
+      "margin": 1.0827,
+      "nearest": "Stair lobby lining",
+      "xy": [
+        5.721,
+        10.558
+      ]
+    },
+    "Corner 1092": {
+      "clear_radius": 0.3961,
+      "margin": 0.1361,
+      "nearest": "Collar",
+      "xy": [
+        12.393,
+        -1.913
+      ]
+    },
+    "Hanger 312": {
+      "clear_radius": 0.446,
+      "margin": 0.186,
+      "nearest": "D handle",
+      "xy": [
+        -0.461,
+        1.218
+      ]
+    },
+    "Cafe 313": {
+      "clear_radius": 0.446,
+      "margin": 0.186,
+      "nearest": "D handle",
+      "xy": [
+        -0.461,
+        1.218
+      ]
+    },
+    "Approach 314": {
+      "clear_radius": 0.446,
+      "margin": 0.186,
+      "nearest": "D handle",
+      "xy": [
+        -0.461,
+        1.218
+      ]
+    },
+    "Exit 395": {
+      "clear_radius": 0.6804,
+      "margin": 0.4204,
+      "nearest": "Grip",
+      "xy": [
+        -1.61,
+        -1.906
+      ]
+    },
+    "Mathematics 1023": {
+      "clear_radius": 0.446,
+      "margin": 0.186,
+      "nearest": "D handle",
+      "xy": [
+        -0.461,
+        1.218
+      ]
+    },
+    "Advice 1094": {
+      "clear_radius": 0.446,
+      "margin": 0.186,
+      "nearest": "D handle",
+      "xy": [
+        -0.461,
+        1.218
+      ]
+    }
+  },
+  "camera_axis_clear_m": {
+    "2340": 24.9491,
+    "2341": 2.601,
+    "2342": 4.4522,
+    "2343": 0.7913,
+    "2344": 0.7631,
+    "2345": 1.139,
+    "2346": 1.0872,
+    "2347": 0.8344,
+    "2348": 0.5555
+  }
+}

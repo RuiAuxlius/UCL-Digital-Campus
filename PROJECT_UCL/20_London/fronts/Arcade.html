@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第二道拱　/　Jeremy Bentham Room</title>
+<link rel="stylesheet" href="arc.css">
+</head><body>
+<header>
+ <a class="id" href="Viewfinder.html#2705"><svg width="51" height="42" fill="none" stroke="currentColor" viewBox="0 0 51 42" aria-hidden="true" stroke-width="1.6">
+ <path d="M3 41V22a22 20 0 0 1 44 0v19m-38 0V22a16 14 0 0 1 32 0v19m-32-18h32M25 8v33M9 29h32M13 14l12 9 12-9M1 23h7m34 0h7"/></svg>
+ <span>PROJECT UCL<small>WILKINS BUILDING</small></span></a>
+ <nav><a href="Viewfinder.html#2703">回到电梯口</a><a href="../video/Campus/C8/index.html">一张票 ↗</a></nav>
+</header>
+<main>
+ <div class="heading"><div><div class="idx">WILKINS　 /　 STUDY 2804</div><h1>The <i>second arch</i></h1></div>
+ <span>第二道拱 <b>Jeremy Bentham Room</b></span></div>
+ <section class="layout" aria-label="对照空间与像片">
+ <div class="view">
+  <div class="mat">
+   <div id="field">
+    <img id="current" alt="从讲台向露台方向看去的三维渲染">
+    <img id="ref" alt="UCL Laws，2015 年晚宴，供研究">
+    <svg id="tracing" aria-hidden="true" preserveAspectRatio="none"></svg>
+    <div id="split"><b>‹ ›</b></div>
+    <input id="ratio" type="range" min="0" max="100" value="25" step="0.1" aria-label="拖动左右画面的分界">
+   </div>
+  </div>
+  <div class="controls">
+   <button id="left">晚宴照片</button>
+   <button id="focus" aria-pressed="false">放大拱顶</button>
+   <button id="right">讲座布置</button>
+  </div>
+  <div class="credit"><span id="legend"></span><a id="archive" target="_blank" rel="noopener">UCL Laws　/　2015 ↗</a></div>
+ </div>
+ <aside>
+  <div class="idx">01　/　THE SIDE AISLE</div>
+  <h2>从讲台望向露台</h2>
+  <p>看画面左上角。窗棂上的扇形是一道弧，白柱之间还有一道更近的拱。隔开它们的是边沁厅的侧廊。</p>
+  <div class="choose" role="group" aria-label="查看取景器">
+   <button id="photo" aria-pressed="true">照片与模型</button><button id="versions" aria-pressed="false">前后试渲</button>
+  </div>
+  <div class="links">
+   <a id="full" target="_blank" rel="noopener"></a>
+   <a id="film4">片中第四镜的变化 ↗</a>
+   <a download href="../../17_Exports/London/Workshop/Viewfinder/Jeremy%20Bentham%20Room.blend">边沁厅 · Blender ↓</a>
+  </div>
+  <p id="warning" role="status"></p>
+ </aside>
+ </section>
+ <section id="drawing" class="layout" aria-label="测量内拱">
+  <div class="box">
+   <div class="idx">02　/　THE PROFILE</div>
+   <h2>平梁改成内拱，差在哪里？</h2>
+   <div class="strip">
+    <img id="corner" alt="历史照片里的内拱细部">
+    <svg id="plot" viewBox="31 4 178 86" preserveAspectRatio="none" aria-hidden="true"></svg>
+   </div>
+   <div class="key"><span>○　照片取点</span><span>＋　投影最近点</span><label><input id="check" type="checkbox" checked> 只看复核点</label></div>
+  </div>
+  <aside>
+   <div class="choose" role="group" aria-label="叠加形状">
+    <button id="flat" aria-pressed="false">原来的平梁</button><button id="arch" aria-pressed="true">内拱</button>
+   </div>
+   <div class="figure"><strong id="rms"></strong><span>像素<br>六处复核的均方根距离</span></div>
+   <div class="spot"><select id="mark" aria-label="检查一个观测点"></select><output id="distance"></output></div>
+   <p>在 498 × 332 的发表照片上，另外 10 处轮廓和 8 个外窗位置参与拟合。两条线沿用同一台相机。建模时已看过整张照片，数值无法换算成现场尺寸精度。</p>
+  </aside>
+ </section>
+ <section id="sources">
+  <h2>照片里能看到的两跨</h2>
+  <p>这次保留<a id="plan" target="_blank" rel="noopener">平面图</a>中的柱网关系。以照片中两跨为依据，沿用到另外六跨。临电梯的一跨背后保留了墙面。新布置的吸声板和饰面参考<a id="modern" target="_blank" rel="noopener">近年的活动照片</a>。场地各时期的家具和灯光会有变化。</p>
+  <p>这组作品研究建筑空间。所引照片仅供本机对照，没有嵌入三维场景或发布包。<a href="bentham16_arc.json">阅读取点记录 ↗</a></p>
+ </section>
+</main>
+<footer><span>PROJECT UCL　 /　 BLOOMSBURY</span><a href="Horseshoe.html">下一个场地 · 观众厅 ↗</a></footer>
+<script src="arc-projection.js"></script><script src="arc.js"></script>
+</body></html>

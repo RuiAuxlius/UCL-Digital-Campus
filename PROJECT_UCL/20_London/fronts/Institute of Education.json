@@ -1,0 +1,36 @@
+{
+ "file": "Institute of Education.glb",
+ "sha256": "c29f19fe75a30b2a6e8419b1144fb43f9af5788ba8db6cd22315443da7f493b7",
+ "bytes": 7001680,
+ "foot": [
+  [
+   381.801,
+   235.8385
+  ],
+  [
+   390.85,
+   235.79
+  ],
+  [
+   390.85,
+   215.04
+  ],
+  [
+   354.7,
+   215.04
+  ],
+  [
+   354.7,
+   235.98
+  ]
+ ],
+ "yaw": 0.0,
+ "materials": 91,
+ "triangles": 451032,
+ "unique_triangles": 451032,
+ "unique_vertices": 322956,
+ "instances": 0,
+ "meshes": 316,
+ "nodes": 344,
+ "degenerates": []
+}

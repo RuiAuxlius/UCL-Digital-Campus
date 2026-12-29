@@ -1,0 +1,242 @@
+{
+  "pre_gain_db": 5.216,
+  "soft_knee_fraction": 0.00101664,
+  "levels": {
+    "i": -17.6,
+    "range": 6.2,
+    "tp": -3.6
+  },
+  "samples": 13824000,
+  "rate": 48000,
+  "peak_trim_db": -1.0,
+  "sha256": "8e8db894ebc9e4be52d989ac6c0912f61edc4a058825ce20ac233b61ff6adb6d",
+  "events": 1759,
+  "tracks": 14,
+  "midi_sha256": "097585508a7d523a681b5351fb23b6461c8ab85b19ec05262dc86a8646c87370",
+  "preview_sha256": "458bab28252539c17507af3345b7423135488774a862bb9c2678dced9f54b1a0",
+  "preview_levels": {
+    "i": -17.6,
+    "range": 6.2,
+    "tp": -3.6
+  },
+  "chapters": [
+    {
+      "title": "Rooftops and the Cruciform",
+      "frame": 1,
+      "at_s": 0,
+      "rms_dbfs": -21.123,
+      "peak_dbfs": -4.492
+    },
+    {
+      "title": "The Portico",
+      "frame": 577,
+      "at_s": 24,
+      "rms_dbfs": -18.942,
+      "peak_dbfs": -4.116
+    },
+    {
+      "title": "Reading under the dome",
+      "frame": 1153,
+      "at_s": 48,
+      "rms_dbfs": -22.769,
+      "peak_dbfs": -5.102
+    },
+    {
+      "title": "Mathematics and physics",
+      "frame": 1729,
+      "at_s": 72,
+      "rms_dbfs": -20.19,
+      "peak_dbfs": -4.27
+    },
+    {
+      "title": "The tables and the garden",
+      "frame": 2305,
+      "at_s": 96,
+      "rms_dbfs": -19.778,
+      "peak_dbfs": -4.935
+    },
+    {
+      "title": "South Gate to Darwin",
+      "frame": 2881,
+      "at_s": 120,
+      "rms_dbfs": -21.657,
+      "peak_dbfs": -6.294
+    },
+    {
+      "title": "Cases and moving parts",
+      "frame": 3457,
+      "at_s": 144,
+      "rms_dbfs": -20.152,
+      "peak_dbfs": -4.022
+    },
+    {
+      "title": "Gordon Square to Bedford Way",
+      "frame": 4033,
+      "at_s": 168,
+      "rms_dbfs": -20.706,
+      "peak_dbfs": -4.612
+    },
+    {
+      "title": "The Student Centre",
+      "frame": 4609,
+      "at_s": 192,
+      "rms_dbfs": -19.065,
+      "peak_dbfs": -3.763
+    },
+    {
+      "title": "Waterworks River",
+      "frame": 5185,
+      "at_s": 216,
+      "rms_dbfs": -21.766,
+      "peak_dbfs": -4.086
+    },
+    {
+      "title": "After lectures",
+      "frame": 5761,
+      "at_s": 240,
+      "rms_dbfs": -19.015,
+      "peak_dbfs": -3.786
+    },
+    {
+      "title": "The orchestra and the return",
+      "frame": 6337,
+      "at_s": 264,
+      "rms_dbfs": -17.573,
+      "peak_dbfs": -3.583
+    }
+  ],
+  "trim_db": [
+    0.51,
+    -0.6,
+    -0.33,
+    -0.68,
+    0.09,
+    0.29,
+    -0.2,
+    -0.48,
+    -0.69,
+    0.26,
+    -0.39,
+    -0.76,
+    -0.72,
+    0.24
+  ],
+  "overlap_samples": 6000,
+  "joins": [
+    {
+      "at_sample": 576000,
+      "max_delta": 1.938268542289734e-05,
+      "rms": 7.264000032591866e-06
+    },
+    {
+      "at_sample": 1152000,
+      "max_delta": 7.168948650360107e-05,
+      "rms": 2.793788917188067e-05
+    },
+    {
+      "at_sample": 1728000,
+      "max_delta": 4.4055283069610596e-05,
+      "rms": 1.2921312190883327e-05
+    },
+    {
+      "at_sample": 2304000,
+      "max_delta": 3.5190023481845856e-05,
+      "rms": 1.2477240488806274e-05
+    },
+    {
+      "at_sample": 2880000,
+      "max_delta": 3.714859485626221e-05,
+      "rms": 1.2358557796687819e-05
+    },
+    {
+      "at_sample": 3456000,
+      "max_delta": 2.483278512954712e-05,
+      "rms": 8.57507166074356e-06
+    },
+    {
+      "at_sample": 4032000,
+      "max_delta": 3.91937792301178e-05,
+      "rms": 1.7393347661709413e-05
+    },
+    {
+      "at_sample": 4608000,
+      "max_delta": 4.826486110687256e-05,
+      "rms": 1.3396605936577544e-05
+    },
+    {
+      "at_sample": 5184000,
+      "max_delta": 4.1054561734199524e-05,
+      "rms": 1.4196846677805297e-05
+    },
+    {
+      "at_sample": 5760000,
+      "max_delta": 2.1373387426137924e-05,
+      "rms": 7.239868864417076e-06
+    },
+    {
+      "at_sample": 6336000,
+      "max_delta": 3.40193510055542e-05,
+      "rms": 1.2214120033604559e-05
+    },
+    {
+      "at_sample": 6912000,
+      "max_delta": 5.605816841125488e-05,
+      "rms": 1.7448284779675305e-05
+    },
+    {
+      "at_sample": 7488000,
+      "max_delta": 3.430992364883423e-05,
+      "rms": 1.2474378308979794e-05
+    },
+    {
+      "at_sample": 8064000,
+      "max_delta": 2.9001384973526e-05,
+      "rms": 7.037245268293191e-06
+    },
+    {
+      "at_sample": 8640000,
+      "max_delta": 4.4329091906547546e-05,
+      "rms": 1.603249074833002e-05
+    },
+    {
+      "at_sample": 9216000,
+      "max_delta": 5.607306957244873e-05,
+      "rms": 1.5490755686187185e-05
+    },
+    {
+      "at_sample": 9792000,
+      "max_delta": 6.0945749282836914e-05,
+      "rms": 2.3262438844540156e-05
+    },
+    {
+      "at_sample": 10368000,
+      "max_delta": 1.6612932085990906e-05,
+      "rms": 4.957469172950368e-06
+    },
+    {
+      "at_sample": 10944000,
+      "max_delta": 3.6016106605529785e-05,
+      "rms": 9.378923095937353e-06
+    },
+    {
+      "at_sample": 11520000,
+      "max_delta": 6.42538070678711e-05,
+      "rms": 2.6949483071803115e-05
+    },
+    {
+      "at_sample": 12096000,
+      "max_delta": 8.364766836166382e-05,
+      "rms": 2.7028401746065356e-05
+    },
+    {
+      "at_sample": 12672000,
+      "max_delta": 8.637458086013794e-05,
+      "rms": 3.781791383516975e-05
+    },
+    {
+      "at_sample": 13248000,
+      "max_delta": 8.945167064666748e-05,
+      "rms": 2.3890101147117093e-05
+    }
+  ]
+}

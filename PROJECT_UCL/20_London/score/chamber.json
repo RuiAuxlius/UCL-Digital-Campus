@@ -1,0 +1,587 @@
+[
+ {
+  "file": "../Chamber/Strings/Cello Section/pizzT/pizzT_A2_v1_RR1.wav",
+  "unit": "vc_pz",
+  "root": 57,
+  "tuned": 56.9928,
+  "attack": 0,
+  "rate": 44100,
+  "rms": 0.0300215,
+  "duration": 2.88501,
+  "partials": [
+   56.991,
+   69.012
+  ],
+  "blob": "3e1fec71b531697030215d70a51889260324a225"
+ },
+ {
+  "file": "../Chamber/Strings/Cello Section/pizzT/pizzT_B1_v1_RR1.wav",
+  "unit": "vc_pz",
+  "root": 47,
+  "tuned": 46.8964,
+  "attack": 0,
+  "rate": 44100,
+  "rms": 0.021060467,
+  "duration": 3.36478,
+  "partials": [
+   46.882,
+   58.952,
+   65.994
+  ],
+  "blob": "a77d940699042d211e6e329d2331d95ca76842c8"
+ },
+ {
+  "file": "../Chamber/Strings/Cello Section/pizzT/pizzT_C1_v1_RR1.wav",
+  "unit": "vc_pz",
+  "root": 36,
+  "tuned": 36.01835,
+  "attack": 0,
+  "rate": 44100,
+  "rms": 0.018064518,
+  "duration": 3.13526,
+  "partials": [
+   55.051,
+   48.008,
+   67.071,
+   63.862
+  ],
+  "blob": "c075a85b166054bbb9d1f900393a76f05f10a8b1"
+ },
+ {
+  "file": "../Chamber/Strings/Cello Section/pizzT/pizzT_C3_v1_RR1.wav",
+  "unit": "vc_pz",
+  "root": 60,
+  "tuned": 60.04012,
+  "attack": 0,
+  "rate": 44100,
+  "rms": 0.025035253,
+  "duration": 2.66195,
+  "partials": [
+   60.04,
+   72.045
+  ],
+  "blob": "0e8a8a7eadd8ea2b5f009f70fd4b1c2e325ec137"
+ },
+ {
+  "file": "../Chamber/Strings/Cello Section/pizzT/pizzT_D2_v1_RR1.wav",
+  "unit": "vc_pz",
+  "root": 50,
+  "tuned": 49.96889,
+  "attack": 0,
+  "rate": 44100,
+  "rms": 0.009594646,
+  "duration": 2.73231,
+  "partials": [
+   61.985,
+   49.956,
+   52.036,
+   69.039
+  ],
+  "blob": "602ef076ef3e60774a7a9d99450fbceaa7f4d24b"
+ },
+ {
+  "file": "../Chamber/Strings/Cello Section/pizzT/pizzT_E1_v1_RR1.wav",
+  "unit": "vc_pz",
+  "root": 40,
+  "tuned": 39.91941,
+  "attack": 132,
+  "rate": 44100,
+  "rms": 0.009235581,
+  "duration": 3.18172,
+  "partials": [
+   58.985,
+   39.857,
+   42.135,
+   52.412
+  ],
+  "blob": "9678586affff8ef2973ef9da03259ba0132d1b67"
+ },
+ {
+  "file": "../Chamber/Strings/Cello Section/pizzT/pizzT_E3_v1_RR1.wav",
+  "unit": "vc_pz",
+  "root": 64,
+  "tuned": 63.96103,
+  "attack": 0,
+  "rate": 44100,
+  "rms": 0.019864583,
+  "duration": 1.93782,
+  "partials": [
+   63.962,
+   63.605,
+   75.948,
+   63.149
+  ],
+  "blob": "e25e4b7b69df776d59a8e66ce3c3203f02ca3b59"
+ },
+ {
+  "file": "../Chamber/Strings/Cello Section/pizzT/pizzT_F2_v1_RR1.wav",
+  "unit": "vc_pz",
+  "root": 53,
+  "tuned": 53.03174,
+  "attack": 0,
+  "rate": 44100,
+  "rms": 0.020821301,
+  "duration": 2.50399,
+  "partials": [
+   65.039,
+   53.022,
+   47.875,
+   50.769
+  ],
+  "blob": "65b06f53a4d2c449f38b30a22aeea6bf1ce814af"
+ },
+ {
+  "file": "../Chamber/Strings/Cello Section/pizzT/pizzT_G1_v1_RR1.wav",
+  "unit": "vc_pz",
+  "root": 43,
+  "tuned": 42.9647,
+  "attack": 0,
+  "rate": 44100,
+  "rms": 0.028848261,
+  "duration": 3.21982,
+  "partials": [
+   42.955,
+   62.014,
+   67.0
+  ],
+  "blob": "7a2e62d4053cf9d0260ededbe1b97b1963cdd1e0"
+ },
+ {
+  "file": "../Chamber/Strings/Violin Section/Pizz/VlnEns_Pizz_A3_v1_rr1.wav",
+  "unit": "vn_pz",
+  "root": 69,
+  "tuned": 69.04367,
+  "attack": 0,
+  "rate": 44100,
+  "rms": 0.010668993,
+  "duration": 0.92655,
+  "partials": [
+   69.046,
+   68.707,
+   81.112,
+   80.956
+  ],
+  "blob": "06793268b9279f7cac16e997732515851e619173"
+ },
+ {
+  "file": "../Chamber/Strings/Violin Section/Pizz/VlnEns_Pizz_B2_v1_rr1.wav",
+  "unit": "vn_pz",
+  "root": 59,
+  "tuned": 58.9837,
+  "attack": 0,
+  "rate": 44100,
+  "rms": 0.004704045,
+  "duration": 0.70771,
+  "partials": [
+   58.976,
+   64.119,
+   71.09,
+   78.058
+  ],
+  "blob": "3c5e8e9cc23e4832f7cd6e3b467e05edc8375761"
+ },
+ {
+  "file": "../Chamber/Strings/Violin Section/Pizz/VlnEns_Pizz_C4_v1_rr1.wav",
+  "unit": "vn_pz",
+  "root": 72,
+  "tuned": 72.09883,
+  "attack": 0,
+  "rate": 44100,
+  "rms": 0.039502822,
+  "duration": 0.60016,
+  "partials": [
+   71.961,
+   72.285,
+   71.658,
+   71.021
+  ],
+  "blob": "435b07a8821b1ce9bc2c3347faa2304e0075b4c7"
+ },
+ {
+  "file": "../Chamber/Strings/Violin Section/Pizz/VlnEns_Pizz_D3_v1_rr1.wav",
+  "unit": "vn_pz",
+  "root": 62,
+  "tuned": 62.06605,
+  "attack": 0,
+  "rate": 44100,
+  "rms": 0.0076997,
+  "duration": 1.58878,
+  "partials": [
+   62.071,
+   74.043,
+   61.628,
+   60.482
+  ],
+  "blob": "81edb847a315aaab80bcb96b0531554e5dcd7683"
+ },
+ {
+  "file": "../Chamber/Strings/Violin Section/Pizz/VlnEns_Pizz_E4_v1_rr1.wav",
+  "unit": "vn_pz",
+  "root": 76,
+  "tuned": 75.9609,
+  "attack": 0,
+  "rate": 44100,
+  "rms": 0.018844048,
+  "duration": 0.61946,
+  "partials": [
+   76.045,
+   75.873,
+   88.069,
+   87.814
+  ],
+  "blob": "c365d0d634fe675af05e97a90f427c8ed2152d26"
+ },
+ {
+  "file": "../Chamber/Strings/Violin Section/Pizz/VlnEns_Pizz_F#3_v1_rr1.wav",
+  "unit": "vn_pz",
+  "root": 66,
+  "tuned": 65.91076,
+  "attack": 0,
+  "rate": 44100,
+  "rms": 0.018426424,
+  "duration": 1.11891,
+  "partials": [
+   65.909,
+   66.963,
+   66.69,
+   65.522
+  ],
+  "blob": "d8da392b5c5b778897eb9bc4e1e3ccb9cef06941"
+ },
+ {
+  "file": "../Chamber/Strings/Violin Section/Pizz/VlnEns_Pizz_G2_v1_rr1.wav",
+  "unit": "vn_pz",
+  "root": 55,
+  "tuned": 54.995,
+  "attack": 0,
+  "rate": 44100,
+  "rms": 0.004359511,
+  "duration": 2.31971,
+  "partials": [
+   66.995,
+   74.113,
+   82.82
+  ],
+  "blob": "4078199c3a83b088af2374801bf02a69a34e2692"
+ },
+ {
+  "file": "../Chamber/Strings/Violin Section/Pizz/VlnEns_Pizz_G4_v1_rr1.wav",
+  "unit": "vn_pz",
+  "root": 79,
+  "tuned": 78.94495,
+  "attack": 0,
+  "rate": 44100,
+  "rms": 0.005314402,
+  "duration": 0.84308,
+  "partials": [
+   78.908,
+   57.829,
+   79.144,
+   91.002
+  ],
+  "blob": "6854ee3feb04c2ad33290768f4704dee8d73edc1"
+ },
+ {
+  "file": "../Chamber/Woodwinds/Bassoon/sus/PSBassoon_A1_v1_1.wav",
+  "unit": "fagotto",
+  "root": 45,
+  "tuned": 44.99603,
+  "attack": 2244,
+  "rate": 44100,
+  "rms": 0.04425744,
+  "duration": 8.96338,
+  "partials": [
+   68.995,
+   76.014,
+   78.684,
+   72.859
+  ],
+  "blob": "cb1109d73a34b69c08b52a2398fb0ba4b775f852"
+ },
+ {
+  "file": "../Chamber/Woodwinds/Bassoon/sus/PSBassoon_C2_v1_1.wav",
+  "unit": "fagotto",
+  "root": 48,
+  "tuned": 47.99775,
+  "attack": 924,
+  "rate": 44100,
+  "rms": 0.090124249,
+  "duration": 6.33596,
+  "partials": [
+   67.017,
+   71.998,
+   75.862,
+   59.999
+  ],
+  "blob": "10ff119e43e0785b606bd4c1586dcb62bf6be6b5"
+ },
+ {
+  "file": "../Chamber/Woodwinds/Bassoon/sus/PSBassoon_C3_v1_1.wav",
+  "unit": "fagotto",
+  "root": 60,
+  "tuned": 60.00253,
+  "attack": 1188,
+  "rate": 44100,
+  "rms": 0.110227972,
+  "duration": 8.70605,
+  "partials": [
+   72.002,
+   79.021,
+   60.003,
+   84.002
+  ],
+  "blob": "346fcf577136aac725b49419a915c92efa078d6a"
+ },
+ {
+  "file": "../Chamber/Woodwinds/Bassoon/sus/PSBassoon_D#3_v1_1.wav",
+  "unit": "fagotto",
+  "root": 63,
+  "tuned": 63.0102,
+  "attack": 12672,
+  "rate": 44100,
+  "rms": 0.109333545,
+  "duration": 8.35206,
+  "partials": [
+   75.01,
+   63.01,
+   82.03
+  ],
+  "blob": "f11eba53f3d278cb38b79af9d62b5b769393bbdd"
+ },
+ {
+  "file": "../Chamber/Woodwinds/Bassoon/sus/PSBassoon_G#3_v1_1.wav",
+  "unit": "fagotto",
+  "root": 68,
+  "tuned": 68.0014,
+  "attack": 2376,
+  "rate": 44100,
+  "rms": 0.098048531,
+  "duration": 7.91256,
+  "partials": [
+   80.001,
+   68.002,
+   87.021
+  ],
+  "blob": "9d5e0ac1c1fafd0b650e249a3fc799b9685b4d38"
+ },
+ {
+  "file": "../Chamber/Woodwinds/Bassoon/sus/PSBassoon_G2_v1_1.wav",
+  "unit": "fagotto",
+  "root": 55,
+  "tuned": 55.00435,
+  "attack": 5148,
+  "rate": 44100,
+  "rms": 0.056286983,
+  "duration": 8.44109,
+  "partials": [
+   74.024,
+   79.004,
+   55.005,
+   67.004
+  ],
+  "blob": "1802d35ea36b486169050595296b758b41b3bfc7"
+ },
+ {
+  "file": "../Chamber/Woodwinds/Clarinet/susLong/DCClar_susLong_A#2_v1_rr1_sum.wav",
+  "unit": "reed",
+  "root": 58,
+  "tuned": 58.03471,
+  "attack": 3432,
+  "rate": 44100,
+  "rms": 0.01299868,
+  "duration": 10.26957,
+  "partials": [
+   58.035,
+   77.057,
+   85.893
+  ],
+  "blob": "c02251ea67183260dd5f3b4cca97eeb0e8f23bed"
+ },
+ {
+  "file": "../Chamber/Woodwinds/Clarinet/susLong/DCClar_susLong_A#3_v1_rr1_sum.wav",
+  "unit": "reed",
+  "root": 70,
+  "tuned": 70.04933,
+  "attack": 6996,
+  "rate": 44100,
+  "rms": 0.042872291,
+  "duration": 8.91077,
+  "partials": [
+   70.049,
+   89.069
+  ],
+  "blob": "f8db827226f661779d8965737fa0850d8275be9a"
+ },
+ {
+  "file": "../Chamber/Woodwinds/Clarinet/susLong/DCClar_susLong_A#4_v1_rr1_sum.wav",
+  "unit": "reed",
+  "root": 82,
+  "tuned": 82.05105,
+  "attack": 4356,
+  "rate": 44100,
+  "rms": 0.035149831,
+  "duration": 11.21653,
+  "partials": [
+   82.05,
+   94.054,
+   106.052,
+   101.073
+  ],
+  "blob": "27315505c21685cdc911e3ae30ce8712c712da26"
+ },
+ {
+  "file": "../Chamber/Woodwinds/Clarinet/susLong/DCClar_susLong_D3_v1_rr1_sum.wav",
+  "unit": "reed",
+  "root": 62,
+  "tuned": 62.05058,
+  "attack": 5676,
+  "rate": 44100,
+  "rms": 0.032221835,
+  "duration": 12.51814,
+  "partials": [
+   62.051,
+   81.064
+  ],
+  "blob": "8f3f973a0d69c3c721f1eb8b27f208c80bd17ceb"
+ },
+ {
+  "file": "../Chamber/Woodwinds/Clarinet/susLong/DCClar_susLong_D4_v1_rr1_sum.wav",
+  "unit": "reed",
+  "root": 74,
+  "tuned": 74.03272,
+  "attack": 10956,
+  "rate": 44100,
+  "rms": 0.043511376,
+  "duration": 11.0176,
+  "partials": [
+   74.033,
+   86.033,
+   93.052
+  ],
+  "blob": "c3284691eb2dfe4f1be1b116b804a2e41062bb9c"
+ },
+ {
+  "file": "../Chamber/Woodwinds/Clarinet/susLong/DCClar_susLong_F3_v1_rr1_sum.wav",
+  "unit": "reed",
+  "root": 65,
+  "tuned": 65.01335,
+  "attack": 3696,
+  "rate": 44100,
+  "rms": 0.035401806,
+  "duration": 9.91014,
+  "partials": [
+   65.013,
+   84.032
+  ],
+  "blob": "31ac755ac1dff319c409505d26706d9851bb7e92"
+ },
+ {
+  "file": "../Chamber/Woodwinds/Clarinet/susLong/DCClar_susLong_F4_v1_rr1_sum.wav",
+  "unit": "reed",
+  "root": 77,
+  "tuned": 77.01929,
+  "attack": 4884,
+  "rate": 44100,
+  "rms": 0.026601829,
+  "duration": 11.42079,
+  "partials": [
+   77.019,
+   89.02,
+   96.038,
+   101.019
+  ],
+  "blob": "04e3a4727ee49ff915baeb65c1d32ee4e9ec37e2"
+ },
+ {
+  "file": "../Chamber/Woodwinds/Flute/susNV/LDFlute_susNV_A3_v1_1.wav",
+  "unit": "silver",
+  "root": 69,
+  "tuned": 68.99196,
+  "attack": 3168,
+  "rate": 44100,
+  "rms": 0.013298285,
+  "duration": 10.15327,
+  "partials": [
+   68.992,
+   80.992,
+   88.011
+  ],
+  "blob": "b690a4d0006b73699176dd2fab82a9249966e33b"
+ },
+ {
+  "file": "../Chamber/Woodwinds/Flute/susNV/LDFlute_susNV_A4_v1_1.wav",
+  "unit": "silver",
+  "root": 81,
+  "tuned": 81.00025,
+  "attack": 4488,
+  "rate": 44100,
+  "rms": 0.048742659,
+  "duration": 12.97528,
+  "partials": [
+   81.0
+  ],
+  "blob": "3007213aa6264efe0619c7321bf2e8df7966b0a2"
+ },
+ {
+  "file": "../Chamber/Woodwinds/Flute/susNV/LDFlute_susNV_C4_v1_1.wav",
+  "unit": "silver",
+  "root": 72,
+  "tuned": 71.99921,
+  "attack": 2772,
+  "rate": 44100,
+  "rms": 0.026431166,
+  "duration": 10.22211,
+  "partials": [
+   71.999,
+   91.019,
+   84.0
+  ],
+  "blob": "ea9cc7ff40975e8d3917c6e8fa13f67167e142f2"
+ },
+ {
+  "file": "../Chamber/Woodwinds/Flute/susNV/LDFlute_susNV_C5_v1_1.wav",
+  "unit": "silver",
+  "root": 84,
+  "tuned": 83.99964,
+  "attack": 4620,
+  "rate": 44100,
+  "rms": 0.052828521,
+  "duration": 9.30855,
+  "partials": [
+   84.0,
+   96.0
+  ],
+  "blob": "093129d6a876ce5f004279b2979894d0ed637a8d"
+ },
+ {
+  "file": "../Chamber/Woodwinds/Flute/susNV/LDFlute_susNV_E3_v1_1.wav",
+  "unit": "silver",
+  "root": 64,
+  "tuned": 63.98007,
+  "attack": 3696,
+  "rate": 44100,
+  "rms": 0.004551623,
+  "duration": 10.77587,
+  "partials": [
+   63.981,
+   75.974,
+   83.002
+  ],
+  "blob": "7a921854e39f8addf99a4dc8e4b3f27e187142c2"
+ },
+ {
+  "file": "../Chamber/Woodwinds/Flute/susNV/LDFlute_susNV_E4_v1_1.wav",
+  "unit": "silver",
+  "root": 76,
+  "tuned": 76.00101,
+  "attack": 4224,
+  "rate": 44100,
+  "rms": 0.048852079,
+  "duration": 9.69485,
+  "partials": [
+   76.001,
+   88.001
+  ],
+  "blob": "3f351c4623be881464381ac8de2c3cfef99ac646"
+ }
+]

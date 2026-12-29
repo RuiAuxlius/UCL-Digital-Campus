@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 968 598" role="img">
+<title>Gordon Square · UCL 外部轮廓核对</title>
+<desc>21 号后为 L 形独立楼，18 至 19 号后为矩形组合楼。未显示内部空间及道路。</desc>
+<style>
+ text{font:15px -apple-system,"PingFang SC",Arial,sans-serif;fill:#234047}
+ .ttl{font:27px Georgia,"Songti SC",serif}.m{fill:#537070;font-size:13px}
+ .tag{font-weight:630;letter-spacing:1px}.sq{font-weight:600;fill:white}
+ .lead{font-size:21px;font-weight:550}.num{font:15px Menlo,monospace}
+</style>
+<rect width="968" height="598" rx="10" fill="#fcfaf3"/>
+<text x="36" y="47" class="ttl">Gordon Square　·　后院两处校址</text>
+<text x="932" y="46" text-anchor="end" class="tag">A004　/　A034</text>
+<text x="38" y="78" class="m">与校图一致的方向，真北偏向右上方。灰色相邻建筑只作位置参照。</text>
+<defs><clipPath id="frame"><rect x="38" y="102" width="475" height="430"/></clipPath></defs>
+<g clip-path="url(#frame)">
+<rect width="540" height="550" fill="#efeee5"/>
+<path d="M-46.90,293.05L39.40,290.80L40.29,265.64L48.85,265.75L69.78,265.84L96.42,266.15L97.49,291.27L183.39,290.45L189.17,442.76L149.49,445.67L141.16,498.49L16.80,473.31L17.38,445.77L-7.78,444.86L-20.04,445.66L-28.25,454.25L-43.92,454.09L-45.55,386.24Z" fill="#d5d5c9" stroke="#adafa6" stroke-width="1.1"/>
+<path d="M262.90,246.01L225.20,248.00L202.31,223.34L200.29,199.40L201.91,154.95L205.04,128.69L219.98,102.60L254.45,101.27L256.43,129.87L284.36,128.31L284.40,154.21L262.37,154.87Z" fill="#d5d5c9" stroke="#adafa6" stroke-width="1.1"/>
+<path d="M16.80,473.31L-15.17,636.27L-35.67,740.76L-68.48,908.30L-94.18,1037.99L19.33,1044.44L67.20,800.18L71.46,801.03L78.36,766.00L84.25,735.91L83.06,735.67L114.81,573.02L118.68,553.22L130.75,555.62L141.16,498.49Z" fill="#d5d5c9" stroke="#adafa6" stroke-width="1.1"/>
+<path d="M361.87,138.83L362.33,112.81L348.97,112.52L313.03,111.81L313.71,77.01L346.49,77.73L462.11,80.14L461.83,96.66L460.97,140.95Z" fill="#dfddd1" stroke="#adafa6" stroke-width="1.1"/>
+<path d="M360.46,196.48L360.91,173.43L351.65,173.18L301.89,172.21L293.69,171.99L293.86,162.96L294.12,149.05L294.35,137.41L305.76,137.64L361.87,138.83L460.97,140.95L460.72,155.66L459.91,198.61Z" fill="#dfddd1" stroke="#adafa6" stroke-width="1.1"/>
+<text x="419.65" y="169.89" text-anchor="middle" class="num">23</text>
+<path d="M358.91,255.29L359.30,234.72L348.58,234.52L309.59,233.68L310.31,195.47L360.46,196.48L459.91,198.61L459.45,214.89L458.71,257.43Z" fill="#dfddd1" stroke="#adafa6" stroke-width="1.1"/>
+<text x="419.65" y="229.04" text-anchor="middle" class="num">22</text>
+<path d="M363.21,320.16L363.76,289.51L349.05,289.21L305.71,288.26L306.30,254.21L358.91,255.29L458.71,257.43L464.76,257.56L464.40,276.20L463.52,322.30Z" fill="#dfddd1" stroke="#adafa6" stroke-width="1.1"/>
+<text x="419.65" y="289.91" text-anchor="middle" class="num">21</text>
+<path d="M352.00,379.94L311.31,379.09L312.06,342.50L350.79,343.28L362.76,343.55L363.21,320.16L463.52,322.30L462.71,363.88L462.36,382.30Z" fill="#dfddd1" stroke="#adafa6" stroke-width="1.1"/>
+<text x="419.65" y="358.59" text-anchor="middle" class="num">20</text>
+<path d="M352.11,439.77L309.27,438.59L310.03,396.99L344.61,397.68L351.62,397.88L352.00,379.94L462.36,382.30L461.63,422.21L460.84,441.48Z" fill="#dfddd1" stroke="#adafa6" stroke-width="1.1"/>
+<text x="419.65" y="417.41" text-anchor="middle" class="num">19</text>
+<path d="M351.31,496.00L307.31,495.30L307.86,457.21L343.25,457.77L351.86,457.92L352.11,439.77L460.84,441.48L460.24,480.79L459.99,497.80Z" fill="#dfddd1" stroke="#adafa6" stroke-width="1.1"/>
+<text x="419.65" y="475.46" text-anchor="middle" class="num">18</text>
+<path d="M353.51,558.41L307.01,557.59L307.17,546.26L271.38,545.66L271.86,535.11L268.27,532.31L266.46,527.42L266.89,521.88L269.31,517.92L271.88,515.09L271.89,504.91L307.74,505.44L307.52,519.48L350.97,520.16L351.31,496.00L459.99,497.80L459.41,543.65L459.19,560.10Z" fill="#dfddd1" stroke="#adafa6" stroke-width="1.1"/>
+<text x="97.5" y="362.0" class="tag" text-anchor="middle">MRC</text>
+<path d="M221.57,269.44L223.18,322.98L284.82,321.29L284.05,296.15L268.15,296.52L267.25,268.21Z" fill="#0f615c" stroke="#0f615c" stroke-width="1.1"/>
+<text x="249.6" y="302.5" class="sq" text-anchor="middle">01</text>
+<path d="M206.22,394.74L206.20,442.93L206.19,481.15L268.15,481.41L280.42,481.42L280.50,395.04Z" fill="#a14f2a" stroke="#a14f2a" stroke-width="1.1"/>
+<text x="243.4" y="443.1" class="sq" text-anchor="middle">02</text>
+<text transform="translate(492 227) rotate(90)" class="tag">GORDON SQUARE</text>
+<g transform="translate(86 171) rotate(34.3)">
+<path fill="#345a5a" d="M0,-28L9,12 0,6 -9,12Z"/>
+<text text-anchor="middle" y="-34" class="num">N</text></g>
+<rect x="48" y="477" width="122" height="43" fill="#fcfaf3" opacity=".9"/>
+<path d="M65 501v7h85v-7M107.5 504v4" fill="none" stroke="#345a5a" stroke-width="2"/>
+<text x="65" y="497" class="m">0</text>
+<text x="150" y="497" class="m" text-anchor="end">10 m</text>
+</g>
+<g transform="translate(548 120)">
+<text style="fill:#0f615c" class="tag">01　·　A004　 /　外壳对应较强</text>
+<text y="36" class="lead">21 号后　Anechoic Room</text>
+<text y="71">L 形，保留靠近排屋一侧的缺角。</text>
+<text y="108" class="num">w875290550</text>
+<text y="137">39.4 m²　·　P50 ≈ 7.45 m</text>
+<path d="M0 176H384" stroke="#d9dace"/>
+<text y="216" style="fill:#a14f2a" class="tag">02　·　A034　 /　组合外壳</text>
+<text y="252" class="lead">18–19 号后　Hut 34</text>
+<text y="287">单层组合房。不能据外墙划分房间。</text>
+<text y="324" class="num">w875290549</text>
+<text y="353">88.8 m²　·　P50 ≈ 3.57 m</text>
+<text y="401" class="m">P50 为轮廓内有效相对高度的中位数。</text>
+</g>
+<text x="38" y="570" class="m">© OpenStreetMap contributors · ODbL 1.0　 /　© Environment Agency 2022 · OGL v3　 /　Contains OS data © Crown copyright and database right.</text>
+</svg>

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark"><title>Flagstones · UCL 一镜到底</title>
+<link rel="stylesheet" href="footsteps.css"></head>
+<body>
+<header><a class="id" href="../fronts/South.html">
+ <svg width="38" height="29" viewBox="0 0 39 29" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+  <path d="M2 28V11h35v17M0 8h39M12 8a7.5 7.5 0 0115 0M19.5 0v-1M7 11v17m5-17v17m15-17v17m5-17v17M0 28h13m13 0h13"/>
+ </svg><span>PROJECT UCL<small>BLOOMSBURY</small></span></a>
+<nav><a href="../fronts/South.html">三维导览 ↗</a><a href="Share/index.html">短片与文案 ↗</a></nav></header>
+<main>
+<div class="lead">
+ <div><h1 lang="en">Flag<i>stones</i></h1><h2>从高尔街到托灵顿广场</h2></div>
+ <p class="tag">ONE CONTINUOUS TAKE　<em></em>　03′04″</p>
+</div>
+<section class="stage">
+ <div class="screen">
+ <video id="screen" controls playsinline preload="metadata" src="Flagstones 4K.mp4" aria-label="一镜到底穿过 UCL 南区" poster="Steps/cover.jpg"></video>
+ <div class="mixer">
+  <div role="group" aria-label="切换声音">
+   <button type="button" id="score" aria-pressed="true"><svg viewBox="0 0 24 21" aria-hidden="true"><path d="M2 9v3m5-7v12m5-16v19M17 8v5m5-7v9"/></svg>配乐与脚步</button>
+   <button type="button" id="room" aria-pressed="false">只听环境声</button>
+  </div>
+  <a href="Flagstones 4K.mp4" download>下载 4K 双音轨 ↓</a>
+ </div>
+ <audio id="audio" preload="metadata" src="Steps/Courtyard.m4a"></audio>
+ <p id="alert" role="status" hidden></p>
+ </div>
+ <aside>
+  <div class="meta"><span id="index">01 / 10</span><span id="clock">00′00″</span></div>
+  <h3 lang="en" id="place">Gower Street</h3>
+  <div class="here"><a id="angle" href="../fronts/South.html#cam-2400">高尔街 · 对照 ↗</a><span><b id="distance">0.0</b> / <span id="total">226.1</span> m</span></div>
+  <div class="plan">
+   <svg id="plan" viewBox="57 -17 198 100" role="img" aria-label="路线图，北朝左，实线为走过的路。点沿线任意位置可跳转">
+    <defs><clipPath id="box"><rect x="62" y="-13" width="187" height="91" rx="1"/></clipPath></defs>
+    <g clip-path="url(#box)">
+     <g id="walls"></g>
+     <path d="M61 73H237 Q243 73 243 67V-14" fill="none" stroke="#607572" stroke-dasharray="2 1" stroke-width=".42"/>
+     <g id="street"><text x="118" y="71">GOWER STREET</text><text x="151" y="1">MALET PLACE</text><text x="241" y="57" transform="rotate(-90 241 57)">TORRINGTON PL</text></g>
+     <g id="names"><text x="87" y="56">Anatomy</text><text x="177" y="59">Darwin</text><text x="170" y="21">Making</text><text x="128" y="26">Petrie</text><text x="93" y="-1">Arch</text></g>
+     <path id="way" stroke="#adc4bd" stroke-dasharray="1.1 1.8" stroke-width="1.05" fill="none"/>
+     <path id="done" fill="none" stroke="#ffc278" stroke-width="1.43" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/>
+     <g id="marks"></g>
+     <g id="eye"><path d="M0 0 L-10 -16 Q0 -23 10 -16 Z" fill="#ffb455" opacity=".27"/><path d="M0 0V-13" stroke="#ffc278" stroke-width=".86" fill="none"/><circle r="3.14" stroke="#fff8e7" stroke-width="1.1" fill="#cf6824"/></g>
+    </g>
+    <path d="M70 -9h14m-14 0 6-2-1.4 2 1.4 2Z M215 77h20m-20-2v2m20 0v-2" stroke="currentColor" stroke-width=".58" fill="currentColor"/>
+    <g id="scale"><text x="64" y="-7.4">N</text><text x="198" y="78.7">20 m</text></g>
+   </svg>
+   <div class="key"><span>点路线跳转</span><a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a></div>
+  </div>
+  <div class="steps"><button type="button" id="prev">← 上一段</button><button type="button" id="next">下一段 →</button></div>
+ </aside>
+</section>
+<section class="chapters" aria-label="十个停靠点">
+ <p class="tag">ALONG THE WAY <em></em> 10 STOPS</p><div id="chapters"></div>
+</section>
+<div class="notes"><p>镜头沿模型里的步行路线连续走过两扇门。想听砖拱下的回声，切到「只听环境声」。场景、声音和人群经过创作处理。路线长度按三维模型计算。</p>
+ <a href="../score/Flagstones.m4a" download>原声曲 · Flagstones ↓</a></div>
+</main>
+<footer><span>BLOOMSBURY　 /　 015</span><a href="Share/index.html#byline">素材与署名 ↗</a><a href="#screen">回到影片 ↑</a></footer>
+<script src="../fronts/SouthMap.js"></script><script src="Steps/positions.js"></script><script src="footsteps.js"></script></body></html>

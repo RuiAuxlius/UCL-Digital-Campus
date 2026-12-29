@@ -1,0 +1,616 @@
+{
+ "meter_controls": {
+  "mono": {
+   "i": -23.0103,
+   "range": 2.219,
+   "tp": -20.0,
+   "peak": [
+    -20.0,
+    -300.0,
+    -300.0,
+    -300.0,
+    -300.0,
+    -300.0
+   ]
+  },
+  "stereo": {
+   "i": -20.0,
+   "range": 2.219,
+   "tp": null,
+   "peak": []
+  },
+  "rear": {
+   "i": -19.1901,
+   "range": 2.219,
+   "tp": null,
+   "peak": []
+  }
+ },
+ "pressure": "Directional energy on 24 azimuth sectors by six elevation rings, three frequency groups, 1 ms windows. Authorial balance of acoustic perspectives.",
+ "master": "5bc319806b0dafdb51ff09cb22875d8c37ec72397d5d0b70fe36e945cce9527b",
+ "film": "ce454add09ec1b24b497773d61f0119ddc5ade14e149e4e1104ddcd669dc20b6",
+ "bins": "d40947df099994491d25a2fc395d10b3e755eb00720cc5a75d8af0cf43b62ac9",
+ "timing": "3bd05551f2ce4829aa5b92f3c89f6241f8f9ae2bff057411b62fb36324ae366d",
+ "mapping": {
+  "pit": {
+   "grand": {
+    "angle_deg": 12.659,
+    "blocked": true,
+    "delay_smp": 803.5183,
+    "relative_covariance_error": 1.247032103553899e-16
+   },
+   "cello": {
+    "angle_deg": -73.471,
+    "blocked": false,
+    "delay_smp": 716.1827,
+    "relative_covariance_error": 1.306178507219768e-16
+   },
+   "violin": {
+    "angle_deg": -76.004,
+    "blocked": false,
+    "delay_smp": 512.9722,
+    "relative_covariance_error": 1.3569045000509447e-16
+   },
+   "viola": {
+    "angle_deg": -43.784,
+    "blocked": false,
+    "delay_smp": 357.4157,
+    "relative_covariance_error": 1.2457530893671613e-16
+   },
+   "horn": {
+    "angle_deg": 84.461,
+    "blocked": false,
+    "delay_smp": 234.4094,
+    "relative_covariance_error": 9.364055128860571e-17
+   },
+   "flute": {
+    "angle_deg": 97.386,
+    "blocked": false,
+    "delay_smp": 300.6524,
+    "relative_covariance_error": 1.1281281266853746e-16
+   },
+   "reed": {
+    "angle_deg": 150.867,
+    "blocked": false,
+    "delay_smp": 236.7173,
+    "relative_covariance_error": 1.1752447251659398e-16
+   },
+   "drums": {
+    "angle_deg": -50.23,
+    "blocked": true,
+    "delay_smp": 968.1137,
+    "relative_covariance_error": 1.1544955972161014e-16
+   },
+   "keyboard": {
+    "angle_deg": 21.52,
+    "blocked": true,
+    "delay_smp": 316.6397,
+    "relative_covariance_error": 1.0954721760010307e-16
+   },
+   "stage": {
+    "angle_deg": -9.311,
+    "blocked": false,
+    "delay_smp": 436.701,
+    "relative_covariance_error": 1.124591199887233e-16
+   },
+   "lift": {
+    "angle_deg": -88.251,
+    "blocked": false,
+    "delay_smp": 287.3866,
+    "relative_covariance_error": 1.2941123592545224e-16
+   },
+   "chair": {
+    "angle_deg": 163.007,
+    "blocked": false,
+    "delay_smp": 519.0801,
+    "relative_covariance_error": 1.1852238287697916e-16
+   }
+  },
+  "stalls": {
+   "grand": {
+    "angle_deg": 2.515,
+    "blocked": false,
+    "delay_smp": 1528.8688,
+    "relative_covariance_error": 1.15936464744165e-16
+   },
+   "cello": {
+    "angle_deg": -31.686,
+    "blocked": true,
+    "delay_smp": 1045.526,
+    "relative_covariance_error": 1.2822412990662476e-16
+   },
+   "violin": {
+    "angle_deg": -19.123,
+    "blocked": true,
+    "delay_smp": 971.2041,
+    "relative_covariance_error": 1.1220370407054853e-16
+   },
+   "viola": {
+    "angle_deg": -6.057,
+    "blocked": false,
+    "delay_smp": 1063.5815,
+    "relative_covariance_error": 1.3419006389894925e-16
+   },
+   "horn": {
+    "angle_deg": 22.368,
+    "blocked": false,
+    "delay_smp": 1137.5646,
+    "relative_covariance_error": 1.1448911437025665e-16
+   },
+   "flute": {
+    "angle_deg": 26.835,
+    "blocked": false,
+    "delay_smp": 1154.2048,
+    "relative_covariance_error": 1.1593820227543913e-16
+   },
+   "reed": {
+    "angle_deg": 28.627,
+    "blocked": true,
+    "delay_smp": 1010.939,
+    "relative_covariance_error": 1.3290426483696683e-16
+   },
+   "drums": {
+    "angle_deg": -29.666,
+    "blocked": false,
+    "delay_smp": 1286.1323,
+    "relative_covariance_error": 1.501538713665084e-16
+   },
+   "keyboard": {
+    "angle_deg": 10.485,
+    "blocked": true,
+    "delay_smp": 1265.4903,
+    "relative_covariance_error": 1.2214839680436546e-16
+   },
+   "stage": {
+    "angle_deg": 1.494,
+    "blocked": false,
+    "delay_smp": 1170.5699,
+    "relative_covariance_error": 1.2143812444359464e-16
+   },
+   "lift": {
+    "angle_deg": -0.83,
+    "blocked": true,
+    "delay_smp": 960.9764,
+    "relative_covariance_error": 1.4063358793896259e-16
+   },
+   "chair": {
+    "angle_deg": 45.435,
+    "blocked": false,
+    "delay_smp": 790.0929,
+    "relative_covariance_error": 1.3171352304678662e-16
+   }
+  },
+  "circle": {
+   "grand": {
+    "angle_deg": 2.277,
+    "blocked": false,
+    "delay_smp": 1780.3013,
+    "relative_covariance_error": 1.240612523141525e-16
+   },
+   "cello": {
+    "angle_deg": -26.965,
+    "blocked": false,
+    "delay_smp": 1378.5866,
+    "relative_covariance_error": 1.0784476858487966e-16
+   },
+   "violin": {
+    "angle_deg": -16.02,
+    "blocked": false,
+    "delay_smp": 1325.7834,
+    "relative_covariance_error": 1.152040969936023e-16
+   },
+   "viola": {
+    "angle_deg": -5.235,
+    "blocked": false,
+    "delay_smp": 1490.4137,
+    "relative_covariance_error": 1.2743433789948904e-16
+   },
+   "horn": {
+    "angle_deg": 19.501,
+    "blocked": false,
+    "delay_smp": 1526.714,
+    "relative_covariance_error": 1.1810950294895526e-16
+   },
+   "flute": {
+    "angle_deg": 23.457,
+    "blocked": false,
+    "delay_smp": 1546.0063,
+    "relative_covariance_error": 1.1141624816565314e-16
+   },
+   "reed": {
+    "angle_deg": 24.162,
+    "blocked": false,
+    "delay_smp": 1344.7316,
+    "relative_covariance_error": 1.2167534723219103e-16
+   },
+   "drums": {
+    "angle_deg": -26.32,
+    "blocked": false,
+    "delay_smp": 1652.2264,
+    "relative_covariance_error": 1.3474098040493376e-16
+   },
+   "keyboard": {
+    "angle_deg": 9.136,
+    "blocked": false,
+    "delay_smp": 1583.0487,
+    "relative_covariance_error": 1.0900127251177236e-16
+   },
+   "stage": {
+    "angle_deg": 1.298,
+    "blocked": false,
+    "delay_smp": 1447.2733,
+    "relative_covariance_error": 1.393838314473333e-16
+   },
+   "lift": {
+    "angle_deg": -0.733,
+    "blocked": true,
+    "delay_smp": 1453.7186,
+    "relative_covariance_error": 1.1774427766900458e-16
+   },
+   "chair": {
+    "angle_deg": 37.969,
+    "blocked": false,
+    "delay_smp": 1125.0403,
+    "relative_covariance_error": 1.3344612083337617e-16
+   }
+  }
+ },
+ "order": [
+  "FL",
+  "FR",
+  "FC",
+  "LFE",
+  "BL",
+  "BR"
+ ],
+ "positions": [
+  {
+   "shot": "The stalls",
+   "frames": [
+    1,
+    72
+   ],
+   "score": -28.487,
+   "fx": -53.466,
+   "difference": 24.979
+  },
+  {
+   "shot": "Changeover",
+   "frames": [
+    73,
+    144
+   ],
+   "score": -22.107,
+   "fx": -48.393,
+   "difference": 26.286
+  },
+  {
+   "shot": "As the deck descends",
+   "frames": [
+    145,
+    288
+   ],
+   "score": -19.74,
+   "fx": -37.059,
+   "difference": 17.32
+  },
+  {
+   "shot": "The well",
+   "frames": [
+    289,
+    360
+   ],
+   "score": -19.515,
+   "fx": -49.882,
+   "difference": 30.366
+  },
+  {
+   "shot": "An orchestra",
+   "frames": [
+    361,
+    432
+   ],
+   "score": -18.392,
+   "fx": -51.441,
+   "difference": 33.05
+  },
+  {
+   "shot": "Rosin",
+   "frames": [
+    433,
+    504
+   ],
+   "score": -22.773,
+   "fx": -53.306,
+   "difference": 30.534
+  },
+  {
+   "shot": "A breath",
+   "frames": [
+    505,
+    576
+   ],
+   "score": -20.77,
+   "fx": -54.602,
+   "difference": 33.832
+  },
+  {
+   "shot": "The standby",
+   "frames": [
+    577,
+    648
+   ],
+   "score": -20.519,
+   "fx": -53.683,
+   "difference": 33.164
+  },
+  {
+   "shot": "Crescent",
+   "frames": [
+    649,
+    720
+   ],
+   "score": -19.206,
+   "fx": -53.042,
+   "difference": 33.836
+  },
+  {
+   "shot": "A red edge",
+   "frames": [
+    721,
+    792
+   ],
+   "score": -18.473,
+   "fx": -52.916,
+   "difference": 34.444
+  },
+  {
+   "shot": "Two pages",
+   "frames": [
+    793,
+    864
+   ],
+   "score": -19.388,
+   "fx": -52.989,
+   "difference": 33.601
+  },
+  {
+   "shot": "Balance rail",
+   "frames": [
+    865,
+    936
+   ],
+   "score": -17.63,
+   "fx": -50.555,
+   "difference": 32.926
+  },
+  {
+   "shot": "Half light",
+   "frames": [
+    937,
+    1008
+   ],
+   "score": -27.766,
+   "fx": -55.892,
+   "difference": 28.127
+  }
+ ],
+ "deliveries": {
+  "effects": {
+   "file": "Foley.flac",
+   "sha256": "5b88504dbeb208f2b02bec7938b24a154ef85cf8228ed2e7cde4d27da3385196",
+   "levels": {
+    "samples": 2016000,
+    "i": -43.8471,
+    "range": 18.083,
+    "tp": -23.9426,
+    "peak": [
+     -23.9426,
+     -24.0979
+    ]
+   }
+  },
+  "stereo": {
+   "mixes": {
+    "flac": {
+     "file": "Screen.flac",
+     "sha256": "a9108e349d67450d774ef8131f3c16eb80b294c1c6ede68f474cd0a15868c012",
+     "levels": {
+      "samples": 2016000,
+      "i": -17.6,
+      "range": 5.293,
+      "tp": -4.166,
+      "peak": [
+       -4.166,
+       -4.4546
+      ]
+     }
+    },
+    "m4a": {
+     "file": "Screen.m4a",
+     "sha256": "f3eddb70c1976facb984e125ce2c081c3bf0fd8abbc52c54320709e9364bea2b",
+     "levels": {
+      "samples": 2016000,
+      "i": -17.6041,
+      "range": 5.296,
+      "tp": -4.1638,
+      "peak": [
+       -4.1638,
+       -4.4655
+      ]
+     }
+    }
+   },
+   "role": "stereo",
+   "pre": {
+    "i": -17.6198,
+    "range": 5.293,
+    "tp": -4.1859,
+    "peak": [
+     -4.1859,
+     -4.4744
+    ]
+   },
+   "gain_db": 0.01980000000000004,
+   "layout": "stereo",
+   "frames": 2016000,
+   "channels": 2,
+   "lossless_max_error": 1.1897282092832029e-07,
+   "mean": [
+    1.92399358465558e-06,
+    -7.676909130717081e-07
+   ],
+   "rms_dbfs": [
+    -19.7647,
+    -20.6156
+   ],
+   "peak_dbfs": [
+    -4.1685,
+    -4.4545
+   ],
+   "corr": [
+    [
+     1.0,
+     0.5928
+    ],
+    [
+     0.5928,
+     1.0
+    ]
+   ]
+  },
+  "spatial": {
+   "mixes": {
+    "flac": {
+     "file": "Theatre 5.1.flac",
+     "sha256": "071acee4d75aedee09fdfc2a476318a9564820846ec0f5468d12268269097cd2",
+     "levels": {
+      "samples": 2016000,
+      "i": -18.75,
+      "range": 5.068,
+      "tp": -7.5553,
+      "peak": [
+       -7.5553,
+       -8.7945,
+       -9.2074,
+       -35.2694,
+       -13.4008,
+       -10.2978
+      ]
+     }
+    },
+    "m4a": {
+     "file": "Theatre 5.1.m4a",
+     "sha256": "e0674b850764c82796a4cf7248a159c5f25937aabc2ac288bbc84dd6ba1984bf",
+     "levels": {
+      "samples": 2016000,
+      "i": -18.7835,
+      "range": 5.061,
+      "tp": -7.6861,
+      "peak": [
+       -7.6861,
+       -8.794,
+       -9.2104,
+       -35.2631,
+       -13.5402,
+       -10.3028
+      ]
+     }
+    }
+   },
+   "role": "surround",
+   "pre": {
+    "i": -16.6105,
+    "range": 5.068,
+    "tp": -5.4158,
+    "peak": [
+     -5.4158,
+     -6.655,
+     -7.0679,
+     -33.1299,
+     -11.2613,
+     -8.1583
+    ]
+   },
+   "gain_db": -2.1395000000000017,
+   "layout": "5.1",
+   "frames": 2016000,
+   "channels": 6,
+   "lossless_max_error": 1.1897645180170002e-07,
+   "mean": [
+    1.2437027716447437e-06,
+    -4.808235736120315e-07,
+    -4.3039343186787195e-08,
+    -5.60978457095131e-08,
+    -9.337936838467916e-08,
+    -1.3764533731672499e-07
+   ],
+   "rms_dbfs": [
+    -22.9957,
+    -24.0256,
+    -28.2436,
+    -54.5303,
+    -29.7769,
+    -26.9623
+   ],
+   "peak_dbfs": [
+    -7.5649,
+    -8.7952,
+    -9.2093,
+    -35.2694,
+    -13.4034,
+    -10.2978
+   ],
+   "corr": [
+    [
+     1.0,
+     0.5008,
+     0.3494,
+     -0.1124,
+     0.1676,
+     -0.0213
+    ],
+    [
+     0.5008,
+     1.0,
+     0.4066,
+     -0.0955,
+     0.0749,
+     0.1212
+    ],
+    [
+     0.3494,
+     0.4066,
+     1.0,
+     -0.0597,
+     0.0938,
+     0.0482
+    ],
+    [
+     -0.1124,
+     -0.0955,
+     -0.0597,
+     1.0,
+     -0.0235,
+     -0.0186
+    ],
+    [
+     0.1676,
+     0.0749,
+     0.0938,
+     -0.0235,
+     1.0,
+     0.3521
+    ],
+    [
+     -0.0213,
+     0.1212,
+     0.0482,
+     -0.0186,
+     0.3521,
+     1.0
+    ]
+   ]
+  }
+ }
+}

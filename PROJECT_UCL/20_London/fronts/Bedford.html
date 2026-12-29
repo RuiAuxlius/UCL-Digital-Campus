@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bedford Landing · 一段楼梯有多宽</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#173534;background:#f4f2e9;font:16px/1.65 -apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif}a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.26em}main{width:min(93%,1250px);margin:0 auto}nav,footer{display:flex;flex-wrap:wrap;justify-content:space-between;padding:1.15rem 0;gap:1rem;font-size:.88rem}nav{border-bottom:1px solid #b2bcb1}footer{border-top:1px solid #b2bcb1;margin:3.4rem 0}article{display:grid;grid-template-columns:1.85fr 1fr;gap:4.4%;align-items:center;margin:3.7vw 0}figure{margin:0}section{position:relative;aspect-ratio:4/3;overflow:hidden;--cut:43%;background:#1d302d;cursor:ew-resize}img,section input,section i{position:absolute;inset:0;width:100%;height:100%}img{object-fit:cover}.b{clip-path:inset(0 calc(100% - var(--cut)) 0 0)}section i{left:var(--cut);width:2px;background:white;filter:drop-shadow(0 0 .25rem #34301d)}section i:after{position:absolute;content:'↔';font:600 1.4rem/2.12rem Georgia,sans-serif;text-align:center;width:2.25rem;height:2.25rem;left:-1.125rem;top:47%;border-radius:3rem;background:white}section input{appearance:none;opacity:0;margin:0;cursor:ew-resize}section:focus-within{outline:3px solid #9b391b;outline-offset:3px}figcaption{display:flex;justify-content:space-between;align-items:center;margin:.7rem 0 0;gap:.45rem;font-size:.82rem;color:#4c6259}button{cursor:pointer;color:inherit;font:inherit;padding:.35rem .56rem;background:transparent;border:1px solid #97a496}button:hover{background:#173534;color:#fff}h1{margin:.45rem 0 1.15rem;font:400 clamp(2.25rem,4.65vw,4.5rem)/1.02 Georgia,serif;letter-spacing:-.04em}h2{font-size:1.24rem}small{letter-spacing:.16em;color:#a04025;font-weight:600}p{margin:.85rem 0}aside p:nth-last-child(2){color:#455f59;font-size:.88rem}.cap{margin-top:1.37rem;text-decoration:none;display:inline-block;background:#173534;color:ivory;padding:.67rem .87rem}footer a{margin-right:1rem}@media(max-width:800px){article{display:flex;flex-direction:column;gap:2rem;margin:1.3rem 0}aside,figure{width:100%}figcaption{font-size:.76rem}button{padding:.37rem}.guide{display:none}}
+</style></head><body><main>
+<nav><a href="WalkingIn.html">←　Walking In</a><div>UCL　/　IOE　/　20 Bedford Way</div></nav>
+<article><figure>
+<section id="pair"><img alt="按一张照片推算，净宽 3.44 米" src="../proofs/WalkingIn/Bedford/Bedford-1.png"><img class="b" alt="014 版楼梯净宽 4.997 米" src="../proofs/WalkingIn/Bedford/Bedford-2.png"><i></i>
+<input aria-label="原模型所占比例" type="range" value="43" min="0" max="100" step=".2" id="split"></section>
+<figcaption><button data-cut="100">原模型　4.997 m</button><button data-cut="50">并看</button><span class="guide">拖动分界线或按方向键</span><button data-cut="0">照片推算　3.44 m</button></figcaption>
+</figure>
+<aside><small>LEVEL 3　 /　 06 STEPS</small><h1>Bedford<br>Landing</h1>
+<h2>同一台相机，两种楼梯宽度</h2>
+<p>看右侧栏杆和最后一级台阶。调整楼梯跨度后，栏杆会挡住不同位置的前台和门框。两幅图都由 Blender 在相同灯光下渲染。</p>
+<p>按级高 148 毫米、踏面进深 300 毫米推算，3.44 米这一版更符合<a rel="noreferrer" href="https://www.accessable.co.uk/ucl/access-guides/institute-of-education-bedford-way-20">入口照片</a>里九个角点的相对位置。</p>
+<p>照片缺少独立比例尺。两种宽度均为建模假设。这个小工程在独立场景中保存两个方案，校园和影片仍采用原模型。</p>
+<a class="cap" href="../../17_Exports/London/Workshop/Bedford%20Landing.blend">打开双场景工程　↗</a></aside></article>
+<footer><div><a href="Bedford.md">推算方法与误差</a><a href="entrance_fit.json">拟合记录</a></div><a href="../logs/BedfordLanding.json">走线与踏步检查 ↗</a></footer>
+</main><script>
+const pair=document.getElementById('pair'),split=document.getElementById('split')
+function cut(v){split.value=v;pair.style.setProperty('--cut',v+'%')}
+split.oninput=()=>cut(split.value)
+document.querySelectorAll('[data-cut]').forEach(b=>b.onclick=()=>cut(b.dataset.cut))
+cut(split.value)
+</script></body></html>

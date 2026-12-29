@@ -1,0 +1,44 @@
+[
+  {
+    "file": "concrete_floor_worn_02_Diffuse.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_floor_worn_02/concrete_floor_worn_02_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/concrete_floor_worn_02",
+    "rights": "CC0-1.0",
+    "authors": {
+      "Dimitrios Savva": "All"
+    },
+    "mm": [
+      1999.9996423721313,
+      1999.9996423721313
+    ],
+    "sha256": "78b3a3431d2803508cbcb683195c31d74af26d895cc17f708007f6b46c52b740"
+  },
+  {
+    "file": "concrete_floor_worn_02_Rough.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_worn_02/concrete_floor_worn_02_rough_1k.jpg",
+    "source": "https://polyhaven.com/a/concrete_floor_worn_02",
+    "rights": "CC0-1.0",
+    "authors": {
+      "Dimitrios Savva": "All"
+    },
+    "mm": [
+      1999.9996423721313,
+      1999.9996423721313
+    ],
+    "sha256": "3035395368dc4e1e23424f566bac0cb21326fa42a4a9af7031e5467d4ba42150"
+  },
+  {
+    "file": "concrete_floor_worn_02_Displacement.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_floor_worn_02/concrete_floor_worn_02_disp_2k.jpg",
+    "source": "https://polyhaven.com/a/concrete_floor_worn_02",
+    "rights": "CC0-1.0",
+    "authors": {
+      "Dimitrios Savva": "All"
+    },
+    "mm": [
+      1999.9996423721313,
+      1999.9996423721313
+    ],
+    "sha256": "eddd4e4291544df27f0a089ea24bf1e472880e201d92c75a6d2928007dde0908"
+  }
+]

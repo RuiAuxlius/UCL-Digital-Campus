@@ -1,0 +1,354 @@
+{
+  "observed_features_in_order": [
+    "brass rail",
+    "gold cap",
+    "pin light level",
+    "lower walnut edge"
+  ],
+  "base_z_m": 6.748,
+  "method": "Six photographed fascia endpoints on the negative-X return. Heights come from v at plan XY and a calibrated pinhole view. The camera fit uses only horizontal u of these points. The sampled lamp line is extrapolated from three or four dots per block. These vertical marks may vary by about 2-4 px. They are photographic estimates.",
+  "limitations": "A single perspective does not resolve absolute deck height and rail height independently. Assume existing C8 0.844 m rail. The drawing shows three flights with three riser lines each. Constant steps and the first drop are modelling choices. Applies to the opposite side by inference. Feature offsets use one face XY for all four features, ignoring small construction offsets.",
+  "profile_estimates": [
+    {
+      "group": 1,
+      "edge": "start",
+      "xy": [
+        -6.69713,
+        -7.2771
+      ],
+      "u": 471.0,
+      "v": [
+        320,
+        332,
+        362,
+        375
+      ],
+      "z_from_v_m": [
+        7.20954,
+        6.96373,
+        6.33808,
+        6.06191
+      ],
+      "v_C8_flat_at_new_xy": [
+        301.08,
+        310.05,
+        334.12,
+        353.36
+      ],
+      "v_with_steps": [
+        321.84,
+        330.65,
+        354.31,
+        373.22
+      ],
+      "residual_after_px": [
+        1.84,
+        -1.35,
+        -7.69,
+        -1.78
+      ]
+    },
+    {
+      "group": 1,
+      "edge": "end",
+      "xy": [
+        -6.80297,
+        -5.01227
+      ],
+      "u": 553.0,
+      "v": [
+        311,
+        323,
+        350,
+        364
+      ],
+      "z_from_v_m": [
+        7.17457,
+        6.91217,
+        6.31188,
+        5.99512
+      ],
+      "v_C8_flat_at_new_xy": [
+        291.66,
+        300.06,
+        322.64,
+        340.71
+      ],
+      "v_with_steps": [
+        311.12,
+        319.39,
+        341.61,
+        359.38
+      ],
+      "residual_after_px": [
+        0.12,
+        -3.61,
+        -8.39,
+        -4.62
+      ]
+    },
+    {
+      "group": 2,
+      "edge": "start",
+      "xy": [
+        -7.00617,
+        -4.953
+      ],
+      "u": 555.0,
+      "v": [
+        329,
+        340,
+        365,
+        378
+      ],
+      "z_from_v_m": [
+        6.73666,
+        6.48963,
+        5.91946,
+        5.61807
+      ],
+      "v_C8_flat_at_new_xy": [
+        290.1,
+        298.42,
+        320.77,
+        338.65
+      ],
+      "v_with_steps": [
+        328.31,
+        336.37,
+        358.01,
+        375.34
+      ],
+      "residual_after_px": [
+        -0.69,
+        -3.63,
+        -6.99,
+        -2.66
+      ]
+    },
+    {
+      "group": 2,
+      "edge": "end",
+      "xy": [
+        -6.2484,
+        -2.81093
+      ],
+      "u": 648.0,
+      "v": [
+        324,
+        336,
+        362,
+        375
+      ],
+      "z_from_v_m": [
+        6.7765,
+        6.50177,
+        5.89675,
+        5.58913
+      ],
+      "v_C8_flat_at_new_xy": [
+        287.65,
+        295.79,
+        317.68,
+        335.21
+      ],
+      "v_with_steps": [
+        325.08,
+        332.97,
+        354.19,
+        371.18
+      ],
+      "residual_after_px": [
+        1.08,
+        -3.03,
+        -7.81,
+        -3.82
+      ]
+    },
+    {
+      "group": 3,
+      "edge": "start",
+      "xy": [
+        -6.41773,
+        -2.7051
+      ],
+      "u": 649.0,
+      "v": [
+        341,
+        353,
+        378,
+        390
+      ],
+      "z_from_v_m": [
+        6.34168,
+        6.05983,
+        5.46321,
+        5.1722
+      ],
+      "v_C8_flat_at_new_xy": [
+        286.24,
+        294.3,
+        315.99,
+        333.34
+      ],
+      "v_with_steps": [
+        341.41,
+        349.11,
+        369.81,
+        386.39
+      ],
+      "residual_after_px": [
+        0.41,
+        -3.89,
+        -8.19,
+        -3.61
+      ]
+    },
+    {
+      "group": 3,
+      "edge": "end",
+      "xy": [
+        -5.1816,
+        -1.16417
+      ],
+      "u": 736.0,
+      "v": [
+        342,
+        354,
+        379,
+        391
+      ],
+      "z_from_v_m": [
+        6.39708,
+        6.11972,
+        5.5326,
+        5.24623
+      ],
+      "v_C8_flat_at_new_xy": [
+        288.85,
+        297.04,
+        319.04,
+        336.64
+      ],
+      "v_with_steps": [
+        344.83,
+        352.63,
+        373.62,
+        390.43
+      ],
+      "residual_after_px": [
+        2.83,
+        -1.37,
+        -5.38,
+        -0.57
+      ]
+    }
+  ],
+  "group_mean_drops_by_feature_m": [
+    [
+      0.4355,
+      0.4423,
+      0.4169,
+      0.4249
+    ],
+    [
+      0.3872,
+      0.4059,
+      0.4102,
+      0.3944
+    ]
+  ],
+  "mean_drop_between_platforms_m": 0.4147,
+  "mean_riser_if_three_equal_m": 0.1382,
+  "drops_from_existing_rail_height_m": [
+    0.3999,
+    0.8354,
+    1.2226
+  ],
+  "recommended_platforms": [
+    {
+      "group": 1,
+      "nominal_z_m": 6.328,
+      "tread_z_after_each_step_m": [
+        6.608,
+        6.468,
+        6.328
+      ],
+      "level_drop_m": 0.42,
+      "mean_recovered_feature_z_m": [
+        7.1921,
+        6.9379,
+        6.325,
+        6.0285
+      ]
+    },
+    {
+      "group": 2,
+      "nominal_z_m": 5.908,
+      "tread_z_after_each_step_m": [
+        6.188,
+        6.048,
+        5.908
+      ],
+      "level_drop_m": 0.84,
+      "mean_recovered_feature_z_m": [
+        6.7566,
+        6.4957,
+        5.9081,
+        5.6036
+      ]
+    },
+    {
+      "group": 3,
+      "nominal_z_m": 5.488,
+      "tread_z_after_each_step_m": [
+        5.768,
+        5.628,
+        5.488
+      ],
+      "level_drop_m": 1.26,
+      "mean_recovered_feature_z_m": [
+        6.3694,
+        6.0898,
+        5.4979,
+        5.2092
+      ]
+    }
+  ],
+  "adopted_riser_m": 0.14,
+  "previous_local_feature_heights_m": [
+    0.844,
+    0.6635,
+    0.172,
+    -0.228
+  ],
+  "inferred_relative_to_adopted_floors_m": [
+    [
+      0.8641,
+      0.6099,
+      -0.003,
+      -0.2995
+    ],
+    [
+      0.8486,
+      0.5877,
+      0.0001,
+      -0.3044
+    ],
+    [
+      0.8814,
+      0.6018,
+      0.0099,
+      -0.2788
+    ]
+  ],
+  "median_relative_to_adopted_floors_m": [
+    0.8641,
+    0.6018,
+    0.0001,
+    -0.2995
+  ],
+  "rms_px_24_v_flat": 42.637,
+  "rms_px_24_v_dropped": 4.39,
+  "rms_px_6_rail_dropped": 1.483
+}

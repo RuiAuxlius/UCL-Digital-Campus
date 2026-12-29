@@ -1,0 +1,15 @@
+{
+ "buildings": 11808,
+ "height_sources": {
+  "DSM": 11456,
+  "levels": 87,
+  "tag+DSM": 50,
+  "inferred": 206,
+  "tag": 9
+ },
+ "stepped": 1693,
+ "upper_volumes": 4241,
+ "streets": 13424,
+ "park_water": 542,
+ "institutions_to_review": 214
+}

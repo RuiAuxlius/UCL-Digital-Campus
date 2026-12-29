@@ -1,0 +1,17 @@
+{
+ "frame": "British National Grid EPSG:27700 / metres ODN",
+ "transform": "OSTN15 via inverse OSGB36 to ETRS89 grid",
+ "origin": [
+  529568.8788968635,
+  182288.79260011093
+ ],
+ "legacy": [
+  529570.6359911007,
+  182289.03727505176
+ ],
+ "valid_roundtrip": 2.4489698258781374e-09,
+ "count": 2290,
+ "usable": 2180,
+ "buildings_with_parts": true,
+ "units": "Height hNN is percentile NN of co-located DSM−DTM. NN 100 is sample maximum. Co-ordinate residual is numerical and excludes actual map error."
+}

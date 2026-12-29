@@ -1,0 +1,72 @@
+{
+ "file": "Huntley Street.glb",
+ "sha256": "8a0859c69ad5e85c319aca10b85fbf768bd70ca6d71a0019f98fd6f232f86a77",
+ "bytes": 3338204,
+ "foot": [
+  [
+   48.573,
+   -153.189
+  ],
+  [
+   70.438,
+   -153.89
+  ]
+ ],
+ "yaw": -0.0320493926218109,
+ "materials": 34,
+ "triangles": 252340,
+ "unique_triangles": 227984,
+ "unique_vertices": 149018,
+ "instances": 140,
+ "meshes": 167,
+ "nodes": 503,
+ "degenerates": [],
+ "lower": [
+  -0.07900000363588333,
+  -2.2309999465942383,
+  0.0
+ ],
+ "upper": [
+  21.95523452758789,
+  0.2574999928474426,
+  21.260499954223633
+ ],
+ "closed_bounds": 3211,
+ "envelopes": {
+  "eyes": {
+   "tracks": 1636,
+   "samples": 306715,
+   "nearby": [
+    {
+     "track": "366",
+     "frames": 503,
+     "radius": 0.405,
+     "frame": 3293,
+     "closest": [
+      13.68313,
+      -2.60315,
+      1.643
+     ],
+     "clearance": 0.19712
+    },
+    {
+     "track": "364",
+     "frames": 67,
+     "radius": 0.405,
+     "frame": 34,
+     "closest": [
+      22.00385,
+      -2.60897,
+      1.63963
+     ],
+     "clearance": 0.41069
+    }
+   ]
+  },
+  "motion": {
+   "tracks": 276,
+   "samples": 1326528,
+   "nearby": []
+  }
+ }
+}

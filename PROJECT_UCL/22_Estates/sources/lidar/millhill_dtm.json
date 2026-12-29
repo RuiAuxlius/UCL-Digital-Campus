@@ -1,0 +1,11 @@
+{
+  "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-terrain-model-dtm-1m/wcs?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=13787b9a-26a4-4775-8523-806d13af58fc__Lidar_Composite_Elevation_DTM_1m&format=image/tiff&subset=E(521730,521870)&subset=N(191910,192030)",
+  "bounds": [
+    521730,
+    191910,
+    521870,
+    192030
+  ],
+  "bytes": 74147,
+  "sha256": "bff8a61c5fbf12939474d6259b649b0e801486ac3b2f20289b16ed9c6f372243"
+}

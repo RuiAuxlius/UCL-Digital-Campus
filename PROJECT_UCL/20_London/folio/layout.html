@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0e1518">
+<title>Bloomsbury · UCL 校园影集</title>
+<link rel="icon" href="observatory/mark.svg">
+<style>/*STYLE*/</style>
+</head>
+<body id="top">
+<svg aria-hidden="true" class="sprites" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+<symbol id="out" viewBox="0 0 24 24"><path d="M5 19 18.5 5.5M7 5.5h11.5V17"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke-width="1.3" d="M6 4v16l14-8Z"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path stroke-width="4" d="M7.5 4v16m9-16v16"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+<symbol id="zoom" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></symbol>
+</defs></svg>
+<a class="skip" href="#films" data-en="Jump to films">直接看影片</a>
+<header class="margin mast">
+<a class="brand" href="#top" aria-label="UCL Bloomsbury">
+<svg class="dome" viewBox="0 0 70 54" aria-hidden="true">
+<g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round">
+<path d="M3 50h64M6 47h58M8 27h54M5 24h60l-30-9zM23 18Q24 8 35 8t12 10M28.8 16.8Q29 11 35 8q6 3 6.2 8.8M32 8V5h6v3M35 5V1"/>
+<path stroke-width="2.5" d="M9 29v16m6-16v16m6-16v16m6-16v16m5-16v16m6-16v16m5-16v16m6-16v16m6-16v16m6-16v16"/>
+</g></svg>
+<span><b>Bloomsbury</b><small>PROJECT &nbsp; UCL</small></span></a>
+<nav id="mainNav"><a href="#films" data-en="Films">影片</a><a href="#plates" data-en="Stills">建筑摄影</a><a href="#sound" data-en="Music">配乐</a><a href="#weather" data-en="Simulation">动态模拟</a><a href="#studio" data-en="Studio">工程</a></nav>
+<div class="toptools"><button class="lang" lang="en" id="lang" type="button" aria-label="English">EN</button><a class="map" href="atlas/index.html"><span data-en="Campus map">校园地图</span><svg><use href="#out"/></svg></a>
+<button type="button" class="menu" aria-label="菜单" aria-controls="mainNav" aria-expanded="false"><i></i><i></i></button></div>
+</header>
+<main>
+<section class="hero" aria-label="首映" aria-roledescription="carousel">
+<img id="cover" fetchpriority="high" alt="">
+<div class="shade"></div>
+<div class="opening margin">
+<div id="headline" aria-live="polite">
+<p class="kicker"><span id="kind"></span><i></i><span id="reelTime"></span></p>
+<h1 id="name"></h1>
+<p class="original" id="secondTitle"></p>
+</div>
+<div class="row action"><button class="cream" id="screen"><svg><use href="#play"/></svg><span data-en="Play film">播放短片</span></button>
+<button class="under" id="synopsis"><span data-en="Film notes">影片笔记</span><svg><use href="#arrow"/></svg></button></div>
+</div>
+<div class="turn"><span class="counter"><b id="number">01</b><span id="gauge"><i></i></span>03</span>
+<button class="rim prev" aria-label="上一部"><svg><use href="#arrow"/></svg></button>
+<button class="rim next" aria-label="下一部"><svg><use href="#arrow"/></svg></button></div>
+</section>
+<section class="margin series" id="films">
+<div class="sectionHead"><h2><em data-en="Screening room">放映室</em><small data-en="FILMS">FILMS</small></h2>
+<div class="row tabs" id="choices"></div></div>
+<div class="filmgrid" id="collection"></div>
+</section>
+<section id="plates" class="margin series">
+<div class="sectionHead"><h2><em data-en="Photographs">建筑摄影</em><small data-en="PLATES">PLATES</small></h2>
+<div id="filters" class="row tabs"></div></div>
+<div class="gallery" id="prints"></div>
+<div class="footrow"><button class="under" id="more"></button><a class="under" href="research/Wilkins.html"><span data-en="Match the original photograph">同机位实景对照</span><svg><use href="#out"/></svg></a></div>
+</section>
+<section id="sound" class="margin series score">
+<div class="liner"><small>ORIGINAL SCORE</small><h2 data-en="Music for a campus">给校园写的配乐</h2>
+<p data-en="A piano phrase passes through the film, from the ticking clock to the stage. Open the MIDI to see how the instruments share the melody.">同一句旋律，从门房报时走到剧院的钢琴旁。打开 MIDI，可以跟着各个声部看它如何传递。</p>
+<a href="score/README.md" class="under"><span data-en="Score and credits">曲目与演奏说明</span><svg><use href="#out"/></svg></a></div>
+<div class="decks">
+<div class="row playing"><button class="rim" aria-label="播放" id="listen"><svg><use href="#play"/></svg></button>
+<div><h3 id="scoreName"></h3><p id="scoreNote"></p></div>
+<div id="clock"><b>0:00</b> / <span></span></div></div>
+<div class="wave"><svg id="track" preserveAspectRatio="none" viewBox="0 0 1024 200" aria-hidden="true"></svg><input type="range" aria-label="播放进度" min="0" max="1000" step="1" id="scrub" value="0"></div>
+<div id="sides"></div>
+<div class="row files"><a id="master" download>WAV <svg><use href="#out"/></svg></a><a id="midi" download>MIDI <svg><use href="#out"/></svg></a></div>
+<audio id="record" preload="metadata"></audio>
+</div>
+</section>
+<section id="weather" class="margin series climate">
+<a class="figure" href="observatory/index.html"><img src="proofs/Clock_2_0721.png" loading="lazy" alt="庭院的计算网格"></a>
+<div class="liner"><small>FIELD LAB</small>
+<h2 data-en="A day in the Quad">庭院的一天</h2>
+<p data-en="Follow a June day in the browser. Pick a wall or a piece of paving and compare wind, solar irradiance and temperature. This is a modelled day, without live weather data.">在浏览器里拨动六月的时钟，点一面墙或一块铺石，比较风速、日照和温度。这里播放的是一天的数值计算结果，未接入实况天气。</p>
+<p data-en="To change the wind or the sun and watch the model recalculate, open UCL Field Lab in Explore on an Apple silicon Mac.">想亲手改变风向和太阳位置、看数值实时重算，在 Apple 芯片 Mac 上打开 Explore 文件夹里的 UCL Field Lab。</p>
+<a class="cream" href="observatory/index.html"><span data-en="Explore the day">查看这一天</span><svg><use href="#arrow"/></svg></a>
+<a class="under" href="wake/index.html"><span data-en="Trace the wind in 3D">跟着风穿过主院</span><svg><use href="#out"/></svg></a>
+<a class="under" href="climate/README.md"><span data-en="Model notes">模拟说明</span><svg><use href="#out"/></svg></a>
+</div>
+</section>
+<section id="studio" class="margin series">
+<div class="sectionHead"><h2><em data-en="Studio">工程档案</em><small>ARCHIVE</small></h2>
+<a class="under" href="README.md"><span data-en="Project guide">使用说明</span><svg><use href="#out"/></svg></a></div>
+<p class="scope" data-en="Open Explore › UCL London on an Apple silicon Mac to move around both campuses. Buildings range from detailed rooms to exterior shells. Use the venue index to see how far each reconstruction goes.">在 Apple 芯片 Mac 上打开 Explore 目录里的 UCL London，进入两个校区自由漫游。楼宇建模的范围各有不同，有些只做了外观。每处能走到哪里、哪些房间仍是估算，见地点索引。</p>
+<div id="files" class="archive"></div>
+</section>
+</main>
+<footer class="margin"><a href="#top"><span>Bloomsbury</span> ↑</a><p data-en="An independent reconstruction of UCL, London.">独立制作的伦敦大学学院三维重建。</p>
+<p>© OpenStreetMap contributors · © Environment Agency · Contains OS data © Crown copyright and database right · HSRD-100 / Digital Reality Lab · <a href="CORE.md" data-en="Credits">来源与许可</a></p></footer>
+<dialog id="viewer" aria-labelledby="mediumName">
+<div class="heading"><h3 id="mediumName"></h3><span id="details"></span><button class="rim" id="exit" aria-label="关闭"><svg><use href="#close"/></svg></button></div>
+<div id="media"></div>
+<div class="shotmeta"><div class="filmnote"><p id="note"></p><div id="chapters"></div></div>
+<div class="actions"><a id="locate" class="under"><span data-en="View on map">地图定位</span><svg><use href="#out"/></svg></a><a id="source" class="under"><span data-en="Open file">打开原文件</span><svg><use href="#out"/></svg></a>
+<button class="rim prev" aria-label="上一项"><svg><use href="#arrow"/></svg></button><button class="rim next" aria-label="下一项"><svg><use href="#arrow"/></svg></button></div></div>
+</dialog>
+<output id="status" aria-live="polite"></output>
+<noscript>请启用浏览器的 JavaScript 或直接打开 video 和 stills 目录。 / Open video and stills for the original files.</noscript>
+<script>/*PROGRAM*/
+/*SCREEN*/</script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+[
+  {
+    "photo": "tests/Theatre16-VS-04-64.jpg",
+    "url": "https://www.bloomsburytheatre.com/sites/default/files/2026-01/Bloomsbury%20Theatre%20Visual%20Story.pdf#page=4",
+    "source": "Bloomsbury Theatre · Visual Story",
+    "page": 4,
+    "pdf_image": 64,
+    "camera": 2699,
+    "title": "Gordon Street 主入口",
+    "notes": "蓝色回边、浅色字面、分片玻璃雨棚，右侧有升降平台。",
+    "limit": "官方照片为竖幅。模型用横幅保留左右街景、开放的门扇和路人，绿化与拍照时不同。",
+    "sha256": "756e3a8b7ac046ac65c1a7c7e7bba5a168e6a64217c27106ab332c15e7fe7d5b"
+  },
+  {
+    "photo": "tests/Theatre16-VS-05-87.jpg",
+    "url": "https://www.bloomsburytheatre.com/sites/default/files/2026-01/Bloomsbury%20Theatre%20Visual%20Story.pdf#page=5",
+    "source": "Bloomsbury Theatre · Visual Story",
+    "page": 5,
+    "pdf_image": 87,
+    "camera": 2698,
+    "title": "售票窗口",
+    "notes": "通高粉红灯箱、竖向木饰面、传递槽和暖光格栅。",
+    "limit": "照片中的海报、节目单、票务设备由本次演出道具代替。收款台进深和后墙位置为估计值。",
+    "sha256": "c70e09013705ce90d382a02c41efaca0ac1a7ee65ac379e8f91bb6cbbcee711e"
+  },
+  {
+    "photo": "tests/Theatre16-VS-07-104.jpg",
+    "url": "https://www.bloomsburytheatre.com/sites/default/files/2026-01/Bloomsbury%20Theatre%20Visual%20Story.pdf#page=7",
+    "source": "Bloomsbury Theatre · Visual Story",
+    "page": 7,
+    "pdf_image": 104,
+    "camera": 2696,
+    "title": "池座与楼座挑台",
+    "notes": "红色折叠座椅、黑色靠背边缘、深色竖向墙面、弧形木质栏板和灯点。",
+    "limit": "照片和模型均沿池座横向观察。模型采用全乐池配置，移去前两排。排距、门位和焦距存在差别。",
+    "sha256": "746aca2da23b790f94f1b59077a75f7edee0d4ac2eae6e6b11a6a1ed33a46790"
+  },
+  {
+    "photo": "tests/Theatre16-VS-08-115.jpg",
+    "url": "https://www.bloomsburytheatre.com/sites/default/files/2026-01/Bloomsbury%20Theatre%20Visual%20Story.pdf#page=8",
+    "source": "Bloomsbury Theatre · Visual Story",
+    "page": 8,
+    "pdf_image": 115,
+    "camera": 2697,
+    "title": "楼座、侧座与台口",
+    "notes": "两侧高低座席、黄铜扶手、黑色面板、吸声构件和木质台口。",
+    "limit": "照片从楼座斜看对谈布景。模型用相近角度呈现独奏会和全乐池，台上是可演奏的三角钢琴。",
+    "sha256": "94c412a25e6ae21cf28a27e01bf4b7243bfc767025431722c1107e626bbf7d99"
+  }
+]

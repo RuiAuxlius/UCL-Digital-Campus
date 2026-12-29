@@ -1,0 +1,521 @@
+{
+  "pit_alignment": {
+    "finish_gap_mm": 13.5,
+    "string_edge_mm": 9.0,
+    "old_toe_outer_tip_mm": -136.1,
+    "short_toe_outer_tip_mm": 14.4,
+    "note": "In the C8 pit_shell cheek function the back edge of the well lies 65 mm behind the local datum toward the auditorium. Positive gap is on the rear or stage side of that line. At or below H, limit the foremost surface of lower trim to t<=.199 (e.g. centre .1605 for .075 m depth). Trim inner X overhang separately. This is a plan check only, not a collision check."
+  },
+  "source": "https://registers.camden.gov.uk/RegisterFiles/Licensing/CC/PREMISES%20LICENCE/BLOOMSBURY%20THEATRE/Current%20Plans.pdf",
+  "sha256": "cc3055c2195c7a6a5442f391a2aaf62ef2a4592a0e49e0a4f56c9345ec35aef2",
+  "origin": [
+    -2.018,
+    75.457,
+    0
+  ],
+  "units": "m",
+  "method": "Paired room-facing lines, page 5 segments 6404 and 6399, supported by parallel page 3 linework. Angles relative to stage width. A single symmetrical face keeps the existing 9.13 m opening. Existing lower and upper trim can extend beyond the nominal line, so trim their ends against the inside X plane.",
+  "observed_gap_m": 9.13977,
+  "observed_median_deg": 37.865,
+  "old_angle_deg": 7.391,
+  "recommended_angle_deg": 37.798,
+  "recommended_width_m": 2.04386,
+  "measured": [
+    {
+      "page": 3,
+      "segment": 3134,
+      "inside_to_outside_xy": [
+        [
+          -4.63973,
+          -0.00847
+        ],
+        [
+          -5.39327,
+          -0.59267
+        ]
+      ],
+      "acute_angle_deg": 37.7857
+    },
+    {
+      "page": 3,
+      "segment": 3711,
+      "inside_to_outside_xy": [
+        [
+          -4.47463,
+          0.0
+        ],
+        [
+          -6.1595,
+          -1.31233
+        ]
+      ],
+      "acute_angle_deg": 37.9148
+    },
+    {
+      "page": 3,
+      "segment": 3773,
+      "inside_to_outside_xy": [
+        [
+          -4.55507,
+          -0.00847
+        ],
+        [
+          -5.3594,
+          -0.635
+        ]
+      ],
+      "acute_angle_deg": 37.9167
+    },
+    {
+      "page": 3,
+      "segment": 4094,
+      "inside_to_outside_xy": [
+        [
+          -4.55507,
+          -0.00847
+        ],
+        [
+          -5.40597,
+          -0.66887
+        ]
+      ],
+      "acute_angle_deg": 37.8157
+    },
+    {
+      "page": 3,
+      "segment": 4102,
+      "inside_to_outside_xy": [
+        [
+          -5.38057,
+          -0.70697
+        ],
+        [
+          -5.95207,
+          -1.14723
+        ]
+      ],
+      "acute_angle_deg": 37.6096
+    },
+    {
+      "page": 3,
+      "segment": 4103,
+      "inside_to_outside_xy": [
+        [
+          -4.52543,
+          -0.04233
+        ],
+        [
+          -5.38057,
+          -0.70697
+        ]
+      ],
+      "acute_angle_deg": 37.8553
+    },
+    {
+      "page": 3,
+      "segment": 3121,
+      "inside_to_outside_xy": [
+        [
+          4.6736,
+          -0.00847
+        ],
+        [
+          5.3975,
+          -0.5715
+        ]
+      ],
+      "acute_angle_deg": 37.875
+    },
+    {
+      "page": 3,
+      "segment": 3713,
+      "inside_to_outside_xy": [
+        [
+          4.5593,
+          -0.04233
+        ],
+        [
+          6.1341,
+          -1.26153
+        ]
+      ],
+      "acute_angle_deg": 37.7468
+    },
+    {
+      "page": 3,
+      "segment": 4081,
+      "inside_to_outside_xy": [
+        [
+          4.59317,
+          -0.00847
+        ],
+        [
+          5.4229,
+          -0.65193
+        ]
+      ],
+      "acute_angle_deg": 37.7939
+    },
+    {
+      "page": 3,
+      "segment": 4083,
+      "inside_to_outside_xy": [
+        [
+          4.5593,
+          -0.0381
+        ],
+        [
+          5.39327,
+          -0.69003
+        ]
+      ],
+      "acute_angle_deg": 38.0157
+    },
+    {
+      "page": 3,
+      "segment": 4084,
+      "inside_to_outside_xy": [
+        [
+          5.39327,
+          -0.69003
+        ],
+        [
+          5.96477,
+          -1.1303
+        ]
+      ],
+      "acute_angle_deg": 37.6096
+    },
+    {
+      "page": 5,
+      "segment": 3152,
+      "inside_to_outside_xy": [
+        [
+          -4.63973,
+          -0.00847
+        ],
+        [
+          -6.15103,
+          -1.18533
+        ]
+      ],
+      "acute_angle_deg": 37.9083
+    },
+    {
+      "page": 5,
+      "segment": 6198,
+      "inside_to_outside_xy": [
+        [
+          -4.5466,
+          -0.00423
+        ],
+        [
+          -5.3594,
+          -0.635
+        ]
+      ],
+      "acute_angle_deg": 37.813
+    },
+    {
+      "page": 5,
+      "segment": 6200,
+      "inside_to_outside_xy": [
+        [
+          -5.39327,
+          -0.59267
+        ],
+        [
+          -6.06213,
+          -1.1176
+        ]
+      ],
+      "acute_angle_deg": 38.1252
+    },
+    {
+      "page": 5,
+      "segment": 6201,
+      "inside_to_outside_xy": [
+        [
+          -5.3594,
+          -0.635
+        ],
+        [
+          -6.0325,
+          -1.1557
+        ]
+      ],
+      "acute_angle_deg": 37.725
+    },
+    {
+      "page": 5,
+      "segment": 6404,
+      "inside_to_outside_xy": [
+        [
+          -4.55507,
+          -0.00847
+        ],
+        [
+          -6.1595,
+          -1.25307
+        ]
+      ],
+      "acute_angle_deg": 37.8016
+    },
+    {
+      "page": 5,
+      "segment": 6408,
+      "inside_to_outside_xy": [
+        [
+          -4.52543,
+          -0.04233
+        ],
+        [
+          -6.1595,
+          -1.31233
+        ]
+      ],
+      "acute_angle_deg": 37.8544
+    },
+    {
+      "page": 5,
+      "segment": 3146,
+      "inside_to_outside_xy": [
+        [
+          4.6736,
+          -0.00847
+        ],
+        [
+          6.07907,
+          -1.1049
+        ]
+      ],
+      "acute_angle_deg": 37.9585
+    },
+    {
+      "page": 5,
+      "segment": 3571,
+      "inside_to_outside_xy": [
+        [
+          4.62703,
+          -0.03387
+        ],
+        [
+          5.3975,
+          -0.635
+        ]
+      ],
+      "acute_angle_deg": 37.9621
+    },
+    {
+      "page": 5,
+      "segment": 6237,
+      "inside_to_outside_xy": [
+        [
+          5.43137,
+          -0.5969
+        ],
+        [
+          6.1976,
+          -1.1938
+        ]
+      ],
+      "acute_angle_deg": 37.9188
+    },
+    {
+      "page": 5,
+      "segment": 6238,
+      "inside_to_outside_xy": [
+        [
+          5.3975,
+          -0.635
+        ],
+        [
+          6.1976,
+          -1.2573
+        ]
+      ],
+      "acute_angle_deg": 37.875
+    },
+    {
+      "page": 5,
+      "segment": 6399,
+      "inside_to_outside_xy": [
+        [
+          4.5847,
+          -0.00423
+        ],
+        [
+          6.20183,
+          -1.26153
+        ]
+      ],
+      "acute_angle_deg": 37.8646
+    },
+    {
+      "page": 5,
+      "segment": 6400,
+      "inside_to_outside_xy": [
+        [
+          4.5593,
+          -0.0381
+        ],
+        [
+          6.17643,
+          -1.2954
+        ]
+      ],
+      "acute_angle_deg": 37.8646
+    }
+  ],
+  "negative_x": {
+    "inner_xy": [
+      -4.565,
+      -0.00635
+    ],
+    "outer_xy": [
+      -6.18,
+      -1.259
+    ],
+    "F_origin_local_m": [
+      -5.49446,
+      -0.47543
+    ],
+    "F_origin_world_m": [
+      -7.51246,
+      74.98157
+    ],
+    "F_angle_rad": 0.65970646,
+    "half_span_m": 1.021929,
+    "finish_face_t_m": 0.199,
+    "return_segment_page5": 6406,
+    "wall_return_measured": [
+      [
+        -6.7691,
+        -0.71967
+      ],
+      [
+        -6.1595,
+        -1.25307
+      ]
+    ]
+  },
+  "positive_x": {
+    "inner_xy": [
+      4.565,
+      -0.00635
+    ],
+    "outer_xy": [
+      6.18,
+      -1.259
+    ],
+    "F_origin_local_m": [
+      5.49446,
+      -0.47543
+    ],
+    "F_origin_world_m": [
+      3.47646,
+      74.98157
+    ],
+    "F_angle_rad": -0.65970646,
+    "half_span_m": 1.021929,
+    "finish_face_t_m": 0.199,
+    "return_segment_page5": 6390,
+    "wall_return_measured": [
+      [
+        6.20183,
+        -1.26153
+      ],
+      [
+        6.70137,
+        -0.8128
+      ]
+    ]
+  },
+  "projection": {
+    "camera": "CircleCamera.architecture",
+    "order": "Visible negative-X reveal. Outside foot, outside head, inside foot, inside head.",
+    "observed_px": [
+      [
+        678,
+        456
+      ],
+      [
+        708,
+        135
+      ],
+      [
+        782,
+        468
+      ],
+      [
+        803,
+        150
+      ]
+    ],
+    "old_px": [
+      [
+        708.5,
+        452.73
+      ],
+      [
+        737.06,
+        129.32
+      ],
+      [
+        769.93,
+        475.08
+      ],
+      [
+        810.6,
+        127.65
+      ]
+    ],
+    "proposed_px": [
+      [
+        692.1,
+        461.26
+      ],
+      [
+        719.15,
+        128.41
+      ],
+      [
+        777.22,
+        473.34
+      ],
+      [
+        818.77,
+        127.86
+      ]
+    ],
+    "note": "Approximate photographic bounds. The outer upper part is partly screened. The plan angles supply the primary evidence."
+  },
+  "under_slip_detail": {
+    "source_size_px": [
+      1080,
+      810
+    ],
+    "photo": "Visual Story p.8, small black grille below the last negative-X slip",
+    "approximate_centre_m": [
+      -5.8,
+      -1.745,
+      4.65
+    ],
+    "approximate_extent_m": [
+      0.49,
+      0.36,
+      0.68
+    ],
+    "top_bottom_projected_px": [
+      [
+        692.83052,
+        398.39139
+      ],
+      [
+        690.65295,
+        425.83619
+      ]
+    ],
+    "note": "Preliminary silhouette check beneath the dropped soffit at 5.067 m. Use Sound.json for the revised multi-box interpretation after consulting the venue rider. The estimate here is retained solely for comparison."
+  }
+}

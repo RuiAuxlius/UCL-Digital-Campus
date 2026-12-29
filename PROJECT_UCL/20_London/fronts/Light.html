@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>光落在校园里 · Bloomsbury</title>
+<link rel="stylesheet" href="light.css">
+</head>
+<body>
+<header>
+  <a href="../video/Campus/index.html" class="wordmark"><svg width="31" height="26" viewBox="0 0 36 31" fill="none" stroke="currentColor" stroke-width="1.45" aria-hidden="true"><path d="M2 28h32M4 25h28M5 22h26M4 10l14-7 14 7v2H4Zm3 4v6m4.5-6v6m4-6v6m5-6v6m4-6v6m4.5-6v6"/></svg>UCL <span>Bloomsbury</span></a>
+  <span class="edition" id="edition">CYCLES　/　16 BIT</span>
+  <nav><a href="Viewfinder.html">对照实景</a><a href="../video/Campus/C8/index.html">一张票 ↗</a></nav>
+</header>
+<main>
+ <section class="main" aria-label="渲染原图">
+  <div class="surface" id="board" tabindex="0" role="group" aria-label="双击或双点画面可放大，放大后拖动画面或用方向键平移">
+   <figure id="picture">
+    <img id="current" alt="" draggable="false">
+    <img id="before" alt="" draggable="false" hidden>
+   </figure>
+   <div class="mask" id="mask" hidden><div id="divider"><i>‹　›</i></div>
+   <span id="oldLabel"></span><span id="newLabel">本次</span></div>
+   <output id="status" aria-live="polite">正在读图</output>
+  </div>
+  <div class="controls">
+    <div id="pair" hidden><button id="compare" aria-pressed="false">左右对照</button><input type="range" min="0" max="100" value="50" id="cut" aria-label="参照图所占比例" hidden></div>
+    <div class="tools"><button id="fit" aria-pressed="true">全图</button><button id="one" aria-pressed="false" title="每个原图像素对应一个屏幕物理像素">1∶1</button><button id="two" aria-pressed="false" title="每个原图像素对应两倍屏幕物理像素">2×</button></div>
+    <a id="download" target="_blank" rel="noopener">打开原图 ↗</a>
+  </div>
+ </section>
+ <aside>
+  <div class="cap"><strong id="count"></strong><span id="site"></span></div>
+  <h1 id="title"></h1>
+  <p id="copy"></p>
+  <div class="nav"><button id="prev" aria-label="上一张">←</button><button id="next" aria-label="下一张">→</button><span id="dimensions"></span></div>
+  <nav id="index" aria-label="选择照片"></nav>
+ </aside>
+ <footer>
+  <p><span id="lens"></span><span id="note"></span> <a id="ext" href="#" target="_blank" rel="noopener" hidden>参考照片 ↗</a></p>
+  <nav><a id="source">查看研究 ↗</a><a id="model" download>Blender 工程 ↓</a></nav>
+ </footer>
+</main>
+<script src="light-catalogue.js"></script>
+<script src="light.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+{
+ "grade": "C",
+ "source": "Environment Agency 1 metre composite DSM and DTM, nearest OSTN15, 2022. 2026 UCL images 002, April, Survey of London p19. Control points in gates.json and portico.json.",
+ "illustration": "Survey of London chapter 1 fig.56 (reconstruction drawing 1949).",
+ "survey_centre_only": [
+  0.9990538122455934,
+  15.916055257785013
+ ],
+ "model_centre": [
+  0.0,
+  15.5
+ ],
+ "adopted": {
+  "radius": 5.236503856885307,
+  "base": 21.802212357968024,
+  "neck": 28.249300212839128,
+  "tip": 31.66338787881439
+ },
+ "datum_m_ODN": 27.12299919128418,
+ "DSM_peak": 30.34,
+ "visible_summit_observations": [
+  [
+   "002",
+   "Pine cone",
+   31.063,
+   23.788
+  ],
+  [
+   "002",
+   "Lantern ring",
+   27.652,
+   23.794
+  ],
+  [
+   "April",
+   "Cone",
+   32.428,
+   21.191
+  ],
+  [
+   "Survey19",
+   "Historic finial",
+   32.056,
+   12.038
+  ]
+ ],
+ "delta_px": {
+  "002 Pine cone": [
+   0.5,
+   14.28
+  ],
+  "002 Lantern ring": [
+   -6.95,
+   14.21
+  ],
+  "April Cone": [
+   -28.48,
+   -16.2
+  ],
+  "Survey19 Historic finial": [
+   -11.7,
+   -4.73
+  ]
+ }
+}

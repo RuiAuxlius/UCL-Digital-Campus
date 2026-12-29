@@ -1,0 +1,44 @@
+[
+  {
+    "file": "trident_maple_bark_Diffuse.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/trident_maple_bark/trident_maple_bark_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/trident_maple_bark",
+    "rights": "CC0-1.0",
+    "authors": {
+      "Charlotte Baglioni": "All"
+    },
+    "mm": [
+      1800.0000715255737,
+      1800.0000715255737
+    ],
+    "sha256": "f564984567db7f834898aaa69bfc902f8892ed33687e60e2d6c90e22beb0b8fc"
+  },
+  {
+    "file": "trident_maple_bark_Rough.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/trident_maple_bark/trident_maple_bark_rough_1k.jpg",
+    "source": "https://polyhaven.com/a/trident_maple_bark",
+    "rights": "CC0-1.0",
+    "authors": {
+      "Charlotte Baglioni": "All"
+    },
+    "mm": [
+      1800.0000715255737,
+      1800.0000715255737
+    ],
+    "sha256": "58a05ec497059c3dc08c2794a57f635cc72223a911ae350c77b0c5a816cbc9e6"
+  },
+  {
+    "file": "trident_maple_bark_Displacement.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/trident_maple_bark/trident_maple_bark_disp_2k.jpg",
+    "source": "https://polyhaven.com/a/trident_maple_bark",
+    "rights": "CC0-1.0",
+    "authors": {
+      "Charlotte Baglioni": "All"
+    },
+    "mm": [
+      1800.0000715255737,
+      1800.0000715255737
+    ],
+    "sha256": "dfac43ff30af549645e7d0eca307ab64430b2597114f92a808b04bdaafe5942e"
+  }
+]

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Horseshoe · Bloomsbury Theatre</title>
+<link rel="stylesheet" href="horseshoe.css">
+</head>
+<body>
+<header>
+ <a class="mark" href="../video/Campus/index.html" title="回到电影">
+ <svg width="51" height="42" viewBox="0 0 51 42" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+  <path d="M10 2C-1 13 2 39 25 39S52 13 41 2M14 4C4 15 8 34 25 34S46 15 36 4M17 9C10 16 14 29 25 29S40 16 33 9M16 3H35"/></svg>
+ <span>PROJECT UCL<br><b>BLOOMSBURY THEATRE</b></span></a>
+ <nav><a href="Viewfinder.html#2707">七组实景对照</a><a href="../video/Campus/C8/index.html">一张票 ↗</a></nav>
+</header>
+<main>
+ <div class="banner"><h1>The <i>Horseshoe</i></h1><div>马蹄形楼座<span>15 GORDON STREET</span></div></div>
+ <section class="desk">
+  <div class="print">
+   <div id="gate" tabindex="0" role="group" aria-label="照片与模型对照，左右键调整分界，空格切换">
+    <img id="study" alt="Blender 中的剧院观众厅">
+    <img id="ref" alt="剧院图像导览第七页，研究用">
+    <svg id="rays" viewBox="0 0 1400 933" preserveAspectRatio="none" aria-hidden="true"></svg>
+    <div id="split"><i></i></div>
+    <div id="progress">正在打开底片</div>
+   </div>
+   <div class="rule">
+    <button id="picture">现场照片</button><input type="range" id="ratio" min="0" max="100" value="50" aria-label="照片所占百分比"><button id="render">三维渲染</button>
+   </div>
+   <div class="credit"><span id="quality"></span><a id="visual" target="_blank" rel="noopener">原图 · Visual Story 第 7 页 ↗</a></div>
+  </div>
+  <aside>
+   <div class="edit" aria-label="比较模型版本" role="group">
+    <button id="new" aria-pressed="true">按平面修订</button><button id="old" aria-pressed="false">前一版</button>
+   </div>
+   <div class="line"><span id="number">2807</span><span id="lens"></span></div>
+   <h2>回望观众席</h2>
+   <p>沿着楼座前沿的灯带向右看。曲线尽头是悬挑转角，再往上是门灯和一根白柱。拖动分界线，看看这三处是怎样对齐的。</p>
+   <div class="value"><strong id="rms"></strong><span>像素<br>五点复核误差</span></div>
+   <button id="overlay" class="square" aria-pressed="false"><i></i> 显示五个复核点</button>
+   <div id="legend" hidden>圆圈为照片取点，十字为模型投影。用下拉菜单选点可查看单点偏差。</div>
+   <div class="pick" hidden id="choose"><select id="dot" aria-label="复核点"></select><output id="individual"></output></div>
+   <p class="note">误差为 1400 × 933 参考照片上的均方根距离。相机使用另九个点和灯弧拟合。这些照片也用于建模，数值不能换算成现场测量精度。</p>
+   <div class="links"><a id="negative" target="_blank" rel="noopener">打开原尺寸渲染 ↗</a><a id="save">Blender 工程 ↓</a></div>
+  </aside>
+ </section>
+ <section id="gallery">
+  <div class="sectiontitle"><div class="line">02　/　THE AUDIENCE</div><h2>那张票，坐在哪里？</h2></div>
+  <div class="desk plan">
+   <div><div id="seats" aria-label="可点选的座位分布图"></div><div class="key"><span>墨线　楼座前沿</span><span>虚线　旧版轮廓</span></div></div>
+   <aside>
+    <div class="edit"><button id="s" aria-pressed="true">池座 · 341</button><button id="c" aria-pressed="false">楼座 · 156</button></div>
+    <div class="seatname"><b id="seat">C 08</b><span id="block">Stalls</span></div>
+    <div class="pick"><select id="family" aria-label="座位排号"></select><select id="place" aria-label="座位编号"></select></div>
+    <dl>
+     <div><dt>相对舞台中线</dt><dd id="lateral"></dd></div>
+     <div><dt>至台口基准线</dt><dd id="depth"></dd></div>
+     <div><dt>相对池座地面基准</dt><dd id="height"></dd></div>
+    </dl>
+    <button id="go" class="square"><i></i> 回到短片里的 C8</button>
+    <p class="note">点选图中的椅子，或用下拉菜单逐排浏览。本次采用全乐池配置，移走 A、B 两排池座。编号和距离仅供研究模型使用。</p>
+    <a id="part" href="../video/Campus/C8/index.html">进入短片《一张票》 ↗</a>
+   </aside>
+  </div>
+ </section>
+ <section id="fine">
+  <h2>从一条弧线开始</h2>
+  <p>2018 年的<a id="plan3" target="_blank" rel="noopener">上层地面平面图</a>与<a id="plan5" target="_blank" rel="noopener">一楼平面图</a>共用舞台基准。按图幅换算，楼座前缘两端的连线与弧线中央相距 <span id="sag"></span> 米。保留乐池与舞台，重新构造了两层踏步、檐口、灯架、调音台和两侧的短排座。</p>
+  <p>在离相机最近的几排，可以看到椅背的黑漆包边、绒面上的滚绳和座号。第一张大图上，椅壳的圆角还显得生硬。第二次为每道包边取了 45 个截面，再调柔舞台照明。<a href="../proofs/Halls/C8/Velvet%20and%20Lacquer.png" target="_blank" rel="noopener">看前后两版的原尺寸局部 ↗</a></p>
+  <p>重新打开工程后，以每张椅子的中心和两个支撑位置向下检查，共 <a id="evidence"></a> 个点。灯光、绒布颜色、栏板拼缝及相邻标高之间的细部仍有推断。部分入口在该摄影模型中呈关闭状态。<a href="theatre16.md">查看剧院研究笔记</a></p>
+ </section>
+</main>
+<footer><span>PROJECT UCL　 /　 INDEPENDENT 3D STUDY</span><a href="../sections/Halls.html#6121">校园版剖面 ↗</a></footer>
+<script src="horseshoe-data.js"></script>
+<script src="horseshoe.js"></script>
+</body></html>

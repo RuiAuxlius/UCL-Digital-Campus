@@ -1,0 +1,288 @@
+{
+ "measurement": {
+  "path": "tests/Theatre16-VS-08-115.jpg",
+  "sha256": "94c412a25e6ae21cf28a27e01bf4b7243bfc767025431722c1107e626bbf7d99",
+  "url": "https://www.bloomsburytheatre.com/sites/default/files/2026-01/Bloomsbury%20Theatre%20Visual%20Story.pdf#page=8"
+ },
+ "diagram": "https://www.bloomsburytheatre.com/sites/default/files/2026-01/Bloomsbury%20Theatre%20Visual%20Story.pdf#page=13",
+ "constraints": "Keep 13 seats in each half of E and 12 in D, the centre aisle and the Camden treads. Right bank only. Local XY in metres. Last offset is yaw in radians.",
+ "method": "Fresh measurements of four candidate D midpoints in the same image, not fitted. They are correlated with the earlier endpoints. The rigid offsets estimate how much movement a simple fit asks for. A negative foot margin disqualifies a rigid layout, not every alternative geometry.",
+ "not_issued": "Studies only. Neither moved arrangement is used for a camera, exported seating chart, or render.",
+ "D_midpoints_px": [
+  [
+   790.0,
+   613.0
+  ],
+  [
+   568.0,
+   570.0
+  ],
+  [
+   395.0,
+   531.0
+  ],
+  [
+   266.0,
+   500.0
+  ]
+ ],
+ "right_half_ABC": [
+  14,
+  14,
+  13
+ ],
+ "fits": {
+  "published": {
+   "camera": [
+    8.300822,
+    -14.048963,
+    10.336998,
+    2.77376,
+    -0.527065,
+    -0.031722,
+    781.396113,
+    422.583495,
+    596.722659
+   ],
+   "E_xy_yaw": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "D_xy_yaw": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reprojection_px": {
+    "far": 10.06,
+    "rail": 1.38,
+    "side": 7.553,
+    "portal": 15.258,
+    "screen": 7.7,
+    "E": 43.875,
+    "D": 177.185,
+    "unfitted_D": 190.797
+   },
+   "D_footprint": {
+    "tested": 144,
+    "outside": 0,
+    "margin_mm": 25.984,
+    "min_centre_mm": 660.98
+   },
+   "E_footprint": {
+    "tested": 156,
+    "outside": 0,
+    "margin_mm": 22.348,
+    "min_centre_mm": 657.35
+   },
+   "unfitted_rim": [
+    [
+     562.21,
+     533.57
+    ],
+    [
+     382.5,
+     494.13
+    ],
+    [
+     245.9,
+     459.97
+    ],
+    [
+     143.02,
+     430.36
+    ]
+   ]
+  },
+  "camera_only": {
+   "camera": [
+    8.319047,
+    -14.089389,
+    10.402935,
+    2.758288,
+    -0.541945,
+    -0.032976,
+    784.174354,
+    435.111223,
+    607.148418
+   ],
+   "E_xy_yaw": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "D_xy_yaw": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reprojection_px": {
+    "far": 8.307,
+    "rail": 2.197,
+    "side": 7.587,
+    "portal": 13.459,
+    "screen": 8.019,
+    "E": 62.781,
+    "D": 162.755,
+    "unfitted_D": 175.311
+   },
+   "D_footprint": {
+    "tested": 144,
+    "outside": 0,
+    "margin_mm": 25.984,
+    "min_centre_mm": 660.98
+   },
+   "E_footprint": {
+    "tested": 156,
+    "outside": 0,
+    "margin_mm": 22.348,
+    "min_centre_mm": 657.35
+   },
+   "unfitted_rim": [
+    [
+     571.77,
+     547.96
+    ],
+    [
+     394.89,
+     508.85
+    ],
+    [
+     258.53,
+     474.42
+    ],
+    [
+     154.5,
+     444.17
+    ]
+   ]
+  },
+  "unconstrained_E": {
+   "camera": [
+    7.877296,
+    -14.441155,
+    10.479631,
+    2.676408,
+    -0.490295,
+    -0.022752,
+    818.736588,
+    469.397879,
+    561.569696
+   ],
+   "E_xy_yaw": [
+    -0.75,
+    -0.312706,
+    0.001282
+   ],
+   "D_xy_yaw": [
+    0.007953,
+    0.001923,
+    5.7e-05
+   ],
+   "reprojection_px": {
+    "far": 8.278,
+    "rail": 3.151,
+    "side": 9.218,
+    "portal": 7.317,
+    "screen": 12.956,
+    "E": 18.152,
+    "D": 12.655,
+    "unfitted_D": 18.697
+   },
+   "D_footprint": {
+    "tested": 144,
+    "outside": 0,
+    "margin_mm": 34.057,
+    "min_centre_mm": 669.06
+   },
+   "E_footprint": {
+    "tested": 156,
+    "outside": 18,
+    "margin_mm": -725.126,
+    "min_centre_mm": -90.13
+   },
+   "unfitted_rim": [
+    [
+     777.83,
+     610.05
+    ],
+    [
+     554.89,
+     564.12
+    ],
+    [
+     379.34,
+     522.89
+    ],
+    [
+     242.9,
+     486.2
+    ]
+   ]
+  },
+  "both_moved": {
+   "camera": [
+    8.109409,
+    -14.352399,
+    10.483286,
+    2.697342,
+    -0.492205,
+    -0.02451,
+    818.599919,
+    462.589018,
+    566.145824
+   ],
+   "E_xy_yaw": [
+    -0.560768,
+    -0.240733,
+    0.001484
+   ],
+   "D_xy_yaw": [
+    0.229346,
+    0.078307,
+    0.01876
+   ],
+   "reprojection_px": {
+    "far": 6.799,
+    "rail": 1.984,
+    "side": 8.507,
+    "portal": 9.116,
+    "screen": 10.029,
+    "E": 16.287,
+    "D": 10.214,
+    "unfitted_D": 15.763
+   },
+   "D_footprint": {
+    "tested": 144,
+    "outside": 4,
+    "margin_mm": -184.846,
+    "min_centre_mm": 930.86
+   },
+   "E_footprint": {
+    "tested": 156,
+    "outside": 11,
+    "margin_mm": -535.494,
+    "min_centre_mm": 99.51
+   },
+   "unfitted_rim": [
+    [
+     782.5,
+     616.55
+    ],
+    [
+     557.48,
+     570.18
+    ],
+    [
+     380.48,
+     528.61
+    ],
+    [
+     243.02,
+     491.66
+    ]
+   ]
+  }
+ }
+}

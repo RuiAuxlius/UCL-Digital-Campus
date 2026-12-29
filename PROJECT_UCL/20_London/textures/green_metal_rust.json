@@ -1,0 +1,44 @@
+[
+  {
+    "file": "green_metal_rust_Diffuse.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/green_metal_rust/green_metal_rust_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/green_metal_rust",
+    "rights": "CC0-1.0",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "mm": [
+      1000,
+      1000
+    ],
+    "sha256": "727515554ffb6410be82d3625a2837fe46612cb186ec391f77c50bd52c4d7ab2"
+  },
+  {
+    "file": "green_metal_rust_Rough.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/green_metal_rust/green_metal_rust_rough_1k.jpg",
+    "source": "https://polyhaven.com/a/green_metal_rust",
+    "rights": "CC0-1.0",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "mm": [
+      1000,
+      1000
+    ],
+    "sha256": "f214f22608dd75aa3e7b4da8bffac97c344cbacbc50f49ba0beb0236701a622c"
+  },
+  {
+    "file": "green_metal_rust_Displacement.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/green_metal_rust/green_metal_rust_disp_2k.jpg",
+    "source": "https://polyhaven.com/a/green_metal_rust",
+    "rights": "CC0-1.0",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "mm": [
+      1000,
+      1000
+    ],
+    "sha256": "5bc582398111393bcf470e870c666db1439118825978dc5b1b075a478066dfca"
+  }
+]

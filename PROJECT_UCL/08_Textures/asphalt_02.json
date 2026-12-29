@@ -1,0 +1,32 @@
+[
+  {
+    "file": "asphalt_02_Diffuse.jpg",
+    "source": "https://polyhaven.com/a/asphalt_02",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "licence": "CC0-1.0",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_02/asphalt_02_diff_1k.jpg",
+    "sha256": "1aa5ce99f58a625c71d48cfc3e68b65ca85ccb00f39e045c0a928608a0ea25ed"
+  },
+  {
+    "file": "asphalt_02_Rough.jpg",
+    "source": "https://polyhaven.com/a/asphalt_02",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "licence": "CC0-1.0",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_02/asphalt_02_rough_1k.jpg",
+    "sha256": "70ba3edc65525eb4dc366cf010ca7ae0bd34e0251ff0225c2dad627a873d0712"
+  },
+  {
+    "file": "asphalt_02_Displacement.jpg",
+    "source": "https://polyhaven.com/a/asphalt_02",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "licence": "CC0-1.0",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_02/asphalt_02_disp_1k.jpg",
+    "sha256": "9e651a0fdb6f9749e9cd7a85b0f470b76c4b1a96837bd7ff30fb5f6bea92d3f1"
+  }
+]

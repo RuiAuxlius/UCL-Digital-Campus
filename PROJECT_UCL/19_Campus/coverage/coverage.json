@@ -1,0 +1,1358 @@
+{
+  "note": "场所选录，非全校名录。仅指模型。",
+  "sha256": {
+    "UCL_010": "4f8c91ee8f4fabcc88e6e538536f1bd7e7dcb25a2378e45ff7d98a0e1743fbe8",
+    "UCL_East_001": "9a75567fecf1684bf5ac21a3942276161b75a3219b559991b1d1d577e4ca14fa"
+  },
+  "places": [
+    {
+      "code": "B01",
+      "zh": "主庭院、威尔金斯楼与主图书馆",
+      "en": "Main Quad · Wilkins Building · Main Library",
+      "also": "Portico, Octagon, Flaxman Gallery, Donaldson, North Cloisters, South Cloisters, 法律阅览室, 穹顶",
+      "area": "Bloomsbury",
+      "address": "Wilkins Building, Gower Street, WC1E 6BT",
+      "grid": "2 D3",
+      "status": "室内局部可进",
+      "scene": "UCL_010",
+      "footprints": [
+        {
+          "id": 680050665,
+          "name": "Wilkins Building",
+          "url": "https://www.openstreetmap.org/way/680050665",
+          "snapshot": "geo/ways.json"
+        }
+      ],
+      "cameras": [
+        {
+          "id": 40,
+          "title": "Wilkins · open portico"
+        },
+        {
+          "id": 41,
+          "title": "Flaxman · the oculus"
+        },
+        {
+          "id": 42,
+          "title": "Donaldson · law reading room"
+        },
+        {
+          "id": 43,
+          "title": "Donaldson · study places"
+        },
+        {
+          "id": 44,
+          "title": "Octagon · Two Centuries Here"
+        },
+        {
+          "id": 47,
+          "title": "Wilkins · North Cloisters"
+        },
+        {
+          "id": 48,
+          "title": "Main Library · gallery stair"
+        },
+        {
+          "id": 49,
+          "title": "Wilkins · South Cloisters"
+        },
+        {
+          "id": 82,
+          "title": "The heart of UCL"
+        }
+      ],
+      "walks": [
+        {
+          "id": 92,
+          "title": "Wilkins · Portico to Donaldson",
+          "frames": 988,
+          "flags": 0
+        },
+        {
+          "id": 93,
+          "title": "Wilkins · North Cloisters to Octagon",
+          "frames": 1181,
+          "flags": 0
+        },
+        {
+          "id": 94,
+          "title": "Main Library · Membership to Flaxman",
+          "frames": 516,
+          "flags": 0
+        },
+        {
+          "id": 96,
+          "title": "Wilkins · South Cloisters to Octagon",
+          "frames": 1163,
+          "flags": 0
+        },
+        {
+          "id": 116,
+          "title": "Gower Street • Main Quad, portico and Donaldson",
+          "frames": 2717,
+          "flags": 0
+        }
+      ],
+      "modeled": "主庭院、门廊、南北回廊、八角厅、Flaxman Gallery、Donaldson 法律阅览室",
+      "missing": "其他学科馆藏、完整后翼与地下餐厅",
+      "field_priority": "门廊轴线、Flaxman 天眼下方与阅览室台阶的相接关系",
+      "evidence": "校方场地资料、导览与改建记录，开间与楼梯推定",
+      "url": "https://www.ucl.ac.uk/library/using-library/libraries-and-study-spaces/main-library",
+      "map_url": "https://maps.ucl.ac.uk/downloads/campus-map.pdf#page=2",
+      "study": "Wilkins.md"
+    },
+    {
+      "code": "B02",
+      "zh": "杰里米·边沁厅",
+      "en": "Jeremy Bentham Room",
+      "also": "JBR, Wilkins Terrace, 讲座厅",
+      "area": "Bloomsbury",
+      "address": "Wilkins Building, Gower Street",
+      "grid": "2 D3",
+      "status": "室内局部可进",
+      "scene": "UCL_010",
+      "footprints": [
+        {
+          "id": 680050665,
+          "name": "Wilkins Building",
+          "url": "https://www.openstreetmap.org/way/680050665",
+          "snapshot": "geo/ways.json"
+        }
+      ],
+      "cameras": [
+        {
+          "id": 45,
+          "title": "Jeremy Bentham Room · lecture"
+        }
+      ],
+      "walks": [
+        {
+          "id": 95,
+          "title": "Jeremy Bentham Room · from Octagon",
+          "frames": 1016,
+          "flags": 0
+        },
+        {
+          "id": 119,
+          "title": "North Cloisters • Octagon to Jeremy Bentham Room",
+          "frames": 2195,
+          "flags": 0
+        }
+      ],
+      "modeled": "从八角厅进入会场、讲座布置、露台连接",
+      "missing": "其他布置与服务空间",
+      "field_priority": "从门内拍至讲台，反拍门与露台的位置",
+      "evidence": "场地说明和照片，缺尺寸图，使用宿主楼轮廓",
+      "url": "https://studentsunionucl.org/how-to/clubs-and-societies/how-to-book-union-room",
+      "map_url": "https://maps.ucl.ac.uk/downloads/campus-map.pdf#page=2",
+      "study": "Wilkins.md"
+    },
+    {
+      "code": "B03",
+      "zh": "花园厅",
+      "en": "Garden Room",
+      "also": "Japanese Garden, South Cloisters, 室内乐, 日式花园",
+      "area": "Bloomsbury",
+      "address": "Wilkins Building, South Cloisters, ground floor",
+      "grid": "",
+      "status": "室内局部可进",
+      "scene": "UCL_010",
+      "footprints": [
+        {
+          "id": 680050665,
+          "name": "Wilkins Building",
+          "url": "https://www.openstreetmap.org/way/680050665",
+          "snapshot": "geo/ways.json"
+        }
+      ],
+      "cameras": [
+        {
+          "id": 46,
+          "title": "Garden Room · chamber recital"
+        }
+      ],
+      "walks": [
+        {
+          "id": 97,
+          "title": "Garden Room · from Japanese Garden",
+          "frames": 543,
+          "flags": 0
+        },
+        {
+          "id": 106,
+          "title": "Japanese Garden • terrace to Garden Room",
+          "frames": 394,
+          "flags": 0
+        }
+      ],
+      "modeled": "花园、南回廊至琴房，音乐会布置",
+      "missing": "真实琴位、附房与完整声学构件",
+      "field_priority": "从南回廊拍门洞、窗高和钢琴相对位置",
+      "evidence": "音乐会资料，未取得带尺寸平面，轮廓仅指 Wilkins",
+      "url": "https://www.ucl.ac.uk/chamber-music/concert-diary",
+      "map_url": "",
+      "study": "Wilkins.md"
+    },
+    {
+      "code": "B04",
+      "zh": "十字楼学习中心",
+      "en": "Cruciform Building · Cruciform Hub",
+      "also": "图书馆, Cruciform Library, lower ground",
+      "area": "Bloomsbury",
+      "address": "Gower Street, WC1E 6AE",
+      "grid": "2 B3",
+      "status": "室内局部可进",
+      "scene": "UCL_010",
+      "footprints": [
+        {
+          "id": 863409196,
+          "name": "Cruciform Building",
+          "url": "https://www.openstreetmap.org/way/863409196",
+          "snapshot": "geo/ways.json"
+        }
+      ],
+      "cameras": [
+        {
+          "id": 70,
+          "title": "Cruciform • from Gower Street"
+        },
+        {
+          "id": 71,
+          "title": "Cruciform • oak and glass"
+        },
+        {
+          "id": 72,
+          "title": "Cruciform • loans and objects"
+        },
+        {
+          "id": 73,
+          "title": "Cruciform • quiet study"
+        },
+        {
+          "id": 74,
+          "title": "Cruciform • reading lamps"
+        },
+        {
+          "id": 75,
+          "title": "Cruciform • lower theatre"
+        },
+        {
+          "id": 76,
+          "title": "Cruciform • glazed descent"
+        },
+        {
+          "id": 77,
+          "title": "Cruciform • computers and lantern"
+        }
+      ],
+      "walks": [
+        {
+          "id": 90,
+          "title": "Cruciform • lodge to collection",
+          "frames": 809,
+          "flags": 0
+        },
+        {
+          "id": 91,
+          "title": "Cruciform • silent reading wing",
+          "frames": 530,
+          "flags": 0
+        },
+        {
+          "id": 117,
+          "title": "Gower Street • Cruciform to Grant Museum",
+          "frames": 1447,
+          "flags": 0
+        }
+      ],
+      "modeled": "入口、下行楼梯、借阅台、安静阅览翼、部分教学座席",
+      "missing": "地上楼层与地下其他分区",
+      "field_priority": "门厅至地下一层的梯段与转折全景",
+      "evidence": "建筑师平面与剖面，地下标高推定",
+      "url": "https://www.ucl.ac.uk/library/what-cruciform-hub",
+      "map_url": "https://maps.ucl.ac.uk/downloads/campus-map.pdf#page=2",
+      "study": "Cruciform.md"
+    },
+    {
+      "code": "B05",
+      "zh": "学生中心",
+      "en": "Student Centre",
+      "also": "Student Center, Gordon Street, Jeremy Bentham Auto-icon, Cafe, Roof terrace",
+      "area": "Bloomsbury",
+      "address": "27–28 Gordon Square, WC1H 0AW · Gordon Street 一侧入口",
+      "grid": "2 D3",
+      "status": "室内局部可进",
+      "scene": "UCL_010",
+      "footprints": [
+        {
+          "id": 681098586,
+          "name": "Student Centre",
+          "url": "https://www.openstreetmap.org/way/681098586",
+          "snapshot": "geo/ways.json"
+        }
+      ],
+      "cameras": [
+        {
+          "id": 50,
+          "title": "Student Centre | Gordon entrance and forum"
+        },
+        {
+          "id": 51,
+          "title": "Student Centre | reading terraces"
+        },
+        {
+          "id": 52,
+          "title": "Student Centre | suspended stairs"
+        },
+        {
+          "id": 53,
+          "title": "Student Centre | cafe above the garden"
+        },
+        {
+          "id": 54,
+          "title": "Student Centre | Gordon Street"
+        }
+      ],
+      "walks": [
+        {
+          "id": 98,
+          "title": "Student Centre | lower commons and contemplation room",
+          "frames": 756,
+          "flags": 0
+        },
+        {
+          "id": 99,
+          "title": "Student Centre | Gordon Street to the Japanese Garden",
+          "frames": 935,
+          "flags": 0
+        },
+        {
+          "id": 100,
+          "title": "Student Centre | rising through the atrium",
+          "frames": 2032,
+          "flags": 0
+        },
+        {
+          "id": 107,
+          "title": "Gordon Street • Student Centre to Institute of Archaeology",
+          "frames": 1262,
+          "flags": 0
+        },
+        {
+          "id": 118,
+          "title": "Gordon Street • Theatre to Student Centre",
+          "frames": 528,
+          "flags": 0
+        }
+      ],
+      "modeled": "B2 至四层的代表空间、夹层花园入口、中庭与屋顶",
+      "missing": "局部后勤、无障碍连接、Auto-icon 实物",
+      "field_priority": "从夹层拍向花园，带上门槛及高差",
+      "evidence": "建筑师平剖面与校方介绍，楼层和座位按图拟合",
+      "url": "https://www.ucl.ac.uk/library/using-library/libraries-and-study-spaces/student-centre",
+      "map_url": "https://maps.ucl.ac.uk/downloads/campus-map.pdf#page=2",
+      "study": "Student_Science.md"
+    },
+    {
+      "code": "B06",
+      "zh": "科学图书馆",
+      "en": "Science Library",
+      "also": "DMS Watson Building, Research Grid, Maths, 数学书库",
+      "area": "Bloomsbury",
+      "address": "DMS Watson Building, Malet Place, WC1E 6BT",
+      "grid": "2 C4",
+      "status": "室内局部可进",
+      "scene": "UCL_010",
+      "footprints": [
+        {
+          "id": 849005554,
+          "name": "DMS Watson Building",
+          "url": "https://www.openstreetmap.org/way/849005554",
+          "snapshot": "geo/ways.json"
+        }
+      ],
+      "cameras": [
+        {
+          "id": 55,
+          "title": "Science Library | Malet Place"
+        },
+        {
+          "id": 56,
+          "title": "Science Library | library help"
+        },
+        {
+          "id": 57,
+          "title": "Science Library | oak and vermilion stair"
+        },
+        {
+          "id": 58,
+          "title": "Science Library | mathematics"
+        },
+        {
+          "id": 59,
+          "title": "Science Library | Research Grid"
+        }
+      ],
+      "walks": [
+        {
+          "id": 101,
+          "title": "Science Library | Malet Place to the Research Grid",
+          "frames": 2229,
+          "flags": 0
+        },
+        {
+          "id": 102,
+          "title": "Science Library | mathematics stacks to reading room",
+          "frames": 1195,
+          "flags": 0
+        },
+        {
+          "id": 109,
+          "title": "Malet Place • Science Library to the Petrie",
+          "frames": 670,
+          "flags": 0
+        }
+      ],
+      "modeled": "入口坡道、服务台、五层阅览空间、三层数学书库、四层 Research Grid",
+      "missing": "书架逐排定位、非公共空间及 Petrie 室内连接",
+      "field_priority": "三层末端书架和四层门厅与楼梯的相对关系",
+      "evidence": "馆藏楼层表、导览与照片，缺现状尺寸图",
+      "url": "https://www.ucl.ac.uk/library/using-library/libraries-and-study-spaces/science-library",
+      "map_url": "https://maps.ucl.ac.uk/downloads/campus-map.pdf#page=2",
+      "study": "Student_Science.md"
+    },
+    {
+      "code": "B07",
+      "zh": "考古学院图书馆",
+      "en": "Institute of Archaeology Library",
+      "also": "IoA, archaeology library, Gordon Square, 考古图书馆",
+      "area": "Bloomsbury",
+      "address": "31–34 Gordon Square, WC1H 0PY · fifth floor",
+      "grid": "2 E4",
+      "status": "室内局部可进",
+      "scene": "UCL_010",
+      "footprints": [
+        {
+          "id": 40205772,
+          "name": "UCL Institute of Archaeology",
+          "url": "https://www.openstreetmap.org/way/40205772",
+          "snapshot": "geo/ways.json"
+        }
+      ],
+      "cameras": [
+        {
+          "id": 60,
+          "title": "Archaeology • Gordon Square"
+        },
+        {
+          "id": 61,
+          "title": "Archaeology • entrance"
+        },
+        {
+          "id": 62,
+          "title": "Teak carrels • fifth floor"
+        },
+        {
+          "id": 63,
+          "title": "Books and brass • reading aisle"
+        },
+        {
+          "id": 69,
+          "title": "Archaeology • a window desk"
+        }
+      ],
+      "walks": [
+        {
+          "id": 103,
+          "title": "Gordon Square • street to archaeology library by stair",
+          "frames": 3047,
+          "flags": 0
+        },
+        {
+          "id": 107,
+          "title": "Gordon Street • Student Centre to Institute of Archaeology",
+          "frames": 1262,
+          "flags": 0
+        },
+        {
+          "id": 108,
+          "title": "Gordon Square • Institute of Archaeology to Bedford Way",
+          "frames": 8395,
+          "flags": 0
+        }
+      ],
+      "modeled": "学院入口、上楼路径、五层阅览区和靠窗书桌",
+      "missing": "其余楼层完整房间、书库准确次序",
+      "field_priority": "五层楼梯平台、门口与靠窗桌连续视角",
+      "evidence": "学院说明和照片，楼梯尺寸与分间推定",
+      "url": "https://www.ucl.ac.uk/library/using-library/libraries-and-study-spaces/institute-archaeology-library",
+      "map_url": "https://maps.ucl.ac.uk/downloads/campus-map.pdf#page=2",
+      "study": "IOE_Archaeology.md"
+    },
+    {
+      "code": "B08",
+      "zh": "教育学院与纽萨姆图书馆",
+      "en": "IOE · Newsam Library",
+      "also": "Institute of Education, IOE Library, Bedford Way, Lasdun",
+      "area": "Bloomsbury",
+      "address": "20 Bedford Way, WC1H 0AL",
+      "grid": "2 F7",
+      "status": "室内局部可进",
+      "scene": "UCL_010",
+      "footprints": [
+        {
+          "id": 51517608,
+          "name": "UCL Institute of Education",
+          "url": "https://www.openstreetmap.org/way/51517608",
+          "snapshot": "geo/ways.json"
+        },
+        {
+          "id": 789265602,
+          "name": "UCL Institute of Education Library",
+          "url": "https://www.openstreetmap.org/way/789265602",
+          "snapshot": "geo/ways.json"
+        }
+      ],
+      "cameras": [
+        {
+          "id": 64,
+          "title": "20 Bedford Way • evening entrance"
+        },
+        {
+          "id": 65,
+          "title": "Lasdun • split-level hall"
+        },
+        {
+          "id": 66,
+          "title": "Newsam • open stair"
+        },
+        {
+          "id": 67,
+          "title": "Newsam • glazed pyramids"
+        },
+        {
+          "id": 68,
+          "title": "Concrete stair • western spur"
+        }
+      ],
+      "walks": [
+        {
+          "id": 104,
+          "title": "20 Bedford Way • reception, Level 4 and Newsam Library",
+          "frames": 1402,
+          "flags": 0
+        },
+        {
+          "id": 105,
+          "title": "Newsam • three-level study stair",
+          "frames": 883,
+          "flags": 0
+        },
+        {
+          "id": 108,
+          "title": "Gordon Square • Institute of Archaeology to Bedford Way",
+          "frames": 8395,
+          "flags": 0
+        }
+      ],
+      "modeled": "Level 3 接待、Level 4 馆门、馆内三层楼梯与阅览区",
+      "missing": "其他教学侧翼、活动电梯及翻新后的陈设",
+      "field_priority": "入口到步行平台的高差，馆内天窗及楼梯侧视",
+      "evidence": "导览逐字稿、楼层说明和室内照片，三层标高推定",
+      "url": "https://www.ucl.ac.uk/library/using-library/libraries-and-study-spaces/ioe-library",
+      "map_url": "https://maps.ucl.ac.uk/downloads/campus-map.pdf#page=2",
+      "study": "IOE_Archaeology.md"
+    },
+    {
+      "code": "B09",
+      "zh": "皮特里博物馆",
+      "en": "Petrie Museum of Egyptian and Sudanese Archaeology",
+      "also": "Petrie Museum, Egyptology, Malet Place",
+      "area": "Bloomsbury",
+      "address": "Malet Place, WC1E 6BT",
+      "grid": "2 C5",
+      "status": "室内局部可进",
+      "scene": "UCL_010",
+      "footprints": [
+        {
+          "id": 27703085,
+          "name": "Petrie Museum of Egyptian Archeology",
+          "url": "https://www.openstreetmap.org/way/27703085",
+          "snapshot": "geo/ways.json"
+        }
+      ],
+      "cameras": [
+        {
+          "id": 33,
+          "title": "Petrie • from Malet Place"
+        },
+        {
+          "id": 34,
+          "title": "Petrie • the long cases"
+        },
+        {
+          "id": 35,
+          "title": "Petrie • inscriptions"
+        },
+        {
+          "id": 36,
+          "title": "Petrie • earthenware"
+        }
+      ],
+      "walks": [
+        {
+          "id": 109,
+          "title": "Malet Place • Science Library to the Petrie",
+          "frames": 670,
+          "flags": 0
+        },
+        {
+          "id": 110,
+          "title": "Petrie • Malet Place to pottery cases",
+          "frames": 568,
+          "flags": 0
+        },
+        {
+          "id": 111,
+          "title": "Petrie • pottery to inscriptions",
+          "frames": 495,
+          "flags": 0
+        }
+      ],
+      "modeled": "入口楼梯、陶器厅、铭文厅及简化展品",
+      "missing": "馆藏库、后楼梯、藏品复刻、与 Science Library 室内连通",
+      "field_priority": "两厅之间的台阶和展柜轴线",
+      "evidence": "参观手册与分区图，无完整尺寸图",
+      "url": "https://www.ucl.ac.uk/engage/museums-collections/petrie-museum-egyptian-and-sudanese-archaeology/visit-petrie-museum",
+      "map_url": "https://maps.ucl.ac.uk/downloads/campus-map.pdf#page=2",
+      "study": "Petrie.md"
+    },
+    {
+      "code": "B10",
+      "zh": "格兰特动物博物馆",
+      "en": "Grant Museum of Zoology",
+      "also": "Rockefeller Building, Micrarium, Grant Museum, 标本馆",
+      "area": "Bloomsbury",
+      "address": "Rockefeller Building, 21 University Street, WC1E 6DE",
+      "grid": "2 B4",
+      "status": "室内局部可进",
+      "scene": "UCL_010",
+      "footprints": [
+        {
+          "id": 40916732,
+          "name": "Rockefeller Building",
+          "url": "https://www.openstreetmap.org/way/40916732",
+          "snapshot": "geo/ways.json"
+        }
+      ],
+      "cameras": [
+        {
+          "id": 37,
+          "title": "Rockefeller | University Street"
+        },
+        {
+          "id": 38,
+          "title": "Grant Museum | collection hall"
+        },
+        {
+          "id": 39,
+          "title": "Grant Museum | gallery press"
+        }
+      ],
+      "walks": [
+        {
+          "id": 112,
+          "title": "Grant Museum | University Street to the gallery",
+          "frames": 464,
+          "flags": 0
+        },
+        {
+          "id": 113,
+          "title": "Grant Museum | From Quagga to Micrarium",
+          "frames": 233,
+          "flags": 0
+        },
+        {
+          "id": 117,
+          "title": "Gower Street • Cruciform to Grant Museum",
+          "frames": 1447,
+          "flags": 0
+        }
+      ],
+      "modeled": "入口、首层主厅、教学桌、柜间通道和显微玻片墙",
+      "missing": "楼座步行、医学院其他房间和真实藏品扫描",
+      "field_priority": "展厅前后端相向全景与玻片墙邻柜",
+      "evidence": "到馆指引、门宽记录和实拍，柜列位置推定",
+      "url": "https://www.ucl.ac.uk/engage/museums-collections/grant-museum-zoology/visit-grant-museum-zoology/getting-here",
+      "map_url": "https://maps.ucl.ac.uk/downloads/campus-map.pdf#page=2",
+      "study": "Grant.md"
+    },
+    {
+      "code": "B11",
+      "zh": "布鲁姆斯伯里剧院",
+      "en": "Bloomsbury Theatre",
+      "also": "Gordon Street, stalls, circle, 大剧场",
+      "area": "Bloomsbury",
+      "address": "15 Gordon Street",
+      "grid": "2 D3",
+      "status": "室内局部可进",
+      "scene": "UCL_010",
+      "footprints": [
+        {
+          "id": 383553353,
+          "name": "Bloomsbury Theatre",
+          "url": "https://www.openstreetmap.org/way/383553353",
+          "snapshot": "geo/ways.json"
+        }
+      ],
+      "cameras": [
+        {
+          "id": 78,
+          "title": "Bloomsbury Theatre · the foyer"
+        },
+        {
+          "id": 79,
+          "title": "Bloomsbury Theatre · from the circle"
+        },
+        {
+          "id": 88,
+          "title": "Bloomsbury Theatre · curtain call"
+        },
+        {
+          "id": 89,
+          "title": "Bloomsbury Theatre · stalls"
+        }
+      ],
+      "walks": [
+        {
+          "id": 114,
+          "title": "Bloomsbury Theatre · Gordon Street to stalls",
+          "frames": 752,
+          "flags": 0
+        },
+        {
+          "id": 115,
+          "title": "Bloomsbury Theatre · Foyer to circle",
+          "frames": 940,
+          "flags": 0
+        },
+        {
+          "id": 118,
+          "title": "Gordon Street • Theatre to Student Centre",
+          "frames": 528,
+          "flags": 0
+        }
+      ],
+      "modeled": "主剧场门厅、池座、楼座、台口与舞台",
+      "missing": "Studio 小剧场、完整后台与舞台机械",
+      "field_priority": "池座及楼座从两侧门口拍向台口",
+      "evidence": "技术说明与场地资料，座席按空间拟合",
+      "url": "https://www.ucl.ac.uk/estates/case-studies/2021/sep/bloomsbury-theatre",
+      "map_url": "https://maps.ucl.ac.uk/downloads/campus-map.pdf#page=2",
+      "study": "Theatre.md"
+    },
+    {
+      "code": "E01",
+      "zh": "马什盖特教学楼",
+      "en": "Marshgate",
+      "also": "UCL East Library, Waterworks River, Sidings Street",
+      "area": "Stratford · UCL East",
+      "address": "7 Sidings Street, Stratford, E20 2AE",
+      "grid": "",
+      "status": "外景可达",
+      "scene": "UCL_East_001",
+      "footprints": [
+        {
+          "id": 964277509,
+          "name": "Marshgate",
+          "url": "https://www.openstreetmap.org/way/964277509",
+          "snapshot": "east/ways.json"
+        }
+      ],
+      "cameras": [
+        {
+          "id": 40,
+          "title": "Marshgate | across the Waterworks River"
+        },
+        {
+          "id": 41,
+          "title": "Marshgate | two towers"
+        },
+        {
+          "id": 42,
+          "title": "Marshgate | south colonnade"
+        },
+        {
+          "id": 43,
+          "title": "Marshgate | loggia"
+        },
+        {
+          "id": 44,
+          "title": "Marshgate | roofscape"
+        },
+        {
+          "id": 45,
+          "title": "Marshgate | weathering steel"
+        },
+        {
+          "id": 46,
+          "title": "Marshgate | river terrace"
+        },
+        {
+          "id": 47,
+          "title": "Marshgate | west elevation"
+        }
+      ],
+      "walks": [
+        {
+          "id": 90,
+          "title": "Thornton Bridge • Marshgate to One Pool Street",
+          "frames": 3912,
+          "flags": 0
+        },
+        {
+          "id": 91,
+          "title": "Iron Bridge • towards Marshgate",
+          "frames": 2016,
+          "flags": 0
+        },
+        {
+          "id": 92,
+          "title": "Marshgate | river entrance",
+          "frames": 500,
+          "flags": 0
+        }
+      ],
+      "modeled": "两翼外观、入口挑台、玻璃后可见门厅、屋顶",
+      "missing": "East Library、中庭内部和教学空间",
+      "field_priority": "河侧阳台正视、西侧门与窗及退台",
+      "evidence": "建筑师平剖面与施工照片，竖肋和屋面设备推定",
+      "url": "https://www.ucl.ac.uk/engage/ucl-east/about-ucl-east/visit-us",
+      "map_url": "",
+      "study": "east/East_Marshgate.md"
+    },
+    {
+      "code": "E02",
+      "zh": "普尔街一号",
+      "en": "One Pool Street",
+      "also": "1 Pool Street, Thornton Street, Stratford",
+      "area": "Stratford · UCL East",
+      "address": "One Pool Street, Stratford, E20 2AF",
+      "grid": "",
+      "status": "外景可达",
+      "scene": "UCL_East_001",
+      "footprints": [
+        {
+          "id": 964277508,
+          "name": "One Pool Street",
+          "url": "https://www.openstreetmap.org/way/964277508",
+          "snapshot": "east/ways.json"
+        }
+      ],
+      "cameras": [
+        {
+          "id": 50,
+          "title": "One Pool Street · Thornton Street"
+        },
+        {
+          "id": 51,
+          "title": "One Pool Street · river elevation"
+        },
+        {
+          "id": 52,
+          "title": "One Pool Street · north entrance"
+        },
+        {
+          "id": 53,
+          "title": "One Pool Street · claret fins"
+        },
+        {
+          "id": 54,
+          "title": "One Pool Street · terrace planting"
+        },
+        {
+          "id": 55,
+          "title": "One Pool Street · roofscape"
+        },
+        {
+          "id": 56,
+          "title": "One Pool Street · south yard"
+        },
+        {
+          "id": 57,
+          "title": "One Pool Street · wraparound shade"
+        },
+        {
+          "id": 58,
+          "title": "One Pool Street · park approach"
+        },
+        {
+          "id": 59,
+          "title": "One Pool Street · café windows"
+        }
+      ],
+      "walks": [
+        {
+          "id": 90,
+          "title": "Thornton Bridge • Marshgate to One Pool Street",
+          "frames": 3912,
+          "flags": 0
+        },
+        {
+          "id": 93,
+          "title": "One Pool Street · north forecourt",
+          "frames": 255,
+          "flags": 0
+        }
+      ],
+      "modeled": "双塔、裙房、外廊与前场",
+      "missing": "宿舍和教学空间内部",
+      "field_priority": "前场窗组、阳台转角及裙房正立面",
+      "evidence": "建筑师公开资料和场地照片，转角与窗组近似",
+      "url": "https://www.ucl.ac.uk/engage/ucl-east/about-ucl-east/visit-us",
+      "map_url": "",
+      "study": "east/East_Pool.md"
+    },
+    {
+      "code": "P01",
+      "zh": "物理与天文学楼",
+      "en": "Physics Building",
+      "also": "",
+      "area": "Bloomsbury",
+      "address": "Gower Court, off Gower Place",
+      "grid": "",
+      "status": "仅建筑外观",
+      "scene": "UCL_010",
+      "footprints": [
+        {
+          "id": 847530492,
+          "name": "Physics Building",
+          "url": "https://www.openstreetmap.org/way/847530492",
+          "snapshot": "geo/ways.json"
+        }
+      ],
+      "cameras": [],
+      "walks": [],
+      "modeled": "建筑外观，未建馆内",
+      "missing": "入口及教学空间",
+      "field_priority": "Gower Court 转角、入口楼梯",
+      "evidence": "仅核对地址和现有覆盖，未取得竣工尺寸图",
+      "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/physics-astronomy/research/research-groups/high-energy-physics/how-find-us",
+      "map_url": "",
+      "study": ""
+    },
+    {
+      "code": "P02",
+      "zh": "凯瑟琳·朗斯代尔楼",
+      "en": "Kathleen Lonsdale Building · KLB",
+      "also": "",
+      "area": "Bloomsbury",
+      "address": "5 Gower Place",
+      "grid": "",
+      "status": "仅建筑外观",
+      "scene": "UCL_010",
+      "footprints": [
+        {
+          "id": 40269405,
+          "name": "Kathleen Lonsdale Building",
+          "url": "https://www.openstreetmap.org/way/40269405",
+          "snapshot": "geo/ways.json"
+        }
+      ],
+      "cameras": [],
+      "walks": [],
+      "modeled": "建筑外观，未建馆内",
+      "missing": "门厅和公共楼梯",
+      "field_priority": "两侧入口和地坪关系",
+      "evidence": "仅核对地址和现有覆盖，未取得竣工尺寸图",
+      "url": "https://www.ucl.ac.uk/hazard-centre/contact-us",
+      "map_url": "",
+      "study": ""
+    },
+    {
+      "code": "P03",
+      "zh": "罗伯茨工程楼",
+      "en": "Roberts Building",
+      "also": "",
+      "area": "Bloomsbury",
+      "address": "Torrington Place / Gower Street",
+      "grid": "2 C5",
+      "status": "仅建筑外观",
+      "scene": "UCL_010",
+      "footprints": [
+        {
+          "id": 802236338,
+          "name": "Roberts Building",
+          "url": "https://www.openstreetmap.org/way/802236338",
+          "snapshot": "geo/ways.json"
+        }
+      ],
+      "cameras": [],
+      "walks": [],
+      "modeled": "建筑外观，未建馆内",
+      "missing": "教学区和连桥",
+      "field_priority": "塔楼与街道侧翼衔接",
+      "evidence": "仅核对地址和现有覆盖，未取得竣工尺寸图",
+      "url": "https://www.ucl.ac.uk/engineering/about-ucl-engineering/getting-here",
+      "map_url": "https://maps.ucl.ac.uk/downloads/campus-map.pdf#page=2",
+      "study": ""
+    },
+    {
+      "code": "P04",
+      "zh": "斯莱德美术学院",
+      "en": "Slade School of Fine Art",
+      "also": "",
+      "area": "Bloomsbury",
+      "address": "North Wing, Gower Street",
+      "grid": "",
+      "status": "仅建筑外观",
+      "scene": "UCL_010",
+      "footprints": [
+        {
+          "id": 50059489,
+          "name": "North Wing",
+          "url": "https://www.openstreetmap.org/way/50059489",
+          "snapshot": "geo/ways.json"
+        }
+      ],
+      "cameras": [],
+      "walks": [],
+      "modeled": "建筑外观，未建馆内",
+      "missing": "画室和展厅",
+      "field_priority": "采光顶、公共展厅",
+      "evidence": "仅核对地址和现有覆盖，未取得竣工尺寸图",
+      "url": "https://maps.ucl.ac.uk/downloads/campus-map.pdf#page=2",
+      "map_url": "",
+      "study": ""
+    },
+    {
+      "code": "P05",
+      "zh": "建筑学院主楼",
+      "en": "The Bartlett School of Architecture",
+      "also": "",
+      "area": "Bloomsbury",
+      "address": "22 Gordon Street",
+      "grid": "",
+      "status": "仅建筑外观",
+      "scene": "UCL_010",
+      "footprints": [
+        {
+          "id": 483804431,
+          "name": "The Bartlett",
+          "url": "https://www.openstreetmap.org/way/483804431",
+          "snapshot": "geo/ways.json"
+        }
+      ],
+      "cameras": [],
+      "walks": [],
+      "modeled": "建筑外观，未建馆内",
+      "missing": "中庭与教学空间",
+      "field_priority": "入口和中庭楼梯",
+      "evidence": "仅核对地址和现有覆盖，未取得竣工尺寸图",
+      "url": "https://www.ucl.ac.uk/bartlett/architecture/about/locations-and-resources",
+      "map_url": "",
+      "study": ""
+    },
+    {
+      "code": "P06",
+      "zh": "巴特莱特图书馆",
+      "en": "Bartlett Library",
+      "also": "",
+      "area": "Bloomsbury",
+      "address": "Central House, 14 Upper Woburn Place · ground floor",
+      "grid": "2 G2",
+      "status": "仅街区体量",
+      "scene": "UCL_010",
+      "footprints": [
+        {
+          "id": 343250647,
+          "name": "Central House",
+          "url": "https://www.openstreetmap.org/way/343250647",
+          "snapshot": "geo/ways.json"
+        }
+      ],
+      "cameras": [],
+      "walks": [],
+      "modeled": "街区生成器的背景体量",
+      "missing": "底层阅览室",
+      "field_priority": "楼门和馆门的位置",
+      "evidence": "仅核对地址和现有覆盖，未取得竣工尺寸图",
+      "url": "https://www.ucl.ac.uk/library/using-library/libraries-and-study-spaces/ucl-libraries",
+      "map_url": "https://maps.ucl.ac.uk/downloads/campus-map.pdf#page=2",
+      "study": ""
+    },
+    {
+      "code": "P07",
+      "zh": "斯拉夫与东欧研究图书馆",
+      "en": "SSEES Library",
+      "also": "",
+      "area": "Bloomsbury",
+      "address": "16 Taviton Street",
+      "grid": "",
+      "status": "仅建筑外观",
+      "scene": "UCL_010",
+      "footprints": [
+        {
+          "id": 40253190,
+          "name": "School of Slavonic and East European Studies",
+          "url": "https://www.openstreetmap.org/way/40253190",
+          "snapshot": "geo/ways.json"
+        }
+      ],
+      "cameras": [],
+      "walks": [],
+      "modeled": "建筑外观，未建馆内",
+      "missing": "中庭与阅览室",
+      "field_priority": "采光顶和楼梯",
+      "evidence": "仅核对地址和现有覆盖，未取得竣工尺寸图",
+      "url": "https://www.ucl.ac.uk/library/using-library/libraries-and-study-spaces/ucl-libraries",
+      "map_url": "",
+      "study": ""
+    },
+    {
+      "code": "P08",
+      "zh": "药学院图书馆",
+      "en": "School of Pharmacy Library",
+      "also": "",
+      "area": "Bloomsbury",
+      "address": "29–39 Brunswick Square · first floor",
+      "grid": "1 F4",
+      "status": "仅街区体量",
+      "scene": "UCL_010",
+      "footprints": [
+        {
+          "id": 28270162,
+          "name": "UCL School of Pharmacy",
+          "url": "https://www.openstreetmap.org/way/28270162",
+          "snapshot": "geo/ways.json"
+        }
+      ],
+      "cameras": [],
+      "walks": [],
+      "modeled": "街区生成器的背景体量",
+      "missing": "图书馆、教学区",
+      "field_priority": "临广场一侧及门厅",
+      "evidence": "仅核对地址和现有覆盖，未取得竣工尺寸图",
+      "url": "https://www.ucl.ac.uk/library/using-library/libraries-and-study-spaces/ucl-libraries",
+      "map_url": "https://maps.ucl.ac.uk/downloads/campus-map.pdf#page=1",
+      "study": ""
+    },
+    {
+      "code": "P09",
+      "zh": "语言与言语科学图书馆",
+      "en": "Language & Speech Science Library",
+      "also": "",
+      "area": "Bloomsbury",
+      "address": "Chandler House, 2 Wakefield Street",
+      "grid": "1 G4",
+      "status": "仅街区体量",
+      "scene": "UCL_010",
+      "footprints": [
+        {
+          "id": 132165777,
+          "name": "Chandler House",
+          "url": "https://www.openstreetmap.org/way/132165777",
+          "snapshot": "geo/ways.json"
+        }
+      ],
+      "cameras": [],
+      "walks": [],
+      "modeled": "街区生成器的背景体量",
+      "missing": "门窗和书库",
+      "field_priority": "街角、馆门及楼层图",
+      "evidence": "仅核对地址和现有覆盖，未取得竣工尺寸图",
+      "url": "https://www.ucl.ac.uk/library/using-library/libraries-and-study-spaces/ucl-libraries",
+      "map_url": "https://maps.ucl.ac.uk/downloads/campus-map.pdf#page=1",
+      "study": ""
+    },
+    {
+      "code": "P10",
+      "zh": "皇后广场图书馆",
+      "en": "Queen Square Library",
+      "also": "",
+      "area": "Queen Square",
+      "address": "23 Queen Square · first floor",
+      "grid": "1 G6",
+      "status": "未确认专门模型",
+      "scene": "",
+      "footprints": [],
+      "cameras": [],
+      "walks": [],
+      "modeled": "专门模型尚未确认",
+      "missing": "独立馆舍定位",
+      "field_priority": "门牌和公开平面",
+      "evidence": "仅核对地址和现有覆盖，未取得竣工尺寸图",
+      "url": "https://www.ucl.ac.uk/library/using-library/libraries-and-study-spaces/ucl-libraries",
+      "map_url": "https://maps.ucl.ac.uk/downloads/campus-map.pdf#page=1",
+      "study": ""
+    },
+    {
+      "code": "P11",
+      "zh": "儿童健康研究所图书馆",
+      "en": "Great Ormond Street Institute of Child Health Library",
+      "also": "",
+      "area": "Guilford Street",
+      "address": "30 Guilford Street",
+      "grid": "1 G5",
+      "status": "未确认专门模型",
+      "scene": "",
+      "footprints": [],
+      "cameras": [],
+      "walks": [],
+      "modeled": "专门模型尚未确认",
+      "missing": "独立馆舍定位",
+      "field_priority": "建筑外部和公开楼层图",
+      "evidence": "仅核对地址和现有覆盖，未取得竣工尺寸图",
+      "url": "https://www.ucl.ac.uk/library/using-library/libraries-and-study-spaces/ucl-libraries",
+      "map_url": "https://maps.ucl.ac.uk/downloads/campus-map.pdf#page=1",
+      "study": ""
+    },
+    {
+      "code": "P12",
+      "zh": "眼科联合图书馆",
+      "en": "Joint Library of Ophthalmology",
+      "also": "",
+      "area": "Bath Street",
+      "address": "11–43 Bath Street, EC1V 9EL",
+      "grid": "",
+      "status": "未确认专门模型",
+      "scene": "",
+      "footprints": [],
+      "cameras": [],
+      "walks": [],
+      "modeled": "专门模型尚未确认",
+      "missing": "馆舍建模",
+      "field_priority": "先复核最新馆址和公开导览",
+      "evidence": "仅核对地址和现有覆盖，未取得竣工尺寸图",
+      "url": "https://www.ucl.ac.uk/library/using-library/libraries-and-study-spaces/ucl-libraries",
+      "map_url": "",
+      "study": ""
+    },
+    {
+      "code": "P13",
+      "zh": "皇家自由医院医学图书馆",
+      "en": "Royal Free Hospital Medical Library",
+      "also": "",
+      "area": "Hampstead",
+      "address": "Rowland Hill Street, NW3 2PF",
+      "grid": "",
+      "status": "未确认专门模型",
+      "scene": "",
+      "footprints": [],
+      "cameras": [],
+      "walks": [],
+      "modeled": "专门模型尚未确认",
+      "missing": "图书馆与接入门厅",
+      "field_priority": "公开馆舍资料",
+      "evidence": "仅核对地址和现有覆盖，未取得竣工尺寸图",
+      "url": "https://www.ucl.ac.uk/library/using-library/libraries-and-study-spaces/ucl-libraries",
+      "map_url": "",
+      "study": ""
+    },
+    {
+      "code": "P14",
+      "zh": "惠廷顿健康图书馆",
+      "en": "Whittington Health Library",
+      "also": "",
+      "area": "Archway",
+      "address": "Highgate Wing, Dartmouth Park Hill · Level 1",
+      "grid": "",
+      "status": "未确认专门模型",
+      "scene": "",
+      "footprints": [],
+      "cameras": [],
+      "walks": [],
+      "modeled": "专门模型尚未确认",
+      "missing": "公共入口和馆内",
+      "field_priority": "馆方楼层说明",
+      "evidence": "仅核对地址和现有覆盖，未取得竣工尺寸图",
+      "url": "https://www.ucl.ac.uk/library/using-library/libraries-and-study-spaces/ucl-libraries",
+      "map_url": "",
+      "study": ""
+    },
+    {
+      "code": "P15",
+      "zh": "东伦敦协作教学区",
+      "en": "UCL at Here East",
+      "also": "",
+      "area": "Here East",
+      "address": "8–9 East Bay Lane",
+      "grid": "",
+      "status": "未确认专门模型",
+      "scene": "",
+      "footprints": [],
+      "cameras": [],
+      "walks": [],
+      "modeled": "专门模型尚未确认",
+      "missing": "独立场地与教学楼",
+      "field_priority": "场地总图和入口",
+      "evidence": "仅核对地址和现有覆盖，未取得竣工尺寸图",
+      "url": "https://www.ucl.ac.uk/engage/here-east/access",
+      "map_url": "",
+      "study": ""
+    },
+    {
+      "code": "P16",
+      "zh": "管理学院金丝雀码头教学点",
+      "en": "UCL School of Management",
+      "also": "",
+      "area": "Canary Wharf",
+      "address": "One Canada Square, E14 5AA",
+      "grid": "",
+      "status": "未确认专门模型",
+      "scene": "",
+      "footprints": [],
+      "cameras": [],
+      "walks": [],
+      "modeled": "专门模型尚未确认",
+      "missing": "学院使用的部分楼层",
+      "field_priority": "楼层说明和大楼外立面",
+      "evidence": "仅核对地址和现有覆盖，未取得竣工尺寸图",
+      "url": "https://www.mgmt.ucl.ac.uk/node/2296",
+      "map_url": "",
+      "study": ""
+    },
+    {
+      "code": "P17",
+      "zh": "伦敦大学学院天文台",
+      "en": "UCL Observatory · UCLO",
+      "also": "",
+      "area": "Mill Hill",
+      "address": "553 Watford Way, NW7 2QS",
+      "grid": "",
+      "status": "未确认专门模型",
+      "scene": "",
+      "footprints": [],
+      "cameras": [],
+      "walks": [],
+      "modeled": "专门模型尚未确认",
+      "missing": "观测圆顶与参观区",
+      "field_priority": "各圆顶位置及标高",
+      "evidence": "仅核对地址和现有覆盖，未取得竣工尺寸图",
+      "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/uclo/contact-us",
+      "map_url": "",
+      "study": ""
+    },
+    {
+      "code": "P18",
+      "zh": "申利运动场",
+      "en": "UCL Sports Grounds",
+      "also": "",
+      "area": "Shenley",
+      "address": "Shenley, Hertfordshire",
+      "grid": "",
+      "status": "未确认专门模型",
+      "scene": "",
+      "footprints": [],
+      "cameras": [],
+      "walks": [],
+      "modeled": "专门模型尚未确认",
+      "missing": "球场和会所",
+      "field_priority": "地形、球场布局",
+      "evidence": "仅核对地址和现有覆盖，未取得竣工尺寸图",
+      "url": "https://www.ucl.ac.uk/prospective-students/study-abroad-at-ucl/life-ucl/campus-and-facilities",
+      "map_url": "",
+      "study": ""
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+ "sources": {
+  "Bloomsbury_Study.glb": "378989c883976db2753ba85b2c7047fb0ec1a16d89cabead16b8558ccfdc3baf",
+  "B01_Wilkins.glb": "eef14e30eb7853906ee5a9af53a4e4972c69843dbc78233b0d9f26e7b14ecffa",
+  "B02_Quadrangle.glb": "ecd9b13c066eb939b70ede76cdf83fb98c98914aab6a2afb3e0fe279c27a381f",
+  "B03_Court_Gardens.glb": "42d836af41c2d033bceabbaf9c0a558c671f65a068993966216d3da563383d78"
+ },
+ "sha256": "bb6758234d9c07e39f10bd38670e85d2e9d773551b18dd4ee66534b8be54dd81",
+ "counts": {
+  "removed_column_proxy": 20736,
+  "removed_canopy_proxy": 1104,
+  "B01 · Flutes and capitals": 408552,
+  "B01 · Gable and fret": 47089,
+  "B01 · Casts": 11860,
+  "B01 · Hanging": 56376,
+  "B02 · Engaged order": 18072,
+  "B02 · Window": 81677,
+  "B03 · Trunk": 119248,
+  "B03 · Leaves": 181052,
+  "B03 · Garden": 3704
+ },
+ "triangles": 1389688
+}

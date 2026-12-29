@@ -1,0 +1,1961 @@
+{
+ "north": {
+  "file": "north.glb",
+  "bytes": 2897052,
+  "sha256": "443e52780053c797ef1c77c44930cc72797ac9f5a967268a3cbe33a7575adb7b",
+  "triangles": 119236,
+  "parts": 81,
+  "materials": 36,
+  "cards": {
+   "endsleigh": {
+    "root": 0,
+    "triangles": 15577,
+    "low": [
+     -50.797,
+     218.8676,
+     0.0
+    ],
+    "high": [
+     34.3211,
+     237.7688,
+     20.626
+    ],
+    "objects": [
+     {
+      "osm": 51517604,
+      "area_m2": 1247.3457,
+      "base_m": 0.0,
+      "reference_m": 19.51,
+      "rhythm": 4
+     }
+    ]
+   },
+   "cubitt": {
+    "root": 5,
+    "triangles": 3766,
+    "low": [
+     -76.1045,
+     211.8176,
+     0.0
+    ],
+    "high": [
+     -49.8049,
+     237.9569,
+     21.786
+    ],
+    "objects": [
+     {
+      "osm": 1050325492,
+      "area_m2": 534.1357,
+      "base_m": 0.0,
+      "reference_m": 20.67,
+      "rhythm": 4
+     }
+    ]
+   },
+   "gardens": {
+    "root": 10,
+    "triangles": 26074,
+    "low": [
+     1.1775,
+     553.2146,
+     -1.417
+    ],
+    "high": [
+     153.2804,
+     599.712,
+     43.4898
+    ],
+    "objects": [
+     {
+      "osm": 800107578,
+      "area_m2": 1684.3902,
+      "base_m": -1.417,
+      "reference_m": 30.54,
+      "rhythm": 7
+     },
+     {
+      "osm": 800107579,
+      "area_m2": 501.9402,
+      "base_m": -1.417,
+      "reference_m": 22.5,
+      "rhythm": 6
+     },
+     {
+      "osm": 800107580,
+      "area_m2": 114.0675,
+      "base_m": -1.417,
+      "reference_m": 24.64,
+      "rhythm": 6
+     },
+     {
+      "osm": 800107581,
+      "area_m2": 264.595,
+      "base_m": -1.417,
+      "reference_m": 18.37,
+      "rhythm": 5
+     },
+     {
+      "osm": 800107583,
+      "area_m2": 243.7884,
+      "base_m": -1.417,
+      "reference_m": 11.88,
+      "rhythm": 3
+     },
+     {
+      "osm": 800107584,
+      "area_m2": 237.3288,
+      "base_m": -1.417,
+      "reference_m": 20.22,
+      "rhythm": 6
+     },
+     {
+      "osm": 800107585,
+      "area_m2": 953.4453,
+      "base_m": -1.417,
+      "reference_m": 21.34,
+      "rhythm": 6
+     },
+     {
+      "osm": 800107582,
+      "area_m2": 464.5669,
+      "base_m": -1.243,
+      "reference_m": 44.25,
+      "rhythm": 15
+     }
+    ]
+   },
+   "woburn": {
+    "root": 43,
+    "triangles": 6834,
+    "low": [
+     232.0487,
+     80.0055,
+     0.0
+    ],
+    "high": [
+     296.2012,
+     125.0255,
+     26.173
+    ],
+    "objects": [
+     {
+      "osm": 1107194844,
+      "area_m2": 1033.533,
+      "base_m": 0,
+      "reference_m": 25.34,
+      "rhythm": 5
+     },
+     {
+      "osm": 1107194844,
+      "area_m2": 397.3823,
+      "base_m": 0,
+      "reference_m": 5.57,
+      "rhythm": 1
+     },
+     {
+      "osm": 1107194844,
+      "area_m2": 271.8223,
+      "base_m": 0,
+      "reference_m": 5.57,
+      "rhythm": 1
+     },
+     {
+      "osm": 1107194844,
+      "area_m2": 231.1103,
+      "base_m": 0,
+      "reference_m": 16.67,
+      "rhythm": 3
+     }
+    ]
+   },
+   "tavistock": {
+    "root": 60,
+    "triangles": 3708,
+    "low": [
+     104.8442,
+     228.1948,
+     0.0
+    ],
+    "high": [
+     142.0874,
+     241.6279,
+     20.906
+    ],
+    "objects": [
+     {
+      "osm": 1361142036,
+      "area_m2": 64.8768,
+      "base_m": 0.0,
+      "reference_m": 18.91,
+      "rhythm": 4
+     },
+     {
+      "osm": 1361142037,
+      "area_m2": 75.8756,
+      "base_m": 0.0,
+      "reference_m": 19.39,
+      "rhythm": 4
+     },
+     {
+      "osm": 1361142039,
+      "area_m2": 103.7737,
+      "base_m": 0.0,
+      "reference_m": 19.79,
+      "rhythm": 4
+     }
+    ]
+   },
+   "bma": {
+    "root": 73,
+    "triangles": 28184,
+    "low": [
+     15.4107,
+     343.6382,
+     0.0
+    ],
+    "high": [
+     126.5679,
+     375.6918,
+     28.6095
+    ],
+    "objects": [
+     {
+      "osm": 51517083,
+      "area_m2": 2099.1053,
+      "base_m": 0.0,
+      "reference_m": 27.58,
+      "rhythm": 6
+     }
+    ]
+   },
+   "bidborough": {
+    "root": 78,
+    "triangles": 5158,
+    "low": [
+     -81.2973,
+     572.0231,
+     -2.796
+    ],
+    "high": [
+     -61.7075,
+     651.9423,
+     19.414
+    ],
+    "objects": [
+     {
+      "osm": 368973625,
+      "area_m2": 958.1688,
+      "base_m": -2.796,
+      "reference_m": 20.88,
+      "rhythm": 5
+     }
+    ]
+   },
+   "campbell": {
+    "root": 83,
+    "triangles": 8518,
+    "low": [
+     -22.1263,
+     185.6185,
+     0.0
+    ],
+    "high": [
+     18.7212,
+     205.4007,
+     20.916
+    ],
+    "objects": [
+     {
+      "osm": 40253193,
+      "area_m2": 602.0708,
+      "base_m": 0.0,
+      "reference_m": 19.8,
+      "rhythm": 4
+     }
+    ]
+   },
+   "euston": {
+    "root": 88,
+    "triangles": 2223,
+    "low": [
+     -121.5659,
+     241.2778,
+     0.0
+    ],
+    "high": [
+     -102.7465,
+     265.2492,
+     20.612
+    ],
+    "objects": [
+     {
+      "osm": 107005572,
+      "area_m2": 359.1619,
+      "base_m": 0.0,
+      "reference_m": 20.48,
+      "rhythm": 6
+     }
+    ]
+   },
+   "gordon": {
+    "root": 93,
+    "triangles": 7870,
+    "low": [
+     230.7696,
+     172.7984,
+     0.0
+    ],
+    "high": [
+     252.2266,
+     214.1762,
+     18.856
+    ],
+    "objects": [
+     {
+      "osm": 51517611,
+      "area_m2": 588.7485,
+      "base_m": 0.0,
+      "reference_m": 17.74,
+      "rhythm": 4
+     }
+    ]
+   },
+   "dodgson": {
+    "root": 98,
+    "triangles": 4562,
+    "low": [
+     -89.1815,
+     651.1827,
+     -4.619
+    ],
+    "high": [
+     -60.9395,
+     700.4615,
+     18.037
+    ],
+    "objects": [
+     {
+      "osm": 368973626,
+      "area_m2": 824.243,
+      "base_m": -4.619,
+      "reference_m": 22.63,
+      "rhythm": 7
+     }
+    ]
+   },
+   "rubin": {
+    "root": 103,
+    "triangles": 3022,
+    "low": [
+     85.2134,
+     211.6178,
+     0.0
+    ],
+    "high": [
+     105.6028,
+     241.598,
+     19.296
+    ],
+    "objects": [
+     {
+      "osm": 51517614,
+      "area_m2": 557.3056,
+      "base_m": 0.0,
+      "reference_m": 18.18,
+      "rhythm": 4
+     }
+    ]
+   },
+   "taviton": {
+    "root": 108,
+    "triangles": 3740,
+    "low": [
+     -43.1457,
+     184.72,
+     0.0
+    ],
+    "high": [
+     -21.6021,
+     205.521,
+     20.116
+    ],
+    "objects": [
+     {
+      "osm": 40253196,
+      "area_m2": 98.5267,
+      "base_m": 0.0,
+      "reference_m": 18.75,
+      "rhythm": 4
+     },
+     {
+      "osm": 40253197,
+      "area_m2": 106.9884,
+      "base_m": 0.0,
+      "reference_m": 19.0,
+      "rhythm": 4
+     },
+     {
+      "osm": 40253198,
+      "area_m2": 127.6931,
+      "base_m": 0.0,
+      "reference_m": 18.48,
+      "rhythm": 4
+     }
+    ]
+   }
+  }
+ },
+ "east": {
+  "file": "east.glb",
+  "bytes": 1346660,
+  "sha256": "f683d9f8e289f2548a9af5c20dec7820802b55d69682850e3c75e9fdff4ef249",
+  "triangles": 52580,
+  "parts": 42,
+  "materials": 45,
+  "cards": {
+   "stone": {
+    "root": 0,
+    "triangles": 5004,
+    "low": [
+     436.2706,
+     408.2899,
+     0.0
+    ],
+    "high": [
+     488.2627,
+     465.1776,
+     24.57
+    ],
+    "objects": [
+     {
+      "osm": -11105020,
+      "area_m2": 1688.8367,
+      "base_m": 0.0,
+      "reference_m": 23.24,
+      "rhythm": 5
+     }
+    ]
+   },
+   "wakefield": {
+    "root": 5,
+    "triangles": 2004,
+    "low": [
+     266.2914,
+     679.8925,
+     -5.4
+    ],
+    "high": [
+     291.3859,
+     717.8712,
+     22.92
+    ],
+    "objects": [
+     {
+      "osm": 132165780,
+      "area_m2": 452.3561,
+      "base_m": -5.4,
+      "reference_m": 26.99,
+      "rhythm": 5
+     }
+    ]
+   },
+   "emerald": {
+    "root": 10,
+    "triangles": 1460,
+    "low": [
+     893.1038,
+     710.6201,
+     -3.789
+    ],
+    "high": [
+     917.0733,
+     730.4548,
+     9.954
+    ],
+    "objects": [
+     {
+      "osm": 807373762,
+      "area_m2": 291.6671,
+      "base_m": -3.789,
+      "reference_m": 12.91,
+      "rhythm": 3
+     }
+    ]
+   },
+   "montague": {
+    "root": 15,
+    "triangles": 2582,
+    "low": [
+     674.0315,
+     134.2946,
+     0.0
+    ],
+    "high": [
+     690.7784,
+     154.5494,
+     20.576
+    ],
+    "objects": [
+     {
+      "osm": 800183923,
+      "area_m2": 127.7654,
+      "base_m": 0.0,
+      "reference_m": 18.21,
+      "rhythm": 4
+     },
+     {
+      "osm": 800183924,
+      "area_m2": 100.691,
+      "base_m": 0.0,
+      "reference_m": 19.46,
+      "rhythm": 4
+     }
+    ]
+   },
+   "ormond": {
+    "root": 24,
+    "triangles": 2254,
+    "low": [
+     819.4545,
+     477.0243,
+     -0.764
+    ],
+    "high": [
+     834.545,
+     509.4265,
+     15.2749
+    ],
+    "objects": [
+     {
+      "osm": 172577743,
+      "area_m2": 321.7606,
+      "base_m": -0.764,
+      "reference_m": 15.62,
+      "rhythm": 4
+     }
+    ]
+   },
+   "russell": {
+    "root": 29,
+    "triangles": 11064,
+    "low": [
+     421.9146,
+     256.345,
+     0.0
+    ],
+    "high": [
+     471.5629,
+     323.1278,
+     30.58
+    ],
+    "objects": [
+     {
+      "osm": 40916592,
+      "area_m2": 2432.2349,
+      "base_m": 0.0,
+      "reference_m": 29.25,
+      "rhythm": 8
+     }
+    ]
+   },
+   "botnar": {
+    "root": 34,
+    "triangles": 3056,
+    "low": [
+     697.4014,
+     688.4588,
+     -6.924
+    ],
+    "high": [
+     738.5198,
+     725.7561,
+     18.506
+    ],
+    "objects": [
+     {
+      "osm": 34019128,
+      "area_m2": 1040.5289,
+      "base_m": -6.924,
+      "reference_m": 24.1,
+      "rhythm": 6
+     }
+    ]
+   },
+   "aberdeen": {
+    "root": 39,
+    "triangles": 1342,
+    "low": [
+     277.9192,
+     544.5291,
+     -0.657
+    ],
+    "high": [
+     296.8971,
+     558.9607,
+     15.813
+    ],
+    "objects": [
+     {
+      "osm": 1394960086,
+      "area_m2": 168.5511,
+      "base_m": -0.657,
+      "reference_m": 15.14,
+      "rhythm": 4
+     }
+    ]
+   },
+   "chandler": {
+    "root": 44,
+    "triangles": 10708,
+    "low": [
+     288.6315,
+     681.2357,
+     -4.84
+    ],
+    "high": [
+     340.4552,
+     715.3689,
+     14.553
+    ],
+    "objects": [
+     {
+      "osm": 132165777,
+      "area_m2": 815.3455,
+      "base_m": -4.84,
+      "reference_m": 18.56,
+      "rhythm": 3
+     }
+    ]
+   },
+   "holborn": {
+    "root": 49,
+    "triangles": 5298,
+    "low": [
+     1163.9757,
+     462.0633,
+     -9.265
+    ],
+    "high": [
+     1245.3817,
+     519.1624,
+     28.715
+    ],
+    "objects": [
+     {
+      "osm": 102258945,
+      "area_m2": 2679.6965,
+      "base_m": -9.265,
+      "reference_m": 36.65,
+      "rhythm": 9
+     }
+    ]
+   },
+   "queen": {
+    "root": 54,
+    "triangles": 2904,
+    "low": [
+     727.4849,
+     489.0907,
+     -0.074
+    ],
+    "high": [
+     739.1369,
+     524.1851,
+     32.846
+    ],
+    "objects": [
+     {
+      "osm": 804688239,
+      "area_m2": 248.454,
+      "base_m": -0.074,
+      "reference_m": 31.59,
+      "rhythm": 7
+     }
+    ]
+   },
+   "wolfson": {
+    "root": 59,
+    "triangles": 920,
+    "low": [
+     491.7625,
+     838.49,
+     -5.599
+    ],
+    "high": [
+     539.2693,
+     860.0389,
+     0.617
+    ],
+    "objects": [
+     {
+      "osm": 32882967,
+      "area_m2": 515.9533,
+      "base_m": -5.599,
+      "reference_m": 6.19,
+      "rhythm": 2
+     }
+    ]
+   },
+   "zayed": {
+    "root": 64,
+    "triangles": 3984,
+    "low": [
+     671.44,
+     756.5378,
+     -6.63
+    ],
+    "high": [
+     725.6324,
+     828.526,
+     16.4694
+    ],
+    "objects": [
+     {
+      "osm": 81405890,
+      "area_m2": 2332.2851,
+      "base_m": -6.63,
+      "reference_m": 22.29,
+      "rhythm": 5
+     }
+    ]
+   }
+  }
+ },
+ "west": {
+  "file": "west.glb",
+  "bytes": 875904,
+  "sha256": "74a375c8875b8e57f4d46723ab2e6c7168639c878a6b4d7e50d07f737890ef4f",
+  "triangles": 31802,
+  "parts": 27,
+  "materials": 40,
+  "cards": {
+   "green": {
+    "root": 0,
+    "triangles": 1654,
+    "low": [
+     -372.7962,
+     -153.6024,
+     0.0
+    ],
+    "high": [
+     -360.4754,
+     -138.7657,
+     14.366
+    ],
+    "objects": [
+     {
+      "osm": 116933217,
+      "area_m2": 98.4329,
+      "base_m": 0.0,
+      "reference_m": 14.34,
+      "rhythm": 4
+     }
+    ]
+   },
+   "mortimer": {
+    "root": 5,
+    "triangles": 4658,
+    "low": [
+     79.2642,
+     -242.3109,
+     0.0
+    ],
+    "high": [
+     118.7866,
+     -208.6637,
+     21.076
+    ],
+    "objects": [
+     {
+      "osm": 402061427,
+      "area_m2": 882.9235,
+      "base_m": 0.0,
+      "reference_m": 21.05,
+      "rhythm": 5
+     }
+    ]
+   },
+   "charles": {
+    "root": 10,
+    "triangles": 2586,
+    "low": [
+     240.2959,
+     -640.1003,
+     -0.189
+    ],
+    "high": [
+     273.3915,
+     -613.8455,
+     21.714
+    ],
+    "objects": [
+     {
+      "osm": 40836227,
+      "area_m2": 660.3855,
+      "base_m": -0.189,
+      "reference_m": 21.07,
+      "rhythm": 4
+     }
+    ]
+   },
+   "courtauld": {
+    "root": 15,
+    "triangles": 2914,
+    "low": [
+     231.8872,
+     -565.1519,
+     0.0
+    ],
+    "high": [
+     263.534,
+     -549.9149,
+     29.611
+    ],
+    "objects": [
+     {
+      "osm": 40836223,
+      "area_m2": 378.7037,
+      "base_m": 0.0,
+      "reference_m": 26.5,
+      "rhythm": 7
+     }
+    ]
+   },
+   "maple": {
+    "root": 20,
+    "triangles": 2256,
+    "low": [
+     -117.1446,
+     -252.1268,
+     0.0
+    ],
+    "high": [
+     -56.3566,
+     -219.8587,
+     33.01
+    ],
+    "objects": [
+     {
+      "osm": 750589882,
+      "area_m2": 1274.7457,
+      "base_m": 0.0,
+      "reference_m": 31.68,
+      "rhythm": 8
+     }
+    ]
+   },
+   "prankerd": {
+    "root": 25,
+    "triangles": 1822,
+    "low": [
+     -316.0987,
+     -96.8711,
+     0.0
+    ],
+    "high": [
+     -291.3565,
+     -81.3393,
+     16.39
+    ],
+    "objects": [
+     {
+      "osm": 116815549,
+      "area_m2": 320.2301,
+      "base_m": 0.0,
+      "reference_m": 15.06,
+      "rhythm": 4
+     }
+    ]
+   },
+   "schafer": {
+    "root": 30,
+    "triangles": 8094,
+    "low": [
+     -441.2197,
+     -281.8574,
+     -0.01
+    ],
+    "high": [
+     -394.3077,
+     -236.0029,
+     22.97
+    ],
+    "objects": [
+     {
+      "osm": 87071672,
+      "area_m2": 987.6987,
+      "base_m": -0.01,
+      "reference_m": 22.64,
+      "rhythm": 7
+     }
+    ]
+   },
+   "shropshire": {
+    "root": 35,
+    "triangles": 4956,
+    "low": [
+     125.8223,
+     -248.9664,
+     0.0
+    ],
+    "high": [
+     155.7897,
+     -192.1905,
+     22.66
+    ],
+    "objects": [
+     {
+      "osm": 218592867,
+      "area_m2": 1421.2814,
+      "base_m": 0.0,
+      "reference_m": 21.33,
+      "rhythm": 6
+     }
+    ]
+   },
+   "ninety": {
+    "root": 40,
+    "triangles": 2862,
+    "low": [
+     146.1171,
+     -308.0473,
+     0.0
+    ],
+    "high": [
+     188.4356,
+     -293.924,
+     24.9273
+    ],
+    "objects": [
+     {
+      "osm": 148588630,
+      "area_m2": 499.8365,
+      "base_m": 0.0,
+      "reference_m": 23.77,
+      "rhythm": 6
+     }
+    ]
+   }
+  }
+ },
+ "cross": {
+  "file": "cross.glb",
+  "bytes": 1496724,
+  "sha256": "5bb0cd944ed126169ee3b042d2b5288c5b3160f58b111d7de0366bf56efa4aeb",
+  "triangles": 58802,
+  "parts": 42,
+  "materials": 37,
+  "cards": {
+   "camley": {
+    "root": 0,
+    "triangles": 30126,
+    "low": [
+     -1159.8259,
+     964.2129,
+     -2.008
+    ],
+    "high": [
+     -1069.214,
+     1017.4693,
+     37.988
+    ],
+    "objects": [
+     {
+      "osm": 53368756,
+      "area_m2": 571.5395,
+      "base_m": -2.008,
+      "reference_m": 32.37,
+      "rhythm": 10
+     },
+     {
+      "osm": 53368756,
+      "area_m2": 380.8735,
+      "base_m": -2.008,
+      "reference_m": 30.79,
+      "rhythm": 9
+     },
+     {
+      "osm": 53368756,
+      "area_m2": 379.4691,
+      "base_m": -2.008,
+      "reference_m": 12.52,
+      "rhythm": 4
+     },
+     {
+      "osm": 53368756,
+      "area_m2": 325.7861,
+      "base_m": -2.008,
+      "reference_m": 21.49,
+      "rhythm": 6
+     },
+     {
+      "osm": 53368756,
+      "area_m2": 269.1801,
+      "base_m": -2.008,
+      "reference_m": 16.73,
+      "rhythm": 5
+     },
+     {
+      "osm": 53368756,
+      "area_m2": 169.6798,
+      "base_m": -2.008,
+      "reference_m": 25.67,
+      "rhythm": 8
+     },
+     {
+      "osm": 53368756,
+      "area_m2": 156.779,
+      "base_m": -2.008,
+      "reference_m": 39.97,
+      "rhythm": 12
+     }
+    ]
+   },
+   "wicklow": {
+    "root": 29,
+    "triangles": 1856,
+    "low": [
+     41.0543,
+     1147.8057,
+     -14.325
+    ],
+    "high": [
+     67.8489,
+     1178.057,
+     -2.622
+    ],
+    "objects": [
+     {
+      "osm": 145337583,
+      "area_m2": 462.4985,
+      "base_m": -14.325,
+      "reference_m": 10.87,
+      "rhythm": 3
+     }
+    ]
+   },
+   "ear": {
+    "root": 34,
+    "triangles": 5486,
+    "low": [
+     7.2144,
+     1087.7555,
+     -11.63
+    ],
+    "high": [
+     97.2957,
+     1146.2064,
+     7.27
+    ],
+    "objects": [
+     {
+      "osm": 107021626,
+      "area_m2": 3623.639,
+      "base_m": -11.63,
+      "reference_m": 17.57,
+      "rhythm": 5
+     }
+    ]
+   },
+   "frances": {
+    "root": 39,
+    "triangles": 8356,
+    "low": [
+     512.0122,
+     1107.8682,
+     -9.267
+    ],
+    "high": [
+     567.1523,
+     1154.2266,
+     13.243
+    ],
+    "objects": [
+     {
+      "osm": 136629911,
+      "area_m2": 519.7145,
+      "base_m": -9.267,
+      "reference_m": 14.49,
+      "rhythm": 5
+     },
+     {
+      "osm": 136629911,
+      "area_m2": 501.8632,
+      "base_m": -9.267,
+      "reference_m": 22.17,
+      "rhythm": 7
+     }
+    ]
+   },
+   "lighthill": {
+    "root": 48,
+    "triangles": 4598,
+    "low": [
+     178.0633,
+     1459.9917,
+     -2.292
+    ],
+    "high": [
+     207.6849,
+     1515.8409,
+     17.508
+    ],
+    "objects": [
+     {
+      "osm": 99166486,
+      "area_m2": 816.2838,
+      "base_m": -2.292,
+      "reference_m": 18.47,
+      "rhythm": 5
+     }
+    ]
+   },
+   "langton": {
+    "root": 53,
+    "triangles": 8380,
+    "low": [
+     558.2587,
+     1098.9436,
+     -10.246
+    ],
+    "high": [
+     633.1269,
+     1135.1503,
+     11.37
+    ],
+    "objects": [
+     {
+      "osm": 136629917,
+      "area_m2": 435.7045,
+      "base_m": -10.089,
+      "reference_m": 18.87,
+      "rhythm": 5
+     },
+     {
+      "osm": 329182078,
+      "area_m2": 648.8162,
+      "base_m": -10.246,
+      "reference_m": 21.59,
+      "rhythm": 6
+     }
+    ]
+   }
+  }
+ },
+ "here": {
+  "file": "here.glb",
+  "bytes": 465536,
+  "sha256": "9557c5eb7ec95befd61bd4d5616b7cd43189b742449aaebdea23e204bad35aac",
+  "triangles": 20350,
+  "parts": 3,
+  "materials": 20,
+  "cards": {
+   "broadcast": {
+    "root": 0,
+    "triangles": 20350,
+    "low": [
+     -889.4046,
+     855.634,
+     0.0
+    ],
+    "high": [
+     -661.7357,
+     1149.0709,
+     21.672
+    ],
+    "objects": [
+     {
+      "osm": 180020078,
+      "area_m2": 32145.1571,
+      "base_m": 0,
+      "reference_m": 21.28,
+      "rhythm": 3
+     }
+    ]
+   }
+  }
+ },
+ "stratford": {
+  "file": "stratford.glb",
+  "bytes": 113520,
+  "sha256": "e371d6e0cc04db80f50ffe9377c297569c6be895212f8c2593c15bd952fc2d8e",
+  "triangles": 4226,
+  "parts": 3,
+  "materials": 15,
+  "cards": {
+   "solar": {
+    "root": 0,
+    "triangles": 4226,
+    "low": [
+     1102.0314,
+     428.469,
+     0.0
+    ],
+    "high": [
+     1155.9619,
+     455.6618,
+     28.73
+    ],
+    "objects": [
+     {
+      "osm": 466092958,
+      "area_m2": 1089.7476,
+      "base_m": 0,
+      "reference_m": 27.4,
+      "rhythm": 6
+     }
+    ]
+   }
+  }
+ },
+ "camden": {
+  "file": "camden.glb",
+  "bytes": 702248,
+  "sha256": "7fd2ebd19de76825707fda690aa38422e2df8c70dcd289718ed23b5dea04eb20",
+  "triangles": 27568,
+  "parts": 27,
+  "materials": 27,
+  "cards": {
+   "ifor": {
+    "root": 0,
+    "triangles": 9360,
+    "low": [
+     -36.9239,
+     -30.247,
+     0.0
+    ],
+    "high": [
+     43.0763,
+     39.8709,
+     16.646
+    ],
+    "objects": [
+     {
+      "osm": -11606852,
+      "area_m2": 638.9203,
+      "base_m": 0,
+      "reference_m": 6.41,
+      "rhythm": 2
+     },
+     {
+      "osm": -11606852,
+      "area_m2": 524.1756,
+      "base_m": 0,
+      "reference_m": 14.54,
+      "rhythm": 4
+     },
+     {
+      "osm": -11606852,
+      "area_m2": 532.1265,
+      "base_m": 0,
+      "reference_m": 8.32,
+      "rhythm": 2
+     },
+     {
+      "osm": -11606852,
+      "area_m2": 231.4031,
+      "base_m": 0,
+      "reference_m": 16.62,
+      "rhythm": 5
+     },
+     {
+      "osm": -11606852,
+      "area_m2": 192.1653,
+      "base_m": 0,
+      "reference_m": 3.67,
+      "rhythm": 1
+     }
+    ]
+   },
+   "max": {
+    "root": 21,
+    "triangles": 9366,
+    "low": [
+     -84.7967,
+     -6.7269,
+     0.0
+    ],
+    "high": [
+     -26.1225,
+     50.2291,
+     17.41
+    ],
+    "objects": [
+     {
+      "osm": 706191602,
+      "area_m2": 1143.4055,
+      "base_m": 0,
+      "reference_m": 16.08,
+      "rhythm": 5
+     }
+    ]
+   },
+   "ann": {
+    "root": 26,
+    "triangles": 3054,
+    "low": [
+     20.4045,
+     -68.6041,
+     0.0
+    ],
+    "high": [
+     53.0121,
+     -34.0431,
+     15.806
+    ],
+    "objects": [
+     {
+      "osm": 846370365,
+      "area_m2": 446.0503,
+      "base_m": 0,
+      "reference_m": 15.78,
+      "rhythm": 4
+     }
+    ]
+   },
+   "neil": {
+    "root": 31,
+    "triangles": 2186,
+    "low": [
+     5.7799,
+     -53.6065,
+     0.0
+    ],
+    "high": [
+     26.6023,
+     -20.0346,
+     13.05
+    ],
+    "objects": [
+     {
+      "osm": 846370367,
+      "area_m2": 390.4065,
+      "base_m": 0,
+      "reference_m": 11.72,
+      "rhythm": 3
+     }
+    ]
+   },
+   "denys": {
+    "root": 36,
+    "triangles": 3602,
+    "low": [
+     50.3499,
+     -35.5578,
+     0.0
+    ],
+    "high": [
+     81.1402,
+     -1.2907,
+     13.736
+    ],
+    "objects": [
+     {
+      "osm": 846370372,
+      "area_m2": 403.2533,
+      "base_m": 0,
+      "reference_m": 13.71,
+      "rhythm": 4
+     }
+    ]
+   }
+  }
+ },
+ "cal": {
+  "file": "cal.glb",
+  "bytes": 310212,
+  "sha256": "df9e61ed89fc4eeb0f7e4e704a195cce07c45f9510d81f709b8c0a6ebd8412bf",
+  "triangles": 11662,
+  "parts": 9,
+  "materials": 17,
+  "cards": {
+   "caledonian": {
+    "root": 0,
+    "triangles": 11662,
+    "low": [
+     -29.5589,
+     -24.1688,
+     0.0
+    ],
+    "high": [
+     22.0918,
+     29.6233,
+     29.656
+    ],
+    "objects": [
+     {
+      "osm": -17498853,
+      "area_m2": 1137.5131,
+      "base_m": 0,
+      "reference_m": 18.17,
+      "rhythm": 6
+     },
+     {
+      "osm": -17498853,
+      "area_m2": 442.5473,
+      "base_m": 0,
+      "reference_m": 24.23,
+      "rhythm": 7
+     },
+     {
+      "osm": -17498853,
+      "area_m2": 174.1289,
+      "base_m": 0,
+      "reference_m": 29.63,
+      "rhythm": 9
+     }
+    ]
+   }
+  }
+ },
+ "fortis": {
+  "file": "fortis.glb",
+  "bytes": 38924,
+  "sha256": "12a9ea7d24d19a25e83bb66125773274a4d6770e9ff0fa47c1b36653aae16180",
+  "triangles": 1130,
+  "parts": 3,
+  "materials": 16,
+  "cards": {
+   "bernard": {
+    "root": 0,
+    "triangles": 1130,
+    "low": [
+     -9.9152,
+     -5.6882,
+     0.0
+    ],
+    "high": [
+     9.8042,
+     6.6866,
+     9.666
+    ],
+    "objects": [
+     {
+      "osm": 834330200,
+      "area_m2": 206.5961,
+      "base_m": 0,
+      "reference_m": 9.64,
+      "rhythm": 3
+     }
+    ]
+   }
+  }
+ },
+ "mill": {
+  "file": "mill.glb",
+  "bytes": 141092,
+  "sha256": "eedb26dbb2c8c24f270147f09d15775d72b22531aa3a103f81c0506e9e26c7ed",
+  "triangles": 7142,
+  "parts": 12,
+  "materials": 20,
+  "cards": {
+   "observatory": {
+    "root": 0,
+    "triangles": 7142,
+    "low": [
+     -15.466,
+     -14.6231,
+     0.0
+    ],
+    "high": [
+     12.917,
+     15.947,
+     13.3163
+    ],
+    "objects": [
+     {
+      "osm": 1189018568,
+      "area_m2": 302.7604,
+      "base_m": 0,
+      "reference_m": 6.65,
+      "rhythm": 2
+     },
+     {
+      "osm": 1189018567,
+      "area_m2": 83.3181,
+      "base_m": 0,
+      "reference_m": 3.49,
+      "rhythm": 1
+     },
+     {
+      "osm": 1189018569,
+      "area_m2": 139.4302,
+      "base_m": 0,
+      "reference_m": 3.22,
+      "rhythm": 1
+     }
+    ]
+   }
+  }
+ },
+ "stan": {
+  "file": "stan.glb",
+  "bytes": 56568,
+  "sha256": "4e6171a9e89da1fb73fa3b615865a137b0d5f1498c5f68e20ac7e14edda9f16f",
+  "triangles": 1648,
+  "parts": 6,
+  "materials": 13,
+  "cards": {
+   "orthopaedics": {
+    "root": 0,
+    "triangles": 1648,
+    "low": [
+     -41.3016,
+     -24.7348,
+     0.0
+    ],
+    "high": [
+     39.2507,
+     23.9462,
+     3.456
+    ],
+    "objects": [
+     {
+      "osm": -12496405,
+      "area_m2": 941.8545,
+      "base_m": 0,
+      "reference_m": 3.43,
+      "rhythm": 1
+     },
+     {
+      "osm": -12496405,
+      "area_m2": 749.7659,
+      "base_m": 0,
+      "reference_m": 3.43,
+      "rhythm": 1
+     }
+    ]
+   }
+  }
+ },
+ "free": {
+  "file": "free.glb",
+  "bytes": 727932,
+  "sha256": "cf33aa23f8e12011763c16461a9fd455dbbb44e0906a55ff1286da33cf6faac5",
+  "triangles": 25926,
+  "parts": 25,
+  "materials": 25,
+  "cards": {
+   "royal": {
+    "root": 0,
+    "triangles": 23046,
+    "low": [
+     -72.6542,
+     -78.2595,
+     0.0
+    ],
+    "high": [
+     145.6735,
+     109.7126,
+     57.3
+    ],
+    "objects": [
+     {
+      "osm": 23285524,
+      "area_m2": 7333.6766,
+      "base_m": 0,
+      "reference_m": 23.2,
+      "rhythm": 4
+     },
+     {
+      "osm": 23285524,
+      "area_m2": 1756.132,
+      "base_m": 0,
+      "reference_m": 23.2,
+      "rhythm": 4
+     },
+     {
+      "osm": 23285524,
+      "area_m2": 606.6084,
+      "base_m": 0,
+      "reference_m": 23.2,
+      "rhythm": 4
+     },
+     {
+      "osm": 23285524,
+      "area_m2": 606.1211,
+      "base_m": 0,
+      "reference_m": 23.2,
+      "rhythm": 4
+     },
+     {
+      "osm": 1327595746,
+      "area_m2": 5152.4197,
+      "base_m": 0,
+      "reference_m": 55.97,
+      "rhythm": 13
+     },
+     {
+      "osm": 1327595744,
+      "area_m2": 4052.7849,
+      "base_m": 0,
+      "reference_m": 24.61,
+      "rhythm": 4
+     },
+     {
+      "osm": 1327595752,
+      "area_m2": 1557.1142,
+      "base_m": 0,
+      "reference_m": 19.56,
+      "rhythm": 4
+     },
+     {
+      "osm": 1327595753,
+      "area_m2": 1160.6004,
+      "base_m": 0,
+      "reference_m": 23.17,
+      "rhythm": 4
+     }
+    ]
+   },
+   "pears": {
+    "root": 31,
+    "triangles": 2880,
+    "low": [
+     -117.7996,
+     -43.0584,
+     0.0
+    ],
+    "high": [
+     -70.5244,
+     28.3077,
+     25.52
+    ],
+    "objects": [
+     {
+      "osm": 1245391831,
+      "area_m2": 1797.9323,
+      "base_m": 0,
+      "reference_m": 24.19,
+      "rhythm": 5
+     }
+    ]
+   }
+  }
+ },
+ "arch": {
+  "file": "arch.glb",
+  "bytes": 1132892,
+  "sha256": "5c1b7a464adc01e69a4e5798b036a89b451a4687c2aa54ffb226898f61528669",
+  "triangles": 46422,
+  "parts": 6,
+  "materials": 15,
+  "cards": {
+   "whittington": {
+    "root": 0,
+    "triangles": 46422,
+    "low": [
+     -131.5802,
+     -82.7861,
+     0.0
+    ],
+    "high": [
+     116.8521,
+     78.3132,
+     18.076
+    ],
+    "objects": [
+     {
+      "osm": -2877616,
+      "area_m2": 1404.7789,
+      "base_m": 0,
+      "reference_m": 18.05,
+      "rhythm": 5
+     },
+     {
+      "osm": -2877616,
+      "area_m2": 12673.4414,
+      "base_m": 0,
+      "reference_m": 18.05,
+      "rhythm": 5
+     }
+    ]
+   }
+  }
+ },
+ "old": {
+  "file": "old.glb",
+  "bytes": 792876,
+  "sha256": "5c4faba7e18b345b5dbc3d1d778e7e42b8b4ab24b9f79ed5e94615193e4e1c66",
+  "triangles": 35934,
+  "parts": 6,
+  "materials": 25,
+  "cards": {
+   "ocular": {
+    "root": 0,
+    "triangles": 5002,
+    "low": [
+     -62.137,
+     -54.406,
+     0.0
+    ],
+    "high": [
+     -13.0709,
+     22.6263,
+     23.97
+    ],
+    "objects": [
+     {
+      "osm": 28226663,
+      "area_m2": 2081.616,
+      "base_m": 0,
+      "reference_m": 22.64,
+      "rhythm": 5
+     }
+    ]
+   },
+   "moorfields": {
+    "root": 5,
+    "triangles": 30932,
+    "low": [
+     -6.735,
+     -42.0886,
+     0.0
+    ],
+    "high": [
+     94.2212,
+     32.5369,
+     21.91
+    ],
+    "objects": [
+     {
+      "osm": -6031719,
+      "area_m2": 4260.0762,
+      "base_m": 0,
+      "reference_m": 20.58,
+      "rhythm": 5
+     }
+    ]
+   }
+  }
+ },
+ "shore": {
+  "file": "shore.glb",
+  "bytes": 42896,
+  "sha256": "41a3d5eefdbd22edb0385dd69146ed307cf1004da9c73595ad7bdf099bb8969e",
+  "triangles": 1636,
+  "parts": 3,
+  "materials": 14,
+  "cards": {
+   "wilson": {
+    "root": 0,
+    "triangles": 1636,
+    "low": [
+     -14.9341,
+     -11.296,
+     0.0
+    ],
+    "high": [
+     15.8118,
+     10.7856,
+     28.84
+    ],
+    "objects": [
+     {
+      "osm": 159061815,
+      "area_m2": 520.628,
+      "base_m": 0,
+      "reference_m": 27.51,
+      "rhythm": 8
+     }
+    ]
+   }
+  }
+ },
+ "may": {
+  "file": "may.glb",
+  "bytes": 156936,
+  "sha256": "c464f38dea093f1068786751d0d18645275799207df2d7b92aff91254a1900ad",
+  "triangles": 8616,
+  "parts": 3,
+  "materials": 18,
+  "cards": {
+   "albemarle": {
+    "root": 0,
+    "triangles": 8616,
+    "low": [
+     -20.7708,
+     -25.2227,
+     0.0
+    ],
+    "high": [
+     19.3687,
+     23.5912,
+     16.676
+    ],
+    "objects": [
+     {
+      "osm": 128812567,
+      "area_m2": 820.6164,
+      "base_m": 0,
+      "reference_m": 16.65,
+      "rhythm": 3
+     }
+    ]
+   }
+  }
+ },
+ "victoria": {
+  "file": "victoria.glb",
+  "bytes": 154588,
+  "sha256": "de23f2eafcd17af04924928d5ec39a0b0f954a6fdb603ae57727a46e76e643fb",
+  "triangles": 5144,
+  "parts": 6,
+  "materials": 17,
+  "cards": {
+   "goldsmid": {
+    "root": 0,
+    "triangles": 5144,
+    "low": [
+     -17.3235,
+     -24.2995,
+     0.0
+    ],
+    "high": [
+     18.3688,
+     31.6097,
+     28.3606
+    ],
+    "objects": [
+     {
+      "osm": 540411092,
+      "area_m2": 229.0652,
+      "base_m": 0,
+      "reference_m": 26.98,
+      "rhythm": 8
+     },
+     {
+      "osm": 540411093,
+      "area_m2": 306.8425,
+      "base_m": 0,
+      "reference_m": 27.04,
+      "rhythm": 8
+     }
+    ]
+   }
+  }
+ },
+ "wharf": {
+  "file": "wharf.glb",
+  "bytes": 93536,
+  "sha256": "5004c141f4059b74406e60e7b63ef35b0dfd0856fca98a9a18008b2fa05ed26b",
+  "triangles": 4126,
+  "parts": 3,
+  "materials": 11,
+  "cards": {
+   "canada": {
+    "root": 0,
+    "triangles": 4126,
+    "low": [
+     -35.9934,
+     -32.3748,
+     0.0
+    ],
+    "high": [
+     35.5976,
+     34.1438,
+     235.0
+    ],
+    "objects": [
+     {
+      "osm": 5986754,
+      "area_m2": 3614.2649,
+      "base_m": 0,
+      "reference_m": 235.0,
+      "rhythm": 50
+     }
+    ]
+   }
+  }
+ },
+ "dagenham": {
+  "file": "dagenham.glb",
+  "bytes": 156568,
+  "sha256": "b6a16d3a211f1c70ccde2029afa83d3dc65732178fef078d64cb05373926a57d",
+  "triangles": 8088,
+  "parts": 7,
+  "materials": 22,
+  "cards": {
+   "pearl": {
+    "root": 0,
+    "triangles": 7732,
+    "low": [
+     -67.4295,
+     -24.7427,
+     0.0
+    ],
+    "high": [
+     48.7998,
+     23.6566,
+     12.534
+    ],
+    "objects": [
+     {
+      "osm": 1010930933,
+      "area_m2": 4707.1295,
+      "base_m": 0,
+      "reference_m": 12.1,
+      "rhythm": 1
+     }
+    ]
+   },
+   "cave": {
+    "root": 6,
+    "triangles": 356,
+    "low": [
+     51.667,
+     9.134,
+     0.0
+    ],
+    "high": [
+     64.2542,
+     23.08,
+     5.526
+    ],
+    "objects": [
+     {
+      "osm": 1010930934,
+      "area_m2": 147.0169,
+      "base_m": 0,
+      "reference_m": 5.5,
+      "rhythm": 1
+     }
+    ]
+   }
+  }
+ },
+ "blakeney": {
+  "file": "blakeney.glb",
+  "bytes": 33124,
+  "sha256": "f3ecc76541f25273b4c3a961641787fb6bacd56e886df6e2ccc5e83270e64f66",
+  "triangles": 1278,
+  "parts": 3,
+  "materials": 14,
+  "cards": {
+   "lifeboat": {
+    "root": 0,
+    "triangles": 1278,
+    "low": [
+     -5.8689,
+     -6.7459,
+     0.0
+    ],
+    "high": [
+     5.7373,
+     7.9019,
+     5.084
+    ],
+    "objects": [
+     {
+      "osm": 1339470697,
+      "area_m2": 68.3187,
+      "base_m": 0,
+      "reference_m": 4.94,
+      "rhythm": 1
+     }
+    ]
+   }
+  }
+ }
+}

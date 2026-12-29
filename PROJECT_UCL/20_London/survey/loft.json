@@ -1,0 +1,199 @@
+{
+  "unique_cells": 763,
+  "credits": "Environment Agency 2022 last-return 1 m composite DSM. OS Crown copyright and database right. OGL 3.0. Source manifest in dsm.source.json.",
+  "notes": "Medians do not distinguish structure, chimney or duct. Datum in metres ODN. High slope breaks are mixed cells. Local set-out uses the same Gordon Street architectural datum as the theatre façade.",
+  "transects": {
+    "quaddatum": {
+      "bounds": [
+        -3.0,
+        -35.0,
+        3.0,
+        -22.0
+      ],
+      "cells": 77,
+      "p10_p50_p90_mODN": [
+        26.917,
+        26.996,
+        27.067
+      ],
+      "offset_from_quaddatum": 0.0,
+      "offset_from_gordon": 1.83
+    },
+    "gordon": {
+      "bounds": [
+        -9.0,
+        93.0,
+        4.0,
+        97.0
+      ],
+      "cells": 53,
+      "p10_p50_p90_mODN": [
+        25.077,
+        25.166,
+        25.26
+      ],
+      "offset_from_quaddatum": -1.83,
+      "offset_from_gordon": 0.0
+    },
+    "street-north": {
+      "bounds": [
+        -23.0,
+        80.0,
+        -8.5,
+        88.2
+      ],
+      "cells": 118,
+      "p10_p50_p90_mODN": [
+        49.316,
+        49.371,
+        49.59
+      ],
+      "offset_from_quaddatum": 22.375,
+      "offset_from_gordon": 24.205
+    },
+    "street-south": {
+      "bounds": [
+        6.0,
+        78.0,
+        17.0,
+        88.2
+      ],
+      "cells": 113,
+      "p10_p50_p90_mODN": [
+        49.368,
+        49.444,
+        49.573
+      ],
+      "offset_from_quaddatum": 22.448,
+      "offset_from_gordon": 24.278
+    },
+    "hood": {
+      "bounds": [
+        -3.5,
+        78.6,
+        3.0,
+        85.5
+      ],
+      "cells": 44,
+      "p10_p50_p90_mODN": [
+        49.653,
+        50.68,
+        50.865
+      ],
+      "offset_from_quaddatum": 23.684,
+      "offset_from_gordon": 25.514
+    },
+    "high-north": {
+      "bounds": [
+        -11.8,
+        79.4,
+        -5.5,
+        84.8
+      ],
+      "cells": 35,
+      "p10_p50_p90_mODN": [
+        49.303,
+        49.351,
+        49.643
+      ],
+      "offset_from_quaddatum": 22.355,
+      "offset_from_gordon": 24.185
+    },
+    "north-screens": {
+      "bounds": [
+        -23.0,
+        70.0,
+        -17.5,
+        79.0
+      ],
+      "cells": 49,
+      "p10_p50_p90_mODN": [
+        49.301,
+        49.374,
+        50.598
+      ],
+      "offset_from_quaddatum": 22.378,
+      "offset_from_gordon": 24.208
+    },
+    "high-south": {
+      "bounds": [
+        5.0,
+        78.6,
+        8.0,
+        84.4
+      ],
+      "cells": 17,
+      "p10_p50_p90_mODN": [
+        49.325,
+        49.366,
+        50.221
+      ],
+      "offset_from_quaddatum": 22.37,
+      "offset_from_gordon": 24.2
+    },
+    "roof-deck": {
+      "bounds": [
+        -13.0,
+        58.0,
+        -7.0,
+        69.5
+      ],
+      "cells": 68,
+      "p10_p50_p90_mODN": [
+        43.049,
+        43.089,
+        43.135
+      ],
+      "offset_from_quaddatum": 16.093,
+      "offset_from_gordon": 17.923
+    },
+    "deck-axis": {
+      "bounds": [
+        -5.0,
+        57.0,
+        5.0,
+        65.4
+      ],
+      "cells": 83,
+      "p10_p50_p90_mODN": [
+        44.487,
+        44.531,
+        44.564
+      ],
+      "offset_from_quaddatum": 17.535,
+      "offset_from_gordon": 19.365
+    },
+    "plant-bank": {
+      "bounds": [
+        -4.0,
+        67.8,
+        8.0,
+        70.82
+      ],
+      "cells": 36,
+      "p10_p50_p90_mODN": [
+        46.758,
+        48.326,
+        48.506
+      ],
+      "offset_from_quaddatum": 21.33,
+      "offset_from_gordon": 23.16
+    },
+    "valley": {
+      "bounds": [
+        -13.0,
+        72.0,
+        6.0,
+        77.2
+      ],
+      "cells": 99,
+      "p10_p50_p90_mODN": [
+        44.579,
+        45.499,
+        48.593
+      ],
+      "offset_from_quaddatum": 18.503,
+      "offset_from_gordon": 20.333
+    }
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "SPLIT": true,
+  "local_datum": [
+    381.801,
+    235.8385,
+    0.0
+  ],
+  "vertices": 322956,
+  "faces": 234694,
+  "triangles": 451032,
+  "degenerate_faces": 0,
+  "batches": 316,
+  "views": [
+    {
+      "id": 2300,
+      "title": "20 Bedford Way • reception",
+      "world_eye": [
+        380.566,
+        233.009,
+        1.712
+      ],
+      "world_target": [
+        382.995,
+        224.896,
+        1.79
+      ],
+      "lens_mm": 21.0,
+      "obstacles": 0
+    },
+    {
+      "id": 2301,
+      "title": "Lasdun • first landing",
+      "world_eye": [
+        388.621,
+        222.593,
+        0.812
+      ],
+      "world_target": [
+        387.681,
+        217.167,
+        1.4865
+      ],
+      "lens_mm": 23.0,
+      "obstacles": 0
+    },
+    {
+      "id": 2302,
+      "title": "A to B • folded stair",
+      "world_eye": [
+        389.58,
+        216.011,
+        1.9915
+      ],
+      "world_target": [
+        381.739,
+        216.761,
+        4.1875
+      ],
+      "lens_mm": 23.0,
+      "obstacles": 0
+    },
+    {
+      "id": 2303,
+      "title": "IOE Library • West concourse",
+      "world_eye": [
+        373.901,
+        212.17,
+        5.53
+      ],
+      "world_target": [
+        361.748,
+        212.502,
+        5.399
+      ],
+      "lens_mm": 25.0,
+      "obstacles": 0
+    },
+    {
+      "id": 2304,
+      "title": "Level four • down to Bedford",
+      "world_eye": [
+        378.987,
+        221.619,
+        5.53
+      ],
+      "world_target": [
+        380.085,
+        216.094,
+        3.48
+      ],
+      "lens_mm": 21.0,
+      "obstacles": 0
+    },
+    {
+      "id": 2305,
+      "title": "Bedford Way • doors",
+      "world_eye": [
+        379.135,
+        245.596,
+        1.706
+      ],
+      "world_target": [
+        381.519,
+        234.915,
+        2.674
+      ],
+      "lens_mm": 27.0,
+      "obstacles": 0
+    },
+    {
+      "id": 2306,
+      "title": "Spine • rising cores",
+      "world_eye": [
+        408.347,
+        252.495,
+        2.341
+      ],
+      "world_target": [
+        375.117,
+        233.712,
+        12.169
+      ],
+      "lens_mm": 22.0,
+      "obstacles": 0
+    },
+    {
+      "id": 2307,
+      "title": "Thornhaugh • west gate",
+      "world_eye": [
+        363.101,
+        188.097,
+        3.932
+      ],
+      "world_target": [
+        370.07,
+        213.71,
+        9.632
+      ],
+      "lens_mm": 23.0,
+      "obstacles": 0
+    },
+    {
+      "id": 2308,
+      "title": "Core A • turn towards reception",
+      "world_eye": [
+        382.642,
+        222.804,
+        0.812
+      ],
+      "world_target": [
+        381.982,
+        229.756,
+        1.473
+      ],
+      "lens_mm": 25.0,
+      "obstacles": 0
+    }
+  ],
+  "walks": {
+    "104": {
+      "title": "20 Bedford Way • reception, Level 4 and Newsam Library",
+      "source_points": 14,
+      "control_points": 49,
+      "frames": 2213,
+      "angle_deg_per_frame": 2.3391,
+      "length_m": 113.408,
+      "endpoint_error_m": 0.0,
+      "route_samples": 1754,
+      "body_hits": 0,
+      "floor_samples": 1754,
+      "floor_gaps": 0,
+      "eye_to_floor_range_m": [
+        1.514,
+        1.7142
+      ]
+    },
+    "1193": {
+      "title": "IOE | Bedford Way to the upper library balcony",
+      "source_points": 23,
+      "control_points": 58,
+      "frames": 2705,
+      "angle_deg_per_frame": 2.2208,
+      "length_m": 138.585,
+      "endpoint_error_m": 0.0,
+      "route_samples": 1755,
+      "body_hits": 0,
+      "floor_samples": 1755,
+      "floor_gaps": 0,
+      "eye_to_floor_range_m": [
+        1.5147,
+        1.714
+      ]
+    },
+    "1182": {
+      "title": "IOE Café | Bedford Way to the café",
+      "source_points": 10,
+      "control_points": 19,
+      "frames": 843,
+      "angle_deg_per_frame": 2.3544,
+      "length_m": 43.166,
+      "endpoint_error_m": 0.0,
+      "route_samples": 831,
+      "body_hits": 0,
+      "floor_samples": 831,
+      "floor_gaps": 0,
+      "eye_to_floor_range_m": [
+        1.5942,
+        1.6423
+      ]
+    },
+    "1184": {
+      "title": "IOE | market to Level 4 and Newsam entrance",
+      "source_points": 16,
+      "control_points": 16,
+      "frames": 926,
+      "angle_deg_per_frame": 1.9539,
+      "length_m": 47.452,
+      "endpoint_error_m": 0.0,
+      "route_samples": 316,
+      "body_hits": 0,
+      "floor_samples": 306,
+      "floor_gaps": 0,
+      "eye_to_floor_range_m": [
+        1.5968,
+        1.617
+      ]
+    }
+  },
+  "floor_seal": {
+    "opening": [
+      377.02,
+      215.04,
+      390.72,
+      227.05
+    ],
+    "area_m2": 164.537,
+    "parts": 18,
+    "missing_m2": 1.0231815394945507e-13
+  },
+  "metres": {
+    "street": 0.08,
+    "lower_hall": -0.808,
+    "library": 3.91,
+    "feature_stair_rise": 0.19658333,
+    "short_stair_rise": 0.148
+  }
+}

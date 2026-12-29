@@ -1,0 +1,3983 @@
+{
+ "qWebArc": [
+  [
+   "VFBook16",
+   "fronts/viewfinder16.py",
+   true
+  ],
+  [
+   "VFBook16Check",
+   "fronts/viewfinder16.py --check",
+   true
+  ],
+  [
+   "ArcSheet",
+   "fronts/horseshoe16.py",
+   true
+  ],
+  [
+   "ArcSheetCheck",
+   "fronts/horseshoe16.py --check",
+   true
+  ],
+  [
+   "ArchIntro16",
+   "fronts/arcmap16.py",
+   true
+  ],
+  [
+   "ArchIntro16Check",
+   "fronts/arcmap16.py --check",
+   true
+  ]
+ ],
+ "qGalleryPlus16": [
+  [
+   "ArmPlate16",
+   "tools/houseprint16.py --width 3840 --spp 28 --threads 3 --bounce 7 --metal --ev .324",
+   true
+  ],
+  [
+   "ArmPlate16Check",
+   "tools/houseprint16.py --width 3840 --spp 28 --threads 3 --bounce 7 --metal --ev .324 --check",
+   true
+  ],
+  [
+   "NearChair",
+   "video/c8velvet16.py",
+   true
+  ],
+  [
+   "NearChairCheck",
+   "video/c8velvet16.py --check",
+   true
+  ],
+  [
+   "ArchLens2804",
+   "tools/arcprint16.py --width 3840 --spp 24 --metal --ev -0.135 --threads 3 --bounce 7",
+   true
+  ],
+  [
+   "ArchLens2804Check",
+   "tools/arcprint16.py --width 3840 --spp 24 --metal --ev -0.135 --threads 3 --bounce 7 --check",
+   true
+  ],
+  [
+   "VelocityArc1",
+   "tools/c8render16.py 1 --mode pilot --spp 10 --width 2048 --bounce 6 --frames 36 37 --metal --threads 3",
+   true
+  ],
+  [
+   "VelocityArc2",
+   "tools/c8render16.py 2 --mode pilot --spp 10 --width 2048 --bounce 6 --frames 36 37 --metal --threads 3",
+   true
+  ],
+  [
+   "VelocityArc3",
+   "tools/c8render16.py 3 --mode pilot --spp 10 --width 2048 --bounce 6 --frames 36 37 --metal --threads 3",
+   true
+  ],
+  [
+   "VelocityArc4",
+   "tools/c8render16.py 4 --mode pilot --spp 10 --width 2048 --bounce 6 --frames 36 37 --metal --threads 3",
+   true
+  ],
+  [
+   "VelocityArc7",
+   "tools/c8render16.py 7 --mode pilot --spp 10 --width 2048 --bounce 6 --frames 36 37 --metal --threads 3",
+   true
+  ],
+  [
+   "VelocityArc8",
+   "tools/c8render16.py 8 --mode pilot --spp 10 --width 2048 --bounce 6 --frames 36 37 --metal --threads 3",
+   true
+  ],
+  [
+   "VelocityArc5",
+   "tools/c8render16.py 5 --mode pilot --spp 10 --width 2048 --bounce 6 --frames 36 37 --metal --threads 3",
+   true
+  ],
+  [
+   "VelocityArc6",
+   "tools/c8render16.py 6 --mode pilot --spp 10 --width 2048 --bounce 6 --frames 36 37 --metal --threads 3",
+   true
+  ],
+  [
+   "ArcQuiet16",
+   "tools/stability16.py",
+   true
+  ],
+  [
+   "ArcQuiet16Check",
+   "tools/stability16.py --check",
+   true
+  ],
+  [
+   "RibFilmDiff16",
+   "video/c8aisle16.py",
+   true
+  ],
+  [
+   "RibFilmDiff16Check",
+   "video/c8aisle16.py --check",
+   true
+  ],
+  [
+   "C8WindowReview",
+   "video/c8window16.py --check",
+   true
+  ],
+  [
+   "ArcPilot16",
+   "video/c8guide16.py --pilot",
+   true
+  ],
+  [
+   "ArcPilot16Check",
+   "video/c8guide16.py --pilot --check",
+   true
+  ],
+  [
+   "VFBook16",
+   "fronts/viewfinder16.py",
+   true
+  ],
+  [
+   "VFBook16Check",
+   "fronts/viewfinder16.py --check",
+   true
+  ],
+  [
+   "ArcSheet",
+   "fronts/horseshoe16.py",
+   true
+  ],
+  [
+   "ArcSheetCheck",
+   "fronts/horseshoe16.py --check",
+   true
+  ],
+  [
+   "ArchIntro16",
+   "fronts/arcmap16.py",
+   true
+  ],
+  [
+   "ArchIntro16Check",
+   "fronts/arcmap16.py --check",
+   true
+  ]
+ ],
+ "qMovie16": [
+  [
+   "C8picture1",
+   "tools/c8render16.py 1 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3",
+   true
+  ],
+  [
+   "C8picture2",
+   "tools/c8render16.py 2 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3",
+   true
+  ],
+  [
+   "C8picture3",
+   "tools/c8render16.py 3 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3",
+   true
+  ],
+  [
+   "C8picture4",
+   "tools/c8render16.py 4 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3",
+   true
+  ],
+  [
+   "C8picture5",
+   "tools/c8render16.py 5 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3",
+   true
+  ],
+  [
+   "C8picture6",
+   "tools/c8render16.py 6 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3",
+   true
+  ],
+  [
+   "C8picture7",
+   "tools/c8render16.py 7 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3",
+   true
+  ],
+  [
+   "C8picture8",
+   "tools/c8render16.py 8 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3",
+   true
+  ]
+ ],
+ "qNoon16": [
+  [
+   "Midsummer2902",
+   "tools/gordon16.py --plate 2902 --width 3840 --spp 24 --metal --bounce 7 --threads 3",
+   true
+  ],
+  [
+   "Midsummer2902Check",
+   "tools/gordon16.py --plate 2902 --width 3840 --spp 24 --metal --bounce 7 --threads 3 --check",
+   true
+  ],
+  [
+   "Midsummer2904",
+   "tools/gordon16.py --plate 2904 --width 3840 --spp 24 --metal --bounce 7 --threads 3",
+   true
+  ],
+  [
+   "Midsummer2904Check",
+   "tools/gordon16.py --plate 2904 --width 3840 --spp 24 --metal --bounce 7 --threads 3 --check",
+   true
+  ],
+  [
+   "Midsummer2903",
+   "tools/gordon16.py --plate 2903 --width 3840 --spp 24 --metal --bounce 7 --threads 3",
+   true
+  ],
+  [
+   "Midsummer2903Check",
+   "tools/gordon16.py --plate 2903 --width 3840 --spp 24 --metal --bounce 7 --threads 3 --check",
+   true
+  ],
+  [
+   "Midsummer2901",
+   "tools/gordon16.py --plate 2901 --width 3840 --spp 24 --metal --bounce 7 --threads 3",
+   true
+  ],
+  [
+   "Midsummer2901Check",
+   "tools/gordon16.py --plate 2901 --width 3840 --spp 24 --metal --bounce 7 --threads 3 --check",
+   true
+  ]
+ ],
+ "qC8post": [
+  [
+   "C8Gate16",
+   "video/c8film16.py --plates",
+   true
+  ],
+  [
+   "C8Print16",
+   "video/c8film16.py",
+   true
+  ],
+  [
+   "C8Print16Check",
+   "video/c8film16.py --check",
+   true
+  ],
+  [
+   "C8Labels16",
+   "video/c8film16.py --proof",
+   true
+  ],
+  [
+   "C8Review16",
+   "video/c8contact16.py",
+   true
+  ],
+  [
+   "C8Review16Check",
+   "video/c8contact16.py --check",
+   true
+  ],
+  [
+   "C8Flyer16",
+   "video/c8press16.py",
+   true
+  ],
+  [
+   "C8Flyer16Check",
+   "video/c8press16.py --check",
+   true
+  ],
+  [
+   "C8Programme16",
+   "video/c8guide16.py",
+   true
+  ],
+  [
+   "C8Programme16Check",
+   "video/c8guide16.py --check",
+   true
+  ]
+ ],
+ "qInspect15": [
+  [
+   "Reopen015",
+   "tools/check_master.py UCL_015",
+   true
+  ],
+  [
+   "Review015",
+   "fronts/review.py UCL_015",
+   true
+  ],
+  [
+   "Verify015",
+   "tools/accept15.py site",
+   true
+  ]
+ ],
+ "qLongDraft15": [
+  [
+   "UncutDraft15",
+   "video/one_take15.py --draft",
+   true
+  ],
+  [
+   "FootstepsDraft15",
+   "video/footsteps15.py --draft",
+   true
+  ],
+  [
+   "FootstepsDraft15Check",
+   "video/footsteps15.py --draft --check",
+   true
+  ]
+ ],
+ "qRound16mini": [
+  [
+   "Round16s",
+   "video/round15.py --width 768",
+   true
+  ],
+  [
+   "Sphere16s",
+   "video/round15.py --publish --width 768",
+   true
+  ]
+ ],
+ "qRound16": [
+  [
+   "Round16",
+   "video/round15.py --width 3200 --taps 8 --quality 90",
+   true
+  ],
+  [
+   "Sphere16",
+   "video/round15.py --publish --width 3200",
+   true
+  ],
+  [
+   "View16",
+   "video/round15.py --check --width 3200",
+   true
+  ]
+ ],
+ "app39": [
+  [
+   "Climate39",
+   "tools/walk_release.py west climate test --west UCL_016",
+   true
+  ],
+  [
+   "Stage39",
+   "tools/staging.py UCL_016",
+   true
+  ],
+  [
+   "Journey39",
+   "viewer/journeys.py UCL_016",
+   true
+  ],
+  [
+   "Joined39",
+   "viewer/journeys.py UCL_016 --checked",
+   true
+  ],
+  [
+   "Guide39",
+   "viewer/guide3_tests.py logs/UCL_016.json east/logs/UCL_East_002.json --native --journeys viewer/build/UCL_016",
+   true
+  ],
+  [
+   "WalkCameras39",
+   "tools/walk_cameras.py --edition UCL_016 --sheet-px 3840",
+   true
+  ],
+  [
+   "Install39",
+   "tools/bundle.py london --edition UCL_016 --journeys --test --tag Install39",
+   true
+  ],
+  [
+   "Review39",
+   "tools/bundle.py london --edition UCL_016 --journeys --check --tag Review39",
+   true
+  ],
+  [
+   "Wind39",
+   "tools/walk_release.py west wind --west UCL_016 --proof tests/Wind016",
+   true
+  ],
+  [
+   "Bench39",
+   "tools/laps15.py --venues",
+   true
+  ],
+  [
+   "ReadBench39",
+   "tools/laps15.py --venues --check",
+   true
+  ]
+ ],
+ "gallery16": [
+  [
+   "HallsBook0",
+   "fronts/venues16_test.py proofs/Halls/Pair 2601 2014 2005 2605 2606 2607 2609 2604 2602 2603 2600 2616 2619 2624 2631 2632 2633 2634 2635 2637 2638 2639 2646 2645 2643 2661 2642 2641 2640 2647 2651 2653 2655 2648 2654 2652 2699 2698 2696 2697 2678 2679 2670 2674 2694 2675 2677 2680 2080 2084 2088 2090 2671 2673 2051 --width 1600 --samples 7",
+   true
+  ],
+  [
+   "HallsBook1",
+   "fronts/venues16_test.py proofs/Halls/Pair 2601 2014 2005 2605 2606 2607 2609 2604 2602 2603 2600 2616 2619 2624 2631 2632 2633 2634 2635 2637 2638 2639 2646 2645 2643 2661 2642 2641 2640 2647 2651 2653 2655 2648 2654 2652 2699 2698 2696 2697 2678 2679 2670 2674 2694 2675 2677 2680 2080 2084 2088 2090 2671 2673 2051 --width 1600 --samples 7 --old",
+   true
+  ],
+  [
+   "HallsBook2",
+   "fronts/venues16_test.py proofs/Halls/Metal 2601 2602 2604 2605 2606 2619 2631 2632 2633 2634 2638 2639 2642 2641 2640 2645 2646 2653 2678 2679 2670 2674 2694 2080 2084 2090 2051 2696 2697 2698 2699 2014 2005 2607 2609 2643 2661 --width 3840 --samples 9",
+   true
+  ],
+  [
+   "HallsBook3",
+   "fronts/venues16_test.py proofs/Halls/Evening 2601 2604 2605 2642 2641 2645 2670 2674 2678 2679 2080 2084 2699 --width 3840 --weather 2 --samples 9",
+   true
+  ]
+ ],
+ "qBrightRoom": [
+  [
+   "PlateLightwell16",
+   "tools/reveal16.py",
+   true
+  ],
+  [
+   "PlateLightwell16Check",
+   "tools/reveal16.py --check",
+   true
+  ],
+  [
+   "AdmitLightwell16",
+   "tools/accept16.py upper",
+   true
+  ],
+  [
+   "LightwellE",
+   "tools/reveal16.py --trial E --width 948 --spp 8 --threads 2 --only 2906",
+   true
+  ]
+ ],
+ "qDuo16": [
+  [
+   "Midsummer2902",
+   "tools/gordon16.py --plate 2902 --width 3840 --spp 24 --metal --bounce 7 --threads 3",
+   true
+  ],
+  [
+   "Midsummer2902Check",
+   "tools/gordon16.py --plate 2902 --width 3840 --spp 24 --metal --bounce 7 --threads 3 --check",
+   true
+  ],
+  [
+   "Midsummer2904",
+   "tools/gordon16.py --plate 2904 --width 3840 --spp 24 --metal --bounce 7 --threads 3",
+   true
+  ],
+  [
+   "Midsummer2904Check",
+   "tools/gordon16.py --plate 2904 --width 3840 --spp 24 --metal --bounce 7 --threads 3 --check",
+   true
+  ],
+  [
+   "Midsummer2903",
+   "tools/gordon16.py --plate 2903 --width 3840 --spp 24 --metal --bounce 7 --threads 3",
+   true
+  ],
+  [
+   "Midsummer2903Check",
+   "tools/gordon16.py --plate 2903 --width 3840 --spp 24 --metal --bounce 7 --threads 3 --check",
+   true
+  ],
+  [
+   "Midsummer2901",
+   "tools/gordon16.py --plate 2901 --width 3840 --spp 24 --metal --bounce 7 --threads 3",
+   true
+  ],
+  [
+   "Midsummer2901Check",
+   "tools/gordon16.py --plate 2901 --width 3840 --spp 24 --metal --bounce 7 --threads 3 --check",
+   true
+  ],
+  [
+   "LandingFinal2906",
+   "tools/reveal16.py --plate 2906 --width 3840 --spp 28 --bounce 7 --metal --threads 3",
+   true
+  ],
+  [
+   "LandingFinal2906Check",
+   "tools/reveal16.py --plate 2906 --width 3840 --spp 28 --bounce 7 --metal --threads 3 --check",
+   true
+  ],
+  [
+   "LandingFinal2905",
+   "tools/reveal16.py --plate 2905 --width 3840 --spp 28 --bounce 7 --metal --threads 3",
+   true
+  ],
+  [
+   "LandingFinal2905Check",
+   "tools/reveal16.py --plate 2905 --width 3840 --spp 28 --bounce 7 --metal --threads 3 --check",
+   true
+  ],
+  [
+   "PeerLightwell16",
+   "tools/accept16.py landing noon",
+   true
+  ]
+ ],
+ "qStability16": [
+  [
+   "StripLevel16",
+   "tools/stability16.py --mode print --frames 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71",
+   true
+  ],
+  [
+   "StripLevel16Check",
+   "tools/stability16.py --mode print --frames 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 --check",
+   true
+  ]
+ ],
+ "qPrintPreview16": [
+  [
+   "ClassicPilot16",
+   "tools/exposure14.py --edition 16 2604 2631 2633 2642 2641 2646 2696 2678 2697 2080 2674 2698 --metal --width 768 --tile 768 --spp 4 --out tests/Cycles16 --threads 3 --bounce 6 --resume",
+   true
+  ],
+  [
+   "ClassicPilot15",
+   "tools/exposure14.py --edition 15 2520 2521 2522 2523 2524 2525 2526 2527 2528 2403 2424 2451 2460 2453 2455 --metal --width 768 --tile 768 --spp 4 --out tests/CyclesI --threads 3 --bounce 6 --resume",
+   true
+  ]
+ ],
+ "qC8Sample16": [
+  [
+   "C8picture1Rush",
+   "tools/c8render16.py 1 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3 --frames 36 37",
+   true
+  ],
+  [
+   "C8picture2Rush",
+   "tools/c8render16.py 2 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3 --frames 36 37",
+   true
+  ],
+  [
+   "C8picture3Rush",
+   "tools/c8render16.py 3 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3 --frames 36 37",
+   true
+  ],
+  [
+   "C8picture4Rush",
+   "tools/c8render16.py 4 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3 --frames 36 37",
+   true
+  ],
+  [
+   "C8picture5Rush",
+   "tools/c8render16.py 5 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3 --frames 36 37",
+   true
+  ],
+  [
+   "C8picture6Rush",
+   "tools/c8render16.py 6 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3 --frames 36 37",
+   true
+  ],
+  [
+   "C8picture7Rush",
+   "tools/c8render16.py 7 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3 --frames 36 37",
+   true
+  ],
+  [
+   "C8picture8Rush",
+   "tools/c8render16.py 8 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3 --frames 36 37",
+   true
+  ]
+ ],
+ "qMovieCheck16": [
+  [
+   "C8picture1Check",
+   "tools/c8render16.py 1 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3 --check",
+   true
+  ],
+  [
+   "C8picture2Check",
+   "tools/c8render16.py 2 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3 --check",
+   true
+  ],
+  [
+   "C8picture3Check",
+   "tools/c8render16.py 3 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3 --check",
+   true
+  ],
+  [
+   "C8picture4Check",
+   "tools/c8render16.py 4 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3 --check",
+   true
+  ],
+  [
+   "C8picture5Check",
+   "tools/c8render16.py 5 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3 --check",
+   true
+  ],
+  [
+   "C8picture6Check",
+   "tools/c8render16.py 6 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3 --check",
+   true
+  ],
+  [
+   "C8picture7Check",
+   "tools/c8render16.py 7 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3 --check",
+   true
+  ],
+  [
+   "C8picture8Check",
+   "tools/c8render16.py 8 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3 --check",
+   true
+  ]
+ ],
+ "qLightbook16": [
+  [
+   "LightPaper16",
+   "fronts/light16.py",
+   true
+  ],
+  [
+   "LightPaper16Check",
+   "fronts/light16.py --check",
+   true
+  ]
+ ],
+ "qMetal15": [
+  [
+   "StillGate15",
+   "fronts/views15.py proofs/South/Metal 2400 2403 2404 2406 2409 2411 2412 2493 2495 2481 2482 2490 2479 2497 2420 2422 2424 2427 2439 2431 2432 2441 2445 2447 2450 2416 2451 2453 2454 2455 2456 2457 2418 2419 2460 2462 2463 2465 2466 2470 2473 --width 3840 --samples 9",
+   true
+  ],
+  [
+   "NightGate15",
+   "fronts/views15.py proofs/South/Evening 2400 2403 2409 2412 2493 2482 2424 2432 2451 2453 2455 2460 2465 --width 3840 --samples 9 --weather 2",
+   true
+  ]
+ ],
+ "qC8MasterPost": [
+  [
+   "C8Gate16",
+   "video/c8film16.py --plates",
+   true
+  ],
+  [
+   "C8Print16",
+   "video/c8film16.py",
+   true
+  ],
+  [
+   "C8Print16Check",
+   "video/c8film16.py --check",
+   true
+  ],
+  [
+   "C8Labels16",
+   "video/c8film16.py --proof",
+   true
+  ],
+  [
+   "C8Review16",
+   "video/c8contact16.py",
+   true
+  ],
+  [
+   "C8Review16Check",
+   "video/c8contact16.py --check",
+   true
+  ],
+  [
+   "C8Flyer16",
+   "video/c8press16.py",
+   true
+  ],
+  [
+   "C8Flyer16Check",
+   "video/c8press16.py --check",
+   true
+  ],
+  [
+   "C8Programme16",
+   "video/c8guide16.py",
+   true
+  ],
+  [
+   "C8Programme16Check",
+   "video/c8guide16.py --check",
+   true
+  ],
+  [
+   "C8Negative16",
+   "video/c8negative16.py",
+   true
+  ],
+  [
+   "C8Negative16Check",
+   "video/c8negative16.py --check",
+   true
+  ],
+  [
+   "StripLevel16",
+   "tools/stability16.py --mode print --frames 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71",
+   true
+  ],
+  [
+   "StripLevel16Check",
+   "tools/stability16.py --mode print --frames 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 --check",
+   true
+  ]
+ ],
+ "qNeg16": [
+  [
+   "C8Negative16",
+   "video/c8negative16.py",
+   true
+  ],
+  [
+   "C8Negative16Check",
+   "video/c8negative16.py --check",
+   true
+  ]
+ ],
+ "qCombined16": [
+  [
+   "C8picture1Rush",
+   "tools/c8render16.py 1 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3 --frames 36 37",
+   true
+  ],
+  [
+   "C8picture2Rush",
+   "tools/c8render16.py 2 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3 --frames 36 37",
+   true
+  ],
+  [
+   "C8picture3Rush",
+   "tools/c8render16.py 3 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3 --frames 36 37",
+   true
+  ],
+  [
+   "C8picture4Rush",
+   "tools/c8render16.py 4 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3 --frames 36 37",
+   true
+  ],
+  [
+   "C8picture5Rush",
+   "tools/c8render16.py 5 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3 --frames 36 37",
+   true
+  ],
+  [
+   "C8picture6Rush",
+   "tools/c8render16.py 6 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3 --frames 36 37",
+   true
+  ],
+  [
+   "C8picture7Rush",
+   "tools/c8render16.py 7 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3 --frames 36 37",
+   true
+  ],
+  [
+   "C8picture8Rush",
+   "tools/c8render16.py 8 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3 --frames 36 37",
+   true
+  ],
+  [
+   "C8picture1",
+   "tools/c8render16.py 1 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3",
+   true
+  ],
+  [
+   "C8picture2",
+   "tools/c8render16.py 2 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3",
+   true
+  ],
+  [
+   "C8picture3",
+   "tools/c8render16.py 3 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3",
+   true
+  ],
+  [
+   "C8picture4",
+   "tools/c8render16.py 4 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3",
+   true
+  ],
+  [
+   "C8picture5",
+   "tools/c8render16.py 5 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3",
+   true
+  ],
+  [
+   "C8picture6",
+   "tools/c8render16.py 6 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3",
+   true
+  ],
+  [
+   "C8picture7",
+   "tools/c8render16.py 7 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3",
+   true
+  ],
+  [
+   "C8picture8",
+   "tools/c8render16.py 8 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3",
+   true
+  ],
+  [
+   "C8picture1Check",
+   "tools/c8render16.py 1 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3 --check",
+   true
+  ],
+  [
+   "C8picture2Check",
+   "tools/c8render16.py 2 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3 --check",
+   true
+  ],
+  [
+   "C8picture3Check",
+   "tools/c8render16.py 3 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3 --check",
+   true
+  ],
+  [
+   "C8picture4Check",
+   "tools/c8render16.py 4 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3 --check",
+   true
+  ],
+  [
+   "C8picture5Check",
+   "tools/c8render16.py 5 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3 --check",
+   true
+  ],
+  [
+   "C8picture6Check",
+   "tools/c8render16.py 6 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3 --check",
+   true
+  ],
+  [
+   "C8picture7Check",
+   "tools/c8render16.py 7 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3 --check",
+   true
+  ],
+  [
+   "C8picture8Check",
+   "tools/c8render16.py 8 --metal --mode print --width 2048 --spp 16 --bounce 6 --threads 3 --check",
+   true
+  ]
+ ],
+ "qUncut15": [
+  [
+   "Uncut15",
+   "video/one_take15.py",
+   true
+  ],
+  [
+   "Uncut15Check",
+   "video/one_take15.py --check",
+   true
+  ],
+  [
+   "Footsteps15",
+   "video/footsteps15.py",
+   true
+  ],
+  [
+   "Footsteps15Check",
+   "video/footsteps15.py --check",
+   true
+  ]
+ ],
+ "qPairs15": [
+  [
+   "Repeat015",
+   "fronts/views15.py proofs/South/Pair 2400 2403 2404 2406 2409 2411 2412 2493 2495 2481 2482 2490 2479 2497 2420 2422 2424 2427 2439 2431 2432 2441 2445 2447 2450 2416 2451 2453 2454 2455 2456 2457 2418 2419 2460 2462 2463 2465 2466 2470 2473 --width 1600 --samples 8",
+   true
+  ],
+  [
+   "Repeat014",
+   "fronts/views15.py proofs/South/Pair 2400 2403 2404 2406 2409 2411 2412 2493 2495 2481 2482 2490 2479 2497 2420 2422 2424 2427 2439 2431 2432 2441 2445 2447 2450 2416 2451 2453 2454 2455 2456 2457 2418 2419 2460 2462 2463 2465 2466 2470 2473 --width 1600 --samples 8 --old",
+   true
+  ]
+ ],
+ "qSouthBook15": [
+  [
+   "SouthAtlas15",
+   "fronts/atlas15.py",
+   true
+  ],
+  [
+   "SouthAtlas15Check",
+   "fronts/atlas15.py --check",
+   true
+  ],
+  [
+   "Strip15",
+   "fronts/strip15.py",
+   true
+  ],
+  [
+   "CompareFit15",
+   "fronts/alignment15.py --local --check",
+   true
+  ]
+ ],
+ "qHallBook16": [
+  [
+   "HallsAlbum16",
+   "fronts/three16.py",
+   true
+  ],
+  [
+   "HallsAlbum16Check",
+   "fronts/three16.py --check",
+   true
+  ]
+ ],
+ "qDescent16": [
+  [
+   "DescentI",
+   "tools/forumstride16.py",
+   true
+  ],
+  [
+   "DescentITest",
+   "tools/forumstride16.py --check",
+   true
+  ],
+  [
+   "DescentStudio",
+   "tools/forumstride16.py --studio",
+   true
+  ]
+ ],
+ "qMezzanine": [
+  [
+   "Mezzanine",
+   "tools/forum16.py",
+   true
+  ],
+  [
+   "MezzanineCheck",
+   "tools/forum16.py --check",
+   true
+  ]
+ ],
+ "qMezzaninePilot": [
+  [
+   "Plate3001L",
+   "tools/forum16.py --plate 3001 --suffix L --width 864 --spp 5 --bounce 6 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3001LCheck",
+   "tools/forum16.py --plate 3001 --suffix L --width 864 --spp 5 --bounce 6 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3002L",
+   "tools/forum16.py --plate 3002 --suffix L --width 864 --spp 5 --bounce 6 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3002LCheck",
+   "tools/forum16.py --plate 3002 --suffix L --width 864 --spp 5 --bounce 6 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3003L",
+   "tools/forum16.py --plate 3003 --suffix L --width 864 --spp 5 --bounce 6 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3003LCheck",
+   "tools/forum16.py --plate 3003 --suffix L --width 864 --spp 5 --bounce 6 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3004L",
+   "tools/forum16.py --plate 3004 --suffix L --width 864 --spp 5 --bounce 6 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3004LCheck",
+   "tools/forum16.py --plate 3004 --suffix L --width 864 --spp 5 --bounce 6 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3005L",
+   "tools/forum16.py --plate 3005 --suffix L --width 864 --spp 5 --bounce 6 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3005LCheck",
+   "tools/forum16.py --plate 3005 --suffix L --width 864 --spp 5 --bounce 6 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3006L",
+   "tools/forum16.py --plate 3006 --suffix L --width 864 --spp 5 --bounce 6 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3006LCheck",
+   "tools/forum16.py --plate 3006 --suffix L --width 864 --spp 5 --bounce 6 --threads 3 --metal --check",
+   true
+  ]
+ ],
+ "qMezzanineFull": [
+  [
+   "Plate3001Press",
+   "tools/forum16.py --plate 3001 --suffix Press --width 3840 --spp 28 --bounce 7 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3001PressCheck",
+   "tools/forum16.py --plate 3001 --suffix Press --width 3840 --spp 28 --bounce 7 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3002Press",
+   "tools/forum16.py --plate 3002 --suffix Press --width 3840 --spp 28 --bounce 7 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3002PressCheck",
+   "tools/forum16.py --plate 3002 --suffix Press --width 3840 --spp 28 --bounce 7 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3003Press",
+   "tools/forum16.py --plate 3003 --suffix Press --width 3840 --spp 28 --bounce 7 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3003PressCheck",
+   "tools/forum16.py --plate 3003 --suffix Press --width 3840 --spp 28 --bounce 7 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3005Press",
+   "tools/forum16.py --plate 3005 --suffix Press --width 3840 --spp 28 --bounce 7 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3005PressCheck",
+   "tools/forum16.py --plate 3005 --suffix Press --width 3840 --spp 28 --bounce 7 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3006Press",
+   "tools/forum16.py --plate 3006 --suffix Press --width 3840 --spp 28 --bounce 7 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3006PressCheck",
+   "tools/forum16.py --plate 3006 --suffix Press --width 3840 --spp 28 --bounce 7 --threads 3 --metal --check",
+   true
+  ]
+ ],
+ "qMezzanineCPU": [
+  [
+   "Scout3001D",
+   "tools/forum16.py --plate 3001 --suffix D --width 736 --spp 4 --bounce 4 --threads 1",
+   true
+  ],
+  [
+   "Scout3001DCheck",
+   "tools/forum16.py --plate 3001 --suffix D --width 736 --spp 4 --bounce 4 --threads 1 --check",
+   true
+  ]
+ ],
+ "qMezzanineFirst": [
+  [
+   "FirstM3001H",
+   "tools/forum16.py --plate 3001 --suffix H --width 1120 --spp 9 --bounce 6 --threads 1",
+   true
+  ],
+  [
+   "FirstM3001HCheck",
+   "tools/forum16.py --plate 3001 --suffix H --width 1120 --spp 9 --bounce 6 --threads 1 --check",
+   true
+  ]
+ ],
+ "qLightcourt": [
+  [
+   "Lightcourt",
+   "tools/lightcourt17.py",
+   true
+  ],
+  [
+   "LightcourtCheck",
+   "tools/lightcourt17.py --check",
+   true
+  ]
+ ],
+ "qFive": [
+  [
+   "Listeners17",
+   "tools/listeners17.py",
+   true
+  ],
+  [
+   "Listeners17Check",
+   "tools/listeners17.py --check",
+   true
+  ]
+ ],
+ "qInterval17": [
+  [
+   "Interval17",
+   "tools/recess17.py",
+   true
+  ],
+  [
+   "Interval17Check",
+   "tools/recess17.py --check",
+   true
+  ]
+ ],
+ "qWindows": [
+  [
+   "Windows",
+   "tools/edition17.py windows",
+   true
+  ],
+  [
+   "WindowsCheck",
+   "tools/edition17.py windows --check",
+   true
+  ]
+ ],
+ "qWindowsPilot": [
+  [
+   "Plate3101L",
+   "tools/edition17.py windows --plate 3101 --suffix L --width 848 --spp 5 --bounce 6 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3101LCheck",
+   "tools/edition17.py windows --plate 3101 --suffix L --width 848 --spp 5 --bounce 6 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3102L",
+   "tools/edition17.py windows --plate 3102 --suffix L --width 848 --spp 5 --bounce 6 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3102LCheck",
+   "tools/edition17.py windows --plate 3102 --suffix L --width 848 --spp 5 --bounce 6 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3103L",
+   "tools/edition17.py windows --plate 3103 --suffix L --width 848 --spp 5 --bounce 6 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3103LCheck",
+   "tools/edition17.py windows --plate 3103 --suffix L --width 848 --spp 5 --bounce 6 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3104L",
+   "tools/edition17.py windows --plate 3104 --suffix L --width 848 --spp 5 --bounce 6 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3104LCheck",
+   "tools/edition17.py windows --plate 3104 --suffix L --width 848 --spp 5 --bounce 6 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3105L",
+   "tools/edition17.py windows --plate 3105 --suffix L --width 848 --spp 5 --bounce 6 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3105LCheck",
+   "tools/edition17.py windows --plate 3105 --suffix L --width 848 --spp 5 --bounce 6 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3106L",
+   "tools/edition17.py windows --plate 3106 --suffix L --width 848 --spp 5 --bounce 6 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3106LCheck",
+   "tools/edition17.py windows --plate 3106 --suffix L --width 848 --spp 5 --bounce 6 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3107L",
+   "tools/edition17.py windows --plate 3107 --suffix L --width 848 --spp 5 --bounce 6 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3107LCheck",
+   "tools/edition17.py windows --plate 3107 --suffix L --width 848 --spp 5 --bounce 6 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3108L",
+   "tools/edition17.py windows --plate 3108 --suffix L --width 848 --spp 5 --bounce 6 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3108LCheck",
+   "tools/edition17.py windows --plate 3108 --suffix L --width 848 --spp 5 --bounce 6 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3109L",
+   "tools/edition17.py windows --plate 3109 --suffix L --width 848 --spp 5 --bounce 6 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3109LCheck",
+   "tools/edition17.py windows --plate 3109 --suffix L --width 848 --spp 5 --bounce 6 --threads 3 --metal --check",
+   true
+  ]
+ ],
+ "qWindowsFull": [
+  [
+   "Plate3108Press",
+   "tools/edition17.py windows --plate 3108 --suffix Press --width 3840 --spp 26 --bounce 7 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3108PressCheck",
+   "tools/edition17.py windows --plate 3108 --suffix Press --width 3840 --spp 26 --bounce 7 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3107Press",
+   "tools/edition17.py windows --plate 3107 --suffix Press --width 3840 --spp 26 --bounce 7 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3107PressCheck",
+   "tools/edition17.py windows --plate 3107 --suffix Press --width 3840 --spp 26 --bounce 7 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3101Press",
+   "tools/edition17.py windows --plate 3101 --suffix Press --width 3840 --spp 26 --bounce 7 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3101PressCheck",
+   "tools/edition17.py windows --plate 3101 --suffix Press --width 3840 --spp 26 --bounce 7 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3105Press",
+   "tools/edition17.py windows --plate 3105 --suffix Press --width 3840 --spp 26 --bounce 7 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3105PressCheck",
+   "tools/edition17.py windows --plate 3105 --suffix Press --width 3840 --spp 26 --bounce 7 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3109Press",
+   "tools/edition17.py windows --plate 3109 --suffix Press --width 3840 --spp 26 --bounce 7 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3109PressCheck",
+   "tools/edition17.py windows --plate 3109 --suffix Press --width 3840 --spp 26 --bounce 7 --threads 3 --metal --check",
+   true
+  ]
+ ],
+ "qCircle": [
+  [
+   "Circle",
+   "tools/edition17.py circle",
+   true
+  ],
+  [
+   "CircleCheck",
+   "tools/edition17.py circle --check",
+   true
+  ]
+ ],
+ "qFiveIssue": [
+  [
+   "Lightcourt",
+   "tools/lightcourt17.py",
+   true
+  ],
+  [
+   "LightcourtCheck",
+   "tools/lightcourt17.py --check",
+   true
+  ],
+  [
+   "Listeners17",
+   "tools/listeners17.py",
+   true
+  ],
+  [
+   "Listeners17Check",
+   "tools/listeners17.py --check",
+   true
+  ],
+  [
+   "Interval17",
+   "tools/recess17.py",
+   true
+  ],
+  [
+   "Interval17Check",
+   "tools/recess17.py --check",
+   true
+  ],
+  [
+   "Windows",
+   "tools/edition17.py windows",
+   true
+  ],
+  [
+   "WindowsCheck",
+   "tools/edition17.py windows --check",
+   true
+  ]
+ ],
+ "qCirclePilot": [
+  [
+   "Plate3201L",
+   "tools/edition17.py circle --plate 3201 --suffix L --width 848 --spp 5 --bounce 6 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3201LCheck",
+   "tools/edition17.py circle --plate 3201 --suffix L --width 848 --spp 5 --bounce 6 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3202L",
+   "tools/edition17.py circle --plate 3202 --suffix L --width 848 --spp 5 --bounce 6 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3202LCheck",
+   "tools/edition17.py circle --plate 3202 --suffix L --width 848 --spp 5 --bounce 6 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3203L",
+   "tools/edition17.py circle --plate 3203 --suffix L --width 848 --spp 5 --bounce 6 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3203LCheck",
+   "tools/edition17.py circle --plate 3203 --suffix L --width 848 --spp 5 --bounce 6 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3204L",
+   "tools/edition17.py circle --plate 3204 --suffix L --width 848 --spp 5 --bounce 6 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3204LCheck",
+   "tools/edition17.py circle --plate 3204 --suffix L --width 848 --spp 5 --bounce 6 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3205L",
+   "tools/edition17.py circle --plate 3205 --suffix L --width 848 --spp 5 --bounce 6 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3205LCheck",
+   "tools/edition17.py circle --plate 3205 --suffix L --width 848 --spp 5 --bounce 6 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3206L",
+   "tools/edition17.py circle --plate 3206 --suffix L --width 848 --spp 5 --bounce 6 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3206LCheck",
+   "tools/edition17.py circle --plate 3206 --suffix L --width 848 --spp 5 --bounce 6 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3207L",
+   "tools/edition17.py circle --plate 3207 --suffix L --width 848 --spp 5 --bounce 6 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3207LCheck",
+   "tools/edition17.py circle --plate 3207 --suffix L --width 848 --spp 5 --bounce 6 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3208L",
+   "tools/edition17.py circle --plate 3208 --suffix L --width 848 --spp 5 --bounce 6 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3208LCheck",
+   "tools/edition17.py circle --plate 3208 --suffix L --width 848 --spp 5 --bounce 6 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3209L",
+   "tools/edition17.py circle --plate 3209 --suffix L --width 848 --spp 5 --bounce 6 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3209LCheck",
+   "tools/edition17.py circle --plate 3209 --suffix L --width 848 --spp 5 --bounce 6 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3210L",
+   "tools/edition17.py circle --plate 3210 --suffix L --width 848 --spp 5 --bounce 6 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3210LCheck",
+   "tools/edition17.py circle --plate 3210 --suffix L --width 848 --spp 5 --bounce 6 --threads 3 --metal --check",
+   true
+  ]
+ ],
+ "qCircleFull": [
+  [
+   "Plate3202Press",
+   "tools/edition17.py circle --plate 3202 --suffix Press --width 3840 --spp 26 --bounce 7 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3202PressCheck",
+   "tools/edition17.py circle --plate 3202 --suffix Press --width 3840 --spp 26 --bounce 7 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3203Press",
+   "tools/edition17.py circle --plate 3203 --suffix Press --width 3840 --spp 26 --bounce 7 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3203PressCheck",
+   "tools/edition17.py circle --plate 3203 --suffix Press --width 3840 --spp 26 --bounce 7 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3209Press",
+   "tools/edition17.py circle --plate 3209 --suffix Press --width 3840 --spp 26 --bounce 7 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3209PressCheck",
+   "tools/edition17.py circle --plate 3209 --suffix Press --width 3840 --spp 26 --bounce 7 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3204Press",
+   "tools/edition17.py circle --plate 3204 --suffix Press --width 3840 --spp 26 --bounce 7 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3204PressCheck",
+   "tools/edition17.py circle --plate 3204 --suffix Press --width 3840 --spp 26 --bounce 7 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3208Press",
+   "tools/edition17.py circle --plate 3208 --suffix Press --width 3840 --spp 26 --bounce 7 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3208PressCheck",
+   "tools/edition17.py circle --plate 3208 --suffix Press --width 3840 --spp 26 --bounce 7 --threads 3 --metal --check",
+   true
+  ]
+ ],
+ "qDeskDraft": [
+  [
+   "DetailsDraft",
+   "fronts/details17.py --mode draft",
+   true
+  ],
+  [
+   "DetailsDraftCheck",
+   "fronts/details17.py --mode draft --check",
+   true
+  ]
+ ],
+ "qDeskPilot": [
+  [
+   "DetailsPilot",
+   "fronts/details17.py --mode pilot",
+   true
+  ],
+  [
+   "DetailsPilotCheck",
+   "fronts/details17.py --mode pilot --check",
+   true
+  ]
+ ],
+ "qDeskFull": [
+  [
+   "DetailsFull",
+   "fronts/details17.py --mode print",
+   true
+  ],
+  [
+   "DetailsFullCheck",
+   "fronts/details17.py --mode print --check",
+   true
+  ]
+ ],
+ "qTracks17": [
+  [
+   "Take2",
+   "tools/track17.py 2",
+   true
+  ],
+  [
+   "Take2Check",
+   "tools/track17.py 2 --check",
+   true
+  ],
+  [
+   "Take4",
+   "tools/track17.py 4",
+   true
+  ],
+  [
+   "Take4Check",
+   "tools/track17.py 4 --check",
+   true
+  ],
+  [
+   "Take7",
+   "tools/track17.py 7",
+   true
+  ],
+  [
+   "Take7Check",
+   "tools/track17.py 7 --check",
+   true
+  ]
+ ],
+ "qTakes17": [
+  [
+   "Interiorprint2",
+   "tools/live17.py 2 --mode print --width 2048 --spp 16 --bounce 6 --metal --threads 3",
+   true
+  ],
+  [
+   "Interiorprint2Check",
+   "tools/live17.py 2 --mode print --width 2048 --spp 16 --bounce 6 --metal --threads 3 --check",
+   true
+  ],
+  [
+   "Interiorprint4",
+   "tools/live17.py 4 --mode print --width 2048 --spp 16 --bounce 6 --metal --threads 3",
+   true
+  ],
+  [
+   "Interiorprint4Check",
+   "tools/live17.py 4 --mode print --width 2048 --spp 16 --bounce 6 --metal --threads 3 --check",
+   true
+  ],
+  [
+   "Interiorprint7",
+   "tools/live17.py 7 --mode print --width 2048 --spp 16 --bounce 6 --metal --threads 3",
+   true
+  ],
+  [
+   "Interiorprint7Check",
+   "tools/live17.py 7 --mode print --width 2048 --spp 16 --bounce 6 --metal --threads 3 --check",
+   true
+  ]
+ ],
+ "qTakes17r": [
+  [
+   "Interiorprint2",
+   "tools/live17.py 2 --mode print --width 2048 --spp 16 --bounce 6 --metal --threads 3 --frames 36 37",
+   true
+  ],
+  [
+   "Interiorprint2Check",
+   "tools/live17.py 2 --mode print --width 2048 --spp 16 --bounce 6 --metal --threads 3 --frames 36 37 --check",
+   true
+  ],
+  [
+   "Interiorprint4",
+   "tools/live17.py 4 --mode print --width 2048 --spp 16 --bounce 6 --metal --threads 3 --frames 36 37",
+   true
+  ],
+  [
+   "Interiorprint4Check",
+   "tools/live17.py 4 --mode print --width 2048 --spp 16 --bounce 6 --metal --threads 3 --frames 36 37 --check",
+   true
+  ],
+  [
+   "Interiorprint7",
+   "tools/live17.py 7 --mode print --width 2048 --spp 16 --bounce 6 --metal --threads 3 --frames 36 37",
+   true
+  ],
+  [
+   "Interiorprint7Check",
+   "tools/live17.py 7 --mode print --width 2048 --spp 16 --bounce 6 --metal --threads 3 --frames 36 37 --check",
+   true
+  ]
+ ],
+ "qTakes17Pilot": [
+  [
+   "Interiorpilot2",
+   "tools/live17.py 2 --mode pilot --width 804 --spp 5 --bounce 5 --metal --threads 3",
+   true
+  ],
+  [
+   "Interiorpilot2Check",
+   "tools/live17.py 2 --mode pilot --width 804 --spp 5 --bounce 5 --metal --threads 3 --check",
+   true
+  ],
+  [
+   "Interiorpilot4",
+   "tools/live17.py 4 --mode pilot --width 804 --spp 5 --bounce 5 --metal --threads 3",
+   true
+  ],
+  [
+   "Interiorpilot4Check",
+   "tools/live17.py 4 --mode pilot --width 804 --spp 5 --bounce 5 --metal --threads 3 --check",
+   true
+  ],
+  [
+   "Interiorpilot7",
+   "tools/live17.py 7 --mode pilot --width 804 --spp 5 --bounce 5 --metal --threads 3",
+   true
+  ],
+  [
+   "Interiorpilot7Check",
+   "tools/live17.py 7 --mode pilot --width 804 --spp 5 --bounce 5 --metal --threads 3 --check",
+   true
+  ]
+ ],
+ "qConform17": [
+  [
+   "InteriorsVerify",
+   "video/interiors17.py --plates",
+   true
+  ],
+  [
+   "InteriorsProof",
+   "video/interiors17.py --proof",
+   true
+  ],
+  [
+   "DoorsOpen",
+   "video/interiors17.py",
+   true
+  ],
+  [
+   "DoorsOpenCheck",
+   "video/interiors17.py --check",
+   true
+  ],
+  [
+   "DoorsCheck",
+   "video/interiors17.py --compare",
+   true
+  ],
+  [
+   "DoorsCheckCheck",
+   "video/interiors17.py --compare --check",
+   true
+  ]
+ ],
+ "qRelease17": [
+  [
+   "InteriorsVerify",
+   "video/interiors17.py --plates",
+   true
+  ],
+  [
+   "InteriorsProof",
+   "video/interiors17.py --proof",
+   true
+  ],
+  [
+   "DoorsOpen",
+   "video/interiors17.py",
+   true
+  ],
+  [
+   "DoorsOpenCheck",
+   "video/interiors17.py --check",
+   true
+  ],
+  [
+   "DoorsCheck",
+   "video/interiors17.py --compare",
+   true
+  ],
+  [
+   "DoorsCheckCheck",
+   "video/interiors17.py --compare --check",
+   true
+  ],
+  [
+   "PressO17",
+   "video/press17.py",
+   true
+  ],
+  [
+   "PressO17Check",
+   "video/press17.py --check",
+   true
+  ]
+ ],
+ "qPanelIssue": [
+  [
+   "HouseLights17",
+   "tools/panel17.py",
+   true
+  ],
+  [
+   "HouseLights17Check",
+   "tools/panel17.py --check",
+   true
+  ]
+ ],
+ "qPanelPilot": [
+  [
+   "Plate3301L",
+   "tools/panel17.py --plate 3301 --width 848 --spp 5 --bounce 6 --suffix L --metal --threads 3",
+   true
+  ],
+  [
+   "Plate3301LCheck",
+   "tools/panel17.py --plate 3301 --width 848 --spp 5 --bounce 6 --suffix L --metal --threads 3 --check",
+   true
+  ],
+  [
+   "Plate3302L",
+   "tools/panel17.py --plate 3302 --width 848 --spp 5 --bounce 6 --suffix L --metal --threads 3",
+   true
+  ],
+  [
+   "Plate3302LCheck",
+   "tools/panel17.py --plate 3302 --width 848 --spp 5 --bounce 6 --suffix L --metal --threads 3 --check",
+   true
+  ],
+  [
+   "Plate3303L",
+   "tools/panel17.py --plate 3303 --width 848 --spp 5 --bounce 6 --suffix L --metal --threads 3",
+   true
+  ],
+  [
+   "Plate3303LCheck",
+   "tools/panel17.py --plate 3303 --width 848 --spp 5 --bounce 6 --suffix L --metal --threads 3 --check",
+   true
+  ],
+  [
+   "Plate3304L",
+   "tools/panel17.py --plate 3304 --width 848 --spp 5 --bounce 6 --suffix L --metal --threads 3",
+   true
+  ],
+  [
+   "Plate3304LCheck",
+   "tools/panel17.py --plate 3304 --width 848 --spp 5 --bounce 6 --suffix L --metal --threads 3 --check",
+   true
+  ],
+  [
+   "Plate3305L",
+   "tools/panel17.py --plate 3305 --width 848 --spp 5 --bounce 6 --suffix L --metal --threads 3",
+   true
+  ],
+  [
+   "Plate3305LCheck",
+   "tools/panel17.py --plate 3305 --width 848 --spp 5 --bounce 6 --suffix L --metal --threads 3 --check",
+   true
+  ],
+  [
+   "Plate3306L",
+   "tools/panel17.py --plate 3306 --width 848 --spp 5 --bounce 6 --suffix L --metal --threads 3",
+   true
+  ],
+  [
+   "Plate3306LCheck",
+   "tools/panel17.py --plate 3306 --width 848 --spp 5 --bounce 6 --suffix L --metal --threads 3 --check",
+   true
+  ]
+ ],
+ "qPanelFull": [
+  [
+   "Plate3303Press",
+   "tools/panel17.py --plate 3303 --width 3840 --spp 24 --bounce 7 --suffix Press --metal --threads 3",
+   true
+  ],
+  [
+   "Plate3303PressCheck",
+   "tools/panel17.py --plate 3303 --width 3840 --spp 24 --bounce 7 --suffix Press --metal --threads 3 --check",
+   true
+  ],
+  [
+   "Plate3302Press",
+   "tools/panel17.py --plate 3302 --width 3840 --spp 24 --bounce 7 --suffix Press --metal --threads 3",
+   true
+  ],
+  [
+   "Plate3302PressCheck",
+   "tools/panel17.py --plate 3302 --width 3840 --spp 24 --bounce 7 --suffix Press --metal --threads 3 --check",
+   true
+  ],
+  [
+   "Plate3301Press",
+   "tools/panel17.py --plate 3301 --width 3840 --spp 24 --bounce 7 --suffix Press --metal --threads 3",
+   true
+  ],
+  [
+   "Plate3301PressCheck",
+   "tools/panel17.py --plate 3301 --width 3840 --spp 24 --bounce 7 --suffix Press --metal --threads 3 --check",
+   true
+  ],
+  [
+   "Plate3305Press",
+   "tools/panel17.py --plate 3305 --width 3840 --spp 24 --bounce 7 --suffix Press --metal --threads 3",
+   true
+  ],
+  [
+   "Plate3305PressCheck",
+   "tools/panel17.py --plate 3305 --width 3840 --spp 24 --bounce 7 --suffix Press --metal --threads 3 --check",
+   true
+  ]
+ ],
+ "qPlan17": [
+  [
+   "SevenPlan17",
+   "video/seven_plan17.py --full --proof",
+   true
+  ],
+  [
+   "SevenPlan17Check",
+   "video/seven_plan17.py --full --proof --check",
+   true
+  ],
+  [
+   "SevenScope17",
+   "video/seven_gate17.py",
+   true
+  ],
+  [
+   "SevenScope17Check",
+   "video/seven_gate17.py --check",
+   true
+  ]
+ ],
+ "qScope17": [
+  [
+   "Gate17Check",
+   "video/seven_gate17.py --check",
+   true
+  ],
+  [
+   "Rehearsal17",
+   "video/seven_gate17.py --try",
+   true
+  ]
+ ],
+ "qBell17": [
+  [
+   "BellPrint17",
+   "score/evening17.py --play",
+   true
+  ],
+  [
+   "BellPrint17Check",
+   "score/evening17.py --play --check",
+   true
+  ]
+ ],
+ "qMix17": [
+  [
+   "MapBell17",
+   "video/seven_audio17.py",
+   true
+  ],
+  [
+   "MapBell17Check",
+   "video/seven_audio17.py --check",
+   true
+  ]
+ ],
+ "qSevenDI17": [
+  [
+   "SevenLight17",
+   "video/seven_light17.py",
+   true
+  ],
+  [
+   "SevenLight17Check",
+   "video/seven_light17.py --check",
+   true
+  ],
+  [
+   "SevenLook17",
+   "video/seven_light17.py --proof",
+   true
+  ],
+  [
+   "SevenRecorder17",
+   "video/seven17.py --calibrate",
+   true
+  ]
+ ],
+ "qSevenMetal17": [
+  [
+   "SevenMetal17",
+   "video/seven17.py --metal",
+   true
+  ],
+  [
+   "SevenMetalCheck",
+   "video/seven17.py --metal --check",
+   true
+  ]
+ ],
+ "qSevenPrint17": [
+  [
+   "SevenFinal17",
+   "video/seven17.py --film",
+   true
+  ],
+  [
+   "SevenFinal17Check",
+   "video/seven17.py --film --check --quick",
+   true
+  ]
+ ],
+ "qStreet17": [
+  [
+   "StreetPreview17",
+   "video/street17.py",
+   true
+  ],
+  [
+   "StreetPreview17Check",
+   "video/street17.py --check",
+   true
+  ]
+ ],
+ "qSevenPress17": [
+  [
+   "SevenSocial17",
+   "video/seven_press17.py",
+   true
+  ],
+  [
+   "SevenSocial17Check",
+   "video/seven_press17.py --check",
+   true
+  ]
+ ],
+ "qSevenPosterTrials17": [
+  [
+   "SevenPoster17",
+   "video/seven_press17.py --proof",
+   true
+  ],
+  [
+   "SevenPoster17Check",
+   "video/seven_press17.py --proof --check",
+   true
+  ]
+ ],
+ "qStreetCut": [
+  [
+   "CutIn17",
+   "tools/cutting17.py --street",
+   true
+  ],
+  [
+   "CutIn17Check",
+   "tools/cutting17.py --street --check",
+   true
+  ]
+ ],
+ "qDoorsCut": [
+  [
+   "CutAlternate17",
+   "tools/cutting17.py --doors",
+   true
+  ],
+  [
+   "CutAlternate17Check",
+   "tools/cutting17.py --doors --check",
+   true
+  ]
+ ],
+ "qFeatureCut": [
+  [
+   "CutSeven17",
+   "tools/cutting17.py",
+   true
+  ],
+  [
+   "CutSeven17Check",
+   "tools/cutting17.py --check",
+   true
+  ]
+ ],
+ "qCast17": [
+  [
+   "CastPanel",
+   "tools/casting17.py Panel",
+   true
+  ],
+  [
+   "CastPanelIssue",
+   "tools/casting17.py Panel --issue",
+   true
+  ],
+  [
+   "CastCircle",
+   "tools/casting17.py Circle",
+   true
+  ],
+  [
+   "CastCircleIssue",
+   "tools/casting17.py Circle --issue",
+   true
+  ],
+  [
+   "CastMezzanine",
+   "tools/casting17.py Mezzanine",
+   true
+  ],
+  [
+   "CastMezzanineIssue",
+   "tools/casting17.py Mezzanine --issue",
+   true
+  ],
+  [
+   "CastWindows",
+   "tools/casting17.py Windows",
+   true
+  ],
+  [
+   "CastWindowsIssue",
+   "tools/casting17.py Windows --issue",
+   true
+  ],
+  [
+   "ReopenModels",
+   "tools/casting17.py --check",
+   true
+  ]
+ ],
+ "qRoomBake": [
+  [
+   "RoomFields",
+   "sections/rooms/bake.py Mezzanine Circle Panel Windows",
+   true
+  ]
+ ],
+ "qRoomShell": [
+  [
+   "ShellMezzanine",
+   "sections/rooms/scale.py Mezzanine",
+   true
+  ],
+  [
+   "ShellPanel",
+   "sections/rooms/scale.py Panel",
+   true
+  ],
+  [
+   "ShellCircle",
+   "sections/rooms/scale.py Circle",
+   true
+  ],
+  [
+   "ShellWindows",
+   "sections/rooms/scale.py Windows",
+   true
+  ],
+  [
+   "ShellCheck",
+   "sections/rooms/scale.py Mezzanine Windows Circle Panel --check",
+   true
+  ]
+ ],
+ "qRoomSteps": [
+  [
+   "RoomGuides",
+   "sections/rooms/steps.py",
+   true
+  ],
+  [
+   "RoomGuidesCheck",
+   "sections/rooms/steps.py --check",
+   true
+  ]
+ ],
+ "qCastB17": [
+  [
+   "CastMezzanine",
+   "tools/casting17.py Mezzanine",
+   true
+  ],
+  [
+   "CastMezzanineIssue",
+   "tools/casting17.py Mezzanine --issue",
+   true
+  ],
+  [
+   "CastWindows",
+   "tools/casting17.py Windows",
+   true
+  ],
+  [
+   "CastWindowsIssue",
+   "tools/casting17.py Windows --issue",
+   true
+  ],
+  [
+   "CastCircle",
+   "tools/casting17.py Circle",
+   true
+  ],
+  [
+   "CastCircleIssue",
+   "tools/casting17.py Circle --issue",
+   true
+  ],
+  [
+   "CastPanel",
+   "tools/casting17.py Panel",
+   true
+  ],
+  [
+   "CastPanelIssue",
+   "tools/casting17.py Panel --issue",
+   true
+  ],
+  [
+   "ReopenModels",
+   "tools/casting17.py --check",
+   true
+  ]
+ ],
+ "qRoomsSync": [
+  [
+   "RoomFields",
+   "sections/rooms/bake.py Mezzanine Circle Panel Windows",
+   true
+  ],
+  [
+   "ShellMezzanine",
+   "sections/rooms/scale.py Mezzanine",
+   true
+  ],
+  [
+   "ShellPanel",
+   "sections/rooms/scale.py Panel",
+   true
+  ],
+  [
+   "ShellCircle",
+   "sections/rooms/scale.py Circle",
+   true
+  ],
+  [
+   "ShellWindows",
+   "sections/rooms/scale.py Windows",
+   true
+  ],
+  [
+   "ShellCheck",
+   "sections/rooms/scale.py Mezzanine Windows Circle Panel --check",
+   true
+  ],
+  [
+   "RoomGuides",
+   "sections/rooms/steps.py",
+   true
+  ],
+  [
+   "RoomGuidesCheck",
+   "sections/rooms/steps.py --check",
+   true
+  ]
+ ],
+ "qRoomsAll": [
+  [
+   "CastMezzanine",
+   "tools/casting17.py Mezzanine",
+   true
+  ],
+  [
+   "CastMezzanineIssue",
+   "tools/casting17.py Mezzanine --issue",
+   true
+  ],
+  [
+   "CastWindows",
+   "tools/casting17.py Windows",
+   true
+  ],
+  [
+   "CastWindowsIssue",
+   "tools/casting17.py Windows --issue",
+   true
+  ],
+  [
+   "CastCircle",
+   "tools/casting17.py Circle",
+   true
+  ],
+  [
+   "CastCircleIssue",
+   "tools/casting17.py Circle --issue",
+   true
+  ],
+  [
+   "CastPanel",
+   "tools/casting17.py Panel",
+   true
+  ],
+  [
+   "CastPanelIssue",
+   "tools/casting17.py Panel --issue",
+   true
+  ],
+  [
+   "ReopenModels",
+   "tools/casting17.py --check",
+   true
+  ],
+  [
+   "RoomFields",
+   "sections/rooms/bake.py Mezzanine Circle Panel Windows",
+   true
+  ],
+  [
+   "ShellMezzanine",
+   "sections/rooms/scale.py Mezzanine",
+   true
+  ],
+  [
+   "ShellPanel",
+   "sections/rooms/scale.py Panel",
+   true
+  ],
+  [
+   "ShellCircle",
+   "sections/rooms/scale.py Circle",
+   true
+  ],
+  [
+   "ShellWindows",
+   "sections/rooms/scale.py Windows",
+   true
+  ],
+  [
+   "ShellCheck",
+   "sections/rooms/scale.py Mezzanine Windows Circle Panel --check",
+   true
+  ],
+  [
+   "RoomGuides",
+   "sections/rooms/steps.py",
+   true
+  ],
+  [
+   "RoomGuidesCheck",
+   "sections/rooms/steps.py --check",
+   true
+  ]
+ ],
+ "qEveningRush17": [
+  [
+   "EveningRush",
+   "video/evening_room17.py --stage rush",
+   true
+  ],
+  [
+   "EveningRushCheck",
+   "video/evening_room17.py --stage rush --check",
+   true
+  ]
+ ],
+ "qEveningTicket17": [
+  [
+   "EveningTicket",
+   "video/evening_room17.py --stage ticket",
+   true
+  ],
+  [
+   "EveningTicketCheck",
+   "video/evening_room17.py --stage ticket --check",
+   true
+  ]
+ ],
+ "qEveningDoors17": [
+  [
+   "EveningDoors",
+   "video/evening_room17.py --stage doors",
+   true
+  ],
+  [
+   "EveningDoorsCheck",
+   "video/evening_room17.py --stage doors --check",
+   true
+  ]
+ ],
+ "qEveningPremiere17": [
+  [
+   "EveningPremiere",
+   "video/evening_room17.py --stage premiere",
+   true
+  ],
+  [
+   "EveningPremiereCheck",
+   "video/evening_room17.py --stage premiere --check",
+   true
+  ]
+ ],
+ "qCarryDraft": [
+  [
+   "TravelStudio",
+   "tools/carry17.py --mode draft",
+   true
+  ],
+  [
+   "TravelCheck",
+   "tools/carry17.py --mode draft --check",
+   true
+  ]
+ ],
+ "qCarryPrint": [
+  [
+   "TravelFinal",
+   "tools/carry17.py",
+   true
+  ],
+  [
+   "TravelFinalCheck",
+   "tools/carry17.py --check",
+   true
+  ]
+ ],
+ "qBuildAct17": [
+  [
+   "BuildHall",
+   "tools/roomdesk17.py desktop",
+   true
+  ],
+  [
+   "BuildHallCheck",
+   "tools/roomdesk17.py desktop --check",
+   true
+  ],
+  [
+   "BuildWindow",
+   "tools/roomdesk17.py probe",
+   true
+  ],
+  [
+   "BuildWindowCheck",
+   "tools/roomdesk17.py probe --check",
+   true
+  ]
+ ],
+ "qKitSight17": [
+  [
+   "VisitTrial",
+   "tools/roomdesk17.py window --mode draft",
+   true
+  ],
+  [
+   "VisitTrialCheck",
+   "tools/roomdesk17.py window --mode draft --check",
+   true
+  ]
+ ],
+ "qWindowFinal17": [
+  [
+   "VisitFinal",
+   "tools/roomdesk17.py window",
+   true
+  ],
+  [
+   "VisitFinalCheck",
+   "tools/roomdesk17.py window --check",
+   true
+  ]
+ ],
+ "qAppPanel17": [
+  [
+   "VisitRelease",
+   "tools/roomdesk17.py app",
+   true
+  ],
+  [
+   "VisitReleaseCheck",
+   "tools/roomdesk17.py app --check",
+   true
+  ],
+  [
+   "PackDeskCheck",
+   "tools/carry17.py --app --check",
+   true
+  ]
+ ],
+ "qPreflight17": [
+  [
+   "Climate39",
+   "tools/walk_release.py west climate test --west UCL_016",
+   true
+  ],
+  [
+   "Stage39",
+   "tools/staging.py UCL_016",
+   true
+  ],
+  [
+   "Journey39",
+   "viewer/journeys.py UCL_016",
+   true
+  ],
+  [
+   "Joined39",
+   "viewer/journeys.py UCL_016 --checked",
+   true
+  ],
+  [
+   "Guide39",
+   "viewer/guide3_tests.py logs/UCL_016.json east/logs/UCL_East_002.json --native --journeys viewer/build/UCL_016",
+   true
+  ],
+  [
+   "WalkCameras39",
+   "tools/walk_cameras.py --edition UCL_016 --sheet-px 3840",
+   true
+  ]
+ ],
+ "qUpgrade17": [
+  [
+   "Install39",
+   "tools/bundle.py london --edition UCL_016 --journeys --test --tag Install39 --interiors",
+   true
+  ],
+  [
+   "Review39",
+   "tools/bundle.py london --edition UCL_016 --journeys --check --tag Review39 --interiors",
+   true
+  ],
+  [
+   "Wind39",
+   "tools/walk_release.py west wind --west UCL_016 --proof tests/Wind016",
+   true
+  ],
+  [
+   "Bench39",
+   "tools/laps15.py --venues",
+   true
+  ],
+  [
+   "ReadBench39",
+   "tools/laps15.py --venues --check",
+   true
+  ],
+  [
+   "VisitRelease",
+   "tools/roomdesk17.py app",
+   true
+  ],
+  [
+   "VisitReleaseCheck",
+   "tools/roomdesk17.py app --check",
+   true
+  ],
+  [
+   "PackDeskCheck",
+   "tools/carry17.py --app --check",
+   true
+  ]
+ ],
+ "qAppStudios17": [
+  [
+   "Climate39",
+   "tools/walk_release.py west climate test --west UCL_016",
+   true
+  ],
+  [
+   "Stage39",
+   "tools/staging.py UCL_016",
+   true
+  ],
+  [
+   "Journey39",
+   "viewer/journeys.py UCL_016",
+   true
+  ],
+  [
+   "Joined39",
+   "viewer/journeys.py UCL_016 --checked",
+   true
+  ],
+  [
+   "Guide39",
+   "viewer/guide3_tests.py logs/UCL_016.json east/logs/UCL_East_002.json --native --journeys viewer/build/UCL_016",
+   true
+  ],
+  [
+   "WalkCameras39",
+   "tools/walk_cameras.py --edition UCL_016 --sheet-px 3840",
+   true
+  ],
+  [
+   "Install39",
+   "tools/bundle.py london --edition UCL_016 --journeys --test --tag Install39 --interiors",
+   true
+  ],
+  [
+   "Review39",
+   "tools/bundle.py london --edition UCL_016 --journeys --check --tag Review39 --interiors",
+   true
+  ],
+  [
+   "Wind39",
+   "tools/walk_release.py west wind --west UCL_016 --proof tests/Wind016",
+   true
+  ],
+  [
+   "Bench39",
+   "tools/laps15.py --venues",
+   true
+  ],
+  [
+   "ReadBench39",
+   "tools/laps15.py --venues --check",
+   true
+  ]
+ ],
+ "qStripTest17": [
+  [
+   "TwinOptics",
+   "video/counterfoil17.py --lens",
+   true
+  ],
+  [
+   "TwinOpticsCheck",
+   "video/counterfoil17.py --lens --check",
+   true
+  ],
+  [
+   "HalfPhone",
+   "video/counterfoil17.py --teaser",
+   true
+  ],
+  [
+   "HalfPhoneCheck",
+   "video/counterfoil17.py --teaser --check",
+   true
+  ]
+ ],
+ "qStripFocus17": [
+  [
+   "TwinWide17",
+   "video/counterfoil17.py --trial",
+   true
+  ]
+ ],
+ "qStripFilm17": [
+  [
+   "Twinupper",
+   "video/counterfoil17.py --upper",
+   true
+  ],
+  [
+   "TwinupperCheck",
+   "video/counterfoil17.py --upper --check",
+   true
+  ],
+  [
+   "Twinmovie",
+   "video/counterfoil17.py --movie",
+   true
+  ],
+  [
+   "TwinmovieCheck",
+   "video/counterfoil17.py --movie --check",
+   true
+  ],
+  [
+   "Twinrelease",
+   "video/counterfoil17.py --release",
+   true
+  ],
+  [
+   "TwinreleaseCheck",
+   "video/counterfoil17.py --release --check",
+   true
+  ]
+ ],
+ "qFolioReg": [
+  [
+   "RegistryLatest",
+   "tools/rooms_index17.py",
+   true
+  ],
+  [
+   "RegistryLatestCheck",
+   "tools/rooms_index17.py --check",
+   true
+  ]
+ ],
+ "qEdges": [
+  [
+   "EdgeMeasure",
+   "sections/rooms/steady.py Shutters",
+   true
+  ],
+  [
+   "EdgeVerify",
+   "sections/rooms/steady.py Shutters --check",
+   true
+  ],
+  [
+   "EdgeMark",
+   "tools/accept17.py motion",
+   true
+  ]
+ ],
+ "qMatinPilot": [
+  [
+   "MatineeLight",
+   "video/matinee17.py --pilot",
+   true
+  ],
+  [
+   "MatineeLightCheck",
+   "video/matinee17.py --pilot --check",
+   true
+  ]
+ ],
+ "qMatinFull": [
+  [
+   "MatineeOver",
+   "video/matinee17.py",
+   true
+  ],
+  [
+   "MatineeOverCheck",
+   "video/matinee17.py --check",
+   true
+  ]
+ ],
+ "qAVBuild": [
+  [
+   "ProjectionLaunch",
+   "tools/projection17.py --build",
+   true
+  ]
+ ],
+ "qAVSample": [
+  [
+   "AVSample",
+   "tools/projection17.py street oak pilot",
+   true
+  ],
+  [
+   "AVSampleCheck",
+   "tools/projection17.py street oak pilot --check",
+   true
+  ]
+ ],
+ "qAVSeat": [
+  [
+   "AVSeat",
+   "tools/projection17.py ticket seat",
+   true
+  ],
+  [
+   "AVSeatCheck",
+   "tools/projection17.py ticket seat --check",
+   true
+  ]
+ ],
+ "qAVDoors": [
+  [
+   "AVDoors",
+   "tools/projection17.py doors release ten",
+   true
+  ],
+  [
+   "AVDoorsCheck",
+   "tools/projection17.py doors release ten --check",
+   true
+  ]
+ ],
+ "qAVLate": [
+  [
+   "AVLate",
+   "tools/projection17.py duet seven public wide",
+   true
+  ],
+  [
+   "AVLateCheck",
+   "tools/projection17.py duet seven public wide --check",
+   true
+  ]
+ ],
+ "qAVWork": [
+  [
+   "AVWork",
+   "tools/projection17.py curtain tall album",
+   true
+  ],
+  [
+   "AVWorkCheck",
+   "tools/projection17.py curtain tall album --check",
+   true
+  ]
+ ],
+ "qDirectPilot": [
+  [
+   "LanternTest17",
+   "sections/rooms/direct.py --draft",
+   true
+  ],
+  [
+   "LanternTest17Check",
+   "sections/rooms/direct.py --draft --check",
+   true
+  ]
+ ],
+ "qDirect": [
+  [
+   "Lantern17",
+   "sections/rooms/direct.py",
+   true
+  ],
+  [
+   "Lantern17Check",
+   "sections/rooms/direct.py --check",
+   true
+  ]
+ ],
+ "qAVRepeat17": [
+  [
+   "ProjectionLaunch",
+   "tools/projection17.py --build",
+   true
+  ],
+  [
+   "AVSample",
+   "tools/projection17.py street oak pilot",
+   true
+  ],
+  [
+   "AVSampleCheck",
+   "tools/projection17.py street oak pilot --check",
+   true
+  ],
+  [
+   "AVWork",
+   "tools/projection17.py curtain tall album",
+   true
+  ],
+  [
+   "AVWorkCheck",
+   "tools/projection17.py curtain tall album --check",
+   true
+  ],
+  [
+   "ProjectionVerify17",
+   "tools/accept17.py projection --stage rush",
+   true
+  ]
+ ],
+ "qWideTrial17": [
+  [
+   "SevenRecorder17",
+   "video/seven17.py --calibrate",
+   true
+  ]
+ ],
+ "qLights17": [
+  [
+   "Occlusion17",
+   "sections/rooms/geometry_checks.py",
+   true
+  ],
+  [
+   "Occlusion17Check",
+   "sections/rooms/geometry_checks.py --check",
+   true
+  ]
+ ],
+ "qLightTrial17": [
+  [
+   "GlassTrial17",
+   "sections/rooms/exposure_checks.py --mode draft --trial",
+   true
+  ],
+  [
+   "GlassTrial17Check",
+   "sections/rooms/exposure_checks.py --mode draft --trial --check",
+   true
+  ]
+ ],
+ "qLightDraft17": [
+  [
+   "GlassDraft17",
+   "sections/rooms/exposure_checks.py --mode draft",
+   true
+  ],
+  [
+   "GlassDraft17Check",
+   "sections/rooms/exposure_checks.py --mode draft --check",
+   true
+  ]
+ ],
+ "qLightPilot17": [
+  [
+   "GlassPilot17",
+   "sections/rooms/exposure_checks.py --mode pilot",
+   true
+  ],
+  [
+   "GlassPilot17Check",
+   "sections/rooms/exposure_checks.py --mode pilot --check",
+   true
+  ]
+ ],
+ "qLightPrint17": [
+  [
+   "GlassPrint17",
+   "sections/rooms/exposure_checks.py --mode print",
+   true
+  ],
+  [
+   "GlassPrint17Check",
+   "sections/rooms/exposure_checks.py --mode print --check",
+   true
+  ]
+ ],
+ "qModelBeam17": [
+  [
+   "ShellMezzanine",
+   "sections/rooms/scale.py Mezzanine",
+   true
+  ],
+  [
+   "ShellCheck",
+   "sections/rooms/scale.py Mezzanine Windows Circle Panel --check",
+   true
+  ],
+  [
+   "RoomGuides",
+   "sections/rooms/steps.py",
+   true
+  ],
+  [
+   "RoomGuidesCheck",
+   "sections/rooms/steps.py --check",
+   true
+  ]
+ ],
+ "qWideMeter17": [
+  [
+   "GateFeedback17",
+   "video/transfer17.py",
+   true
+  ],
+  [
+   "GateFeedback17Check",
+   "video/transfer17.py --check",
+   true
+  ]
+ ],
+ "qContactC8": [
+  [
+   "LensProof17",
+   "video/contacts17.py",
+   true
+  ],
+  [
+   "LensProof17Check",
+   "video/contacts17.py --check",
+   true
+  ]
+ ],
+ "qContactDoors": [
+  [
+   "LensProofDoors",
+   "video/contacts17.py --doors",
+   true
+  ],
+  [
+   "LensProofDoorsCheck",
+   "video/contacts17.py --doors --check",
+   true
+  ]
+ ],
+ "qCenter17": [
+  [
+   "Center4K172",
+   "tools/live17.py 2 --mode screen --width 3840 --spp 16 --bounce 6 --metal --threads 3 --frames 36",
+   true
+  ],
+  [
+   "Center4K172Check",
+   "tools/live17.py 2 --mode screen --width 3840 --spp 16 --bounce 6 --metal --threads 3 --frames 36 --check",
+   true
+  ],
+  [
+   "Center4K174",
+   "tools/live17.py 4 --mode screen --width 3840 --spp 16 --bounce 6 --metal --threads 3 --frames 36",
+   true
+  ],
+  [
+   "Center4K174Check",
+   "tools/live17.py 4 --mode screen --width 3840 --spp 16 --bounce 6 --metal --threads 3 --frames 36 --check",
+   true
+  ],
+  [
+   "Center4K177",
+   "tools/live17.py 7 --mode screen --width 3840 --spp 16 --bounce 6 --metal --threads 3 --frames 36",
+   true
+  ],
+  [
+   "Center4K177Check",
+   "tools/live17.py 7 --mode screen --width 3840 --spp 16 --bounce 6 --metal --threads 3 --frames 36 --check",
+   true
+  ]
+ ],
+ "qBench4k17": [
+  [
+   "CenterPlate17",
+   "video/enlargement17.py",
+   true
+  ],
+  [
+   "CenterPlate17Check",
+   "video/enlargement17.py --check",
+   true
+  ]
+ ],
+ "qBench4kTry17": [
+  [
+   "CenterPilot17",
+   "video/enlargement17.py --proof",
+   true
+  ],
+  [
+   "CenterPilot17Check",
+   "video/enlargement17.py --proof --check",
+   true
+  ]
+ ],
+ "qStreetRevision17": [
+  [
+   "CutIn17",
+   "tools/cutting17.py --street",
+   true
+  ],
+  [
+   "CutIn17Check",
+   "tools/cutting17.py --street --check",
+   true
+  ],
+  [
+   "StreetAudit17",
+   "tools/accept17.py street",
+   true
+  ],
+  [
+   "EveningRush",
+   "video/evening_room17.py --stage rush",
+   true
+  ],
+  [
+   "EveningRushCheck",
+   "video/evening_room17.py --stage rush --check",
+   true
+  ]
+ ],
+ "qMostRecent17": [
+  [
+   "Interiorpilot2",
+   "tools/live17.py 2 --mode pilot --width 804 --spp 5 --bounce 5 --metal --threads 3",
+   true
+  ],
+  [
+   "Interiorpilot2Check",
+   "tools/live17.py 2 --mode pilot --width 804 --spp 5 --bounce 5 --metal --threads 3 --check",
+   true
+  ],
+  [
+   "Interiorpilot4",
+   "tools/live17.py 4 --mode pilot --width 804 --spp 5 --bounce 5 --metal --threads 3",
+   true
+  ],
+  [
+   "Interiorpilot4Check",
+   "tools/live17.py 4 --mode pilot --width 804 --spp 5 --bounce 5 --metal --threads 3 --check",
+   true
+  ],
+  [
+   "Interiorpilot7",
+   "tools/live17.py 7 --mode pilot --width 804 --spp 5 --bounce 5 --metal --threads 3",
+   true
+  ],
+  [
+   "Interiorpilot7Check",
+   "tools/live17.py 7 --mode pilot --width 804 --spp 5 --bounce 5 --metal --threads 3 --check",
+   true
+  ],
+  [
+   "Interiorprint2",
+   "tools/live17.py 2 --mode print --width 2048 --spp 16 --bounce 6 --metal --threads 3 --frames 36 37",
+   true
+  ],
+  [
+   "Interiorprint2Check",
+   "tools/live17.py 2 --mode print --width 2048 --spp 16 --bounce 6 --metal --threads 3 --frames 36 37 --check",
+   true
+  ],
+  [
+   "Interiorprint4",
+   "tools/live17.py 4 --mode print --width 2048 --spp 16 --bounce 6 --metal --threads 3 --frames 36 37",
+   true
+  ],
+  [
+   "Interiorprint4Check",
+   "tools/live17.py 4 --mode print --width 2048 --spp 16 --bounce 6 --metal --threads 3 --frames 36 37 --check",
+   true
+  ],
+  [
+   "Interiorprint7",
+   "tools/live17.py 7 --mode print --width 2048 --spp 16 --bounce 6 --metal --threads 3 --frames 36 37",
+   true
+  ],
+  [
+   "Interiorprint7Check",
+   "tools/live17.py 7 --mode print --width 2048 --spp 16 --bounce 6 --metal --threads 3 --frames 36 37 --check",
+   true
+  ]
+ ],
+ "qOpticRecord17": [
+  [
+   "SevenRecorder17",
+   "video/seven17.py --calibrate",
+   true
+  ],
+  [
+   "GateFeedback17",
+   "video/transfer17.py",
+   true
+  ],
+  [
+   "GateFeedback17Check",
+   "video/transfer17.py --check",
+   true
+  ],
+  [
+   "TwinOptics",
+   "video/counterfoil17.py --lens",
+   true
+  ],
+  [
+   "TwinOpticsCheck",
+   "video/counterfoil17.py --lens --check",
+   true
+  ],
+  [
+   "HalfPhone",
+   "video/counterfoil17.py --teaser",
+   true
+  ],
+  [
+   "HalfPhoneCheck",
+   "video/counterfoil17.py --teaser --check",
+   true
+  ],
+  [
+   "Gate17Check",
+   "video/seven_gate17.py --check",
+   true
+  ],
+  [
+   "Rehearsal17",
+   "video/seven_gate17.py --try",
+   true
+  ],
+  [
+   "TwinWide17",
+   "video/counterfoil17.py --trial",
+   true
+  ]
+ ],
+ "qGateOpen17": [
+  [
+   "Open36J2",
+   "tools/tallgate17.py 2 --frames 36 37",
+   true
+  ],
+  [
+   "Open36J2Check",
+   "tools/tallgate17.py 2 --frames 36 37 --check",
+   true
+  ],
+  [
+   "View36J2",
+   "tools/tallgate17.py 2 --export",
+   true
+  ],
+  [
+   "Open36J4",
+   "tools/tallgate17.py 4 --frames 36 37",
+   true
+  ],
+  [
+   "Open36J4Check",
+   "tools/tallgate17.py 4 --frames 36 37 --check",
+   true
+  ],
+  [
+   "View36J4",
+   "tools/tallgate17.py 4 --export",
+   true
+  ],
+  [
+   "Open36J7",
+   "tools/tallgate17.py 7 --frames 36 37",
+   true
+  ],
+  [
+   "Open36J7Check",
+   "tools/tallgate17.py 7 --frames 36 37 --check",
+   true
+  ],
+  [
+   "View36J7",
+   "tools/tallgate17.py 7 --export",
+   true
+  ]
+ ],
+ "qGateAll17": [
+  [
+   "Tall17J2",
+   "tools/tallgate17.py 2",
+   true
+  ],
+  [
+   "Tall17J2Check",
+   "tools/tallgate17.py 2 --check",
+   true
+  ],
+  [
+   "Interiorprint2Check",
+   "tools/live17.py 2 --mode print --width 2048 --spp 16 --bounce 6 --metal --threads 3 --check",
+   true
+  ],
+  [
+   "Tall17J4",
+   "tools/tallgate17.py 4",
+   true
+  ],
+  [
+   "Tall17J4Check",
+   "tools/tallgate17.py 4 --check",
+   true
+  ],
+  [
+   "Interiorprint4Check",
+   "tools/live17.py 4 --mode print --width 2048 --spp 16 --bounce 6 --metal --threads 3 --check",
+   true
+  ],
+  [
+   "Tall17J7",
+   "tools/tallgate17.py 7",
+   true
+  ],
+  [
+   "Tall17J7Check",
+   "tools/tallgate17.py 7 --check",
+   true
+  ],
+  [
+   "Interiorprint7Check",
+   "tools/live17.py 7 --mode print --width 2048 --spp 16 --bounce 6 --metal --threads 3 --check",
+   true
+  ]
+ ],
+ "qIllustrate17": [
+  [
+   "Plate3001Press",
+   "tools/forum16.py --plate 3001 --suffix Press --width 3840 --spp 28 --bounce 7 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3001PressCheck",
+   "tools/forum16.py --plate 3001 --suffix Press --width 3840 --spp 28 --bounce 7 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3002Press",
+   "tools/forum16.py --plate 3002 --suffix Press --width 3840 --spp 28 --bounce 7 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3002PressCheck",
+   "tools/forum16.py --plate 3002 --suffix Press --width 3840 --spp 28 --bounce 7 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3003Press",
+   "tools/forum16.py --plate 3003 --suffix Press --width 3840 --spp 28 --bounce 7 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3003PressCheck",
+   "tools/forum16.py --plate 3003 --suffix Press --width 3840 --spp 28 --bounce 7 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3005Press",
+   "tools/forum16.py --plate 3005 --suffix Press --width 3840 --spp 28 --bounce 7 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3005PressCheck",
+   "tools/forum16.py --plate 3005 --suffix Press --width 3840 --spp 28 --bounce 7 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3006Press",
+   "tools/forum16.py --plate 3006 --suffix Press --width 3840 --spp 28 --bounce 7 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3006PressCheck",
+   "tools/forum16.py --plate 3006 --suffix Press --width 3840 --spp 28 --bounce 7 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3108Press",
+   "tools/edition17.py windows --plate 3108 --suffix Press --width 3840 --spp 26 --bounce 7 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3108PressCheck",
+   "tools/edition17.py windows --plate 3108 --suffix Press --width 3840 --spp 26 --bounce 7 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3107Press",
+   "tools/edition17.py windows --plate 3107 --suffix Press --width 3840 --spp 26 --bounce 7 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3107PressCheck",
+   "tools/edition17.py windows --plate 3107 --suffix Press --width 3840 --spp 26 --bounce 7 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3101Press",
+   "tools/edition17.py windows --plate 3101 --suffix Press --width 3840 --spp 26 --bounce 7 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3101PressCheck",
+   "tools/edition17.py windows --plate 3101 --suffix Press --width 3840 --spp 26 --bounce 7 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3105Press",
+   "tools/edition17.py windows --plate 3105 --suffix Press --width 3840 --spp 26 --bounce 7 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3105PressCheck",
+   "tools/edition17.py windows --plate 3105 --suffix Press --width 3840 --spp 26 --bounce 7 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3109Press",
+   "tools/edition17.py windows --plate 3109 --suffix Press --width 3840 --spp 26 --bounce 7 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3109PressCheck",
+   "tools/edition17.py windows --plate 3109 --suffix Press --width 3840 --spp 26 --bounce 7 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3202Press",
+   "tools/edition17.py circle --plate 3202 --suffix Press --width 3840 --spp 26 --bounce 7 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3202PressCheck",
+   "tools/edition17.py circle --plate 3202 --suffix Press --width 3840 --spp 26 --bounce 7 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3203Press",
+   "tools/edition17.py circle --plate 3203 --suffix Press --width 3840 --spp 26 --bounce 7 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3203PressCheck",
+   "tools/edition17.py circle --plate 3203 --suffix Press --width 3840 --spp 26 --bounce 7 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3209Press",
+   "tools/edition17.py circle --plate 3209 --suffix Press --width 3840 --spp 26 --bounce 7 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3209PressCheck",
+   "tools/edition17.py circle --plate 3209 --suffix Press --width 3840 --spp 26 --bounce 7 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3204Press",
+   "tools/edition17.py circle --plate 3204 --suffix Press --width 3840 --spp 26 --bounce 7 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3204PressCheck",
+   "tools/edition17.py circle --plate 3204 --suffix Press --width 3840 --spp 26 --bounce 7 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3208Press",
+   "tools/edition17.py circle --plate 3208 --suffix Press --width 3840 --spp 26 --bounce 7 --threads 3 --metal",
+   true
+  ],
+  [
+   "Plate3208PressCheck",
+   "tools/edition17.py circle --plate 3208 --suffix Press --width 3840 --spp 26 --bounce 7 --threads 3 --metal --check",
+   true
+  ],
+  [
+   "Plate3303Press",
+   "tools/panel17.py --plate 3303 --width 3840 --spp 24 --bounce 7 --suffix Press --metal --threads 3",
+   true
+  ],
+  [
+   "Plate3303PressCheck",
+   "tools/panel17.py --plate 3303 --width 3840 --spp 24 --bounce 7 --suffix Press --metal --threads 3 --check",
+   true
+  ],
+  [
+   "Plate3302Press",
+   "tools/panel17.py --plate 3302 --width 3840 --spp 24 --bounce 7 --suffix Press --metal --threads 3",
+   true
+  ],
+  [
+   "Plate3302PressCheck",
+   "tools/panel17.py --plate 3302 --width 3840 --spp 24 --bounce 7 --suffix Press --metal --threads 3 --check",
+   true
+  ],
+  [
+   "Plate3301Press",
+   "tools/panel17.py --plate 3301 --width 3840 --spp 24 --bounce 7 --suffix Press --metal --threads 3",
+   true
+  ],
+  [
+   "Plate3301PressCheck",
+   "tools/panel17.py --plate 3301 --width 3840 --spp 24 --bounce 7 --suffix Press --metal --threads 3 --check",
+   true
+  ],
+  [
+   "Plate3305Press",
+   "tools/panel17.py --plate 3305 --width 3840 --spp 24 --bounce 7 --suffix Press --metal --threads 3",
+   true
+  ],
+  [
+   "Plate3305PressCheck",
+   "tools/panel17.py --plate 3305 --width 3840 --spp 24 --bounce 7 --suffix Press --metal --threads 3 --check",
+   true
+  ],
+  [
+   "DetailsFull",
+   "fronts/details17.py --mode print",
+   true
+  ],
+  [
+   "DetailsFullCheck",
+   "fronts/details17.py --mode print --check",
+   true
+  ],
+  [
+   "RegistryLatest",
+   "tools/rooms_index17.py",
+   true
+  ],
+  [
+   "RegistryLatestCheck",
+   "tools/rooms_index17.py --check",
+   true
+  ],
+  [
+   "GlassPrint17",
+   "sections/rooms/exposure_checks.py --mode print",
+   true
+  ],
+  [
+   "GlassPrint17Check",
+   "sections/rooms/exposure_checks.py --mode print --check",
+   true
+  ],
+  [
+   "TravelFinal",
+   "tools/carry17.py",
+   true
+  ],
+  [
+   "TravelFinalCheck",
+   "tools/carry17.py --check",
+   true
+  ]
+ ],
+ "qFinishGates17": [
+  [
+   "InteriorsVerify",
+   "video/interiors17.py --plates",
+   true
+  ],
+  [
+   "InteriorsProof",
+   "video/interiors17.py --proof",
+   true
+  ],
+  [
+   "DoorsOpen",
+   "video/interiors17.py",
+   true
+  ],
+  [
+   "DoorsOpenCheck",
+   "video/interiors17.py --check",
+   true
+  ],
+  [
+   "DoorsCheck",
+   "video/interiors17.py --compare",
+   true
+  ],
+  [
+   "DoorsCheckCheck",
+   "video/interiors17.py --compare --check",
+   true
+  ],
+  [
+   "PressO17",
+   "video/press17.py",
+   true
+  ],
+  [
+   "PressO17Check",
+   "video/press17.py --check",
+   true
+  ],
+  [
+   "LensProof17",
+   "video/contacts17.py",
+   true
+  ],
+  [
+   "LensProof17Check",
+   "video/contacts17.py --check",
+   true
+  ],
+  [
+   "LensProofDoors",
+   "video/contacts17.py --doors",
+   true
+  ],
+  [
+   "LensProofDoorsCheck",
+   "video/contacts17.py --doors --check",
+   true
+  ],
+  [
+   "MatineeOver",
+   "video/matinee17.py",
+   true
+  ],
+  [
+   "MatineeOverCheck",
+   "video/matinee17.py --check",
+   true
+  ],
+  [
+   "CutAlternate17",
+   "tools/cutting17.py --doors",
+   true
+  ],
+  [
+   "CutAlternate17Check",
+   "tools/cutting17.py --doors --check",
+   true
+  ],
+  [
+   "EveningDoors",
+   "video/evening_room17.py --stage doors",
+   true
+  ],
+  [
+   "EveningDoorsCheck",
+   "video/evening_room17.py --stage doors --check",
+   true
+  ]
+ ],
+ "qToursRelease17": [
+  [
+   "SevenFinal17",
+   "video/seven17.py --film",
+   true
+  ],
+  [
+   "SevenFinal17Check",
+   "video/seven17.py --film --check --quick",
+   true
+  ],
+  [
+   "SevenSocial17",
+   "video/seven_press17.py",
+   true
+  ],
+  [
+   "SevenSocial17Check",
+   "video/seven_press17.py --check",
+   true
+  ],
+  [
+   "CutSeven17",
+   "tools/cutting17.py",
+   true
+  ],
+  [
+   "CutSeven17Check",
+   "tools/cutting17.py --check",
+   true
+  ],
+  [
+   "EveningPremiere",
+   "video/evening_room17.py --stage premiere",
+   true
+  ],
+  [
+   "EveningPremiereCheck",
+   "video/evening_room17.py --stage premiere --check",
+   true
+  ]
+ ],
+ "qInsertionPlan17": [
+  [
+   "PickPlan17",
+   "video/inserts17.py",
+   true
+  ],
+  [
+   "PickPlan17Check",
+   "video/inserts17.py --check",
+   true
+  ]
+ ],
+ "qInsertion17": [
+  [
+   "Pick6x4K17",
+   "video/inserts17.py --record",
+   true
+  ],
+  [
+   "Pick6x4K17Check",
+   "video/inserts17.py --record --check",
+   true
+  ]
+ ],
+ "qTrialInsert17": [
+  [
+   "PickPlan17",
+   "video/inserts17.py",
+   true
+  ],
+  [
+   "PickPlan17Check",
+   "video/inserts17.py --check",
+   true
+  ],
+  [
+   "Pick6x4K17",
+   "video/inserts17.py --record",
+   true
+  ],
+  [
+   "Pick6x4K17Check",
+   "video/inserts17.py --record --check",
+   true
+  ],
+  [
+   "HouseEdit17",
+   "video/campus17.py --plan",
+   true
+  ],
+  [
+   "HouseEdit17Check",
+   "video/campus17.py --plan --check",
+   true
+  ],
+  [
+   "HouseProof17",
+   "video/campus17.py --proof",
+   true
+  ],
+  [
+   "HouseProof17Check",
+   "video/campus17.py --proof --check",
+   true
+  ]
+ ],
+ "qOpenPlan17": [
+  [
+   "HouseEdit17",
+   "video/campus17.py --plan",
+   true
+  ],
+  [
+   "HouseEdit17Check",
+   "video/campus17.py --plan --check",
+   true
+  ]
+ ],
+ "qOpenDailies17": [
+  [
+   "HouseProof17",
+   "video/campus17.py --proof",
+   true
+  ],
+  [
+   "HouseProof17Check",
+   "video/campus17.py --proof --check",
+   true
+  ]
+ ],
+ "qOpenPosters17": [
+  [
+   "UCLHouseArt17",
+   "video/open_house17.py",
+   true
+  ],
+  [
+   "UCLHouseArt17Check",
+   "video/open_house17.py --check",
+   true
+  ]
+ ],
+ "qBTraining17": [
+  [
+   "Center4K172",
+   "tools/live17.py 2 --mode screen --width 3840 --spp 16 --bounce 6 --metal --threads 3 --frames 36",
+   true
+  ],
+  [
+   "Center4K172Check",
+   "tools/live17.py 2 --mode screen --width 3840 --spp 16 --bounce 6 --metal --threads 3 --frames 36 --check",
+   true
+  ],
+  [
+   "Center4K174",
+   "tools/live17.py 4 --mode screen --width 3840 --spp 16 --bounce 6 --metal --threads 3 --frames 36",
+   true
+  ],
+  [
+   "Center4K174Check",
+   "tools/live17.py 4 --mode screen --width 3840 --spp 16 --bounce 6 --metal --threads 3 --frames 36 --check",
+   true
+  ],
+  [
+   "Center4K177",
+   "tools/live17.py 7 --mode screen --width 3840 --spp 16 --bounce 6 --metal --threads 3 --frames 36",
+   true
+  ],
+  [
+   "Center4K177Check",
+   "tools/live17.py 7 --mode screen --width 3840 --spp 16 --bounce 6 --metal --threads 3 --frames 36 --check",
+   true
+  ],
+  [
+   "CenterPlate17",
+   "video/enlargement17.py",
+   true
+  ],
+  [
+   "CenterPlate17Check",
+   "video/enlargement17.py --check",
+   true
+  ],
+  [
+   "LensProofDoors",
+   "video/contacts17.py --doors",
+   true
+  ],
+  [
+   "LensProofDoorsCheck",
+   "video/contacts17.py --doors --check",
+   true
+  ]
+ ],
+ "qOpenFilm17": [
+  [
+   "HousePrint17",
+   "video/campus17.py --film",
+   true
+  ],
+  [
+   "HousePrint17Check",
+   "video/campus17.py --film --check",
+   true
+  ]
+ ],
+ "qOpenFilmWide17": [
+  [
+   "HousePrintWide17",
+   "video/campus17.py --film --uhd",
+   true
+  ],
+  [
+   "HousePrintWide17Check",
+   "video/campus17.py --film --uhd --check",
+   true
+  ]
+ ],
+ "qOpenKit17": [
+  [
+   "UCLHouseKit17",
+   "video/open_house17.py --kit",
+   true
+  ],
+  [
+   "UCLHouseKit17Check",
+   "video/open_house17.py --kit --check",
+   true
+  ]
+ ],
+ "qOpenRoll17": [
+  [
+   "HousePrint17",
+   "video/campus17.py --film",
+   true
+  ],
+  [
+   "HousePrint17Check",
+   "video/campus17.py --film --check",
+   true
+  ],
+  [
+   "UCLHouseKit17",
+   "video/open_house17.py --kit",
+   true
+  ],
+  [
+   "UCLHouseKit17Check",
+   "video/open_house17.py --kit --check",
+   true
+  ]
+ ],
+ "qAVOpen17": [
+  [
+   "AVOpenHouse",
+   "tools/projecthouse17.py",
+   true
+  ],
+  [
+   "AVOpenHouseCheck",
+   "tools/projecthouse17.py --check",
+   true
+  ]
+ ],
+ "qAVOpenWide17": [
+  [
+   "AVOpenHouseWide",
+   "tools/projecthouse17.py --uhd",
+   true
+  ],
+  [
+   "AVOpenHouseWideCheck",
+   "tools/projecthouse17.py --uhd --check",
+   true
+  ]
+ ],
+ "qHouseCrew17": [
+  [
+   "PickPlan17",
+   "video/inserts17.py",
+   true
+  ],
+  [
+   "PickPlan17Check",
+   "video/inserts17.py --check",
+   true
+  ],
+  [
+   "Pick6x4K17",
+   "video/inserts17.py --record",
+   true
+  ],
+  [
+   "Pick6x4K17Check",
+   "video/inserts17.py --record --check",
+   true
+  ],
+  [
+   "HouseEdit17",
+   "video/campus17.py --plan",
+   true
+  ],
+  [
+   "HouseEdit17Check",
+   "video/campus17.py --plan --check",
+   true
+  ],
+  [
+   "HouseProof17",
+   "video/campus17.py --proof",
+   true
+  ],
+  [
+   "HouseProof17Check",
+   "video/campus17.py --proof --check",
+   true
+  ],
+  [
+   "Center4K172",
+   "tools/live17.py 2 --mode screen --width 3840 --spp 16 --bounce 6 --metal --threads 3 --frames 36",
+   true
+  ],
+  [
+   "Center4K172Check",
+   "tools/live17.py 2 --mode screen --width 3840 --spp 16 --bounce 6 --metal --threads 3 --frames 36 --check",
+   true
+  ],
+  [
+   "Center4K174",
+   "tools/live17.py 4 --mode screen --width 3840 --spp 16 --bounce 6 --metal --threads 3 --frames 36",
+   true
+  ],
+  [
+   "Center4K174Check",
+   "tools/live17.py 4 --mode screen --width 3840 --spp 16 --bounce 6 --metal --threads 3 --frames 36 --check",
+   true
+  ],
+  [
+   "Center4K177",
+   "tools/live17.py 7 --mode screen --width 3840 --spp 16 --bounce 6 --metal --threads 3 --frames 36",
+   true
+  ],
+  [
+   "Center4K177Check",
+   "tools/live17.py 7 --mode screen --width 3840 --spp 16 --bounce 6 --metal --threads 3 --frames 36 --check",
+   true
+  ],
+  [
+   "CenterPlate17",
+   "video/enlargement17.py",
+   true
+  ],
+  [
+   "CenterPlate17Check",
+   "video/enlargement17.py --check",
+   true
+  ],
+  [
+   "LensProofDoors",
+   "video/contacts17.py --doors",
+   true
+  ],
+  [
+   "LensProofDoorsCheck",
+   "video/contacts17.py --doors --check",
+   true
+  ]
+ ],
+ "qShowProgramme17": [
+  [
+   "ProgrammeEditFirst",
+   "video/programme17.py",
+   true
+  ],
+  [
+   "ProgrammeEditFirstCheck",
+   "video/programme17.py --check",
+   true
+  ]
+ ],
+ "qSecondCinema17": [
+  [
+   "ProgrammeEditFirst",
+   "video/programme17.py",
+   true
+  ],
+  [
+   "ProgrammeEditFirstCheck",
+   "video/programme17.py --check",
+   true
+  ]
+ ],
+ "qScreenLaunch17": [
+  [
+   "ShowLaunch17",
+   "video/programme17.py --doors --open",
+   true
+  ],
+  [
+   "ShowLaunch17Check",
+   "video/programme17.py --doors --open --check",
+   true
+  ]
+ ],
+ "qScreenAll17": [
+  [
+   "ShowAll17",
+   "video/programme17.py --doors --open --seven --split",
+   true
+  ],
+  [
+   "ShowAll17Check",
+   "video/programme17.py --doors --open --seven --split --check",
+   true
+  ]
+ ],
+ "qScreenWide17": [
+  [
+   "ShowWide17",
+   "video/programme17.py --doors --open --seven --split --uhd",
+   true
+  ],
+  [
+   "ShowWide17Check",
+   "video/programme17.py --doors --open --seven --split --uhd --check",
+   true
+  ]
+ ]
+}

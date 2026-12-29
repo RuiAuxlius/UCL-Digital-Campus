@@ -1,0 +1,179 @@
+{
+ "photograph": "https://www.levittbernstein.co.uk/site/assets/files/2866/ucl_contrastamends_draft-3_slider.1400x0.jpg",
+ "project": "https://www.levittbernstein.co.uk/project-stories/wilkins-terrace/",
+ "diagram": "https://www.case.org/system/files/media/file/UCLSupdoc.pdf#page=5",
+ "geometry": [
+  "https://www.openstreetmap.org/way/847530492",
+  "https://www.openstreetmap.org/way/845163818"
+ ],
+ "copyright": "© OpenStreetMap contributors, ODbL 1.0",
+ "licence": "https://www.openstreetmap.org/copyright",
+ "treatment": "Single rectified photograph and section. Setback, storey levels, secondary elevations and camera distance are estimated. No survey of the interior behind this elevation.",
+ "eye": [
+  -26.3604022,
+  24.5,
+  2.5376909
+ ],
+ "lens": 22.6315507,
+ "origin": [
+  747.0,
+  560.0
+ ],
+ "shift": [
+  -0.0335714,
+  0.0660714
+ ],
+ "size": [
+  1400,
+  935
+ ],
+ "pixels_per_metre": 28.6748073,
+ "screen": {
+  "reference": [
+   [
+    297,
+    610
+   ],
+   [
+    1151,
+    610
+   ],
+   [
+    297,
+    223
+   ],
+   [
+    1151,
+    223
+   ]
+  ],
+  "fitted": [
+   [
+    296.2148872,
+    610.0
+   ],
+   [
+    1151.7851128,
+    610.0
+   ],
+   [
+    296.2148872,
+    226.5031271
+   ],
+   [
+    1151.7851128,
+    226.5031271
+   ]
+  ],
+  "rms_px": 2.5985288
+ },
+ "physics": {
+  "boundary": [
+   [
+    -44.9818396,
+    34.2680929
+   ],
+   [
+    -42.9080906,
+    55.209
+   ]
+  ],
+  "transverse_offset_m": 1.2139094,
+  "pitch_m": 3.006191,
+  "set_out": [
+   [
+    -43.0562155,
+    53.7132209
+   ],
+   [
+    -43.3524654,
+    50.7216628
+   ],
+   [
+    -43.6487152,
+    47.7301046
+   ],
+   [
+    -43.9449651,
+    44.7385465
+   ],
+   [
+    -44.241215,
+    41.7469883
+   ],
+   [
+    -44.5374648,
+    38.7554301
+   ],
+   [
+    -44.8337147,
+    35.763872
+   ]
+  ],
+  "sill_m": 4.4834555,
+  "storey_m": 3.3272054,
+  "course_m": 4.3740799,
+  "sill_discrepancy_m": -0.0008498,
+  "holdout_axis": {
+   "reference": [
+    [
+     177,
+     494
+    ]
+   ],
+   "fitted": [
+    [
+     176.6706332,
+     494.6914689
+    ]
+   ],
+   "rms_px": 0.7659058
+  },
+  "other_bay": {
+   "reference": [
+    [
+     92,
+     480
+    ],
+    [
+     92,
+     352
+    ],
+    [
+     92,
+     229
+    ]
+   ],
+   "fitted": [
+    [
+     92.0,
+     486.2810777
+    ],
+    [
+     92.0,
+     360.2236913
+    ],
+    [
+     92.0,
+     234.166305
+    ]
+   ],
+   "rms_px": 6.6776179
+  },
+  "return_corner": {
+   "reference": [
+    [
+     273,
+     507
+    ]
+   ],
+   "fitted": [
+    [
+     272.7454484,
+     507.369334
+    ]
+   ],
+   "rms_px": 0.4485578
+  }
+ }
+}

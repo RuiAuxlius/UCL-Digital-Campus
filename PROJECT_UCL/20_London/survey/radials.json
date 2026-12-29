@@ -1,0 +1,122 @@
+{
+ "arcs": [
+  {
+   "circle": [
+    -0.15194,
+    -25.77244,
+    1.91181
+   ],
+   "ab": [
+    3.077173,
+    0.037096
+   ],
+   "pulses": 59,
+   "median_trace_m": 0.0211
+  },
+  {
+   "circle": [
+    -0.15935,
+    -26.36334,
+    4.80167
+   ],
+   "ab": [
+    2.858736,
+    0.084856
+   ],
+   "pulses": 104,
+   "median_trace_m": 0.0215
+  },
+  {
+   "circle": [
+    -0.18477,
+    -27.82917,
+    8.36816
+   ],
+   "ab": [
+    2.227995,
+    0.496631
+   ],
+   "pulses": 145,
+   "median_trace_m": 0.0204
+  },
+  {
+   "circle": [
+    -0.18603,
+    -30.27263,
+    12.65538
+   ],
+   "ab": [
+    2.184952,
+    0.736954
+   ],
+   "pulses": 183,
+   "median_trace_m": 0.011
+  },
+  {
+   "circle": [
+    -0.20635,
+    -34.43637,
+    18.4687
+   ],
+   "ab": [
+    2.028401,
+    0.851227
+   ],
+   "pulses": 215,
+   "median_trace_m": 0.0209
+  },
+  {
+   "circle": [
+    -0.31682,
+    -42.87327,
+    28.41324
+   ],
+   "ab": [
+    1.811592,
+    1.101462
+   ],
+   "pulses": 177,
+   "median_trace_m": 0.0202
+  },
+  {
+   "circle": [
+    0.24766,
+    -51.13699,
+    38.2831
+   ],
+   "ab": [
+    1.791458,
+    1.187446
+   ],
+   "pulses": 182,
+   "median_trace_m": 0.0494
+  },
+  {
+   "circle": [
+    0.51484,
+    -145.54298,
+    133.76318
+   ],
+   "ab": [
+    1.653618,
+    1.473876
+   ],
+   "pulses": 101,
+   "median_trace_m": 0.0526
+  }
+ ],
+ "flank": {
+  "circle": [
+   -0.06015,
+   -10.97405,
+   14.8982
+  ],
+  "ab": [
+   -1.288177,
+   -0.314719
+  ],
+  "pulses": 131,
+  "median_trace_m": 0.0208
+ },
+ "coords": "Metres in the column frame, not measurements. p50 is the offset of the 1D luminance peaks from the fitted curves, conditional on the fitted camera."
+}

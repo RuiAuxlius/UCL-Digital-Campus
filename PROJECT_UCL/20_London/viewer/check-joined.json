@@ -1,0 +1,11 @@
+[
+ {"label":"stage-door","route":3001,"at":650,"ticks":120,"checkRate":1},
+ {"label":"downstairs","route":3001,"at":645,"ticks":122,"shift":true,"checkRate":2},
+ {"label":"pit-slow","route":3001,"at":760,"ticks":76,"slow":true,"checkRate":0.5},
+ {"label":"pit-W","route":3001,"at":808,"ticks":40,"key":13,"ground":true,"checkSpeed":3.8},
+ {"label":"pit-end","route":3001,"at":953,"ticks":62,"arrived":true},
+ {"label":"lunch","route":3004,"at":1680,"ticks":107,"shift":true,"checkRate":2},
+ {"label":"crossing","route":3007,"at":1933,"ticks":130,"shift":true,"weather":6,"checkRate":2},
+ {"label":"physics-maths","route":3010,"at":1766,"ticks":96,"shift":true,"drop":3,"checkRate":2},
+ {"label":"museum","route":3020,"at":23950,"ticks":77,"arrived":true}
+]

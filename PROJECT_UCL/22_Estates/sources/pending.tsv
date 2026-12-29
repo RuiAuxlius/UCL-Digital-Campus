@@ -1,0 +1,22 @@
+# id|status|english|context only|codes|boundary
+004|未分栋|Gordon Square · rear annexe|–|FM ZON|名录只说明 21 号后方。前卷已有广场排屋，缺少可核实的独立外壳，保留文字索引。
+010|未分栋|Belnor House · Wickford|–|FM OLD|Wickford 的营业园区在本次伦敦轮廓之外，未得到足以核对单栋的公开证据。
+018|未分栋|Bungalows · 109 Camden Road|ifor|CAM FM|住宿页只明确列出同院五栋楼，未将平房单列。可浏览院区，周围小建筑不猜配。
+025|仅登记|Estate support|–|FM|不处理非公开技术设施及其位置。
+029|未分栋|Chapel Place · Portslade|–|FM OLD|标有门牌但不在伦敦底图内，无可靠单体几何。
+033|仅登记|Clare Hall · South Mimms|–|FM|仅留机构条目，不绘制非公众区域。
+034|未分栋|Quiet Contemplation Room|–|QCR ZON|公开页面提及多处，Gower Street 一行不足以选定某个临时房或独立轮廓。未给出跳转点。
+042|未分栋|Ear Institute · 332 Gray’s Inn Road|ear|EAR REA GRI|332 与保留的旧医院街面编号相交，330 地块已另有重建计划。只提供相邻院区示意，不将旧医院整体作为 332。
+045|前卷确认|Egyptology · Petrie Museum|@petrie|NUM ZON|旧 FM 地图编号 041 为 Egyptology，校方公开设施索引 [41] 为 Petrie Museum。可确认一处建筑级对应，不代表所有埃及学用房。
+065|仅登记|Gospel Oak|–|FM|管理地址不足以确认独立公开街面，未做空间定位。
+067|前卷确认|23 Gower Place · The Huntley|@huntley|SOL220|建筑史将原 Barleycorn 与现 The Huntley 对应。前卷 1501 有局部室内，仍沿用真实酒吧名，不重复加楼。
+079|仅登记|Witham|–|FM OLD|非本卷伦敦底图范围，未将校外后勤用途推断为公开校舍。
+088|未分栋|Cayton Street · 17–25|ocular|CAY U26|历史邮编落在学院共同建筑范围，但已停用，不能以旧邮区中心拆分独立外壳。只链接学院卡。
+092|未分栋|Wolfson · Cayton Street|ocular|WOL U26|历史邮区只能支持院区级关系，不能据此确认门牌外墙位置。与 Mecklenburgh Square 的 Wolfson Centre 不同。
+107|专题补建|1–4 Malet Place|–|U1931 SOL233 U2006 HE1379008 UTPL FM|沿 Malet Place 东侧的旧仓库。1931 年图 143 的 Block U 套合 w591527747，另由名录坐标确认南端排屋在 w591527749。两栋与低连接体分别重建。门窗尺度和设备为近似。
+114|专题补建|Medical School · 74 Huntley Street|–|MED ROC SOL407 SOL410 SOL417|旧护士宿舍在联合建筑的西端。历史图纸和街角照片将门廊对应到 w40916732 的 Huntley Street 一侧。有独立立面模型，沿用前卷周围街道。室内、近期改动与实际外墙构造未核实。
+120|仅登记|Holmbury St Mary|–|FM|非公众技术区，不提供空间定位。
+121|待核名称|N & S Transit Houses|–|ZON SOL160 SOL162 TH|校录原文为 N & S Transit Houses，图号 015。UCL 史料另见 Transit House 和 Equatorial House，伦敦建筑史载北观象亭建于 1904 年，南亭于 1905 年设置中星仪。两亭或与此相关，但没有核实同一编号。保留英文，不按宿舍补楼。
+141|仅登记|Harwell|–|FM|非公众技术区，不提供空间定位。
+161|仅登记|Tufnell Park|–|FM|未核实可公开参观的独立公共外部空间。
+162|仅登记|Harwell|–|FM|与另一管理行共用邮编，不作独立校舍计数。

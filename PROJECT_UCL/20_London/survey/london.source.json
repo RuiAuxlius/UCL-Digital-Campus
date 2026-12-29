@@ -1,0 +1,9 @@
+{
+ "source": "https://download.geofabrik.de/europe/united-kingdom/england/greater-london/greater-london-261214.osm.pbf",
+ "index": "https://download.geofabrik.de/europe/united-kingdom/england/greater-london/index.html",
+ "sha256": "316b926efeeb68bde91664ecb89bfc472c1e3a3c579cc49ad3bcbe84e94c2a64",
+ "license": "© OpenStreetMap contributors · ODbL 1.0 via Geofabrik",
+ "output": "london.json.gz",
+ "ways": 48250,
+ "relations": 201
+}

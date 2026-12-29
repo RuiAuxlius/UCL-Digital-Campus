@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" href="data:,">
+<title>Weather Room · UCL Main Quad</title>
+<style>@@CSS@@</style>
+<!-- @@LICENCE@@ -->
+</head>
+<body>
+<svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+<symbol id="reset" viewBox="0 0 24 24"><path d="M3 9a9.1 9.1 0 1 1 .7 8M3 3v6h6"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+<symbol id="north" viewBox="0 0 48 48"><path fill="currentColor" d="M24 12L28.6 32 24 28.2 19.4 32Z" stroke="none"/><circle cx="24" cy="24" r="22.5" stroke-width=".6" opacity=".6"/><path d="M24 34v9M24 2v4M2 24h3M43 24h3" stroke-width=".8"/></symbol>
+<symbol id="airIcon" viewBox="0 0 24 24"><path d="M2 8h8a2.6 2.6 0 1 0-2.6-2.6M2 12h17a3 3 0 1 0-3-3M3 16h11a3 3 0 1 1-3 3"/></symbol>
+<symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10l2 2M5 19l2-2M17 7l2-2"/></symbol>
+<symbol id="warm" viewBox="0 0 24 24"><path d="M9 14V5a3 3 0 1 1 6 0v9a5 5 0 1 1-6 0ZM12 18V9M18 6h3m-3 4h2"/><circle cx="12" cy="18" r=".9" fill="currentColor"/></symbol>
+<symbol id="flux" viewBox="0 0 24 24"><path d="M6 2v20M18 2v20M11.95 2v6m0 8v6M2 12h20m-3-3 3 3-3 3"/></symbol>
+<symbol id="save" viewBox="0 0 24 24"><path d="M12 2v13m-5-4 5 5 5-5M3 17v4h18v-4"/></symbol>
+<symbol id="left" viewBox="0 0 24 24"><path d="M3 12h18m-11-7-7 7 7 7"/></symbol>
+<symbol id="camera" viewBox="0 0 24 24"><path d="M3 6h5l2-2h4l2 2h5v14H3z"/><circle cx="12" cy="13" r="4"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M9 3H3v6m12-6h6v6M3 15v6h6m6 0h6v-6"/></symbol>
+<symbol id="add" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+<symbol id="subtract" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 3h5v18H5zM14 3h5v18h-5z"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3l15 9-15 9z"/></symbol>
+</defs></svg>
+<main id="room">
+ <section id="stage" aria-label="庭院模型">
+  <canvas id="view" tabindex="0" aria-label="三维主庭院，拖动旋转，滚轮缩放，单击墙面或铺地放测点"></canvas>
+  <header class="mast">
+   <div><span class="eyebrow"><b class="pulse"></b> UCL <i></i> MAIN QUAD</span>
+   <h1>Weather <em>Room</em></h1></div>
+   <div id="headButtons" class="row">
+    <button data-act="saveImage" title="保存当前视图" aria-label="保存当前视图"><svg><use href="#camera"/></svg></button>
+    <button id="fullscreen" data-act="fullscreen" title="展开模型" aria-label="展开模型"><svg><use href="#expand"/></svg></button>
+    <button class="help" data-act="help">读图</button>
+   </div>
+  </header>
+  <div id="mode" role="group" aria-label="物理量">
+    <button data-mode="0" aria-pressed="true"><svg><use href="#airIcon"/></svg>风迹</button>
+    <button data-mode="1">风速</button>
+    <button data-mode="2"><svg><use href="#sun"/></svg>日照</button>
+    <button data-mode="3"><svg><use href="#warm"/></svg>表温</button>
+    <button data-mode="4"><svg><use href="#flux"/></svg>热流</button>
+  </div>
+  <div id="tags"><button class="label a" data-probe="0" aria-label="测点 A"><b>A</b><span></span></button><button class="label b" data-probe="1" aria-label="测点 B"><b>B</b><span></span></button></div>
+  <div class="orbits">
+   <button id="compass" data-act="north" title="让地图朝北" aria-label="北向朝上"><span>N</span><svg><use href="#north"/></svg></button>
+   <button data-act="closer" title="放大" aria-label="放大"><svg><use href="#add"/></svg></button>
+   <button data-act="farther" title="缩小" aria-label="缩小"><svg><use href="#subtract"/></svg></button>
+   <button data-act="home" title="重置视角" aria-label="重置视角"><svg><use href="#reset"/></svg></button>
+  </div>
+  <div id="status"><div class="loader"></div> 正在装入建筑和气流格网</div>
+  <div id="message" role="status" hidden></div>
+  <div class="base">
+   <div class="legend"><div class="row"><strong id="quantity">三维风速</strong><span id="unit">m/s</span></div><div class="scale" id="gradient"></div><div id="ticks" class="row"><span>0</span><span>3</span><span>6+</span></div></div>
+   <label class="band">风迹起点<select id="band" aria-label="风迹起点"><option value="-1">全高度</option><option value="0">近地</option><option value="1">窗前</option><option value="2">屋顶</option><option value="-2">隐藏</option></select></label>
+  </div>
+  <nav id="views" aria-label="取景">
+   <button data-view="0" aria-pressed="true">主院</button>
+   <button data-view="1">门楼</button>
+   <button data-view="2">柱廊</button>
+   <button data-view="3">穹顶</button>
+   <button data-view="4">双翼</button>
+  </nav>
+ </section>
+ <section class="rail" aria-label="实验">
+  <div class="topline"><strong>庭院微气候</strong><button data-act="resetLab"><svg><use href="#reset"/></svg>复原实验</button></div>
+  <div class="inset">
+   <div class="row time">
+    <span><b id="utc">14:00</b><small>UTC</small></span>
+    <label><input type="date" id="date" value="2026-06-22" min="2026-01-01" max="2026-12-31" aria-label="2026 年实验日期"></label>
+   </div>
+   <input id="hour" type="range" min="0" max="1439" step="1" value="840" aria-label="太阳时间，UTC">
+   <div class="row micro"><span id="elevation">太阳高度</span><span id="azimuth">真方位</span></div>
+   <div class="row controls">
+    <button id="toggle" data-act="toggle" aria-pressed="true"><svg><use href="#pause"/></svg><span>暂停</span></button>
+    <button data-act="next" title="推进一格风和一分钟传热">单步</button>
+    <button data-act="soak" title="推进 60 个热步">+1 小时</button>
+    <label title="关闭后按固定太阳位置计算传热"><input id="follow" type="checkbox" checked>随时间</label>
+   </div>
+   <details open id="atmo">
+    <summary>来风与天空 <span class="brief" id="brief"></span></summary>
+    <div class="sliders">
+     <label>风向<input type="range" min="0" max="359" step="1" id="from" value="230"><output for="from">230°</output></label>
+     <label>风速<input type="range" min="0" max="7" step=".1" id="speed" value="3.7"><output for="speed">3.7 m/s</output></label>
+     <label>云量<input type="range" min="0" max="100" step="1" id="cloud" value="27"><output for="cloud">27%</output></label>
+     <label>气温<input type="range" min="-8" max="38" step=".5" id="air" value="17.5"><output for="air">17.5°C</output></label>
+    </div>
+   </details>
+   <div class="row testline"><label>对照测点</label><span>点模型更换 <button class="badge a" data-probe="0" aria-pressed="true">A</button><button class="badge b" data-probe="1" aria-pressed="false">B</button></span></div>
+   <div class="matrix">
+    <div id="pointType">位置</div><label class="select a"><span>A</span><select id="stationA" aria-label="测点 A"></select></label><label class="select b"><span>B</span><select id="stationB" aria-label="测点 B"></select></label>
+    <div>高度 <small>m</small></div><div id="h0"></div><div id="h1"></div>
+    <div>风速 <small>m/s</small></div><div id="u0"></div><div id="u1"></div>
+    <div>短波 <small>W/m²</small></div><div id="s0"></div><div id="s1"></div>
+    <div>表温 <small>°C</small></div><div id="t0"></div><div id="t1"></div>
+    <div>热流 <small>W/m²</small></div><div id="q0"></div><div id="q1"></div>
+   </div>
+   <div id="info" aria-live="polite"></div>
+   <div class="row sectionTitle"><span>沿材料厚度</span><span id="profileUnit">°C</span></div>
+   <canvas id="plot" aria-label="从外表面向内，按各层实际厚度绘制的两条温度曲线"></canvas>
+   <div class="row rates"><span id="ground">气流 0.00 s</span><span id="clock">传热 0 min</span></div>
+   <div class="outputRow"><button data-act="save" id="export"><svg><use href="#save"/></svg>测点记录 <small>CSV</small></button>
+   <button data-act="model" id="export3d" title="暂停并保存当前三维场景、风迹与所有面元读数"><svg><use href="#save"/></svg><span>三维场景</span> <small>GLB</small></button></div>
+  </div>
+  <footer><span>研究模型 · 无现场标定</span><button data-act="help">方法与适用范围 <svg><use href="#arrow"/></svg></button></footer>
+ </section>
+</main>
+<dialog id="guide"><form method="dialog"><button aria-label="关闭" autofocus>×</button></form>
+ <small class="eyebrow">MAIN QUAD　/　BLOOMSBURY</small>
+ <h2>两面墙的温差</h2>
+ <p>先选「日照」看朝向，再选「表温」和「热流」。点北翼 A、南翼 B 可把镜头移到对应位置。改变风向或拖动云量，按「+1 小时」，观察热量何时传到另一面。</p>
+ <h3>移动与读数</h3>
+ <p>拖动旋转，按住 Shift 拖动平移，滚轮或双指缩放。先选 A 或 B，再单击建筑表面换测点。上方字母是定位标记，也会标出被建筑挡住的位置。按空格暂停，数字 1 到 5 换物理量。导出表保留两个所选测点当前和之后的逐分记录。</p>
+ <h3>带回 Blender</h3>
+ <p>点「三维场景 GLB」暂停并导出此刻的米制模型、相机、太阳方向、当前颜色与所有测点。先选「表温」等图层可以直接输出彩色分区。想要风迹时先让它们显示。导出的是瞬时流线，箭头头部沿流向。原始读数在 Samples 点集，按测点编号对应 CSV。文件约 90 MB，老设备建议先关掉其他大场景。</p>
+ <h3>三种时间</h3>
+ <p>底图为本地三维几何。来风从真北顺时针计，速度指定在 10 米高度。改风向或速度会从新来流重新建立尾流。风迹沿当前瞬时速度场积分，亮点的移动用于显示方向。格子时间见「气流」。建筑蓄热有单独的加速时钟。拖动 UTC 或换日期只调整太阳位置，墙里保留上一刻的温度。关闭「随时间」可做恒定照明试验。复原回到六月二十二日十四时的预热状态。</p>
+ <h3>传热和太阳</h3>
+ <p>短波为各面入射的直射、天光，外墙另含地面近似反射。表温是外表面的估计。热流以从室外传向室内或深土为正。温度图从外向内，横向按厚度归一化。灰色表示该处未覆盖或风速不可采样。标签为最近的代表面元，指针和面元可相差一个网格。玻璃、地面和屋顶按不同材料组合求解。</p>
+ <h3>模型的边界</h3>
+ <p id="density"></p>
+ <p>太阳与风对外层换热有影响。没有反算热浮力，楼内空调、局部湿迁移与蒸发也未计算。这是天气情景，不能据此预测房间能耗、室温或行人舒适度。天气参数均为设定值。源工程为 UCL_011，2026 年伦敦太阳几何，离线运行。</p>
+ <small>© OpenStreetMap contributors · ODbL 1.0　/　Environment Agency · OGL v3　/　DM Sans · OFL</small>
+</dialog>
+<script type="text/plain" id="core">@@WORKER@@</script>
+<script>@@PAYLOAD@@</script>
+<script>@@INTERFACE@@</script>
+</body></html>

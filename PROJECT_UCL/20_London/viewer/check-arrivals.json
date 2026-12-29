@@ -1,0 +1,114 @@
+[
+ {
+  "label": "ioe-gates",
+  "route": 104,
+  "at": 290,
+  "ticks": 73,
+  "key": 13,
+  "ground": true,
+  "travel": 3.62
+ },
+ {
+  "label": "ioe-down",
+  "route": 104,
+  "at": 442,
+  "ticks": 54,
+  "key": 13,
+  "ground": true,
+  "rise": -0.6,
+  "travel": 2.32
+ },
+ {
+  "label": "ioe-up",
+  "route": 104,
+  "at": 710,
+  "ticks": 51,
+  "key": 13,
+  "ground": true,
+  "rise": 0.69,
+  "travel": 2.21
+ },
+ {
+  "label": "ioe-newsam",
+  "route": 104,
+  "at": 1545,
+  "ticks": 87,
+  "key": 13,
+  "shift": true,
+  "ground": true,
+  "travel": 9.3
+ },
+ {
+  "label": "maple",
+  "route": 370,
+  "at": 9,
+  "ticks": 45,
+  "key": 13,
+  "ground": true,
+  "rise": 0.64,
+  "travel": 2.1
+ },
+ {
+  "label": "ramsay-hall",
+  "route": 370,
+  "at": 330,
+  "ticks": 125,
+  "weather": 6
+ },
+ {
+  "label": "ramsay-up",
+  "route": 373,
+  "at": 449,
+  "ticks": 57,
+  "key": 13,
+  "ground": true,
+  "rise": 0.98,
+  "travel": 2.59
+ },
+ {
+  "label": "london-landing",
+  "route": 373,
+  "at": 720,
+  "ticks": 126
+ },
+ {
+  "label": "union-door",
+  "route": 1023,
+  "at": 106,
+  "ticks": 58,
+  "key": 13,
+  "ground": true,
+  "travel": 2.76
+ },
+ {
+  "label": "lifts",
+  "view": 2347,
+  "ticks": 70,
+  "warmStill": true
+ },
+ {
+  "label": "gordon-up",
+  "route": 1023,
+  "at": 431,
+  "ticks": 54,
+  "key": 13,
+  "ground": true,
+  "rise": 0.79,
+  "travel": 2.48
+ },
+ {
+  "label": "maths-four",
+  "route": 1024,
+  "at": 44,
+  "ticks": 126
+ },
+ {
+  "label": "maths-six",
+  "route": 1029,
+  "at": 445,
+  "ticks": 41,
+  "key": 13,
+  "ground": true,
+  "travel": 1.9
+ }
+]

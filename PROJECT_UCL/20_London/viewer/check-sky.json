@@ -1,0 +1,97 @@
+[
+ {
+  "label": "load",
+  "field": 1,
+  "view": 2,
+  "ticks": 570
+ },
+ {
+  "label": "wind-auto",
+  "field": 1,
+  "preset": 0,
+  "view": 2,
+  "ticks": 101,
+  "key": 13,
+  "checkSpeed": 3.8
+ },
+ {
+  "label": "wind-low",
+  "field": 1,
+  "preset": 1,
+  "view": 2,
+  "ticks": 101,
+  "key": 13,
+  "checkSpeed": 3.8
+ },
+ {
+  "label": "wind-high",
+  "field": 1,
+  "preset": 2,
+  "view": 2,
+  "ticks": 101,
+  "key": 13,
+  "checkSpeed": 3.8
+ },
+ {
+  "label": "heat-auto",
+  "field": 2,
+  "preset": 0,
+  "view": 2,
+  "ticks": 101,
+  "key": 13,
+  "checkSpeed": 3.8
+ },
+ {
+  "label": "heat-low",
+  "field": 2,
+  "preset": 1,
+  "view": 2,
+  "ticks": 101,
+  "key": 13,
+  "checkSpeed": 3.8
+ },
+ {
+  "label": "heat-high",
+  "field": 2,
+  "preset": 2,
+  "view": 2,
+  "ticks": 101,
+  "key": 13,
+  "checkSpeed": 3.8
+ },
+ {
+  "label": "sun-auto",
+  "field": 3,
+  "preset": 0,
+  "view": 2,
+  "ticks": 101,
+  "key": 13,
+  "checkSpeed": 3.8
+ },
+ {
+  "label": "sun-low",
+  "field": 3,
+  "preset": 1,
+  "view": 2,
+  "ticks": 101,
+  "key": 13,
+  "checkSpeed": 3.8
+ },
+ {
+  "label": "sun-high",
+  "field": 3,
+  "preset": 2,
+  "view": 2,
+  "ticks": 101,
+  "key": 13,
+  "checkSpeed": 3.8
+ },
+ {
+  "label": "walk",
+  "field": 0,
+  "view": 2,
+  "ticks": 113,
+  "key": 13,
+  "checkSpeed": 3.8
+ }
+]

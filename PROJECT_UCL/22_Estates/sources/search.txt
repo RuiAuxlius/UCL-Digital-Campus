@@ -1,0 +1,94 @@
+# Normalised public street and building names for the 2026-12 Greater London extract
+Stephenson House
+Denys Holland
+Ifor Evans
+Max Rayne
+Neil Sharp
+Camden Road
+Fortis Green
+Bernard Johnson
+Bernard Street
+Camley Street
+One Canada Square
+1 Canada Square
+Garden Halls
+Cartwright Gardens
+Yew Tree Avenue
+Human Lives
+Ear Institute
+Grays Inn Road
+Wicklow Street
+Endsleigh Gardens
+Endsleigh Street
+Wren Street
+Frances Gardner
+Goldsmid
+Wilton Square
+Wilton Place
+Gower Place
+Hampstead Road
+Here East
+Broadcast Centre
+Wakefield Street
+Moorfields Eye
+Cayton Street
+Bath Street
+Ophthalmology
+Royal National Orthopaedic
+Brockley Hill
+Emerald Street
+John Adams Hall
+Malet Place
+Huntley Street
+Medical School Building
+Mill Hill Observatory
+University of London Observatory
+Montague Street
+Mortimer Market
+Caledonian Road
+New Hall
+Boswell Street
+Ormond House
+Pears Building
+Royal Free Hospital
+Royal Institution
+Russell Square
+Woburn Square
+Solar House
+Tavistock Square
+Whittington Hospital
+Wilson Street
+University College London
+UCL East
+Slade School
+University College Hospital
+WC1H 0EH
+WC1H 0DH
+WC1H 9JP
+WC1H 9EZ
+N7 9GU
+E15 4LJ
+WC1N 3LH
+WC1E 6AU
+NW1 9HZ
+WC1X 8EE
+WC1X 9JY
+N2 9EX
+EC1V 9EL
+HA7 4LP
+WC1X 0HD
+EC2A 2BB
+NW3 2PP
+WC1B 5BP
+NW1 2NU
+WC1N 3JD
+WC1H 0AB
+WC1B 5EH
+WC1X 9HL
+W1S 4BS
+WC1E 7JG
+WC1H 0DP
+WC1N 3QS
+SW1V 1HU
+N1C 4PF
+NW7 2QS

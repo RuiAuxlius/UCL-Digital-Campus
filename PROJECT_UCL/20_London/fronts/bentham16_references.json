@@ -1,0 +1,71 @@
+[
+  {
+    "photo": "tests/Bentham16/wall.jpg",
+    "url": "https://www.ucl.ac.uk/estates/our-work/capital-projects/main-quad-and-wilkins-building-upgrade",
+    "camera": 2646,
+    "credit": "UCL Estates · Wilkins Building · 2026",
+    "label": "Whistler 展柜与白色门套",
+    "note": "在 1000 × 666 图中对照前后两层门套、独立展柜、托座和右侧玻璃，15 个建模参照点的同图投影误差为 1.44 像素。中央壁画板按 UCL Art Museum 的 LDUCS-5616.g 尺寸建成。器皿为自绘示意，其他展件与位置依照片推断。",
+    "sha256": "2ae3049505bf681ac8e340ecad6e65cfdfda0f99f5e15287f12aae52c4b4aea3",
+    "caption": "透过两道白色门套看展柜。中央壁画板按 UCL Art Museum 的馆藏记录建成，宽 811 毫米，高 1449 毫米。",
+    "limit": "壶与浮雕人物为自绘示意。中央柜与馆藏的对应关系、其余展品和摆放顺序由照片推断。同图选取 15 处参照点，投影均方根误差约 1.44 像素。",
+    "registration": {
+      "lens_mm": 21.018,
+      "width": 1000,
+      "height": 666,
+      "samples": 15,
+      "rms_px": 1.435,
+      "largest_error_px": 3.23
+    },
+    "accession_url": "https://collections.ucl.ac.uk/Details/art/20010668"
+  },
+  {
+    "photo": "tests/Bentham16/pi.jpg",
+    "url": "https://uclpimedia.com/online/inside-the-jbr-occupation-what-you-need-to-know",
+    "camera": 2645,
+    "credit": "Pi Media · Wilkins Terrace · 2024",
+    "label": "露台望向 Jeremy Bentham Room",
+    "note": "在 640 × 480 图中核对中央两跨的起拱线、白色窗格和内弧，20 个建模参照点的同图投影误差为 2.54 像素。沿用旧版露台门的通行位置与上层图书馆。照片中的临时横幅、前景及边跨没有逐项还原。",
+    "sha256": "cd5c4ae04387f42ee100dc3dc72aaf16b44524747b8fd734b6ce7e9f378c1c94",
+    "caption": "比较中央两跨的起拱线、白色窗格和内弧。砖券与窗洞有实际厚度，从露台可以望进讲堂。",
+    "limit": "保留旧版露台门的通行位置与上层阅览室。临时横幅、前景及边跨没有逐项还原。同图选取 20 处参照点，投影均方根误差约 2.54 像素。",
+    "registration": {
+      "lens_mm": 24.81,
+      "width": 640,
+      "height": 480,
+      "samples": 20,
+      "rms_px": 2.542,
+      "largest_error_px": 4.638
+    }
+  },
+  {
+    "photo": "tests/Bentham16/lift4.jpg",
+    "url": "https://www.ucl.ac.uk/news/2026/may/ucl-completes-main-quad-and-wilkins-building-transformation-part-bicentennial-physical-legacy",
+    "camera": 2643,
+    "credit": "UCL News · 20 May 2026",
+    "label": "新中央升降机上层平台",
+    "note": "在 1000 × 666 图中对照分层铜色门套、楼层牌、按钮与弧形护板，16 个建模参照点的同图投影误差为 5.13 像素。井道、楼梯转向和开门尺寸未经现场测量，轿厢在模型中关闭。",
+    "sha256": "ee2cad7e9c6d00c44a1708040abc520afd6e5a65f918a1a929a56f186287eec0",
+    "caption": "从上层平台看铜色门套。近处的木扶手在弧形护板转弯处收头，门边可见楼层牌与按钮。",
+    "limit": "升降机保持关闭，开口尺寸与楼梯转向未经现场测量。同图选取 16 处参照点，投影均方根误差约 5.13 像素。",
+    "registration": {
+      "lens_mm": 24.32,
+      "width": 1000,
+      "height": 666,
+      "samples": 16,
+      "rms_px": 5.128,
+      "largest_error_px": 8.88
+    }
+  },
+  {
+    "photo": "tests/Bentham16/event0.jpg",
+    "url": "https://www.east2046.com/2026-ucl-market",
+    "camera": 2661,
+    "credit": "EAST2046 · Jeremy Bentham Room · 14 June 2026",
+    "label": "立柱吸声板与活动桌",
+    "note": "市集照片记录了白色方柱、浅色吸声板、成型椅与摊位上的印刷品。模型把这些细节放在午间讲座的书摊旁。此处取相近视角，未作同机位拟合。现场人物和摊位摆放没有重演。",
+    "sha256": "c4e28c27a44fe9a7fb2b08782fd431b7249d0d6ed90d9007fe30b01cbcdada73",
+    "caption": "市集照片记录了白色方柱、浅色吸声板、成型椅与摊位上的印刷品。模型把这些细节放在午间讲座的书摊旁。",
+    "limit": "此处取相近视角，未作同机位拟合。现场人物和摊位摆放没有重演。"
+  }
+]

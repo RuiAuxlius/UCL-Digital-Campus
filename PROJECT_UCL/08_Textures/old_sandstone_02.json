@@ -1,0 +1,32 @@
+[
+  {
+    "file": "old_sandstone_02_Diffuse.jpg",
+    "source": "https://polyhaven.com/a/old_sandstone_02",
+    "authors": {
+      "Dimitrios Savva": "All"
+    },
+    "licence": "CC0-1.0",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/old_sandstone_02/old_sandstone_02_diff_2k.jpg",
+    "sha256": "6cb1d16af8cbcfccc72e1466e3f288f1e74a8befb1281460b8520ab754becb0a"
+  },
+  {
+    "file": "old_sandstone_02_Rough.jpg",
+    "source": "https://polyhaven.com/a/old_sandstone_02",
+    "authors": {
+      "Dimitrios Savva": "All"
+    },
+    "licence": "CC0-1.0",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/old_sandstone_02/old_sandstone_02_rough_2k.jpg",
+    "sha256": "45f4411cfe86daa1637c0a38510a1a27683e71f06037b84543b85a569b76d1cf"
+  },
+  {
+    "file": "old_sandstone_02_Displacement.jpg",
+    "source": "https://polyhaven.com/a/old_sandstone_02",
+    "authors": {
+      "Dimitrios Savva": "All"
+    },
+    "licence": "CC0-1.0",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/old_sandstone_02/old_sandstone_02_disp_2k.jpg",
+    "sha256": "190c2dc83f8b0f53706d04f68d5665f2d5af22767402f07c090e8eced00e49c4"
+  }
+]

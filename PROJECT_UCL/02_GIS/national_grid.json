@@ -1,0 +1,26 @@
+{
+  "source": "WGS 84 (lon/lat) to British National Grid",
+  "EPSG": 27700,
+  "origin_east_north_m": [
+    529570.6359911007,
+    182289.03727505176
+  ],
+  "operation": "Inverse of OSGB36 to WGS 84 (6) + British National Grid (with axis order normalized for visualization)",
+  "operation_accuracy_m": 2.0,
+  "note": "Coordinates estimated from map positions. No surveyed control point, site elevation, or guaranteed centimetre accuracy.",
+  "basis_X_east_north": [
+    0.5843101664213464,
+    -0.8113273174967617
+  ],
+  "basis_Y_east_north": [
+    0.811327240196988,
+    0.5843101523350924
+  ],
+  "numerical_test": {
+    "region": "|x|, |y| <= 120 m",
+    "nodes": 1599,
+    "max_residual_m": 0.0026638925924972784,
+    "rms_residual_m": 0.0009127006563734222,
+    "meaning": "Linearized grid compared to WGS84 geodesic distance and azimuth. This tests the transformation, not the accuracy of the input map."
+  }
+}

@@ -1,0 +1,33 @@
+{
+ "grid": "detail",
+ "source": "UCL_011",
+ "sha256": "4045f9bfc6104fdb7c08e7da3fb4a735fe4cb58297496cfa98b0f89c2cd536ef",
+ "mesh": {
+  "vertices": 1073317,
+  "triangles": 1389688,
+  "source": "e9a59d9296836be73730d4864f5f33526ebf5139578a8031df5380bc722e0fad",
+  "sha256": "bb6758234d9c07e39f10bd38670e85d2e9d773551b18dd4ee66534b8be54dd81"
+ },
+ "raw": {
+  "site": {
+   "bytes": 9366000,
+   "sha256": "512044765fb8cfc2691ae37ca892a1ed2d924e39ad2c303a83906d26db3658bf"
+  },
+  "temp": {
+   "bytes": 428480,
+   "sha256": "364b8cd796e68ce589724445185c37393ab57f64e90eb3ec00e9f993eac218e1"
+  },
+  "restart": {
+   "bytes": 3525120,
+   "sha256": "17fab355ba665415d68cc10420ab6b56ef32e9bec1789bb05df8c99dc4c18840"
+  },
+  "flags": {
+   "bytes": 440640,
+   "sha256": "81c6e5699225ef33632225872ee140d7f3dea71e8ab4cf2a5e80d8838cbb1b46"
+  }
+ },
+ "file": "index.html",
+ "bytes": 17209381,
+ "sha": "51c04c48f2e6bb305519a11813731ac3bbb949efb7a052a1223e5f080404e3b9",
+ "worker": "aebb77189da92a715caa5a96e37dc8b4752f7a50ce25bd021b00604819e6a909"
+}

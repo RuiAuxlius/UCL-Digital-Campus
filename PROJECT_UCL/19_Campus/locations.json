@@ -1,0 +1,761 @@
+[
+ {
+  "no": 1,
+  "title": "Donaldson",
+  "cn": "主图书馆",
+  "street": "Wilkins Building · Main Library",
+  "copy": "天窗、拱顶下的法律阅览室与绿色台灯。沿门廊进入 Flaxman Gallery 后向前。",
+  "xy": [
+   0,
+   45,
+   -20,
+   17
+  ],
+  "pics": [
+   {
+    "id": 42,
+    "path": "images/X2_42.png",
+    "thumb": "thumbs/X2_42.jpg",
+    "label": "Donaldson · law reading room",
+    "wh": "3840 × 2160",
+    "renderer": "Cycles · 4K"
+   },
+   {
+    "id": 42,
+    "path": "images/Inside_42.jpg",
+    "thumb": "thumbs/Inside_42.jpg",
+    "label": "Donaldson · law reading room",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   },
+   {
+    "id": 43,
+    "path": "images/Inside_43.jpg",
+    "thumb": "thumbs/Inside_43.jpg",
+    "label": "Donaldson · study places",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   },
+   {
+    "id": 48,
+    "path": "images/Inside_48.jpg",
+    "thumb": "thumbs/Inside_48.jpg",
+    "label": "Main Library · gallery stair",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   }
+  ],
+  "walks": [
+   116,
+   92,
+   94
+  ],
+  "doc": "Wilkins.md"
+ },
+ {
+  "no": 2,
+  "title": "Octagon",
+  "cn": "中央八角厅",
+  "street": "Wilkins Building · Cloisters",
+  "copy": "南北回廊交汇在底层，上方是 Flaxman Gallery。两处空间共用竖向中轴。",
+  "xy": [
+   0,
+   15,
+   -31,
+   -11
+  ],
+  "pics": [
+   {
+    "id": 41,
+    "path": "images/Inside_41.jpg",
+    "thumb": "thumbs/Inside_41.jpg",
+    "label": "Flaxman · the oculus",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   },
+   {
+    "id": 44,
+    "path": "images/Inside_44.jpg",
+    "thumb": "thumbs/Inside_44.jpg",
+    "label": "Octagon · Two Centuries Here",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   },
+   {
+    "id": 40,
+    "path": "images/Inside_40.jpg",
+    "thumb": "thumbs/Inside_40.jpg",
+    "label": "Wilkins · open portico",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   },
+   {
+    "id": 47,
+    "path": "images/Inside_47.jpg",
+    "thumb": "thumbs/Inside_47.jpg",
+    "label": "Wilkins · North Cloisters",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   },
+   {
+    "id": 49,
+    "path": "images/Inside_49.jpg",
+    "thumb": "thumbs/Inside_49.jpg",
+    "label": "Wilkins · South Cloisters",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   }
+  ],
+  "walks": [
+   93,
+   96,
+   94
+  ],
+  "doc": "Wilkins.md"
+ },
+ {
+  "no": 3,
+  "title": "Jeremy Bentham Room",
+  "cn": "杰里米·边沁厅",
+  "street": "Wilkins Building · JBR",
+  "copy": "从 Octagon 经前室进入讲座布置的大厅。座椅、演示屏、挂画和灯光按一种活动状态摆放。",
+  "xy": [
+   -13,
+   39,
+   -50,
+   24
+  ],
+  "pics": [
+   {
+    "id": 45,
+    "path": "images/Inside_45.jpg",
+    "thumb": "thumbs/Inside_45.jpg",
+    "label": "Jeremy Bentham Room · lecture",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   }
+  ],
+  "walks": [
+   95,
+   119
+  ],
+  "doc": "Wilkins.md"
+ },
+ {
+  "no": 4,
+  "title": "Garden Room",
+  "cn": "花园厅",
+  "street": "South Cloisters",
+  "copy": "日式花园一侧的音乐空间，留出三角钢琴演奏区和听众席。",
+  "xy": [
+   38,
+   20,
+   28,
+   5
+  ],
+  "pics": [
+   {
+    "id": 46,
+    "path": "images/Inside_46.jpg",
+    "thumb": "thumbs/Inside_46.jpg",
+    "label": "Garden Room · chamber recital",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   }
+  ],
+  "walks": [
+   97,
+   106
+  ],
+  "doc": "Wilkins.md"
+ },
+ {
+  "no": 5,
+  "title": "Student Centre",
+  "cn": "学生中心",
+  "street": "27–28 Gordon Street",
+  "copy": "从 Gordon Street 进入中庭。可经台阶前往日式花园，也可沿挑空的阶梯上楼。",
+  "xy": [
+   35,
+   72,
+   20,
+   16
+  ],
+  "pics": [
+   {
+    "id": 51,
+    "path": "images/UCL_010_51.png",
+    "thumb": "thumbs/UCL_010_51.jpg",
+    "label": "Student Centre | reading terraces",
+    "wh": "3840 × 2160",
+    "renderer": "Cycles · 4K"
+   },
+   {
+    "id": 51,
+    "path": "images/Inside_51.jpg",
+    "thumb": "thumbs/Inside_51.jpg",
+    "label": "Student Centre | reading terraces",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   },
+   {
+    "id": 50,
+    "path": "images/Inside_50.jpg",
+    "thumb": "thumbs/Inside_50.jpg",
+    "label": "Student Centre | Gordon entrance and forum",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   },
+   {
+    "id": 52,
+    "path": "images/Inside_52.jpg",
+    "thumb": "thumbs/Inside_52.jpg",
+    "label": "Student Centre | suspended stairs",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   },
+   {
+    "id": 53,
+    "path": "images/Inside_53.jpg",
+    "thumb": "thumbs/Inside_53.jpg",
+    "label": "Student Centre | cafe above the garden",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   },
+   {
+    "id": 54,
+    "path": "images/Inside_54.jpg",
+    "thumb": "thumbs/Inside_54.jpg",
+    "label": "Student Centre | Gordon Street",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   }
+  ],
+  "walks": [
+   99,
+   100,
+   98,
+   106
+  ],
+  "doc": "Student_Science.md"
+ },
+ {
+  "no": 6,
+  "title": "Science Library",
+  "cn": "科学图书馆",
+  "street": "DMS Watson · Malet Place",
+  "copy": "从服务台进入红色楼梯，沿不同楼层前往数学书架、阅览桌与 Research Grid。",
+  "xy": [
+   151,
+   -27,
+   27,
+   6
+  ],
+  "pics": [
+   {
+    "id": 58,
+    "path": "images/Inside_58.jpg",
+    "thumb": "thumbs/Inside_58.jpg",
+    "label": "Science Library | mathematics",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   },
+   {
+    "id": 59,
+    "path": "images/Inside_59.jpg",
+    "thumb": "thumbs/Inside_59.jpg",
+    "label": "Science Library | Research Grid",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   },
+   {
+    "id": 56,
+    "path": "images/Inside_56.jpg",
+    "thumb": "thumbs/Inside_56.jpg",
+    "label": "Science Library | library help",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   },
+   {
+    "id": 57,
+    "path": "images/Inside_57.jpg",
+    "thumb": "thumbs/Inside_57.jpg",
+    "label": "Science Library | oak and vermilion stair",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   },
+   {
+    "id": 55,
+    "path": "images/Inside_55.jpg",
+    "thumb": "thumbs/Inside_55.jpg",
+    "label": "Science Library | Malet Place",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   }
+  ],
+  "walks": [
+   101,
+   102,
+   109
+  ],
+  "doc": "Student_Science.md"
+ },
+ {
+  "no": 7,
+  "title": "Archaeology Library",
+  "cn": "考古学图书馆",
+  "street": "31–34 Gordon Square",
+  "copy": "沿学院楼梯抵达五层书库，查看靠窗书桌、分隔式阅览席和藏书架。",
+  "xy": [
+   51,
+   139,
+   20,
+   15
+  ],
+  "pics": [
+   {
+    "id": 62,
+    "path": "images/Inside_62.jpg",
+    "thumb": "thumbs/Inside_62.jpg",
+    "label": "Teak carrels • fifth floor",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   },
+   {
+    "id": 63,
+    "path": "images/Inside_63.jpg",
+    "thumb": "thumbs/Inside_63.jpg",
+    "label": "Books and brass • reading aisle",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   },
+   {
+    "id": 69,
+    "path": "images/Inside_69.jpg",
+    "thumb": "thumbs/Inside_69.jpg",
+    "label": "Archaeology • a window desk",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   },
+   {
+    "id": 61,
+    "path": "images/Inside_61.jpg",
+    "thumb": "thumbs/Inside_61.jpg",
+    "label": "Archaeology • entrance",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   },
+   {
+    "id": 60,
+    "path": "images/Inside_60.jpg",
+    "thumb": "thumbs/Inside_60.jpg",
+    "label": "Archaeology • Gordon Square",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   }
+  ],
+  "walks": [
+   107,
+   103
+  ],
+  "doc": "IOE_Archaeology.md"
+ },
+ {
+  "no": 8,
+  "title": "IOE · Newsam Library",
+  "cn": "教育学院",
+  "street": "20 Bedford Way",
+  "copy": "从混凝土入口进入接待区，探索 Newsam 图书馆的楼梯、层间开口与玻璃采光顶。",
+  "xy": [
+   337,
+   211,
+   24,
+   17
+  ],
+  "pics": [
+   {
+    "id": 66,
+    "path": "images/Inside_66.jpg",
+    "thumb": "thumbs/Inside_66.jpg",
+    "label": "Newsam • open stair",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   },
+   {
+    "id": 67,
+    "path": "images/Inside_67.jpg",
+    "thumb": "thumbs/Inside_67.jpg",
+    "label": "Newsam • glazed pyramids",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   },
+   {
+    "id": 65,
+    "path": "images/Inside_65.jpg",
+    "thumb": "thumbs/Inside_65.jpg",
+    "label": "Lasdun • split-level hall",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   },
+   {
+    "id": 68,
+    "path": "images/Inside_68.jpg",
+    "thumb": "thumbs/Inside_68.jpg",
+    "label": "Concrete stair • western spur",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   },
+   {
+    "id": 64,
+    "path": "images/Inside_64.jpg",
+    "thumb": "thumbs/Inside_64.jpg",
+    "label": "20 Bedford Way • evening entrance",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   }
+  ],
+  "walks": [
+   108,
+   104,
+   105
+  ],
+  "doc": "IOE_Archaeology.md"
+ },
+ {
+  "no": 9,
+  "title": "Cruciform Hub",
+  "cn": "十字楼",
+  "street": "Gower Street",
+  "copy": "从红砖门楼下行，进入半地下借阅区和阅览翼。馆藏陈列、学习包厢与教室均为三维布置。",
+  "xy": [
+   2,
+   -112,
+   -27,
+   -12
+  ],
+  "pics": [
+   {
+    "id": 72,
+    "path": "images/Inside_72.jpg",
+    "thumb": "thumbs/Inside_72.jpg",
+    "label": "Cruciform • loans and objects",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   },
+   {
+    "id": 71,
+    "path": "images/Inside_71.jpg",
+    "thumb": "thumbs/Inside_71.jpg",
+    "label": "Cruciform • oak and glass",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   },
+   {
+    "id": 76,
+    "path": "images/Inside_76.jpg",
+    "thumb": "thumbs/Inside_76.jpg",
+    "label": "Cruciform • glazed descent",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   },
+   {
+    "id": 74,
+    "path": "images/Inside_74.jpg",
+    "thumb": "thumbs/Inside_74.jpg",
+    "label": "Cruciform • reading lamps",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   },
+   {
+    "id": 73,
+    "path": "images/Inside_73.jpg",
+    "thumb": "thumbs/Inside_73.jpg",
+    "label": "Cruciform • quiet study",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   },
+   {
+    "id": 77,
+    "path": "images/Inside_77.jpg",
+    "thumb": "thumbs/Inside_77.jpg",
+    "label": "Cruciform • computers and lantern",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   },
+   {
+    "id": 75,
+    "path": "images/Inside_75.jpg",
+    "thumb": "thumbs/Inside_75.jpg",
+    "label": "Cruciform • lower theatre",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   },
+   {
+    "id": 70,
+    "path": "images/Inside_70.jpg",
+    "thumb": "thumbs/Inside_70.jpg",
+    "label": "Cruciform • from Gower Street",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   }
+  ],
+  "walks": [
+   90,
+   91
+  ],
+  "doc": "Cruciform.md"
+ },
+ {
+  "no": 10,
+  "title": "Petrie Museum",
+  "cn": "皮特里博物馆",
+  "street": "Malet Place",
+  "copy": "登上两段楼梯，穿过接待处和陶器柜，转入较高的铭文展厅。柜内器物是类型示意。",
+  "xy": [
+   130,
+   -25,
+   -20,
+   -14
+  ],
+  "pics": [
+   {
+    "id": 34,
+    "path": "images/Inside_34.jpg",
+    "thumb": "thumbs/Inside_34.jpg",
+    "label": "Petrie • the long cases",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   },
+   {
+    "id": 36,
+    "path": "images/Inside_36.jpg",
+    "thumb": "thumbs/Inside_36.jpg",
+    "label": "Petrie • earthenware",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   },
+   {
+    "id": 35,
+    "path": "images/Inside_35.jpg",
+    "thumb": "thumbs/Inside_35.jpg",
+    "label": "Petrie • inscriptions",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   },
+   {
+    "id": 33,
+    "path": "images/Inside_33.jpg",
+    "thumb": "thumbs/Inside_33.jpg",
+    "label": "Petrie • from Malet Place",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   }
+  ],
+  "walks": [
+   109,
+   110,
+   111
+  ],
+  "doc": "Petrie.md"
+ },
+ {
+  "no": 11,
+  "title": "Grant Museum",
+  "cn": "格兰特动物学博物馆",
+  "street": "Rockefeller Building",
+  "copy": "历史医学图书馆中的双层陈列，经过标本柜到达 Micrarium。骨架和标本按类型简化。",
+  "xy": [
+   62,
+   -91,
+   24,
+   -10
+  ],
+  "pics": [
+   {
+    "id": 38,
+    "path": "images/Inside_38.jpg",
+    "thumb": "thumbs/Inside_38.jpg",
+    "label": "Grant Museum | collection hall",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   },
+   {
+    "id": 39,
+    "path": "images/Inside_39.jpg",
+    "thumb": "thumbs/Inside_39.jpg",
+    "label": "Grant Museum | gallery press",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   },
+   {
+    "id": 37,
+    "path": "images/Inside_37.jpg",
+    "thumb": "thumbs/Inside_37.jpg",
+    "label": "Rockefeller | University Street",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   }
+  ],
+  "walks": [
+   112,
+   113,
+   117
+  ],
+  "doc": "Grant.md"
+ },
+ {
+  "no": 12,
+  "title": "Bloomsbury Theatre",
+  "cn": "布卢姆斯伯里剧院",
+  "street": "15 Gordon Street",
+  "copy": "从 Gordon Street 台阶进入剧场，分别通向池座和楼座。舞台上还有一个面向观众的反打机位。",
+  "xy": [
+   0,
+   72,
+   -24,
+   17
+  ],
+  "pics": [
+   {
+    "id": 88,
+    "path": "images/Inside_88.jpg",
+    "thumb": "thumbs/Inside_88.jpg",
+    "label": "Bloomsbury Theatre · curtain call",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   },
+   {
+    "id": 79,
+    "path": "images/Inside_79.jpg",
+    "thumb": "thumbs/Inside_79.jpg",
+    "label": "Bloomsbury Theatre · from the circle",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   },
+   {
+    "id": 89,
+    "path": "images/Inside_89.jpg",
+    "thumb": "thumbs/Inside_89.jpg",
+    "label": "Bloomsbury Theatre · stalls",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   },
+   {
+    "id": 78,
+    "path": "images/Inside_78.jpg",
+    "thumb": "thumbs/Inside_78.jpg",
+    "label": "Bloomsbury Theatre · the foyer",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   }
+  ],
+  "walks": [
+   114,
+   115,
+   118
+  ],
+  "doc": "Theatre.md"
+ },
+ {
+  "no": 13,
+  "title": "Bloomsbury",
+  "cn": "街区与庭院",
+  "street": "UCL · London",
+  "copy": "地图里的街区是环境参照。室内研究区之外，大部分楼宇仅有外部几何，远景的高度与立面经过简化。",
+  "xy": [
+   0,
+   -30,
+   27,
+   -22
+  ],
+  "pics": [
+   {
+    "id": 2,
+    "path": "images/Inside_02.jpg",
+    "thumb": "thumbs/Inside_02.jpg",
+    "label": "The Portico",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   },
+   {
+    "id": 4,
+    "path": "images/Inside_04.jpg",
+    "thumb": "thumbs/Inside_04.jpg",
+    "label": "Under the Abacus",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   },
+   {
+    "id": 85,
+    "path": "images/Inside_85.jpg",
+    "thumb": "thumbs/Inside_85.jpg",
+    "label": "Cruciform and Main Quad",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   },
+   {
+    "id": 82,
+    "path": "images/Inside_82.jpg",
+    "thumb": "thumbs/Inside_82.jpg",
+    "label": "The heart of UCL",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   },
+   {
+    "id": 84,
+    "path": "images/Inside_84.jpg",
+    "thumb": "thumbs/Inside_84.jpg",
+    "label": "Gordon Square garden",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   },
+   {
+    "id": 83,
+    "path": "images/Inside_83.jpg",
+    "thumb": "thumbs/Inside_83.jpg",
+    "label": "Woburn Square • terraces",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   },
+   {
+    "id": 81,
+    "path": "images/Inside_81.jpg",
+    "thumb": "thumbs/Inside_81.jpg",
+    "label": "Malet Street to Bedford Way",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   },
+   {
+    "id": 86,
+    "path": "images/Inside_86.jpg",
+    "thumb": "thumbs/Inside_86.jpg",
+    "label": "Northeast to the institute",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   },
+   {
+    "id": 80,
+    "path": "images/Inside_80.jpg",
+    "thumb": "thumbs/Inside_80.jpg",
+    "label": "Bloomsbury • campus panorama",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   },
+   {
+    "id": 87,
+    "path": "images/Inside_87.jpg",
+    "thumb": "thumbs/Inside_87.jpg",
+    "label": "Above the central campus",
+    "wh": "3840 × 2160",
+    "renderer": "Metal · 4K"
+   }
+  ],
+  "walks": [
+   11,
+   21,
+   28,
+   120
+  ],
+  "doc": "../README.md"
+ }
+]

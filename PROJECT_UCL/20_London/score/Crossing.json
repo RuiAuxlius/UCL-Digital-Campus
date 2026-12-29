@@ -1,0 +1,1126 @@
+{
+ "name": "Crossing",
+ "bpm": 80,
+ "meter": [
+  4,
+  4
+ ],
+ "frames": 360,
+ "parts": [
+  "Piano • melody",
+  "Piano • resonance",
+  "Harp",
+  "Cellos",
+  "Violas",
+  "Violins",
+  "Glockenspiel",
+  "Clarinet",
+  "Flute",
+  "Cellos • pizzicato",
+  "Violins • pizzicato",
+  "Bassoon",
+  "Horn in F • sounding",
+  "Suspended cymbal"
+ ],
+ "chords": [
+  "Eb6/9",
+  "Cm9",
+  "Abmaj9",
+  "Bb7sus4 / Bb7b9",
+  "Eb6/9"
+ ],
+ "markers": [
+  [
+   1,
+   "Portico"
+  ],
+  [
+   55,
+   "Oak hinge"
+  ],
+  [
+   145,
+   "Cases"
+  ],
+  [
+   253,
+   "Iron"
+  ],
+  [
+   343,
+   "Loop"
+  ]
+ ],
+ "events": [
+  {
+   "part": 4,
+   "unit": "viola",
+   "n": 55,
+   "name": "G3",
+   "dur": 3.74,
+   "vel": 33,
+   "beat": 0.018,
+   "delay": -0.01308
+  },
+  {
+   "part": 3,
+   "unit": "cello",
+   "n": 39,
+   "name": "Eb2",
+   "dur": 3.87,
+   "vel": 44,
+   "beat": 0.013,
+   "delay": -0.0041
+  },
+  {
+   "part": 9,
+   "unit": "vc_pz",
+   "n": 46,
+   "name": "Bb2",
+   "dur": 0.731,
+   "vel": 49,
+   "beat": 0.012,
+   "delay": 0.0072
+  },
+  {
+   "part": 1,
+   "unit": "piano",
+   "n": 39,
+   "name": "Eb2",
+   "dur": 2.6,
+   "vel": 46,
+   "beat": 0.035,
+   "delay": 0.00378
+  },
+  {
+   "part": 0,
+   "unit": "piano",
+   "n": 67,
+   "name": "G4",
+   "dur": 1.24,
+   "vel": 56,
+   "beat": 0.119,
+   "delay": 0.00695
+  },
+  {
+   "part": 0,
+   "unit": "piano",
+   "n": 70,
+   "name": "Bb4",
+   "dur": 1.24,
+   "vel": 56,
+   "beat": 0.119,
+   "delay": 0.01797
+  },
+  {
+   "part": 2,
+   "unit": "harp",
+   "n": 60,
+   "name": "C4",
+   "dur": 1.37,
+   "vel": 39,
+   "beat": 0.154,
+   "delay": 0.00967
+  },
+  {
+   "part": 0,
+   "unit": "piano",
+   "n": 79,
+   "name": "G5",
+   "dur": 1.24,
+   "vel": 56,
+   "beat": 0.119,
+   "delay": 0.04021
+  },
+  {
+   "part": 1,
+   "unit": "piano",
+   "n": 46,
+   "name": "Bb2",
+   "dur": 1.73,
+   "vel": 39,
+   "beat": 0.487,
+   "delay": 0.01254
+  },
+  {
+   "part": 10,
+   "unit": "vn_pz",
+   "n": 60,
+   "name": "C4",
+   "dur": 0.443,
+   "vel": 43,
+   "beat": 0.514,
+   "delay": 0.00195
+  },
+  {
+   "part": 2,
+   "unit": "harp",
+   "n": 67,
+   "name": "G4",
+   "dur": 0.94,
+   "vel": 43,
+   "beat": 0.644,
+   "delay": 0.01759
+  },
+  {
+   "part": 0,
+   "unit": "piano",
+   "n": 77,
+   "name": "F5",
+   "dur": 0.742,
+   "vel": 45,
+   "beat": 0.91,
+   "delay": 0.00857
+  },
+  {
+   "part": 1,
+   "unit": "piano",
+   "n": 55,
+   "name": "G3",
+   "dur": 1.64,
+   "vel": 42,
+   "beat": 0.982,
+   "delay": 0.01227
+  },
+  {
+   "part": 0,
+   "unit": "piano",
+   "n": 82,
+   "name": "Bb5",
+   "dur": 1.844,
+   "vel": 59,
+   "beat": 1.47,
+   "delay": 0.01027
+  },
+  {
+   "part": 9,
+   "unit": "vc_pz",
+   "n": 39,
+   "name": "Eb2",
+   "dur": 0.481,
+   "vel": 45,
+   "beat": 1.48,
+   "delay": 0.00287
+  },
+  {
+   "part": 10,
+   "unit": "vn_pz",
+   "n": 55,
+   "name": "G3",
+   "dur": 0.471,
+   "vel": 39,
+   "beat": 1.547,
+   "delay": 0.0098
+  },
+  {
+   "part": 2,
+   "unit": "harp",
+   "n": 46,
+   "name": "Bb2",
+   "dur": 1.15,
+   "vel": 36,
+   "beat": 1.591,
+   "delay": 0.00825
+  },
+  {
+   "part": 9,
+   "unit": "vc_pz",
+   "n": 46,
+   "name": "Bb2",
+   "dur": 0.48,
+   "vel": 52,
+   "beat": 2.07,
+   "delay": 0.0002
+  },
+  {
+   "part": 2,
+   "unit": "harp",
+   "n": 55,
+   "name": "G3",
+   "dur": 1.63,
+   "vel": 42,
+   "beat": 2.117,
+   "delay": 0.00582
+  },
+  {
+   "part": 10,
+   "unit": "vn_pz",
+   "n": 67,
+   "name": "G4",
+   "dur": 0.516,
+   "vel": 46,
+   "beat": 2.537,
+   "delay": 0.01653
+  },
+  {
+   "part": 0,
+   "unit": "piano",
+   "n": 79,
+   "name": "G5",
+   "dur": 0.794,
+   "vel": 48,
+   "beat": 2.545,
+   "delay": 0.01348
+  },
+  {
+   "part": 2,
+   "unit": "harp",
+   "n": 67,
+   "name": "G4",
+   "dur": 1.457,
+   "vel": 34,
+   "beat": 2.63,
+   "delay": 0.01261
+  },
+  {
+   "part": 10,
+   "unit": "vn_pz",
+   "n": 60,
+   "name": "C4",
+   "dur": 0.58,
+   "vel": 36,
+   "beat": 3.027,
+   "delay": 0.02174
+  },
+  {
+   "part": 9,
+   "unit": "vc_pz",
+   "n": 55,
+   "name": "G3",
+   "dur": 0.731,
+   "vel": 49,
+   "beat": 4.012,
+   "delay": -0.00656
+  },
+  {
+   "part": 3,
+   "unit": "cello",
+   "n": 48,
+   "name": "C3",
+   "dur": 3.87,
+   "vel": 44,
+   "beat": 4.013,
+   "delay": -0.00699
+  },
+  {
+   "part": 1,
+   "unit": "piano",
+   "n": 48,
+   "name": "C3",
+   "dur": 2.6,
+   "vel": 46,
+   "beat": 4.035,
+   "delay": -0.01576
+  },
+  {
+   "part": 4,
+   "unit": "viola",
+   "n": 63,
+   "name": "Eb4",
+   "dur": 3.81,
+   "vel": 36,
+   "beat": 4.035,
+   "delay": 0.00098
+  },
+  {
+   "part": 0,
+   "unit": "piano",
+   "n": 67,
+   "name": "G4",
+   "dur": 1.543,
+   "vel": 49,
+   "beat": 4.08,
+   "delay": -0.02194
+  },
+  {
+   "part": 0,
+   "unit": "piano",
+   "n": 75,
+   "name": "Eb5",
+   "dur": 1.543,
+   "vel": 49,
+   "beat": 4.08,
+   "delay": 0.00459
+  },
+  {
+   "part": 2,
+   "unit": "harp",
+   "n": 63,
+   "name": "Eb4",
+   "dur": 1.37,
+   "vel": 39,
+   "beat": 4.154,
+   "delay": -0.018
+  },
+  {
+   "part": 1,
+   "unit": "piano",
+   "n": 55,
+   "name": "G3",
+   "dur": 1.73,
+   "vel": 39,
+   "beat": 4.487,
+   "delay": -0.02193
+  },
+  {
+   "part": 10,
+   "unit": "vn_pz",
+   "n": 63,
+   "name": "Eb4",
+   "dur": 0.443,
+   "vel": 43,
+   "beat": 4.514,
+   "delay": -0.00565
+  },
+  {
+   "part": 2,
+   "unit": "harp",
+   "n": 70,
+   "name": "Bb4",
+   "dur": 0.94,
+   "vel": 43,
+   "beat": 4.644,
+   "delay": -0.00695
+  },
+  {
+   "part": 1,
+   "unit": "piano",
+   "n": 62,
+   "name": "D4",
+   "dur": 1.64,
+   "vel": 42,
+   "beat": 4.982,
+   "delay": -0.01044
+  },
+  {
+   "part": 0,
+   "unit": "piano",
+   "n": 74,
+   "name": "D5",
+   "dur": 0.625,
+   "vel": 47,
+   "beat": 5.06,
+   "delay": 0.00121
+  },
+  {
+   "part": 9,
+   "unit": "vc_pz",
+   "n": 48,
+   "name": "C3",
+   "dur": 0.481,
+   "vel": 45,
+   "beat": 5.48,
+   "delay": -0.00951
+  },
+  {
+   "part": 0,
+   "unit": "piano",
+   "n": 75,
+   "name": "Eb5",
+   "dur": 1.0,
+   "vel": 54,
+   "beat": 5.51,
+   "delay": -0.00497
+  },
+  {
+   "part": 10,
+   "unit": "vn_pz",
+   "n": 62,
+   "name": "D4",
+   "dur": 0.471,
+   "vel": 39,
+   "beat": 5.547,
+   "delay": -0.00472
+  },
+  {
+   "part": 2,
+   "unit": "harp",
+   "n": 55,
+   "name": "G3",
+   "dur": 1.15,
+   "vel": 36,
+   "beat": 5.591,
+   "delay": -0.00986
+  },
+  {
+   "part": 9,
+   "unit": "vc_pz",
+   "n": 55,
+   "name": "G3",
+   "dur": 0.48,
+   "vel": 52,
+   "beat": 6.07,
+   "delay": -0.01807
+  },
+  {
+   "part": 2,
+   "unit": "harp",
+   "n": 62,
+   "name": "D4",
+   "dur": 1.63,
+   "vel": 42,
+   "beat": 6.117,
+   "delay": -0.01648
+  },
+  {
+   "part": 0,
+   "unit": "piano",
+   "n": 79,
+   "name": "G5",
+   "dur": 0.989,
+   "vel": 54,
+   "beat": 6.273,
+   "delay": -0.01084
+  },
+  {
+   "part": 10,
+   "unit": "vn_pz",
+   "n": 70,
+   "name": "Bb4",
+   "dur": 0.516,
+   "vel": 46,
+   "beat": 6.537,
+   "delay": -0.00037
+  },
+  {
+   "part": 2,
+   "unit": "harp",
+   "n": 70,
+   "name": "Bb4",
+   "dur": 1.457,
+   "vel": 34,
+   "beat": 6.63,
+   "delay": -0.01485
+  },
+  {
+   "part": 10,
+   "unit": "vn_pz",
+   "n": 63,
+   "name": "Eb4",
+   "dur": 0.58,
+   "vel": 36,
+   "beat": 7.027,
+   "delay": 0.00239
+  },
+  {
+   "part": 0,
+   "unit": "piano",
+   "n": 82,
+   "name": "Bb5",
+   "dur": 1.426,
+   "vel": 60,
+   "beat": 7.031,
+   "delay": 0.00209
+  },
+  {
+   "part": 9,
+   "unit": "vc_pz",
+   "n": 51,
+   "name": "Eb3",
+   "dur": 0.731,
+   "vel": 49,
+   "beat": 8.012,
+   "delay": 0.00751
+  },
+  {
+   "part": 0,
+   "unit": "piano",
+   "n": 75,
+   "name": "Eb5",
+   "dur": 1.825,
+   "vel": 60,
+   "beat": 8.01,
+   "delay": 0.01183
+  },
+  {
+   "part": 3,
+   "unit": "cello",
+   "n": 44,
+   "name": "Ab2",
+   "dur": 3.87,
+   "vel": 44,
+   "beat": 8.013,
+   "delay": 0.02482
+  },
+  {
+   "part": 1,
+   "unit": "piano",
+   "n": 44,
+   "name": "Ab2",
+   "dur": 2.6,
+   "vel": 46,
+   "beat": 8.035,
+   "delay": 0.01037
+  },
+  {
+   "part": 4,
+   "unit": "viola",
+   "n": 60,
+   "name": "C4",
+   "dur": 3.915,
+   "vel": 41,
+   "beat": 8.031,
+   "delay": 0.0156
+  },
+  {
+   "part": 0,
+   "unit": "piano",
+   "n": 84,
+   "name": "C6",
+   "dur": 1.825,
+   "vel": 60,
+   "beat": 8.01,
+   "delay": 0.03787
+  },
+  {
+   "part": 5,
+   "unit": "violin",
+   "n": 67,
+   "name": "G4",
+   "dur": 1.89,
+   "vel": 34,
+   "beat": 8.056,
+   "delay": 0.01151
+  },
+  {
+   "part": 2,
+   "unit": "harp",
+   "n": 67,
+   "name": "G4",
+   "dur": 1.37,
+   "vel": 39,
+   "beat": 8.154,
+   "delay": 0.02098
+  },
+  {
+   "part": 1,
+   "unit": "piano",
+   "n": 51,
+   "name": "Eb3",
+   "dur": 1.73,
+   "vel": 39,
+   "beat": 8.487,
+   "delay": 0.01002
+  },
+  {
+   "part": 10,
+   "unit": "vn_pz",
+   "n": 67,
+   "name": "G4",
+   "dur": 0.443,
+   "vel": 43,
+   "beat": 8.514,
+   "delay": 0.01031
+  },
+  {
+   "part": 2,
+   "unit": "harp",
+   "n": 70,
+   "name": "Bb4",
+   "dur": 0.94,
+   "vel": 43,
+   "beat": 8.644,
+   "delay": 0.01292
+  },
+  {
+   "part": 1,
+   "unit": "piano",
+   "n": 60,
+   "name": "C4",
+   "dur": 1.64,
+   "vel": 42,
+   "beat": 8.982,
+   "delay": 0.01003
+  },
+  {
+   "part": 0,
+   "unit": "piano",
+   "n": 82,
+   "name": "Bb5",
+   "dur": 0.935,
+   "vel": 47,
+   "beat": 8.991,
+   "delay": 0.00549
+  },
+  {
+   "part": 9,
+   "unit": "vc_pz",
+   "n": 44,
+   "name": "Ab2",
+   "dur": 0.481,
+   "vel": 45,
+   "beat": 9.48,
+   "delay": -0.0013
+  },
+  {
+   "part": 6,
+   "unit": "glock",
+   "n": 79,
+   "name": "G5",
+   "dur": 1.74,
+   "vel": 28,
+   "beat": 9.495,
+   "delay": 0.0115
+  },
+  {
+   "part": 0,
+   "unit": "piano",
+   "n": 79,
+   "name": "G5",
+   "dur": 1.56,
+   "vel": 51,
+   "beat": 9.514,
+   "delay": 0.01185
+  },
+  {
+   "part": 10,
+   "unit": "vn_pz",
+   "n": 60,
+   "name": "C4",
+   "dur": 0.471,
+   "vel": 39,
+   "beat": 9.547,
+   "delay": 0.00284
+  },
+  {
+   "part": 2,
+   "unit": "harp",
+   "n": 51,
+   "name": "Eb3",
+   "dur": 1.15,
+   "vel": 36,
+   "beat": 9.591,
+   "delay": 0.01087
+  },
+  {
+   "part": 5,
+   "unit": "violin",
+   "n": 72,
+   "name": "C5",
+   "dur": 1.913,
+   "vel": 37,
+   "beat": 10.012,
+   "delay": -0.0044
+  },
+  {
+   "part": 9,
+   "unit": "vc_pz",
+   "n": 51,
+   "name": "Eb3",
+   "dur": 0.48,
+   "vel": 52,
+   "beat": 10.07,
+   "delay": 0.00854
+  },
+  {
+   "part": 2,
+   "unit": "harp",
+   "n": 60,
+   "name": "C4",
+   "dur": 1.63,
+   "vel": 42,
+   "beat": 10.117,
+   "delay": 0.00434
+  },
+  {
+   "part": 0,
+   "unit": "piano",
+   "n": 75,
+   "name": "Eb5",
+   "dur": 1.25,
+   "vel": 52,
+   "beat": 10.357,
+   "delay": 0.00588
+  },
+  {
+   "part": 10,
+   "unit": "vn_pz",
+   "n": 70,
+   "name": "Bb4",
+   "dur": 0.516,
+   "vel": 46,
+   "beat": 10.537,
+   "delay": 0.00446
+  },
+  {
+   "part": 2,
+   "unit": "harp",
+   "n": 70,
+   "name": "Bb4",
+   "dur": 1.457,
+   "vel": 34,
+   "beat": 10.63,
+   "delay": 0.00046
+  },
+  {
+   "part": 0,
+   "unit": "piano",
+   "n": 72,
+   "name": "C5",
+   "dur": 1.56,
+   "vel": 46,
+   "beat": 11.019,
+   "delay": -0.02071
+  },
+  {
+   "part": 10,
+   "unit": "vn_pz",
+   "n": 67,
+   "name": "G4",
+   "dur": 0.58,
+   "vel": 36,
+   "beat": 11.027,
+   "delay": -0.01199
+  },
+  {
+   "part": 5,
+   "unit": "violin",
+   "n": 70,
+   "name": "Bb4",
+   "dur": 1.948,
+   "vel": 37,
+   "beat": 12.012,
+   "delay": -0.01954
+  },
+  {
+   "part": 3,
+   "unit": "cello",
+   "n": 46,
+   "name": "Bb2",
+   "dur": 3.87,
+   "vel": 44,
+   "beat": 12.013,
+   "delay": -0.01615
+  },
+  {
+   "part": 9,
+   "unit": "vc_pz",
+   "n": 53,
+   "name": "F3",
+   "dur": 0.731,
+   "vel": 49,
+   "beat": 12.012,
+   "delay": -0.01318
+  },
+  {
+   "part": 0,
+   "unit": "piano",
+   "n": 70,
+   "name": "Bb4",
+   "dur": 1.32,
+   "vel": 53,
+   "beat": 12.009,
+   "delay": -0.0013
+  },
+  {
+   "part": 0,
+   "unit": "piano",
+   "n": 75,
+   "name": "Eb5",
+   "dur": 1.32,
+   "vel": 53,
+   "beat": 12.009,
+   "delay": 0.0026
+  },
+  {
+   "part": 4,
+   "unit": "viola",
+   "n": 56,
+   "name": "Ab3",
+   "dur": 3.891,
+   "vel": 42,
+   "beat": 12.026,
+   "delay": -0.00614
+  },
+  {
+   "part": 1,
+   "unit": "piano",
+   "n": 46,
+   "name": "Bb2",
+   "dur": 2.6,
+   "vel": 46,
+   "beat": 12.035,
+   "delay": -0.00446
+  },
+  {
+   "part": 2,
+   "unit": "harp",
+   "n": 63,
+   "name": "Eb4",
+   "dur": 1.37,
+   "vel": 39,
+   "beat": 12.154,
+   "delay": -0.00392
+  },
+  {
+   "part": 1,
+   "unit": "piano",
+   "n": 53,
+   "name": "F3",
+   "dur": 1.73,
+   "vel": 39,
+   "beat": 12.487,
+   "delay": -0.00225
+  },
+  {
+   "part": 10,
+   "unit": "vn_pz",
+   "n": 63,
+   "name": "Eb4",
+   "dur": 0.443,
+   "vel": 43,
+   "beat": 12.514,
+   "delay": -0.00402
+  },
+  {
+   "part": 2,
+   "unit": "harp",
+   "n": 62,
+   "name": "D4",
+   "dur": 0.94,
+   "vel": 43,
+   "beat": 12.644,
+   "delay": -0.00959
+  },
+  {
+   "part": 1,
+   "unit": "piano",
+   "n": 56,
+   "name": "Ab3",
+   "dur": 1.64,
+   "vel": 42,
+   "beat": 12.982,
+   "delay": -0.00603
+  },
+  {
+   "part": 0,
+   "unit": "piano",
+   "n": 77,
+   "name": "F5",
+   "dur": 1.164,
+   "vel": 47,
+   "beat": 12.997,
+   "delay": 0.00387
+  },
+  {
+   "part": 9,
+   "unit": "vc_pz",
+   "n": 46,
+   "name": "Bb2",
+   "dur": 0.481,
+   "vel": 45,
+   "beat": 13.48,
+   "delay": 0.00338
+  },
+  {
+   "part": 10,
+   "unit": "vn_pz",
+   "n": 56,
+   "name": "Ab3",
+   "dur": 0.471,
+   "vel": 39,
+   "beat": 13.547,
+   "delay": -0.01113
+  },
+  {
+   "part": 2,
+   "unit": "harp",
+   "n": 53,
+   "name": "F3",
+   "dur": 1.15,
+   "vel": 36,
+   "beat": 13.591,
+   "delay": -0.00502
+  },
+  {
+   "part": 5,
+   "unit": "violin",
+   "n": 68,
+   "name": "Ab4",
+   "dur": 1.978,
+   "vel": 34,
+   "beat": 14.008,
+   "delay": 0.01561
+  },
+  {
+   "part": 0,
+   "unit": "piano",
+   "n": 71,
+   "name": "Cb5",
+   "dur": 1.76,
+   "vel": 51,
+   "beat": 14.041,
+   "delay": -0.00324
+  },
+  {
+   "part": 0,
+   "unit": "piano",
+   "n": 74,
+   "name": "D5",
+   "dur": 1.76,
+   "vel": 51,
+   "beat": 14.041,
+   "delay": 0.02676
+  },
+  {
+   "part": 9,
+   "unit": "vc_pz",
+   "n": 53,
+   "name": "F3",
+   "dur": 0.48,
+   "vel": 52,
+   "beat": 14.07,
+   "delay": 0.0113
+  },
+  {
+   "part": 2,
+   "unit": "harp",
+   "n": 56,
+   "name": "Ab3",
+   "dur": 1.63,
+   "vel": 42,
+   "beat": 14.117,
+   "delay": 0.01056
+  },
+  {
+   "part": 10,
+   "unit": "vn_pz",
+   "n": 62,
+   "name": "D4",
+   "dur": 0.516,
+   "vel": 46,
+   "beat": 14.537,
+   "delay": 0.0223
+  },
+  {
+   "part": 2,
+   "unit": "harp",
+   "n": 62,
+   "name": "D4",
+   "dur": 1.457,
+   "vel": 34,
+   "beat": 14.63,
+   "delay": 0.01933
+  },
+  {
+   "part": 10,
+   "unit": "vn_pz",
+   "n": 63,
+   "name": "Eb4",
+   "dur": 0.58,
+   "vel": 36,
+   "beat": 15.027,
+   "delay": 0.02249
+  },
+  {
+   "part": 3,
+   "unit": "cello",
+   "n": 39,
+   "name": "Eb2",
+   "dur": 3.87,
+   "vel": 39,
+   "beat": 16.013,
+   "delay": -0.00236
+  },
+  {
+   "part": 4,
+   "unit": "viola",
+   "n": 55,
+   "name": "G3",
+   "dur": 3.5,
+   "vel": 30,
+   "beat": 16.021,
+   "delay": -0.00652
+  },
+  {
+   "part": 0,
+   "unit": "piano",
+   "n": 67,
+   "name": "G4",
+   "dur": 3.479,
+   "vel": 54,
+   "beat": 16.036,
+   "delay": -0.00562
+  },
+  {
+   "part": 5,
+   "unit": "violin",
+   "n": 67,
+   "name": "G4",
+   "dur": 3.372,
+   "vel": 29,
+   "beat": 16.028,
+   "delay": 0.00926
+  },
+  {
+   "part": 1,
+   "unit": "piano",
+   "n": 39,
+   "name": "Eb2",
+   "dur": 2.6,
+   "vel": 46,
+   "beat": 16.035,
+   "delay": 0.00769
+  },
+  {
+   "part": 0,
+   "unit": "piano",
+   "n": 72,
+   "name": "C5",
+   "dur": 3.479,
+   "vel": 54,
+   "beat": 16.036,
+   "delay": 0.01968
+  },
+  {
+   "part": 0,
+   "unit": "piano",
+   "n": 75,
+   "name": "Eb5",
+   "dur": 3.479,
+   "vel": 54,
+   "beat": 16.036,
+   "delay": 0.04207
+  },
+  {
+   "part": 6,
+   "unit": "glock",
+   "n": 75,
+   "name": "Eb5",
+   "dur": 2.595,
+   "vel": 26,
+   "beat": 16.083,
+   "delay": 0.0071
+  },
+  {
+   "part": 1,
+   "unit": "piano",
+   "n": 46,
+   "name": "Bb2",
+   "dur": 1.73,
+   "vel": 39,
+   "beat": 16.487,
+   "delay": 0.00795
+  },
+  {
+   "part": 0,
+   "unit": "piano",
+   "n": 77,
+   "name": "F5",
+   "dur": 2.957,
+   "vel": 33,
+   "beat": 16.493,
+   "delay": 0.00801
+  },
+  {
+   "part": 1,
+   "unit": "piano",
+   "n": 51,
+   "name": "Eb3",
+   "dur": 1.64,
+   "vel": 42,
+   "beat": 16.982,
+   "delay": -0.0023
+  }
+ ]
+}

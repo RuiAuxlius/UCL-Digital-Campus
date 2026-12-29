@@ -1,0 +1,21 @@
+* -text
+*.md text eol=lf
+*.py text eol=lf
+*.sh text eol=lf
+*.blend binary
+*.npz binary
+*.hdr binary
+*.glb binary
+*.m4a binary
+*.tif binary
+*.jpg binary
+*.png binary
+*.mid binary
+*.gz binary
+*.ttf binary
+**/sections/rooms/banks/*.js binary linguist-generated=true
+**/windroom/index.html binary linguist-generated=true
+*.osm linguist-vendored=true
+*.geojson linguist-vendored=true
+*.json linguist-generated=true
+*.csv linguist-generated=true

@@ -1,0 +1,56 @@
+{
+ "source": 1389688,
+ "clipped": 16491,
+ "triangles": 3356401,
+ "flow": 174040,
+ "vertices": 3674684,
+ "sampled": 2185599,
+ "points": 26780,
+ "bytes": 96487020,
+ "sha256": "15523efe1f2e61a34d379e525a3c34d44011646ae6d5032b40498c16eb5d39a4",
+ "signature": {
+  "scene": "UCL_011",
+  "master_sha256": "4045f9bfc6104fdb7c08e7da3fb4a735fe4cb58297496cfa98b0f89c2cd536ef",
+  "day": 173,
+  "hourUTC": 14,
+  "year": 2026,
+  "wind_from_deg": 230,
+  "wind_ms_10m": 3.7,
+  "cloud_fraction": 0.27,
+  "ambient_C": 17.5,
+  "room_C": 21,
+  "soil_C": 13,
+  "flow_start_s": 95.9,
+  "flow_elapsed_s": 0,
+  "heat_elapsed_s": 0,
+  "cell_m": 1.5,
+  "dt_s": 0.01,
+  "dt_heat_s": 60,
+  "source_points": 26780,
+  "layer": "Surface temperature",
+  "stream_band": -1,
+  "probe_A": 22584,
+  "probe_B": 22585
+ },
+ "bounds": [
+  [
+   -58.95000076293945,
+   -0.30000001192092896,
+   -44.900001525878906
+  ],
+  [
+   58.95000076293945,
+   34.15947341918945,
+   79.44999694824219
+  ]
+ ],
+ "linked_samples": 21838,
+ "missing": 1342,
+ "err": 0.000030516550395986997,
+ "cross": 0,
+ "repeated": 0,
+ "zero": 0,
+ "wrong": 0,
+ "wrongArea": 0,
+ "totalArea": 376185.0109195001
+}

@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "meshoptimizer": "0.24.0",
+    "pngjs": "7.0.0",
+    "three": "0.180.0"
+  }
+}

@@ -1,0 +1,15 @@
+课间 · 门里　/　Between Lectures · Open House
+London　·　04:48　·　24 fps
+
+放映
+直接播放同目录下的《课间 · 门里.mp4》。横屏 1920 × 1080，已含中英文地点题字和音乐。
+需要完整的地点索引时，另选同目录的一份 SRT。发布到会自动识别字幕的平台时可以单独上传字幕文件。影片已有题字，通常无需把整份字幕再压进画面。
+两张 JPG 分别适合横屏和竖向信息流。竖图只作封面。配乐单曲另附 Concertino.m4a。片中还保留了校园环境声。
+
+本次发布
+共 12 章、87 个镜头、6,912 帧。边沁厅先从露台看向拱窗，再到听众身后。餐厅从 01:39.75 开始。03:18 走进学生中心大阶梯，04:24 俯看乐池，接着是谱架、大提琴和键盘。
+保留前版 6,498 帧，换入六段已有的 4K 镜头 306 帧和两段 2048 × 1152 的 Cycles 原帧 108 帧。4K 母版中这 4.5 秒按原画幅放大。随包的 1080p 版没有低于输出尺寸的素材。地名已入画，SRT 可按需选用。
+建筑根据公开图纸、实景照片和地理资料重建，部分房间尺寸、陈设、人物和活动为推定。片中的地点顺序仅供观看。
+发布时请保留文案所附的素材署名。
+
+3D interpretation. Map data © OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/copyright | © Environment Agency. Contains OS data © Crown copyright and database right. People adapted and animated from Digital Reality Lab, HSRD-100, https://huggingface.co/datasets/digitalrealitylab/HSRD-100 (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/) | Poly Haven CC0 | VSCO 2 CE CC0 | field sounds by Joseph Sardin, BigSoundBank CC0. Not affiliated with UCL. | Globe in Marshgate after Gaia by Luke Jerram. Earth imagery Reto Stöckli (NASA/GSFC), NASA Earth Observatory, NASA SVS. Clouds NOAA CPC / NASA SVS. https://svs.gsfc.nasa.gov/2915/ https://svs.gsfc.nasa.gov/4439/

@@ -1,0 +1,81 @@
+{
+ "book": "d6a070b6e8f1f3c8ab64554ff67a60f11c26633ebd1fecc7b5065dc6df4dbaf0",
+ "width": 576,
+ "height": 324,
+ "engine": "Cycles CPU",
+ "samples": 6,
+ "proofs": {
+  "L06_602": {
+   "path": "proofs/L06_602.png",
+   "title": "L06 • Down the central stack aisle",
+   "sha256": "65aa6ad4dc143a454c42465a5163784cf98c49fdc36d05d362722c7a4e136421",
+   "bytes": 274103
+  },
+  "L06_603": {
+   "path": "proofs/L06_603.png",
+   "title": "L06 • Moorfields collection",
+   "sha256": "d07edca3ba281282458849d2e159e1e5ffa99d29021c4ec5473f3d9edfb5f16d",
+   "bytes": 243864
+  },
+  "L07_703": {
+   "path": "proofs/L07_703.png",
+   "title": "From the reading aisle",
+   "sha256": "34629a7bffe2945381a77d111e7ee8ad32f6da2c520e5bb72fb662bec77f5abf",
+   "bytes": 254075
+  },
+  "L07_706": {
+   "path": "proofs/L07_706.png",
+   "title": "Recovered courtyard window",
+   "sha256": "664bd1420cb6a9772dd9f793b299b583c6e98cbd9a3ca91a20f34103dcafad77",
+   "bytes": 230998
+  },
+  "L10_1001": {
+   "path": "proofs/L10_1001.png",
+   "title": "L10 • Ground-floor reading hall",
+   "sha256": "d1000f9b33dfa746b1565ee85a9643207a1a74529c6b1e6e10b48f4ff3ca9f1f",
+   "bytes": 263967
+  },
+  "L10_1002": {
+   "path": "proofs/L10_1002.png",
+   "title": "L10 • Pod A",
+   "sha256": "8eaecb8acfb8bcd16c272d881667c227f034961ea43e5966733fd6c463074fec",
+   "bytes": 215157
+  },
+  "L10_1006": {
+   "path": "proofs/L10_1006.png",
+   "title": "L10 • Meeting Room 1",
+   "sha256": "aecfe8a89023e2ca03e64588ea3dce38f2fedc8d92e8a9df544c054bd21bcb4f",
+   "bytes": 210698
+  },
+  "L14_1401": {
+   "path": "proofs/L14_1401.png",
+   "title": "Two lamps at the well",
+   "sha256": "1cd9d9423a5d84d988fbf16f25f193e18baebae970728647d89ca32b34d7d355",
+   "bytes": 221580
+  },
+  "L14_1402": {
+   "path": "proofs/L14_1402.png",
+   "title": "From the corridor • the map and the bird",
+   "sha256": "8277b5d9d60622220e69724183f64d39fd3d59f4d32615c6c9bf77b231dcd9a8",
+   "bytes": 215949
+  },
+  "L14_1403": {
+   "path": "proofs/L14_1403.png",
+   "title": "Dado and cross rails",
+   "sha256": "96f9b619a8a9cb7b18c109bd010715a5720e8d08aabb7c5845871b50b995ceae",
+   "bytes": 223741
+  },
+  "L17_1701": {
+   "path": "proofs/L17_1701.png",
+   "title": "L17 • Under the chartreuse lights",
+   "sha256": "f20cb1291bd7ee1b01a9007acc58e8011117c8202e08a1ca03a8cc17756e4b6a",
+   "bytes": 253758
+  },
+  "L17_1705": {
+   "path": "proofs/L17_1705.png",
+   "title": "L17 • Mike Clift Wellbeing Room",
+   "sha256": "ed65d0e026d7e8a5aece1b1bf597099fc994f81dd073aae6f97c9d994e9ac398",
+   "bytes": 233880
+  }
+ }
+}

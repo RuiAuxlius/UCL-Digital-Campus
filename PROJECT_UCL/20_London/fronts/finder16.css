@@ -1,0 +1,33 @@
+@import url("Registration.css");
+:root{--ink:#182c33;--rust:#984021;--mid:#485b60}
+#glass{width:min(100%,calc(var(--aspect) * 63vh))}
+#row{justify-content:flex-start;gap:clamp(18px,3.4vw,65px)}
+#row button{display:flex;align-items:baseline;gap:10px}
+#row small{font-size:11px;display:inline;letter-spacing:0;opacity:.7}
+h2{margin-bottom:.24em}
+#venue{font:italic 19px/1.34 var(--book);margin-bottom:1em}
+#paper{display:flex}
+#paper img{position:relative;min-width:0}
+table{width:100%;margin:23px 0 10px;border-collapse:collapse;font-variant-numeric:tabular-nums;color:var(--ink);font-size:13px}
+caption{font-weight:600;text-align:left;margin-bottom:8px}
+caption small{display:inline}
+th,td{border-top:1px solid var(--line);padding:6px 0;text-align:right;font-weight:400}
+th:first-child,td:first-child{text-align:left}
+td:last-child{font-weight:650;color:var(--rust)}
+thead{color:var(--mid)}
+#metadata{margin:18px 0 0}
+#metadata a{overflow-wrap:anywhere}
+#readout{padding-top:8px}
+#readout select{max-width:73%;border:1px solid var(--line);padding:6px;font:inherit;background-color:var(--ivory);color:var(--ink)}
+#readout label{margin-right:10px}
+#readout p{margin:9px 0}
+#details{font-variant-numeric:tabular-nums;font-size:13px;color:var(--mid)}
+#pair{display:flex;align-items:center;gap:16px;margin:12px 0 0;font-size:14px}
+#pair span{opacity:.75}
+#pair button{border-bottom:1.5px solid transparent;padding:4px 0}
+#pair [aria-pressed=true]{color:var(--rust);border-color:currentColor}
+#pins .vector{stroke:#ffcb7d;stroke-width:1.5;vector-effect:non-scaling-stroke}
+#bar:disabled{pointer-events:none}
+#paper[hidden]{display:none!important}
+@media(max-width:750px){#row button{font-size:13px;gap:6px}#row small{font-size:10px}#targets{min-width:69px;padding-inline:7px}.buttons{gap:4px}.buttons button{padding-inline:9px}#legend{inset:10px 10px auto}#legend span{letter-spacing:0}}
+@media(max-width:375px){.buttons button{padding-inline:6px;font-size:13px}#targets{padding-inline:4px}#readout label{display:block}#readout select{max-width:95%}}

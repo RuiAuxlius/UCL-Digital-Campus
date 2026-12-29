@@ -1,0 +1,1740 @@
+[
+ {
+  "file": "002",
+  "eye": [
+   0.2710932266196373,
+   -47.363308815799854,
+   3.6151935893396745
+  ],
+  "target": [
+   0.2180613865593097,
+   -37.36344943559156,
+   3.6151935893396745
+  ],
+  "lens": 52.51635390440548,
+  "sy": 0.3095493788206774,
+  "horizontal_fov": 37.83834071123704,
+  "view": [
+   1024,
+   683
+  ],
+  "median_residual_pixels": 1.69,
+  "rms_residual_pixels": 4.76,
+  "landmarks": [
+   {
+    "name": "Column base 0",
+    "point": [
+     -11.43,
+     0,
+     5.445
+    ],
+    "observation": [
+     151.5,
+     600.6
+    ],
+    "weight": 0.89,
+    "delta": [
+     -0.15,
+     0.24
+    ]
+   },
+   {
+    "name": "Abacus 0",
+    "point": [
+     -11.43,
+     0,
+     14.595
+    ],
+    "observation": [
+     151.5,
+     314.7
+    ],
+    "weight": 0.915,
+    "delta": [
+     -0.15,
+     -2.07
+    ]
+   },
+   {
+    "name": "Column base 1",
+    "point": [
+     -8.89,
+     0,
+     5.445
+    ],
+    "observation": [
+     231,
+     600.6
+    ],
+    "weight": 0.89,
+    "delta": [
+     0.28,
+     0.23
+    ]
+   },
+   {
+    "name": "Abacus 1",
+    "point": [
+     -8.89,
+     0,
+     14.595
+    ],
+    "observation": [
+     231,
+     314.7
+    ],
+    "weight": 0.915,
+    "delta": [
+     0.28,
+     -2.17
+    ]
+   },
+   {
+    "name": "Column base 2",
+    "point": [
+     -6.35,
+     0,
+     5.445
+    ],
+    "observation": [
+     312,
+     600.6
+    ],
+    "weight": 0.89,
+    "delta": [
+     -0.75,
+     0.21
+    ]
+   },
+   {
+    "name": "Abacus 2",
+    "point": [
+     -6.35,
+     0,
+     14.595
+    ],
+    "observation": [
+     312,
+     314.7
+    ],
+    "weight": 0.915,
+    "delta": [
+     -0.75,
+     -2.26
+    ]
+   },
+   {
+    "name": "Column base 3",
+    "point": [
+     -3.81,
+     0,
+     5.445
+    ],
+    "observation": [
+     391,
+     600.6
+    ],
+    "weight": 0.89,
+    "delta": [
+     0.26,
+     0.19
+    ]
+   },
+   {
+    "name": "Abacus 3",
+    "point": [
+     -3.81,
+     0,
+     14.595
+    ],
+    "observation": [
+     391,
+     314.7
+    ],
+    "weight": 0.915,
+    "delta": [
+     0.26,
+     -2.36
+    ]
+   },
+   {
+    "name": "Column base 4",
+    "point": [
+     -1.27,
+     0,
+     5.445
+    ],
+    "observation": [
+     471.5,
+     600.6
+    ],
+    "weight": 0.89,
+    "delta": [
+     -0.18,
+     0.18
+    ]
+   },
+   {
+    "name": "Abacus 4",
+    "point": [
+     -1.27,
+     0,
+     14.595
+    ],
+    "observation": [
+     471.5,
+     314.7
+    ],
+    "weight": 0.915,
+    "delta": [
+     -0.18,
+     -2.46
+    ]
+   },
+   {
+    "name": "Column base 5",
+    "point": [
+     1.27,
+     0,
+     5.445
+    ],
+    "observation": [
+     552,
+     600.6
+    ],
+    "weight": 0.89,
+    "delta": [
+     -0.57,
+     0.16
+    ]
+   },
+   {
+    "name": "Abacus 5",
+    "point": [
+     1.27,
+     0,
+     14.595
+    ],
+    "observation": [
+     552,
+     314.7
+    ],
+    "weight": 0.915,
+    "delta": [
+     -0.57,
+     -2.56
+    ]
+   },
+   {
+    "name": "Column base 6",
+    "point": [
+     3.81,
+     0,
+     5.445
+    ],
+    "observation": [
+     632.5,
+     600.6
+    ],
+    "weight": 0.89,
+    "delta": [
+     -0.92,
+     0.14
+    ]
+   },
+   {
+    "name": "Abacus 6",
+    "point": [
+     3.81,
+     0,
+     14.595
+    ],
+    "observation": [
+     632.5,
+     314.7
+    ],
+    "weight": 0.915,
+    "delta": [
+     -0.92,
+     -2.66
+    ]
+   },
+   {
+    "name": "Column base 7",
+    "point": [
+     6.35,
+     0,
+     5.445
+    ],
+    "observation": [
+     712,
+     600.6
+    ],
+    "weight": 0.89,
+    "delta": [
+     -0.22,
+     0.13
+    ]
+   },
+   {
+    "name": "Abacus 7",
+    "point": [
+     6.35,
+     0,
+     14.595
+    ],
+    "observation": [
+     712,
+     314.7
+    ],
+    "weight": 0.915,
+    "delta": [
+     -0.22,
+     -2.76
+    ]
+   },
+   {
+    "name": "Column base 8",
+    "point": [
+     8.89,
+     0,
+     5.445
+    ],
+    "observation": [
+     792,
+     600.6
+    ],
+    "weight": 0.89,
+    "delta": [
+     0.03,
+     0.11
+    ]
+   },
+   {
+    "name": "Abacus 8",
+    "point": [
+     8.89,
+     0,
+     14.595
+    ],
+    "observation": [
+     792,
+     314.7
+    ],
+    "weight": 0.915,
+    "delta": [
+     0.03,
+     -2.85
+    ]
+   },
+   {
+    "name": "Column base 9",
+    "point": [
+     11.43,
+     0,
+     5.445
+    ],
+    "observation": [
+     873,
+     600.6
+    ],
+    "weight": 0.89,
+    "delta": [
+     -0.69,
+     0.1
+    ]
+   },
+   {
+    "name": "Abacus 9",
+    "point": [
+     11.43,
+     0,
+     14.595
+    ],
+    "observation": [
+     873,
+     314.7
+    ],
+    "weight": 0.915,
+    "delta": [
+     -0.69,
+     -2.95
+    ]
+   },
+   {
+    "name": "Hanging head 0",
+    "point": [
+     -10.16,
+     0.155,
+     12.953
+    ],
+    "observation": [
+     190.6,
+     363.85
+    ],
+    "weight": 0.819,
+    "delta": [
+     1.78,
+     1.42
+    ]
+   },
+   {
+    "name": "Hanging hem 0",
+    "point": [
+     -10.16,
+     0.155,
+     8.862
+    ],
+    "observation": [
+     190.6,
+     492.14
+    ],
+    "weight": 0.837,
+    "delta": [
+     1.78,
+     1.59
+    ]
+   },
+   {
+    "name": "Hanging head 1",
+    "point": [
+     -7.62,
+     0.155,
+     12.953
+    ],
+    "observation": [
+     271.0,
+     363.85
+    ],
+    "weight": 0.819,
+    "delta": [
+     1.07,
+     1.34
+    ]
+   },
+   {
+    "name": "Hanging hem 1",
+    "point": [
+     -7.62,
+     0.155,
+     8.862
+    ],
+    "observation": [
+     271.0,
+     492.14
+    ],
+    "weight": 0.837,
+    "delta": [
+     1.07,
+     1.54
+    ]
+   },
+   {
+    "name": "Hanging head 2",
+    "point": [
+     -5.08,
+     0.155,
+     12.953
+    ],
+    "observation": [
+     351.0,
+     363.85
+    ],
+    "weight": 0.819,
+    "delta": [
+     0.8,
+     1.25
+    ]
+   },
+   {
+    "name": "Hanging hem 2",
+    "point": [
+     -5.08,
+     0.155,
+     8.862
+    ],
+    "observation": [
+     351.0,
+     492.14
+    ],
+    "weight": 0.837,
+    "delta": [
+     0.8,
+     1.49
+    ]
+   },
+   {
+    "name": "Hanging head 3",
+    "point": [
+     -2.54,
+     0.155,
+     12.953
+    ],
+    "observation": [
+     431.0,
+     363.85
+    ],
+    "weight": 0.819,
+    "delta": [
+     0.58,
+     1.17
+    ]
+   },
+   {
+    "name": "Hanging hem 3",
+    "point": [
+     -2.54,
+     0.155,
+     8.862
+    ],
+    "observation": [
+     431.0,
+     492.14
+    ],
+    "weight": 0.837,
+    "delta": [
+     0.58,
+     1.45
+    ]
+   },
+   {
+    "name": "Hanging head 4",
+    "point": [
+     0.0,
+     0.155,
+     12.953
+    ],
+    "observation": [
+     511.3,
+     363.85
+    ],
+    "weight": 0.819,
+    "delta": [
+     0.1,
+     1.09
+    ]
+   },
+   {
+    "name": "Hanging hem 4",
+    "point": [
+     0.0,
+     0.155,
+     8.862
+    ],
+    "observation": [
+     511.3,
+     492.14
+    ],
+    "weight": 0.837,
+    "delta": [
+     0.1,
+     1.4
+    ]
+   },
+   {
+    "name": "Hanging head 5",
+    "point": [
+     2.54,
+     0.155,
+     12.953
+    ],
+    "observation": [
+     591.0,
+     363.85
+    ],
+    "weight": 0.819,
+    "delta": [
+     0.27,
+     1.0
+    ]
+   },
+   {
+    "name": "Hanging hem 5",
+    "point": [
+     2.54,
+     0.155,
+     8.862
+    ],
+    "observation": [
+     591.0,
+     492.14
+    ],
+    "weight": 0.837,
+    "delta": [
+     0.27,
+     1.35
+    ]
+   },
+   {
+    "name": "Hanging head 6",
+    "point": [
+     5.08,
+     0.155,
+     12.953
+    ],
+    "observation": [
+     671.2,
+     363.85
+    ],
+    "weight": 0.819,
+    "delta": [
+     -0.02,
+     0.92
+    ]
+   },
+   {
+    "name": "Hanging hem 6",
+    "point": [
+     5.08,
+     0.155,
+     8.862
+    ],
+    "observation": [
+     671.2,
+     492.14
+    ],
+    "weight": 0.837,
+    "delta": [
+     -0.02,
+     1.31
+    ]
+   },
+   {
+    "name": "Hanging head 7",
+    "point": [
+     7.62,
+     0.155,
+     12.953
+    ],
+    "observation": [
+     751.3,
+     363.85
+    ],
+    "weight": 0.819,
+    "delta": [
+     -0.16,
+     0.84
+    ]
+   },
+   {
+    "name": "Hanging hem 7",
+    "point": [
+     7.62,
+     0.155,
+     8.862
+    ],
+    "observation": [
+     751.3,
+     492.14
+    ],
+    "weight": 0.837,
+    "delta": [
+     -0.16,
+     1.26
+    ]
+   },
+   {
+    "name": "Hanging head 8",
+    "point": [
+     10.16,
+     0.155,
+     12.953
+    ],
+    "observation": [
+     831.9,
+     363.85
+    ],
+    "weight": 0.819,
+    "delta": [
+     -0.76,
+     0.75
+    ]
+   },
+   {
+    "name": "Hanging hem 8",
+    "point": [
+     10.16,
+     0.155,
+     8.862
+    ],
+    "observation": [
+     831.9,
+     492.14
+    ],
+    "weight": 0.837,
+    "delta": [
+     -0.76,
+     1.21
+    ]
+   },
+   {
+    "name": "Pediment crest",
+    "point": [
+     0,
+     -1.045,
+     19.438
+    ],
+    "observation": [
+     511.14,
+     155.211
+    ],
+    "weight": 0.97,
+    "delta": [
+     0.04,
+     -7.02
+    ]
+   },
+   {
+    "name": "Drip left",
+    "point": [
+     -12.55,
+     -1.118,
+     16.688
+    ],
+    "observation": [
+     110.0,
+     237.0
+    ],
+    "weight": 0.8,
+    "delta": [
+     -3.62,
+     -0.18
+    ]
+   },
+   {
+    "name": "Drip right",
+    "point": [
+     12.55,
+     -1.118,
+     16.688
+    ],
+    "observation": [
+     914.0,
+     237.0
+    ],
+    "weight": 0.8,
+    "delta": [
+     3.12,
+     -1.4
+    ]
+   },
+   {
+    "name": "Pine cone",
+    "point": [
+     0,
+     15.5,
+     31.06
+    ],
+    "observation": [
+     514,
+     6.0
+    ],
+    "weight": 0.8,
+    "delta": [
+     -0.52,
+     0.32
+    ]
+   },
+   {
+    "name": "Lantern ring",
+    "point": [
+     0,
+     15.5,
+     27.36
+    ],
+    "observation": [
+     514.0,
+     87.0
+    ],
+    "weight": 0.83,
+    "delta": [
+     -0.52,
+     7.24
+    ]
+   },
+   {
+    "name": "Statue 1",
+    "point": [
+     -6.425,
+     -4.343,
+     5.061
+    ],
+    "observation": [
+     281.0,
+     609.0
+    ],
+    "weight": 0.56,
+    "delta": [
+     6.6,
+     -0.68
+    ]
+   },
+   {
+    "name": "Statue 2",
+    "point": [
+     6.425,
+     -4.343,
+     5.061
+    ],
+    "observation": [
+     738.0,
+     609.0
+    ],
+    "weight": 0.56,
+    "delta": [
+     -4.23,
+     -0.76
+    ]
+   },
+   {
+    "name": "West rail",
+    "point": [
+     -5.75,
+     -8.12,
+     4.64
+    ],
+    "observation": [
+     285.6,
+     618.0
+    ],
+    "weight": 0.63,
+    "delta": [
+     5.31,
+     1.5
+    ]
+   },
+   {
+    "name": "East rail",
+    "point": [
+     5.75,
+     -8.12,
+     4.64
+    ],
+    "observation": [
+     736.0,
+     618.0
+    ],
+    "weight": 0.63,
+    "delta": [
+     -7.36,
+     1.44
+    ]
+   },
+   {
+    "name": "Opal sphere",
+    "point": [
+     6.54,
+     -8.69,
+     5.19
+    ],
+    "observation": [
+     775.0,
+     590.0
+    ],
+    "weight": 0.57,
+    "delta": [
+     -12.72,
+     7.6
+    ]
+   },
+   {
+    "name": "Opal sphere",
+    "point": [
+     -6.54,
+     -8.69,
+     5.19
+    ],
+    "observation": [
+     236.0,
+     590.0
+    ],
+    "weight": 0.57,
+    "delta": [
+     21.07,
+     7.71
+    ]
+   }
+  ]
+ },
+ {
+  "file": "007",
+  "eye": [
+   26.550592266375467,
+   -20.51553505588371,
+   1.9017943005910676
+  ],
+  "target": [
+   17.886578677940914,
+   -15.522052449583631,
+   1.9017943005910676
+  ],
+  "lens": 17.108456087935995,
+  "sy": -0.021998883461573488,
+  "horizontal_fov": 92.90931207196807,
+  "view": [
+   1024,
+   683
+  ],
+  "median_residual_pixels": 5.58,
+  "rms_residual_pixels": 9.78,
+  "landmarks": [
+   {
+    "name": "Abacus 0",
+    "point": [
+     -11.43,
+     0,
+     14.595
+    ],
+    "observation": [
+     497,
+     181
+    ],
+    "weight": 0.9,
+    "delta": [
+     1.57,
+     -5.18
+    ]
+   },
+   {
+    "name": "Base 0",
+    "point": [
+     -11.43,
+     0,
+     5.445
+    ],
+    "observation": [
+     497,
+     279
+    ],
+    "weight": 0.88,
+    "delta": [
+     1.57,
+     0.01
+    ]
+   },
+   {
+    "name": "Abacus 1",
+    "point": [
+     -8.89,
+     0,
+     14.595
+    ],
+    "observation": [
+     512,
+     174
+    ],
+    "weight": 0.9,
+    "delta": [
+     0.92,
+     -5.87
+    ]
+   },
+   {
+    "name": "Base 1",
+    "point": [
+     -8.89,
+     0,
+     5.445
+    ],
+    "observation": [
+     512,
+     276
+    ],
+    "weight": 0.88,
+    "delta": [
+     0.92,
+     0.87
+    ]
+   },
+   {
+    "name": "Abacus 2",
+    "point": [
+     -6.35,
+     0,
+     14.595
+    ],
+    "observation": [
+     527,
+     165
+    ],
+    "weight": 0.9,
+    "delta": [
+     1.9,
+     -5.44
+    ]
+   },
+   {
+    "name": "Base 2",
+    "point": [
+     -6.35,
+     0,
+     5.445
+    ],
+    "observation": [
+     527,
+     272
+    ],
+    "weight": 0.88,
+    "delta": [
+     1.9,
+     2.48
+    ]
+   },
+   {
+    "name": "Abacus 3",
+    "point": [
+     -3.81,
+     0,
+     14.595
+    ],
+    "observation": [
+     547,
+     154
+    ],
+    "weight": 0.9,
+    "delta": [
+     -0.19,
+     -4.03
+    ]
+   },
+   {
+    "name": "Base 3",
+    "point": [
+     -3.81,
+     0,
+     5.445
+    ],
+    "observation": [
+     547,
+     268
+    ],
+    "weight": 0.88,
+    "delta": [
+     -0.19,
+     3.8
+    ]
+   },
+   {
+    "name": "Abacus 4",
+    "point": [
+     -1.27,
+     0,
+     14.595
+    ],
+    "observation": [
+     567,
+     141
+    ],
+    "weight": 0.9,
+    "delta": [
+     0.01,
+     -1.86
+    ]
+   },
+   {
+    "name": "Base 4",
+    "point": [
+     -1.27,
+     0,
+     5.445
+    ],
+    "observation": [
+     567,
+     264
+    ],
+    "weight": 0.88,
+    "delta": [
+     0.01,
+     4.77
+    ]
+   },
+   {
+    "name": "Abacus 5",
+    "point": [
+     1.27,
+     0,
+     14.595
+    ],
+    "observation": [
+     589,
+     127
+    ],
+    "weight": 0.9,
+    "delta": [
+     0.97,
+     -0.17
+    ]
+   },
+   {
+    "name": "Base 5",
+    "point": [
+     1.27,
+     0,
+     5.445
+    ],
+    "observation": [
+     589,
+     261
+    ],
+    "weight": 0.88,
+    "delta": [
+     0.97,
+     4.34
+    ]
+   },
+   {
+    "name": "Abacus 6",
+    "point": [
+     3.81,
+     0,
+     14.595
+    ],
+    "observation": [
+     616,
+     114
+    ],
+    "weight": 0.9,
+    "delta": [
+     0.31,
+     -1.29
+    ]
+   },
+   {
+    "name": "Base 6",
+    "point": [
+     3.81,
+     0,
+     5.445
+    ],
+    "observation": [
+     616,
+     255
+    ],
+    "weight": 0.88,
+    "delta": [
+     0.31,
+     6.4
+    ]
+   },
+   {
+    "name": "Abacus 7",
+    "point": [
+     6.35,
+     0,
+     14.595
+    ],
+    "observation": [
+     649,
+     94
+    ],
+    "weight": 0.9,
+    "delta": [
+     -2.17,
+     2.35
+    ]
+   },
+   {
+    "name": "Base 7",
+    "point": [
+     6.35,
+     0,
+     5.445
+    ],
+    "observation": [
+     649,
+     251
+    ],
+    "weight": 0.88,
+    "delta": [
+     -2.17,
+     5.83
+    ]
+   },
+   {
+    "name": "Abacus 8",
+    "point": [
+     8.89,
+     0,
+     14.595
+    ],
+    "observation": [
+     684,
+     74
+    ],
+    "weight": 0.9,
+    "delta": [
+     -1.39,
+     3.17
+    ]
+   },
+   {
+    "name": "Base 8",
+    "point": [
+     8.89,
+     0,
+     5.445
+    ],
+    "observation": [
+     684,
+     247
+    ],
+    "weight": 0.88,
+    "delta": [
+     -1.39,
+     4.48
+    ]
+   },
+   {
+    "name": "Abacus 9",
+    "point": [
+     11.43,
+     0,
+     14.595
+    ],
+    "observation": [
+     727,
+     50
+    ],
+    "weight": 0.9,
+    "delta": [
+     -1.87,
+     4.37
+    ]
+   },
+   {
+    "name": "Base 9",
+    "point": [
+     11.43,
+     0,
+     5.445
+    ],
+    "observation": [
+     727,
+     235
+    ],
+    "weight": 0.88,
+    "delta": [
+     -1.87,
+     10.11
+    ]
+   },
+   {
+    "name": "Return",
+    "point": [
+     11.43,
+     2.54,
+     14.595
+    ],
+    "observation": [
+     763.0,
+     58.0
+    ],
+    "weight": 0.74,
+    "delta": [
+     -5.34,
+     10.01
+    ]
+   },
+   {
+    "name": "Drip",
+    "point": [
+     12.55,
+     -1.118,
+     16.688
+    ],
+    "observation": [
+     729.0,
+     7.0
+    ],
+    "weight": 0.95,
+    "delta": [
+     1.93,
+     -17.85
+    ]
+   },
+   {
+    "name": "Scraper",
+    "point": [
+     6.54,
+     -10.084,
+     0.618
+    ],
+    "observation": [
+     504.0,
+     348.0
+    ],
+    "weight": 0.88,
+    "delta": [
+     -12.6,
+     -1.32
+    ]
+   },
+   {
+    "name": "Opal sphere",
+    "point": [
+     6.54,
+     -8.69,
+     5.18
+    ],
+    "observation": [
+     533.0,
+     255.0
+    ],
+    "weight": 0.89,
+    "delta": [
+     -15.69,
+     -4.67
+    ]
+   },
+   {
+    "name": "Near cheek",
+    "point": [
+     12.74,
+     -10.084,
+     0.618
+    ],
+    "observation": [
+     548.0,
+     349.0
+    ],
+    "weight": 0.86,
+    "delta": [
+     24.68,
+     6.35
+    ]
+   },
+   {
+    "name": "Statue",
+    "point": [
+     6.425,
+     -4.343,
+     6.91
+    ],
+    "observation": [
+     581.0,
+     234.0
+    ],
+    "weight": 0.84,
+    "delta": [
+     6.58,
+     -10.56
+    ]
+   },
+   {
+    "name": "Corner 1",
+    "point": [
+     7.59,
+     -10.07,
+     3.63
+    ],
+    "observation": [
+     508.0,
+     287.5
+    ],
+    "weight": 0.81,
+    "delta": [
+     -5.4,
+     -7.38
+    ]
+   },
+   {
+    "name": "Corner 2",
+    "point": [
+     13.79,
+     -10.07,
+     3.63
+    ],
+    "observation": [
+     591.0,
+     276.0
+    ],
+    "weight": 0.81,
+    "delta": [
+     1.09,
+     -8.71
+    ]
+   },
+   {
+    "name": "U",
+    "point": [
+     -3.758,
+     -10.62,
+     1.295
+    ],
+    "observation": [
+     389.0,
+     336.0
+    ],
+    "weight": 0.51,
+    "delta": [
+     20.67,
+     -7.56
+    ]
+   },
+   {
+    "name": "Year",
+    "point": [
+     3.602,
+     -10.62,
+     0.65
+    ],
+    "observation": [
+     446.0,
+     346.0
+    ],
+    "weight": 0.69,
+    "delta": [
+     9.43,
+     -2.49
+    ]
+   }
+  ]
+ },
+ {
+  "file": "011",
+  "eye": [
+   -8.375622667232745,
+   -14.902465466767131,
+   1.2689797419845408
+  ],
+  "target": [
+   0.1953077701690411,
+   -9.750849076038916,
+   1.2689797419845408
+  ],
+  "lens": 52.553599434105244,
+  "sy": 0.040063833677951986,
+  "horizontal_fov": 37.813429451186835,
+  "view": [
+   1024,
+   683
+  ],
+  "median_residual_pixels": 22.29,
+  "rms_residual_pixels": 91.83,
+  "landmarks": [
+   {
+    "name": "U left top",
+    "point": [
+     -3.758,
+     -10.62,
+     1.294
+    ],
+    "observation": [
+     198,
+     378
+    ],
+    "weight": 1.2,
+    "delta": [
+     0.75,
+     -1.54
+    ]
+   },
+   {
+    "name": "U left shoulder",
+    "point": [
+     -3.758,
+     -10.62,
+     0.602
+    ],
+    "observation": [
+     198,
+     522
+    ],
+    "weight": 1.0,
+    "delta": [
+     0.75,
+     22.28
+    ]
+   },
+   {
+    "name": "U base",
+    "point": [
+     -3.205,
+     -10.62,
+     0.064
+    ],
+    "observation": [
+     287,
+     622
+    ],
+    "weight": 1.0,
+    "delta": [
+     -1.73,
+     31.89
+    ]
+   },
+   {
+    "name": "U right top",
+    "point": [
+     -2.66,
+     -10.62,
+     1.295
+    ],
+    "observation": [
+     356,
+     378
+    ],
+    "weight": 1.0,
+    "delta": [
+     3.25,
+     -0.95
+    ]
+   },
+   {
+    "name": "L left top",
+    "point": [
+     -1.56,
+     -10.62,
+     1.293
+    ],
+    "observation": [
+     486,
+     380
+    ],
+    "weight": 0.83,
+    "delta": [
+     -3.59,
+     -1.94
+    ]
+   },
+   {
+    "name": "Crest left top",
+    "point": [
+     -0.892,
+     -10.62,
+     1.293
+    ],
+    "observation": [
+     558,
+     380
+    ],
+    "weight": 1.0,
+    "delta": [
+     -13.95,
+     -1.64
+    ]
+   },
+   {
+    "name": "Crest right top",
+    "point": [
+     0.335,
+     -10.62,
+     1.293
+    ],
+    "observation": [
+     652,
+     382
+    ],
+    "weight": 1.0,
+    "delta": [
+     -13.74,
+     -3.19
+    ]
+   },
+   {
+    "name": "Crest right foot",
+    "point": [
+     0.335,
+     -10.62,
+     0.064
+    ],
+    "observation": [
+     652,
+     560
+    ],
+    "weight": 0.8,
+    "delta": [
+     -13.74,
+     8.76
+    ]
+   },
+   {
+    "name": "First zero base",
+    "point": [
+     1.756,
+     -10.62,
+     0.064
+    ],
+    "observation": [
+     741,
+     538
+    ],
+    "weight": 0.91,
+    "delta": [
+     -16.38,
+     9.93
+    ]
+   },
+   {
+    "name": "Second zero base",
+    "point": [
+     2.988,
+     -10.62,
+     0.064
+    ],
+    "observation": [
+     808,
+     533
+    ],
+    "weight": 0.9,
+    "delta": [
+     -22.75,
+     0.31
+    ]
+   },
+   {
+    "name": "Right edge",
+    "point": [
+     3.602,
+     -10.62,
+     0.678
+    ],
+    "observation": [
+     830,
+     462
+    ],
+    "weight": 0.92,
+    "delta": [
+     -18.37,
+     -8.64
+    ]
+   },
+   {
+    "name": "Memorial",
+    "point": [
+     0.0,
+     -9.183,
+     2.563
+    ],
+    "observation": [
+     245.0,
+     201.0
+    ],
+    "weight": 0.84,
+    "delta": [
+     180.29,
+     -9.52
+    ]
+   },
+   {
+    "name": "Memorial right top",
+    "point": [
+     2.073,
+     -9.183,
+     2.686
+    ],
+    "observation": [
+     391,
+     214
+    ],
+    "weight": 0.88,
+    "delta": [
+     181.36,
+     -9.45
+    ]
+   },
+   {
+    "name": "Memorial left top",
+    "point": [
+     -2.073,
+     -9.183,
+     2.686
+    ],
+    "observation": [
+     62,
+     138
+    ],
+    "weight": 0.94,
+    "delta": [
+     153.61,
+     -9.21
+    ]
+   },
+   {
+    "name": "Memorial joint left",
+    "point": [
+     -2.073,
+     -9.183,
+     2.052
+    ],
+    "observation": [
+     62,
+     250
+    ],
+    "weight": 0.8,
+    "delta": [
+     153.61,
+     -7.68
+    ]
+   },
+   {
+    "name": "Memorial joint right",
+    "point": [
+     2.073,
+     -9.183,
+     2.052
+    ],
+    "observation": [
+     391,
+     284
+    ],
+    "weight": 0.8,
+    "delta": [
+     181.36,
+     0.18
+    ]
+   },
+   {
+    "name": "Opal sphere",
+    "point": [
+     6.54,
+     -8.69,
+     5.18
+    ],
+    "observation": [
+     633,
+     16
+    ],
+    "weight": 0.71,
+    "delta": [
+     99.64,
+     0.77
+    ]
+   },
+   {
+    "name": "Scraper",
+    "point": [
+     6.54,
+     -10.084,
+     0.618
+    ],
+    "observation": [
+     871,
+     435
+    ],
+    "weight": 0.9,
+    "delta": [
+     -10.99,
+     11.27
+    ]
+   },
+   {
+    "name": "Far scraper",
+    "point": [
+     12.74,
+     -10.084,
+     0.618
+    ],
+    "observation": [
+     978,
+     418
+    ],
+    "weight": 0.83,
+    "delta": [
+     24.15,
+     11.81
+    ]
+   }
+  ]
+ }
+]

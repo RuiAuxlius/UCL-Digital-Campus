@@ -1,0 +1,312 @@
+{
+  "description": "Before bevel, new geometry only. Distances clipped to 0.502 m. Original camera and replacement viewpoints. No room inventory or public access certification.",
+  "frames_total": 16751,
+  "camera": {
+    "740": 0.502,
+    "741": 0.502,
+    "742": 0.502,
+    "743": 0.502,
+    "744": 0.502,
+    "745": 0.384,
+    "746": 0.502,
+    "747": 0.502,
+    "748": 0.443,
+    "749": 0.502,
+    "750": 0.413,
+    "751": 0.502,
+    "757": 0.502,
+    "758": 0.502,
+    "759": 0.502,
+    "760": 0.502,
+    "761": 0.502,
+    "752": 0.502,
+    "753": 0.502,
+    "754": 0.502,
+    "755": 0.502,
+    "756": 0.502,
+    "762": 0.502,
+    "2320": 0.502,
+    "2321": 0.502,
+    "2322": 0.502,
+    "2323": 0.502,
+    "2324": 0.502,
+    "2325": 0.502,
+    "2326": 0.502,
+    "2327": 0.502,
+    "2328": 0.502
+  },
+  "routes": {
+    "20 Maple Street • steps to the reception desk": {
+      "frames": 447,
+      "min": 0.3547,
+      "below_299mm": {}
+    },
+    "London Block • reception to the games room": {
+      "frames": 718,
+      "min": 0.3487,
+      "below_299mm": {}
+    },
+    "Ramsay Hall • down to the dining hall": {
+      "frames": 420,
+      "min": 0.3175,
+      "below_299mm": {}
+    },
+    "London Block • from Maple Street to a study bedroom": {
+      "frames": 870,
+      "min": 0.3247,
+      "below_299mm": {}
+    },
+    "Ramsay Hall • shared kitchen": {
+      "frames": 152,
+      "min": 0.444,
+      "below_299mm": {}
+    },
+    "Ian Baker House • the courtyard and library": {
+      "frames": 930,
+      "min": 0.3547,
+      "below_299mm": {}
+    },
+    "Ramsay Hall • computer study": {
+      "frames": 226,
+      "min": 0.502,
+      "below_299mm": {}
+    },
+    "Ramsay Hall • the music room": {
+      "frames": 691,
+      "min": 0.3546,
+      "below_299mm": {}
+    },
+    "Hertford Place • the old quadrangle": {
+      "frames": 982,
+      "min": 0.502,
+      "below_299mm": {}
+    },
+    "University Street • Grant Museum to 20 Maple Street": {
+      "frames": 6504,
+      "min": 0.3542,
+      "below_299mm": {}
+    },
+    "Maple Street • The Court to Ramsay Hall": {
+      "frames": 2514,
+      "min": 0.3544,
+      "below_299mm": {}
+    },
+    "Fitzroy Street • the hostel and the corner block": {
+      "frames": 2297,
+      "min": 0.3543,
+      "below_299mm": {}
+    }
+  },
+  "faces_unique": 84529,
+  "triangles_with_instances": 319300,
+  "zero_area": [],
+  "instances": 710,
+  "prototypes": 12,
+  "batches": 449,
+  "materials_used": 76,
+  "lights": 19,
+  "new_views": [
+    [
+      2320,
+      "Whitfield and Maple",
+      [
+        47.488,
+        -16.147,
+        12.937
+      ],
+      [
+        26.065,
+        4.854,
+        12.17
+      ],
+      21.0
+    ],
+    [
+      2321,
+      "Maple Street",
+      [
+        -10.71,
+        -12.235,
+        1.705
+      ],
+      [
+        -16.007,
+        0.06,
+        7.575
+      ],
+      17.5
+    ],
+    [
+      2322,
+      "Ramsay Hall entrance",
+      [
+        -4.617,
+        -6.378,
+        1.658
+      ],
+      [
+        -4.772,
+        0.38,
+        2.195
+      ],
+      21.0
+    ],
+    [
+      2323,
+      "Entrance passage",
+      [
+        -4.851,
+        0.167,
+        2.517
+      ],
+      [
+        -4.657,
+        8.967,
+        2.298
+      ],
+      21.8
+    ],
+    [
+      2324,
+      "Reception entrance",
+      [
+        -6.243,
+        12.917,
+        2.567
+      ],
+      [
+        -8.834,
+        10.258,
+        2.368
+      ],
+      18.9
+    ],
+    [
+      2325,
+      "London reception",
+      [
+        -8.116,
+        8.367,
+        2.491
+      ],
+      [
+        -9.971,
+        4.437,
+        2.31
+      ],
+      21.9
+    ],
+    [
+      2326,
+      "Courtyard stair",
+      [
+        -16.288,
+        11.762,
+        4.184
+      ],
+      [
+        -12.707,
+        11.701,
+        5.17
+      ],
+      19.7
+    ],
+    [
+      2327,
+      "First floor passage",
+      [
+        -14.213,
+        5.146,
+        5.859
+      ],
+      [
+        -16.292,
+        8.775,
+        5.596
+      ],
+      20.65
+    ],
+    [
+      2328,
+      "Lower landing",
+      [
+        -13.977,
+        5.259,
+        2.373
+      ],
+      [
+        -14.434,
+        9.537,
+        0.684
+      ],
+      18.8
+    ]
+  ],
+  "existing_views_reframed": {
+    "742": [
+      [
+        -4.135,
+        -6.916,
+        1.69
+      ],
+      [
+        -4.694,
+        0.309,
+        2.135
+      ],
+      20.7
+    ],
+    "744": [
+      [
+        -44.128,
+        -8.313,
+        1.634
+      ],
+      [
+        -30.89,
+        7.449,
+        7.918
+      ],
+      17.6
+    ],
+    "749": [
+      [
+        -11.976,
+        12.747,
+        2.611
+      ],
+      [
+        -16.52,
+        12.189,
+        3.944
+      ],
+      18.8
+    ],
+    "752": [
+      [
+        -8.164,
+        14.057,
+        2.568
+      ],
+      [
+        1.629,
+        23.111,
+        8.792
+      ],
+      16.42
+    ],
+    "757": [
+      [
+        44.089,
+        -12.386,
+        10.376
+      ],
+      [
+        26.341,
+        3.747,
+        10.281
+      ],
+      18.65
+    ]
+  }
+}

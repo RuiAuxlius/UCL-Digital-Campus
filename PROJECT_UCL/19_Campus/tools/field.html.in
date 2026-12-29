@@ -1,0 +1,46 @@
+<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: blob:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Fieldbook · UCL 现场机位</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#182f2b;background:#f2f0e9;font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;--rust:#924024;--rule:1px solid #c2c7ba}main,header,footer{width:min(92vw,1344px);margin:auto}header{display:flex;align-items:center;justify-content:space-between;padding:1.4rem 0;border-bottom:var(--rule);gap:1rem}
+small,.tag,#idx,output{font-weight:600;font-size:11px;letter-spacing:.12em}#idx,.tag{color:var(--rust)}.title{display:flex;align-items:center;gap:1.1rem;justify-content:space-between;margin:1.5rem 0}h1{margin:0;font:clamp(30px,4vw,58px)/1.05 Georgia,serif;letter-spacing:-.04em}select,button,.choose,a{font:inherit;border-radius:3px;color:inherit;border:1px solid #b8beae;background:transparent;padding:.53rem .74rem;cursor:pointer;text-decoration:none}select{width:min(35vw,340px);max-width:100%;text-overflow:ellipsis}button:hover{background:#e2e4d8}main{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,24%);gap:0 3vw}.title{grid-column:1/-1}
+#scene{position:relative;overflow:hidden;aspect-ratio:16/9;background:#143927;cursor:default}#scene img,#local{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;user-select:none;-webkit-user-drag:none;pointer-events:none}.attached #scene{touch-action:none;cursor:move}#split{position:absolute;top:0;bottom:0;width:2px;background:white;box-shadow:0 0 4px #0009}#scene span{position:absolute;bottom:10px;left:10px;color:white;background:#13281dd6;padding:4px 9px;font-size:12px;border-radius:2px}#scene span:last-child{left:auto;right:10px}.refOnly{display:none}.attached .refOnly{display:block}
+#code{font-size:13px;color:var(--rust);font-variant-numeric:tabular-nums}h2{font-weight:550;font-size:20px;line-height:1.3;margin:.5rem 0}p{margin:.6rem 0}#how{min-height:4.7em}aside{min-width:0;align-self:start}section{min-width:0}
+.nav{display:flex;gap:8px;justify-content:space-between;align-items:center;padding:.8rem 0;border-bottom:var(--rule)}.choose{background:#1b3e35;color:white;border:none;display:inline-block;text-align:center;position:relative}#input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}.choose:focus-within{outline:2px solid #995032}
+.controls{font-size:14px;padding:.8rem 0;border-top:var(--rule)}input[type=range]{accent-color:#a34c2a;width:100%;margin:8px 0;cursor:ew-resize}.row{display:flex;align-items:center;justify-content:space-between;gap:.6rem}textarea{display:block;resize:vertical;color:inherit;font:inherit;margin:.5rem 0;width:100%;border:var(--rule);padding:.65rem;background:#fff9}#remove{font-size:13px;padding:.4rem .63rem}
+#help,footer,p.fine{color:#52655a;font-size:13px}#help{margin-top:.68rem}#save{margin-top:.6rem}footer{border-top:var(--rule);margin-top:2.15rem;padding:1.2rem 0 2rem;display:flex;gap:1.2rem;justify-content:space-between}footer div{max-width:62em}
+@media(max-width:860px){main{display:block}header{padding:.78rem 0}.title{margin:.95rem 0;flex-direction:column;align-items:stretch;gap:.75rem}select{width:100%}.nav{padding:.55rem 0}aside{margin-top:1rem}#how{min-height:0}footer{display:block;margin-top:1.4rem}footer div{margin-bottom:.6rem}small{font-size:10px}.tag{letter-spacing:.05em}h1{font-size:34px}button,select,.choose,textarea{font-size:16px}}
+</style></head><body>
+<header><small>UCL　 /　 FIELD NOTES</small><span class="tag">建筑复核　·　离线版</span></header>
+<main><div class="title"><h1 id="name"></h1><select id="sites" aria-label="切换现场机位"></select></div>
+<section><div id="scene"><img id="model" alt="三维模型机位"><div class="refOnly" id="local"><img id="ref" alt="本机选取的照片"></div><div class="refOnly" id="split"></div><span>模型</span><span class="refOnly">现场照片</span></div>
+<div class="refOnly"><label class="row" for="ratio">左右对照<input id="ratio" type="range" min="0" max="100" value="50" style="width:72%"></label><label class="row" for="zoom">照片缩放<input id="zoom" type="range" min="80" max="240" value="100" style="width:58%"><output id="mag">100%</output></label><div class="row"><span class="fine">拖动照片对齐窗框或柱脚</span><button id="reset">复位</button></div></div>
+<div class="nav"><button id="prev">← 上一处</button><span id="idx"></span><button id="next">下一处 →</button></div>
+<p id="help">允许拍摄时，横向取景，让近处和远处各有一条清楚的边线。切换机位后照片会从页面移除，文字记录会保留到本页关闭。</p></section>
+<aside><div id="code"></div><h2>现场看哪里</h2><p id="how"></p>
+<div class="controls"><div class="row"><label class="choose">选本机照片<input id="input" type="file" accept="image/jpeg,image/png,image/webp,image/heic,image/avif"></label><button class="refOnly" id="remove">移除照片</button></div>
+<p id="privacy" class="fine">照片仅在本页临时显示，页面没有联网功能。原图保持不变。</p></div>
+<label for="note">现场记录</label><textarea id="note" rows="3" placeholder="例如，平台多一级，窗外有一段矮墙"></textarea>
+<button id="save">导出全部文字记录 ↓</button><p id="msg" role="status" class="fine"></p></aside></main>
+<footer><div>这是 21 个模型视角的复核卡。现场通行和拍摄请遵守场馆规定，避开人脸、屏幕、证件和私人物品。相似的构图有助于判断相对关系，无法据此直接测量尺寸。分享时只需复制这份 HTML 文件，用支持脚本的浏览器打开。</div><div>独立重建研究<br>© OpenStreetMap contributors · ODbL<br>Poly Haven · CC0</div></footer>
+<script>
+const shots=/*SAMPLES*/,elt=id=>document.getElementById(id),padded=n=>String(n).padStart(2,'0'),notes=shots.map(()=>''),view=elt('scene');
+let current=0,source='',dx=0,dy=0,drag=null;
+function show(){const n=elt('ratio').value+'%';elt('local').style.clipPath='inset(0 0 0 '+n+')';elt('split').style.left=n;
+elt('ref').style.transform='translate('+dx+'px,'+dy+'px) scale('+elt('zoom').value/100+')';elt('mag').textContent=elt('zoom').value+'%'}
+function clearPhoto(){if(source)URL.revokeObjectURL(source);source='';elt('ref').removeAttribute('src');document.body.classList.remove('attached');elt('input').value='';drag=null;reset()}
+function reset(){elt('ratio').value=50;elt('zoom').value=100;dx=dy=0;show()}
+function choose(i){clearPhoto();current=(i+shots.length)%shots.length;const s=shots[current];elt('name').textContent=s.name;elt('model').src=s.img;elt('model').alt=s.name+' 模型';elt('idx').textContent=padded(current+1)+' / '+shots.length;elt('code').textContent=s.site+'　 ·　'+s.code;elt('how').textContent=s.tips;elt('sites').value=current;elt('note').value=notes[current];elt('msg').textContent=''}
+shots.forEach((s,i)=>elt('sites').add(new Option(padded(i+1)+'　'+s.name,i)));
+elt('sites').onchange=e=>choose(+e.target.value);elt('prev').onclick=()=>choose(current-1);elt('next').onclick=()=>choose(current+1);
+elt('input').onchange=e=>{let file=e.target.files[0];if(!file)return;clearPhoto();const u=URL.createObjectURL(file);source=u;let test=new Image();
+test.onload=()=>{if(source!==u)return;elt('ref').src=u;document.body.classList.add('attached');elt('msg').textContent='';show()};
+test.onerror=()=>{if(source===u){clearPhoto();elt('msg').textContent='浏览器无法显示该格式，请尝试 JPEG 或 PNG。'}};test.src=u};
+elt('ratio').oninput=elt('zoom').oninput=show;elt('reset').onclick=reset;elt('remove').onclick=clearPhoto;
+view.onpointerdown=e=>{if(!source)return;view.setPointerCapture(e.pointerId);drag=[e.clientX-dx,e.clientY-dy,e.pointerId]};
+view.onpointermove=e=>{if(!drag||drag[2]!==e.pointerId)return;dx=e.clientX-drag[0];dy=e.clientY-drag[1];show()};
+view.onlostpointercapture=()=>drag=null;elt('note').oninput=e=>notes[current]=e.target.value;
+elt('save').onclick=()=>{const out=notes.flatMap((text,i)=>{if(!text.trim())return [];let s=shots[i];return [s.site+' | '+s.code+' | '+s.name+'\n'+text.trim()]}).join('\n\n');if(!out){elt('msg').textContent='请先写入一处观察。';return}
+let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['UCL Fieldbook · 010 / East 001\n\n'+out],{type:'text/plain;charset=utf-8'}));a.download='UCL_Field_Notes.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),10000);elt('msg').textContent='已请求下载文字记录，不含照片。'};
+choose(0)
+</script></body></html>

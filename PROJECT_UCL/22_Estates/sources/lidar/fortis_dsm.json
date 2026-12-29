@@ -1,0 +1,11 @@
+{
+  "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-surface-model-last-return-dsm-1m/wcs?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=9ba4d5ac-d596-445a-9056-dae3ddec0178__Lidar_Composite_Elevation_LZ_DSM_1m&format=image/tiff&subset=E(527620,527750)&subset=N(189520,189640)",
+  "bounds": [
+    527620,
+    189520,
+    527750,
+    189640
+  ],
+  "bytes": 131507,
+  "sha256": "24832813edd3e69b5702e78edb892534dfd24980830432d7ac28274b4cfd069d"
+}

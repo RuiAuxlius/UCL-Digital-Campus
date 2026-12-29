@@ -1,0 +1,642 @@
+{
+ "endsleigh": {
+  "pose": [
+   10.3,
+   23
+  ],
+  "primary_px": 23957,
+  "obscured_px": 9,
+  "neighbour_px": 4642,
+  "clipped_tri": 0
+ },
+ "cubitt": {
+  "pose": [
+   241.3,
+   26
+  ],
+  "primary_px": 31195,
+  "obscured_px": 0,
+  "neighbour_px": 9780,
+  "clipped_tri": 0
+ },
+ "gardens": {
+  "pose": [
+   156.3,
+   25
+  ],
+  "primary_px": 20489,
+  "obscured_px": 0,
+  "neighbour_px": 0,
+  "clipped_tri": 0
+ },
+ "woburn": {
+  "pose": [
+   318.3,
+   34
+  ],
+  "primary_px": 28762,
+  "obscured_px": 0,
+  "neighbour_px": 0,
+  "clipped_tri": 0
+ },
+ "tavistock": {
+  "pose": [
+   15.3,
+   23
+  ],
+  "primary_px": 32835,
+  "obscured_px": 0,
+  "neighbour_px": 7208,
+  "clipped_tri": 0
+ },
+ "bma": {
+  "pose": [
+   147.3,
+   31
+  ],
+  "primary_px": 27977,
+  "obscured_px": 0,
+  "neighbour_px": 0,
+  "clipped_tri": 0
+ },
+ "bidborough": {
+  "pose": [
+   241.3,
+   26
+  ],
+  "primary_px": 26646,
+  "obscured_px": 0,
+  "neighbour_px": 3805,
+  "clipped_tri": 0
+ },
+ "campbell": {
+  "pose": [
+   149.3,
+   26
+  ],
+  "primary_px": 42522,
+  "obscured_px": 0,
+  "neighbour_px": 21200,
+  "clipped_tri": 0
+ },
+ "euston": {
+  "pose": [
+   245.3,
+   26
+  ],
+  "primary_px": 34620,
+  "obscured_px": 0,
+  "neighbour_px": 0,
+  "clipped_tri": 0
+ },
+ "gordon": {
+  "pose": [
+   239.3,
+   26
+  ],
+  "primary_px": 39760,
+  "obscured_px": 0,
+  "neighbour_px": 0,
+  "clipped_tri": 0
+ },
+ "dodgson": {
+  "pose": [
+   277.3,
+   26
+  ],
+  "primary_px": 44544,
+  "obscured_px": 52,
+  "neighbour_px": 5618,
+  "clipped_tri": 0
+ },
+ "rubin": {
+  "pose": [
+   329.3,
+   26
+  ],
+  "primary_px": 34707,
+  "obscured_px": 3,
+  "neighbour_px": 5045,
+  "clipped_tri": 0
+ },
+ "taviton": {
+  "pose": [
+   265.3,
+   26
+  ],
+  "primary_px": 32079,
+  "obscured_px": 0,
+  "neighbour_px": 6332,
+  "clipped_tri": 0
+ },
+ "stone": {
+  "pose": [
+   74.3,
+   26
+  ],
+  "primary_px": 41111,
+  "obscured_px": 0,
+  "neighbour_px": 0,
+  "clipped_tri": 0
+ },
+ "wakefield": {
+  "pose": [
+   343.3,
+   26
+  ],
+  "primary_px": 25698,
+  "obscured_px": 0,
+  "neighbour_px": 12858,
+  "clipped_tri": 0
+ },
+ "emerald": {
+  "pose": [
+   343.3,
+   26
+  ],
+  "primary_px": 38703,
+  "obscured_px": 0,
+  "neighbour_px": 0,
+  "clipped_tri": 0
+ },
+ "montague": {
+  "pose": [
+   325.3,
+   26
+  ],
+  "primary_px": 24472,
+  "obscured_px": 0,
+  "neighbour_px": 0,
+  "clipped_tri": 0
+ },
+ "ormond": {
+  "pose": [
+   335.3,
+   26
+  ],
+  "primary_px": 28878,
+  "obscured_px": 0,
+  "neighbour_px": 0,
+  "clipped_tri": 0
+ },
+ "russell": {
+  "pose": [
+   59.3,
+   26
+  ],
+  "primary_px": 44652,
+  "obscured_px": 0,
+  "neighbour_px": 0,
+  "clipped_tri": 0
+ },
+ "botnar": {
+  "pose": [
+   342.3,
+   26
+  ],
+  "primary_px": 38219,
+  "obscured_px": 0,
+  "neighbour_px": 0,
+  "clipped_tri": 0
+ },
+ "aberdeen": {
+  "pose": [
+   344.3,
+   26
+  ],
+  "primary_px": 32599,
+  "obscured_px": 0,
+  "neighbour_px": 0,
+  "clipped_tri": 0
+ },
+ "chandler": {
+  "pose": [
+   19.3,
+   26
+  ],
+  "primary_px": 31692,
+  "obscured_px": 16,
+  "neighbour_px": 7290,
+  "clipped_tri": 0
+ },
+ "holborn": {
+  "pose": [
+   72.3,
+   26
+  ],
+  "primary_px": 31688,
+  "obscured_px": 0,
+  "neighbour_px": 0,
+  "clipped_tri": 0
+ },
+ "queen": {
+  "pose": [
+   155.3,
+   26
+  ],
+  "primary_px": 19459,
+  "obscured_px": 0,
+  "neighbour_px": 0,
+  "clipped_tri": 0
+ },
+ "wolfson": {
+  "pose": [
+   343.3,
+   26
+  ],
+  "primary_px": 16304,
+  "obscured_px": 0,
+  "neighbour_px": 0,
+  "clipped_tri": 0
+ },
+ "zayed": {
+  "pose": [
+   247.3,
+   24
+  ],
+  "primary_px": 28624,
+  "obscured_px": 0,
+  "neighbour_px": 0,
+  "clipped_tri": 0
+ },
+ "green": {
+  "pose": [
+   183.3,
+   26
+  ],
+  "primary_px": 25403,
+  "obscured_px": 0,
+  "neighbour_px": 0,
+  "clipped_tri": 0
+ },
+ "mortimer": {
+  "pose": [
+   329.3,
+   26
+  ],
+  "primary_px": 39239,
+  "obscured_px": 0,
+  "neighbour_px": 10677,
+  "clipped_tri": 0
+ },
+ "charles": {
+  "pose": [
+   52.3,
+   26
+  ],
+  "primary_px": 33298,
+  "obscured_px": 0,
+  "neighbour_px": 0,
+  "clipped_tri": 0
+ },
+ "courtauld": {
+  "pose": [
+   146.3,
+   26
+  ],
+  "primary_px": 30345,
+  "obscured_px": 0,
+  "neighbour_px": 0,
+  "clipped_tri": 0
+ },
+ "maple": {
+  "pose": [
+   149.3,
+   26
+  ],
+  "primary_px": 36369,
+  "obscured_px": 0,
+  "neighbour_px": 0,
+  "clipped_tri": 0
+ },
+ "prankerd": {
+  "pose": [
+   149.3,
+   26
+  ],
+  "primary_px": 36464,
+  "obscured_px": 0,
+  "neighbour_px": 0,
+  "clipped_tri": 0
+ },
+ "schafer": {
+  "pose": [
+   75.3,
+   26
+  ],
+  "primary_px": 37098,
+  "obscured_px": 0,
+  "neighbour_px": 0,
+  "clipped_tri": 0
+ },
+ "shropshire": {
+  "pose": [
+   60.3,
+   26
+  ],
+  "primary_px": 39475,
+  "obscured_px": 0,
+  "neighbour_px": 8823,
+  "clipped_tri": 0
+ },
+ "ninety": {
+  "pose": [
+   152.3,
+   26
+  ],
+  "primary_px": 43259,
+  "obscured_px": 0,
+  "neighbour_px": 0,
+  "clipped_tri": 0
+ },
+ "camley": {
+  "pose": [
+   247.3,
+   26
+  ],
+  "primary_px": 21339,
+  "obscured_px": 0,
+  "neighbour_px": 0,
+  "clipped_tri": 0
+ },
+ "wicklow": {
+  "pose": [
+   178.3,
+   26
+  ],
+  "primary_px": 41671,
+  "obscured_px": 0,
+  "neighbour_px": 25,
+  "clipped_tri": 0
+ },
+ "ear": {
+  "pose": [
+   159.3,
+   26
+  ],
+  "primary_px": 25225,
+  "obscured_px": 0,
+  "neighbour_px": 1322,
+  "clipped_tri": 0
+ },
+ "frances": {
+  "pose": [
+   199.3,
+   26
+  ],
+  "primary_px": 32672,
+  "obscured_px": 0,
+  "neighbour_px": 8040,
+  "clipped_tri": 0
+ },
+ "lighthill": {
+  "pose": [
+   328.3,
+   26
+  ],
+  "primary_px": 24050,
+  "obscured_px": 0,
+  "neighbour_px": 0,
+  "clipped_tri": 0
+ },
+ "langton": {
+  "pose": [
+   74.3,
+   26
+  ],
+  "primary_px": 22719,
+  "obscured_px": 0,
+  "neighbour_px": 9816,
+  "clipped_tri": 0
+ },
+ "broadcast": {
+  "pose": [
+   217.0,
+   19
+  ],
+  "primary_px": 11613,
+  "obscured_px": 0,
+  "neighbour_px": 0,
+  "clipped_tri": 0
+ },
+ "solar": {
+  "pose": [
+   149.0,
+   26
+  ],
+  "primary_px": 39165,
+  "obscured_px": 0,
+  "neighbour_px": 0,
+  "clipped_tri": 0
+ },
+ "ifor": {
+  "pose": [
+   185.0,
+   47
+  ],
+  "primary_px": 26770,
+  "obscured_px": 28,
+  "neighbour_px": 15729,
+  "clipped_tri": 0
+ },
+ "max": {
+  "pose": [
+   10.0,
+   29
+  ],
+  "primary_px": 28191,
+  "obscured_px": 33,
+  "neighbour_px": 2792,
+  "clipped_tri": 0
+ },
+ "ann": {
+  "pose": [
+   101.0,
+   26
+  ],
+  "primary_px": 37591,
+  "obscured_px": 0,
+  "neighbour_px": 14761,
+  "clipped_tri": 0
+ },
+ "neil": {
+  "pose": [
+   45.0,
+   26
+  ],
+  "primary_px": 27598,
+  "obscured_px": 0,
+  "neighbour_px": 15994,
+  "clipped_tri": 0
+ },
+ "denys": {
+  "pose": [
+   101.0,
+   26
+  ],
+  "primary_px": 36470,
+  "obscured_px": 0,
+  "neighbour_px": 3150,
+  "clipped_tri": 0
+ },
+ "caledonian": {
+  "pose": [
+   263.0,
+   33
+  ],
+  "primary_px": 32859,
+  "obscured_px": 0,
+  "neighbour_px": 0,
+  "clipped_tri": 0
+ },
+ "bernard": {
+  "pose": [
+   327.0,
+   26
+  ],
+  "primary_px": 44759,
+  "obscured_px": 0,
+  "neighbour_px": 0,
+  "clipped_tri": 0
+ },
+ "observatory": {
+  "pose": [
+   149.0,
+   28
+  ],
+  "primary_px": 28121,
+  "obscured_px": 0,
+  "neighbour_px": 0,
+  "clipped_tri": 0
+ },
+ "orthopaedics": {
+  "pose": [
+   133.0,
+   26
+  ],
+  "primary_px": 12572,
+  "obscured_px": 0,
+  "neighbour_px": 0,
+  "clipped_tri": 0
+ },
+ "royal": {
+  "pose": [
+   334.0,
+   32
+  ],
+  "primary_px": 19135,
+  "obscured_px": 0,
+  "neighbour_px": 2067,
+  "clipped_tri": 0
+ },
+ "pears": {
+  "pose": [
+   272.0,
+   26
+  ],
+  "primary_px": 39826,
+  "obscured_px": 0,
+  "neighbour_px": 11259,
+  "clipped_tri": 0
+ },
+ "whittington": {
+  "pose": [
+   129.0,
+   26
+  ],
+  "primary_px": 13544,
+  "obscured_px": 0,
+  "neighbour_px": 0,
+  "clipped_tri": 0
+ },
+ "ocular": {
+  "pose": [
+   227.0,
+   26
+  ],
+  "primary_px": 28833,
+  "obscured_px": 0,
+  "neighbour_px": 16275,
+  "clipped_tri": 0
+ },
+ "moorfields": {
+  "pose": [
+   349.0,
+   36
+  ],
+  "primary_px": 32300,
+  "obscured_px": 0,
+  "neighbour_px": 2530,
+  "clipped_tri": 0
+ },
+ "wilson": {
+  "pose": [
+   72.0,
+   26
+  ],
+  "primary_px": 27365,
+  "obscured_px": 0,
+  "neighbour_px": 0,
+  "clipped_tri": 0
+ },
+ "albemarle": {
+  "pose": [
+   213.0,
+   20
+  ],
+  "primary_px": 26110,
+  "obscured_px": 0,
+  "neighbour_px": 0,
+  "clipped_tri": 0
+ },
+ "goldsmid": {
+  "pose": [
+   114.0,
+   26
+  ],
+  "primary_px": 26518,
+  "obscured_px": 0,
+  "neighbour_px": 0,
+  "clipped_tri": 0
+ },
+ "canada": {
+  "pose": [
+   158.0,
+   18
+  ],
+  "primary_px": 13846,
+  "obscured_px": 0,
+  "neighbour_px": 0,
+  "clipped_tri": 0
+ },
+ "pearl": {
+  "pose": [
+   289.0,
+   21
+  ],
+  "primary_px": 34149,
+  "obscured_px": 0,
+  "neighbour_px": 532,
+  "clipped_tri": 0
+ },
+ "cave": {
+  "pose": [
+   142.0,
+   23
+  ],
+  "primary_px": 38515,
+  "obscured_px": 0,
+  "neighbour_px": 9468,
+  "clipped_tri": 0
+ },
+ "lifeboat": {
+  "pose": [
+   163.0,
+   23
+  ],
+  "primary_px": 28174,
+  "obscured_px": 0,
+  "neighbour_px": 0,
+  "clipped_tri": 0
+ }
+}

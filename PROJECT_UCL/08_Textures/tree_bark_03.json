@@ -1,0 +1,32 @@
+[
+  {
+    "file": "tree_bark_03_Diffuse.jpg",
+    "source": "https://polyhaven.com/a/tree_bark_03",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "licence": "CC0-1.0",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/tree_bark_03/tree_bark_03_diff_1k.jpg",
+    "sha256": "2b48c669a1787d708b1c10b3c726fddf9007099d5eb8873e316d388a8079a12b"
+  },
+  {
+    "file": "tree_bark_03_Rough.jpg",
+    "source": "https://polyhaven.com/a/tree_bark_03",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "licence": "CC0-1.0",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/tree_bark_03/tree_bark_03_rough_1k.jpg",
+    "sha256": "109a881a79323e6b66311880884d4b6a2001dfb0ec3a6c51d107dd109a655d9a"
+  },
+  {
+    "file": "tree_bark_03_Displacement.jpg",
+    "source": "https://polyhaven.com/a/tree_bark_03",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "licence": "CC0-1.0",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/tree_bark_03/tree_bark_03_disp_1k.jpg",
+    "sha256": "236b1d29c961caa81172fed25b32a90b77722c48dce74b0cf3aeb9f627c4f63d"
+  }
+]

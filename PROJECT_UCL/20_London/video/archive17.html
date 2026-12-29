@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>影片总目 · UCL Bloomsbury</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#292223;--red:#782337;--dim:#695f5b;--line:#d5cbbf;--paper:#faf7f0;--sans:"PingFang SC","Microsoft Yahei",system-ui,sans-serif;--serif:Georgia,"Songti SC","STSong","Noto Serif SC",serif;--mono:"SFMono-Regular",Menlo,monospace}
+body{margin:auto;width:min(1224px,91vw);background:var(--paper);color:var(--ink);font:15px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--red);text-decoration:underline;text-underline-offset:.24em}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--red);outline-offset:4px}
+header,.hero,.line,nav,.totals,.tools,.sources,footer,.brand,.find,.part,.foot{display:flex;align-items:center}
+header,.tools,.totals,footer,.foot{justify-content:space-between}
+header{border-bottom:1px solid var(--red);padding:22px 0 15px;color:var(--red);font-size:13px}
+.brand{gap:12px;letter-spacing:.14em;font-size:13px;font-weight:650}.brand svg{width:40px;height:35px}
+nav{gap:25px}
+.hero{align-items:stretch;gap:5%;padding:31px 0}
+.intro{flex:1;padding:10px 0;display:flex;flex-direction:column;justify-content:center}
+h1,h2,p{margin:0}
+h1{font:500 clamp(35px,3.7vw,60px)/1.18 var(--serif);letter-spacing:.05em;color:var(--red)}
+h1 i{font:italic clamp(21px,2vw,29px)/1.3 var(--serif);display:block;letter-spacing:-.02em;margin-top:8px}
+.totals{gap:15px;justify-content:start;margin:23px 0 14px;font-size:14px;color:var(--dim);flex-wrap:wrap}
+.totals span{display:inline-flex;gap:6px;align-items:baseline}.totals b{font:normal 30px/1.05 var(--serif);color:var(--ink);font-variant-numeric:lining-nums tabular-nums}
+.intro p{font-size:13px;line-height:1.9;color:var(--dim);max-width:38em}
+.feature{width:52%;min-height:245px;position:relative;background:#3b3330;isolation:isolate;overflow:hidden}
+.feature img,.feature:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.feature img{object-position:center 42%}.feature:after{content:"";z-index:-1;background:linear-gradient(0deg,#160f10c9,transparent 53%)}
+.feature .foot{position:absolute;bottom:0;left:0;right:0;padding:16px 21px;color:white;gap:10px}
+.foot b{font:500 19px var(--serif);letter-spacing:.03em}.foot span{font-size:13px}
+.tools{gap:12px;padding:13px 0;border-top:1px solid var(--red);border-bottom:1px solid var(--line)}
+button,input{font:inherit;color:inherit;border:0;background:none;margin:0}
+button{padding:6px 13px;cursor:pointer;border-radius:18px;white-space:nowrap}
+button[aria-pressed=true]{background:var(--red);color:white}
+.part{gap:4px;font-size:14px}
+.find{gap:10px;width:min(33%,385px);padding:6px 12px;border:1px solid var(--line);background:#fffdf8;border-radius:4px;color:var(--dim)}
+.find svg{width:18px;height:18px;flex-shrink:0}
+input{width:100%;min-width:0;color:var(--ink);font-size:14px}
+#results{margin:17px 0 0;font-size:12px;color:var(--dim);font-variant-numeric:tabular-nums}
+article{display:grid;align-items:center;grid-template-columns:26px 16% minmax(0,1fr) 178px 74px;gap:2.2%;padding:18px 0;border-bottom:1px solid var(--line)}
+[hidden]{display:none!important}
+.num{font:13px var(--mono);letter-spacing:.02em;color:var(--red)}
+.thumb{display:block;position:relative;background:#e9e2d9;aspect-ratio:1.78;overflow:hidden}
+.thumb img{display:block;width:100%;height:100%;object-fit:cover}
+.thumb span{position:absolute;bottom:8px;left:8px;display:grid;width:30px;height:30px;border:1px solid #fffc;border-radius:50%;place-items:center;background:#19141786;color:white}
+.thumb:hover span{background:var(--red)}.thumb svg{width:13px;height:13px}
+.name{font:600 20px/1.4 var(--serif);color:var(--red)}
+.line{align-items:baseline;gap:2px 11px;flex-wrap:wrap}
+.line i{font:italic 18px var(--serif);letter-spacing:-.01em}
+.work p{font-size:13px;line-height:1.75;margin:6px 0}
+.sources{gap:5px 18px;flex-wrap:wrap;font-size:12.5px;color:var(--red)}
+.sources a{border-bottom:1px solid #b49692}
+.type{display:grid;gap:4px;color:var(--dim);font-size:12px}
+.type b{font-size:13px;color:var(--ink);font-weight:500}
+.type small{font:italic 16px var(--serif);overflow-wrap:anywhere}
+time{font:20px/1.1 var(--mono);text-align:right;color:var(--red)}
+footer{padding:21px 0 36px;font-size:12px;color:var(--dim);gap:14px;flex-wrap:wrap}
+footer a{color:var(--red)}
+@media(max-width:960px){
+ article{grid-template-columns:20% minmax(0,1fr) 145px 59px}.num{display:none}
+ time{font-size:17px}.name{font-size:18px}.hero{gap:4%}.feature{width:45%}
+ .intro p{font-size:12px}.totals{gap:14px;margin:18px 0 13px}.totals b{font-size:25px}
+ .foot b{font-size:16px}.foot span{font-size:11px}
+}
+@media(max-width:760px){
+ body{width:92vw}
+ nav{gap:14px}header{padding:14px 0 10px}.brand{gap:8px;letter-spacing:.06em}
+ .brand svg{width:33px;height:30px}
+ .hero{padding:17px 0 19px;display:grid;gap:13px}.intro{display:block;padding:0}
+ h1{font-size:31px}h1 i{font-size:21px;display:inline-block;margin:0 0 0 13px}
+ .totals{margin:12px 0 9px;font-size:12px}.totals b{font-size:24px}
+ .feature{display:block;width:100%;min-height:0;aspect-ratio:2.73}.feature .foot{padding:10px 12px}
+ .intro p{max-width:none;line-height:1.6}
+ .tools{flex-flow:column-reverse;gap:11px;padding:12px 0;align-items:stretch}.part{font-size:13px;justify-content:space-between;gap:0}
+ button{padding:7px clamp(6px,1.7vw,12px)}
+ .find{width:100%}input{font-size:16px}
+ article{grid-template-columns:minmax(0,30%) minmax(0,1fr) 53px;gap:10px;align-items:start;padding:17px 0}
+ .work{display:contents}
+ .line{grid-column:2;align-self:center;display:grid;gap:2px}
+ .line i{font-size:16px}.name{font-size:17px}
+ .work p,.sources,.type{grid-column:1/-1}
+ .work p{margin:0;line-height:1.7}
+ .type{display:flex;gap:4px 13px;flex-wrap:wrap;align-items:baseline;font-size:11px;grid-row:3}
+ .type small{font-size:14px}.type b{font-size:11px}
+ time{grid-row:1;grid-column:3;align-self:center;font-size:16px}
+ .sources{grid-row:4}.sources a{line-height:1.8}
+ .thumb{aspect-ratio:1.55;align-self:center}.thumb span{width:24px;height:24px;left:5px;bottom:5px}
+}
+@media(max-width:445px){header nav a:first-child{display:none}.foot b{font-size:15px}.foot span{font-size:11px}}
+@media(max-width:367px){button{padding:6px 5px;font-size:12.5px}.line i{font-size:14px}.name{font-size:16px}.brand{font-size:12px}header nav{font-size:12px}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="放映单.html"><svg viewBox="0 0 64 53" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" d="M2 49h60M6 45h52M9 24h46M6 21l26-9 26 9H6ZM19 16Q21 4 30 4v-2h4v2q10 0 11 12M25 14q1-10 7-10t7 10M32 5v7M10 26h44M10 43h44M13 27v15m6-15v15m7-15v15m6-15v15m6-15v15m7-15v15m6-15v15"/></svg>PROJECT UCL</a>
+<nav><a href="20_London/video/Campus/index.html">校园导览</a><a href="20_London/sections/rooms/index.html">室内漫游</a><a href="放映单.html">本辑放映单 ↗</a></nav>
+</header>
+<main>
+<section class="hero">
+<div class="intro">
+<h1>影片总目<i lang="en">Film index</i></h1>
+<div class="totals"><span><b>{{WORKS}}</b>部作品</span><span><b>{{EDITS}}</b>个剪辑</span><span><b>{{RUN}}</b>总时长</span></div>
+<p>本辑 {{CURRENT}} 个剪辑，前作 {{OLDER}} 个。横竖构图或镜头顺序不同的版本分开列出。同一剪辑的清晰度、语言和编码版本合并计数，预告与单章样片另存。</p>
+</div>
+<a class="feature" href="{{START}}"><img src="{{LEAD}}" alt="雨后的主庭院，前方是 Wilkins 柱廊和穹顶"><span class="foot"><b>{{FIRST}}</b><span>观看全长版　04:48　↗</span></span></a>
+</section>
+<section aria-label="片目">
+<div class="tools">
+<div class="part" role="group" aria-label="按版本、时长或画幅筛选"><button data-pick="all" aria-pressed="true">全部</button><button data-pick="now" aria-pressed="false">本辑</button><button data-pick="old" aria-pressed="false">前作</button><button data-pick="long" aria-pressed="false">90 秒以上</button><button data-pick="tall" aria-pressed="false">竖屏</button></div>
+<label class="find"><svg viewBox="0 0 22 22" aria-hidden="true"><circle cx="9" cy="9" r="6.75" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M14 14l6 6" stroke="currentColor" stroke-width="1.5"/></svg><input type="search" id="query" aria-label="搜索片名、地点或配乐" autocomplete="off" placeholder="搜索片名、地点或配乐"></label>
+</div>
+<div id="results" role="status" aria-live="polite">点击剧照直接播放</div>
+<div id="shelf">{{SHELF}}</div>
+</section>
+</main>
+<footer><span>UCL 伦敦校园独立三维重建　·　每秒 24 帧　·　部分室内布局为推定</span><a href="20_London/Filming017.md">建模与逐帧渲染 ↗</a><a href="#top">返回顶部 ↑</a></footer>
+<script>
+const buttons=Array.from(document.querySelectorAll('[data-pick]')),query=document.getElementById('query'),lines=Array.from(document.querySelectorAll('article'));
+let mode='all';
+const normalize=s=>s.normalize('NFKC').toLocaleLowerCase().replace(/[·’'./—-]+/g,' ');
+const clock=frames=>{const t=Math.round(frames/24),num=v=>String(v).padStart(2,'0');return num(Math.floor(t/60))+':'+num(t%60)};
+function apply(){
+ const filters=normalize(query.value.trim()).split(/\s+/).filter(Boolean);
+ let count=0,n=0;
+ for(const el of lines){
+  const d=el.dataset,txt=normalize(d.index);
+  const selected=mode==='all'||d.kind===mode||mode==='long'&&Number(d.seconds)>=90||mode==='tall'&&d.type==='竖屏';
+  el.hidden=!selected||!filters.every(x=>txt.includes(x));
+  if(!el.hidden){count++;n+=Number(d.n)}
+ }
+ document.getElementById('results').textContent=count?count+' 个剪辑　·　'+clock(n)+'　　点击剧照直接播放':'没有符合条件的影片。可以清空搜索，或切换到「全部」。';
+}
+for(const b of buttons)b.addEventListener('click',()=>{mode=b.dataset.pick;buttons.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));apply()});
+query.addEventListener('input',apply);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&document.activeElement===query){query.value='';apply()}});
+apply();
+</script>
+</body>
+</html>

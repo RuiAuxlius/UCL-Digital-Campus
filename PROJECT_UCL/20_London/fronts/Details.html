@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>门里 · UCL Bloomsbury</title>
+<link rel="stylesheet" href="details.css">
+</head>
+<body>
+<header>
+ <a id="brand" href="../../index.html" aria-label="返回校园漫游">
+  <svg viewBox="0 0 36 34" width="32" height="30" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M2 30h32M4 27h28M6 24h24M4 12l14-6 14 6v2H4Zm3 4v6m4.4-6v6m4.4-6v6m4.4-6v6m4.4-6v6m4.4-6v6"/><path d="M13 8V6a5 5 0 0 1 10 0v2"/></svg>
+  <b>UCL</b><span>Bloomsbury</span>
+ </a>
+ <nav id="sites" aria-label="选择建筑"></nav>
+ <a class="return" href="../../index.html">漫游首页 <span>↗</span></a>
+</header>
+<main>
+ <div class="place">
+  <div class="stamp"><span>门里</span><i></i><span>Three interiors</span></div>
+  <h1 id="work"></h1>
+  <div class="subhead"><span id="chapter"></span><span id="kind"></span></div>
+ </div>
+ <section class="plate" aria-label="查看原画">
+  <div id="board" class="board" role="group" tabindex="0" aria-label="双击图片放大，放大后可以拖动，左右键切换机位">
+    <figure id="film"><img id="now" alt="" draggable="false"><img id="before" alt="" hidden draggable="false"></figure>
+    <div id="compareMark" hidden aria-hidden="true"><div id="edge"><span>‹　›</span></div><b id="old"></b><b id="new">本次</b></div>
+    <input id="cut" hidden type="range" min="0" max="100" step="1" value="50" aria-label="左侧对照画面可见比例">
+    <output id="loading" aria-live="polite">正在读图</output>
+    <button type="button" id="restore" hidden>退出大图&nbsp;&nbsp;×</button>
+    <div id="map" hidden><img id="mini" alt="" draggable="false"><span></span></div>
+  </div>
+  <div class="tools">
+   <div class="switch">
+    <button id="compare" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 18 18" stroke="currentColor" fill="none" stroke-width="1.25" aria-hidden="true"><path d="M9 0v18M7 2H1.5v14H7m4-14h5.5v14H11"/><path fill="currentColor" stroke="none" d="M2 3h5v12H2z"/></svg><span>前后对照</span></button>
+    <button id="compareJump">去对照机位 <span>↗</span></button>
+   </div>
+   <div class="zooms" role="group" aria-label="缩放">
+    <button id="fit" aria-pressed="true">适合窗口</button>
+    <button id="one" aria-pressed="false" title="原图一个像素对应一个屏幕物理像素">1∶1</button>
+    <button id="two" aria-pressed="false">2×</button>
+    <button id="stage" title="大图模式（F）" aria-label="大图模式" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 2H2v5m9-5h5v5M2 11v5h5m9-5v5h-5"/></svg></button>
+   </div>
+  </div>
+ </section>
+ <div class="caption">
+  <div class="counter"><span id="position"></span><div><button id="prev" aria-label="上一张">←</button><button id="next" aria-label="下一张">→</button></div></div>
+  <h2 id="title" aria-live="polite"></h2>
+  <p id="caption"></p>
+  <p id="comparison" hidden></p>
+  <p class="spec"><span id="dimension"></span><span id="optics"></span></p>
+  <a id="original" class="underline" target="_blank" rel="noopener">打开原图 ↗</a>
+  <div class="bottom">
+   <button id="notes">建筑笔记和全部机位 <span>＋</span></button>
+   <a id="blend" target="_blank" rel="noopener"><span>工程下载页</span><small id="size"></small><span>↓</span></a>
+  </div>
+ </div>
+ <nav class="strip" aria-label="本组画面"><div id="frames"></div></nav>
+</main>
+<footer><span id="info"></span><span>London · WC1</span></footer>
+<dialog id="journal" aria-labelledby="jtitle">
+ <div class="sheet">
+  <button id="dismiss" aria-label="关闭笔记">×</button>
+  <div class="stamp"><span id="code"></span><i></i><span>Field notes</span></div>
+  <h2 id="jtitle"></h2>
+  <p id="lead"></p>
+  <p id="detail"></p>
+  <p id="basis"></p>
+  <div id="links"></div>
+  <h3>在 Blender 中查看</h3>
+  <p id="help"></p><p id="move"></p>
+  <div id="scenes"></div>
+  <p id="routes"></p>
+  <a id="record" class="underline" target="_blank" rel="noopener">查看工程复开记录 ↗</a>
+  <h3>制作说明</h3>
+  <p>本页展示独立的三维重建。照片和建筑图纸用于比对。活动、出场人物和演出票均为虚构。UCL London 漫游程序、影片与这里的精修工程分别保存。</p>
+  <p>人物素材来自 Digital Reality Lab 的 <a href="https://huggingface.co/datasets/digitalrealitylab/HSRD-100" target="_blank" rel="noopener">HSRD-100</a>，按 <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> 使用。采用提供的重拓扑网格，另做纹理精简、服装适配、骨架、动作与照明。</p>
+  <p>露台定位参考 <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a>，<a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener">ODbL</a>。</p>
+ </div>
+</dialog>
+<script src="details-index.js"></script>
+<script src="details.js"></script>
+</body>
+</html>

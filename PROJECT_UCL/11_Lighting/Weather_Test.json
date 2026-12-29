@@ -1,0 +1,74 @@
+{
+  "overcast": {
+    "camera": "CAM 01 · Gower Street",
+    "sky": "kloofendal_overcast_puresky_hdri.hdr",
+    "exposure": -0.2199999988079071,
+    "solar_irradiance": 0.3100000023841858,
+    "wet": 0.18000000715255737,
+    "frame_end": 2688
+  },
+  "rain": {
+    "camera": "CAM 02 · The Portico",
+    "sky": "kloofendal_overcast_puresky_hdri.hdr",
+    "exposure": 0.3100000023841858,
+    "solar_irradiance": 0.8799999952316284,
+    "wet": 0.9599999785423279,
+    "frame_end": 2688
+  },
+  "drizzle": {
+    "camera": "CAM 03 · Crossing the Square",
+    "sky": "kloofendal_overcast_puresky_hdri.hdr",
+    "exposure": 0.019999999552965164,
+    "solar_irradiance": 0.06499999761581421,
+    "wet": 1.0,
+    "frame_end": 2688
+  },
+  "summer": {
+    "camera": "CAM 04 · Under the Abacus",
+    "sky": "kloofendal_38d_partly_cloudy_puresky_hdri.hdr",
+    "exposure": -0.28999999165534973,
+    "solar_irradiance": 2.640000104904175,
+    "wet": 0.05999999865889549,
+    "frame_end": 2688
+  },
+  "autumn": {
+    "camera": "CAM 08 · Ginkgo Walk",
+    "sky": "qwantani_dusk_2_puresky_hdri.hdr",
+    "exposure": 0.15000000596046448,
+    "solar_irradiance": 2.869999885559082,
+    "wet": 0.5099999904632568,
+    "frame_end": 2688
+  },
+  "winter": {
+    "camera": "CAM 13 · Quadrangle Survey",
+    "sky": "kloofendal_overcast_puresky_hdri.hdr",
+    "exposure": 0.12999999523162842,
+    "solar_irradiance": 0.7900000214576721,
+    "wet": 0.49000000953674316,
+    "frame_end": 2688
+  },
+  "blue": {
+    "camera": "CAM 09 · Blue Hour",
+    "sky": "qwantani_dusk_2_puresky_hdri.hdr",
+    "exposure": 0.5400000214576721,
+    "solar_irradiance": 0.0,
+    "wet": 0.8899999856948853,
+    "frame_end": 2688
+  },
+  "night": {
+    "camera": "CAM 12 · Night at UCL",
+    "sky": "kloofendal_overcast_puresky_hdri.hdr",
+    "exposure": 1.0700000524520874,
+    "solar_irradiance": 0.0,
+    "wet": 0.7900000214576721,
+    "frame_end": 2688
+  },
+  "snow": {
+    "camera": "CAM 21 · South Gate to Malet Place",
+    "sky": "kloofendal_overcast_puresky_hdri.hdr",
+    "exposure": -0.2800000011920929,
+    "solar_irradiance": 0.25999999046325684,
+    "wet": 0.3799999952316284,
+    "frame_end": 3840
+  }
+}

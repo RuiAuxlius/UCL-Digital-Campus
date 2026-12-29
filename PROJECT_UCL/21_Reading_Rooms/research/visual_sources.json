@@ -1,0 +1,300 @@
+{
+ "purpose": "Private, visual study only. Hashes retain provenance. No images or page scripts are required to render or rebuild.",
+ "inspected": "2026-12-16",
+ "items": [
+  {
+   "cache": "references/L07-0.jpg",
+   "sha256": "82d048f836a52f4006eaaeceae0dcd0ede6bee882c14b949aba59637cd073c08",
+   "bytes": 295219,
+   "source": "https://lccos.ucl.ac.uk/library/articulate/speech-science-library-tour/"
+  },
+  {
+   "cache": "references/L07-11.jpg",
+   "sha256": "40e6ae71d9ae7fd8b2a9c97e486624205a9649aac2a0dc5b45fb7a7ff4d28e09",
+   "bytes": 95724,
+   "source": "https://lccos.ucl.ac.uk/library/articulate/speech-science-library-tour/"
+  },
+  {
+   "cache": "references/L07-12.jpg",
+   "sha256": "80e81d810627b69e6a452c3000a2eadf40714be26f134b18cefb6ecf9cdd6df9",
+   "bytes": 146976,
+   "source": "https://lccos.ucl.ac.uk/library/articulate/speech-science-library-tour/"
+  },
+  {
+   "cache": "references/L07-13.jpg",
+   "sha256": "0bdbaafab943b77deb551d9dc49be9e3dd66191d992d6baefc7abdcea4d2c851",
+   "bytes": 135977,
+   "source": "https://lccos.ucl.ac.uk/library/articulate/speech-science-library-tour/"
+  },
+  {
+   "cache": "references/L07-4.jpg",
+   "sha256": "ce88db1094bf5bca625e24ac09e9a3a02431ee2ce971b45f5e0568ff726ece56",
+   "bytes": 61873,
+   "source": "https://lccos.ucl.ac.uk/library/articulate/speech-science-library-tour/"
+  },
+  {
+   "cache": "references/L07-5.jpg",
+   "sha256": "80ca0e9c66144a5b561a9a01e2eda0b7e0126601caa0a7f2e8607332224c2d88",
+   "bytes": 11860,
+   "source": "https://lccos.ucl.ac.uk/library/articulate/speech-science-library-tour/"
+  },
+  {
+   "cache": "references/L07-6.jpg",
+   "sha256": "a5748d4a474fd3cd85797ac9efd65894daedaed0967c415f7473226980f7963e",
+   "bytes": 14496,
+   "source": "https://lccos.ucl.ac.uk/library/articulate/speech-science-library-tour/"
+  },
+  {
+   "cache": "references/L07-7.jpg",
+   "sha256": "c42b0223b934bd040807404a86c13ff3925b0d5032104c835e3291a46067e222",
+   "bytes": 21446,
+   "source": "https://lccos.ucl.ac.uk/library/articulate/speech-science-library-tour/"
+  },
+  {
+   "cache": "references/L07-9.jpg",
+   "sha256": "e54c99fe76a527118bebe04a582e44f0b2cd1d5c6ab251c5fb3b3ca1b8d8a9dd",
+   "bytes": 69931,
+   "source": "https://lccos.ucl.ac.uk/library/articulate/speech-science-library-tour/"
+  },
+  {
+   "cache": "references/L07review.jpg",
+   "sha256": "4e79215913029c6fe40a31fa450caed1cee38a714d8d16f3363018d850a236bd",
+   "bytes": 55731,
+   "source": "https://www.ucl.ac.uk/library/news/2022/may/language-and-speech-science-library-review"
+  },
+  {
+   "cache": "references/L07table0.jpg",
+   "sha256": "a1519d921e334921cff892c85158f4ff35a036367e96e9336ef4c1a2f4df05f8",
+   "bytes": 71714,
+   "source": "https://www.ucl.ac.uk/library/news/2016/jan/new-study-spaces-language-and-speech-sciences-library"
+  },
+  {
+   "cache": "references/L07table1.jpg",
+   "sha256": "448e2e61465dabb08476c0e502f436f967dd01e0f0e077f6a31f5835102a92bf",
+   "bytes": 9440,
+   "source": "https://www.ucl.ac.uk/library/news/2016/jan/new-study-spaces-language-and-speech-sciences-library"
+  },
+  {
+   "cache": "references/L07table2.jpg",
+   "sha256": "4f6bdbd236496bcded45a9eee21c0ab7706240a17c46fdb9eef936dbfc126c87",
+   "bytes": 18443,
+   "source": "https://www.ucl.ac.uk/library/news/2016/jan/new-study-spaces-language-and-speech-sciences-library"
+  },
+  {
+   "cache": "references/L14-39.png",
+   "sha256": "a257d3ec6927f277cb77fdf804989be6b095b749b779a99bcf9041ff51fb95e6",
+   "bytes": 860951,
+   "source": "https://lccos.ucl.ac.uk/library/articulate/special-collections/"
+  },
+  {
+   "cache": "references/L14-40.jpg",
+   "sha256": "cbffd0239fd4e2ee59a7afb2071c64072121e2ebd76b0d770f0e3c49ce605c80",
+   "bytes": 59581,
+   "source": "https://lccos.ucl.ac.uk/library/articulate/special-collections/"
+  },
+  {
+   "cache": "references/L14-41.jpg",
+   "sha256": "0655e4b7df7fd2a34697a99b5d17dd81709a344c306285b0b7d3c08647a44a8b",
+   "bytes": 36190,
+   "source": "https://lccos.ucl.ac.uk/library/articulate/special-collections/"
+  },
+  {
+   "cache": "references/L14-43.jpg",
+   "sha256": "181f8c2a3f7f8ff882690eaaedcc91d4000dd1fdfd92904a847c2c4d1f2ab5f0",
+   "bytes": 40185,
+   "source": "https://lccos.ucl.ac.uk/library/articulate/special-collections/"
+  },
+  {
+   "cache": "references/L14-45.jpg",
+   "sha256": "7e04bbe49d9557927d825fe39f9650aa5c7529dec53a94d4c65225eadac8455e",
+   "bytes": 39120,
+   "source": "https://lccos.ucl.ac.uk/library/articulate/special-collections/"
+  },
+  {
+   "cache": "references/L14opening.jpg",
+   "sha256": "68360c9f849b1851817929de0e3721bc6cd03c639b390dbd471986cd10b9df80",
+   "bytes": 268065,
+   "source": "https://blogs.ucl.ac.uk/library-news/issues/winter-2016/"
+  },
+  {
+   "cache": "tests/L07-0.jpg",
+   "sha256": "6a3521d382bf712c6e4361bfddabc5ffa7d0ee08703d6747e3ee0ab8dbf31bd8",
+   "bytes": 79704,
+   "source": "https://lccos.ucl.ac.uk/library/articulate/speech-science-library-tour/"
+  },
+  {
+   "cache": "tests/L07-11.jpg",
+   "sha256": "b9a9bea0648711463e313dd476f9edebca70f06274c9c696a70fe9840e8e4ad7",
+   "bytes": 125308,
+   "source": "https://lccos.ucl.ac.uk/library/articulate/speech-science-library-tour/"
+  },
+  {
+   "cache": "tests/L07-12.jpg",
+   "sha256": "97083b26e45806cfe12afa374fa40d9d607281fe6397dbb36d6b50444c006f58",
+   "bytes": 100925,
+   "source": "https://lccos.ucl.ac.uk/library/articulate/speech-science-library-tour/"
+  },
+  {
+   "cache": "tests/L07-13.jpg",
+   "sha256": "b36658da24a8a094b35b48face953620d5e9bb4416e728c1a2e954326c9aa163",
+   "bytes": 99649,
+   "source": "https://lccos.ucl.ac.uk/library/articulate/speech-science-library-tour/"
+  },
+  {
+   "cache": "tests/L07-4.jpg",
+   "sha256": "4182067a92ecf5f274a6c0f17caf03f916f2451c23ded5205bd03ddb240303a2",
+   "bytes": 30896,
+   "source": "https://lccos.ucl.ac.uk/library/articulate/speech-science-library-tour/"
+  },
+  {
+   "cache": "tests/L07-5.jpg",
+   "sha256": "ab5e92bb185ed23007ae8ffd9c3b2d29b40e26d945156a3feee2a90e02ac4aaf",
+   "bytes": 23488,
+   "source": "https://lccos.ucl.ac.uk/library/articulate/speech-science-library-tour/"
+  },
+  {
+   "cache": "tests/L07-6.jpg",
+   "sha256": "8af73867dc939b86cb5a20a6c955a9ae5db9de1cb1e7ee1cb5862dbe1dce73c2",
+   "bytes": 28558,
+   "source": "https://lccos.ucl.ac.uk/library/articulate/speech-science-library-tour/"
+  },
+  {
+   "cache": "tests/L07-7.jpg",
+   "sha256": "5d8f94d0e3777c2c311931567100a55109f3b2d83a1f19dc5a23629d3fb94a0d",
+   "bytes": 41533,
+   "source": "https://lccos.ucl.ac.uk/library/articulate/speech-science-library-tour/"
+  },
+  {
+   "cache": "tests/L07-9.jpg",
+   "sha256": "6f68c52a0717122da8948586001e25d3f9cab37e426442538bfed6dec318d63b",
+   "bytes": 82407,
+   "source": "https://lccos.ucl.ac.uk/library/articulate/speech-science-library-tour/"
+  },
+  {
+   "cache": "tests/L07slides.txt",
+   "sha256": "314697779c393496a71b0f5531460c9d35b76b6d57dd47cd053bfe511149c882",
+   "bytes": 36939,
+   "source": "https://lccos.ucl.ac.uk/library/articulate/speech-science-library-tour/"
+  },
+  {
+   "cache": "tests/L07story.html",
+   "sha256": "fea8f85e2e8941bde6ca42118c3bff6bc676dff2c1b2131bfb5a04e40db6c0d5",
+   "bytes": 11238,
+   "source": "https://lccos.ucl.ac.uk/library/articulate/speech-science-library-tour/"
+  },
+  {
+   "cache": "tests/L07tour.html",
+   "sha256": "6b75a70a764643f09c6a89c2e608e6f18c572f9f2e3cedea96d0899f709880e5",
+   "bytes": 749,
+   "source": "https://lccos.ucl.ac.uk/library/articulate/speech-science-library-tour/"
+  },
+  {
+   "cache": "tests/L07tour5.html",
+   "sha256": "a5ecb82cf88e6baefee4a4470c44adb8389afe2e0cfb4157041771cdfae3e006",
+   "bytes": 6374,
+   "source": "https://lccos.ucl.ac.uk/library/articulate/speech-science-library-tour/"
+  },
+  {
+   "cache": "tests/L14-39.png",
+   "sha256": "e031fa1de7a265947e1791fb28de8a56c7e58ead68087b4b5c113bc57686c56f",
+   "bytes": 273088,
+   "source": "https://lccos.ucl.ac.uk/library/articulate/special-collections/"
+  },
+  {
+   "cache": "tests/L14-40.jpg",
+   "sha256": "17262c5bc9c94b2658c4e30fcec7fc809977cd753f8088f551d155af8d50880e",
+   "bytes": 73045,
+   "source": "https://lccos.ucl.ac.uk/library/articulate/special-collections/"
+  },
+  {
+   "cache": "tests/L14-41.jpg",
+   "sha256": "e4885d7c168a5ad303256e27f87efa9018f2b30a519f1f977b9c67465a7d5f3c",
+   "bytes": 46055,
+   "source": "https://lccos.ucl.ac.uk/library/articulate/special-collections/"
+  },
+  {
+   "cache": "tests/L14-43.jpg",
+   "sha256": "6138dbdde8d26f6ef06c3832d3f287c457b40691de253407be34ba662b918565",
+   "bytes": 77835,
+   "source": "https://lccos.ucl.ac.uk/library/articulate/special-collections/"
+  },
+  {
+   "cache": "tests/L14-45.jpg",
+   "sha256": "9eef560754426a1de076b878624eeecf254f18e77148c49fe51e63b7a3b06ba5",
+   "bytes": 81134,
+   "source": "https://lccos.ucl.ac.uk/library/articulate/special-collections/"
+  },
+  {
+   "cache": "tests/L145uiTyRbtxVh.txt",
+   "sha256": "a66c2c3182b910914c78dd368bd225f17cad650aceb3cabd8a278f951d8ecda6",
+   "bytes": 5397,
+   "source": "https://lccos.ucl.ac.uk/library/articulate/special-collections/"
+  },
+  {
+   "cache": "tests/L146G0veeizA2D.txt",
+   "sha256": "3346dfb9b9bddb956eb24f3a666da8cf684d24f447481ca24b6db31a34e29b42",
+   "bytes": 11894,
+   "source": "https://lccos.ucl.ac.uk/library/articulate/special-collections/"
+  },
+  {
+   "cache": "tests/L146HxDw5CXMZY.txt",
+   "sha256": "4496e3057b5be781c22decf33e7f24cca7c1bb835305214c77f096ac22977818",
+   "bytes": 7282,
+   "source": "https://lccos.ucl.ac.uk/library/articulate/special-collections/"
+  },
+  {
+   "cache": "tests/L146haMkGMOM5l.txt",
+   "sha256": "98e00dc501f1fc93391006b662f393fe5aa88a0ac6d16103fc2fd4ee4f5e2197",
+   "bytes": 10525,
+   "source": "https://lccos.ucl.ac.uk/library/articulate/special-collections/"
+  },
+  {
+   "cache": "tests/L146mWZwnzNXqR.txt",
+   "sha256": "a538e3fda85884bcee884bd45dcf603b5e90019d97ab9c4b4412cf28966dd692",
+   "bytes": 5403,
+   "source": "https://lccos.ucl.ac.uk/library/articulate/special-collections/"
+  },
+  {
+   "cache": "tests/L14opening.html",
+   "sha256": "e891e58dcb02b8c268591c6fb0b1cd2639eafb12df1523fe6be635a0cbd1626c",
+   "bytes": 84927,
+   "source": "https://blogs.ucl.ac.uk/library-news/issues/winter-2016/"
+  },
+  {
+   "cache": "tests/L14opening.jpg",
+   "sha256": "c3e472a99ca1d762d72a507c46f88bb272f89b85ce4ba5ba68456a635f6c296e",
+   "bytes": 95926,
+   "source": "https://blogs.ucl.ac.uk/library-news/issues/winter-2016/"
+  },
+  {
+   "cache": "tests/L14room.html",
+   "sha256": "c607007e9da82159918f62e014403e9ecf619e12874317e96059196ee1afb0dd",
+   "bytes": 62820,
+   "source": "https://blogs.ucl.ac.uk/special-collections/2017/05/03/room-to-breathe/"
+  },
+  {
+   "cache": "tests/L14slides.txt",
+   "sha256": "5c0f2ab4b5f2bced3f86f9bc8a86287c96d2e4f480eb659b70ec76247fc78393",
+   "bytes": 75083,
+   "source": "https://lccos.ucl.ac.uk/library/articulate/special-collections/"
+  },
+  {
+   "cache": "tests/L14story.html",
+   "sha256": "413b5b9c793a420dd61c62c83e7679352ce1824d50d3c07c0e4e1fddfaae3aaf",
+   "bytes": 11247,
+   "source": "https://lccos.ucl.ac.uk/library/articulate/special-collections/"
+  },
+  {
+   "cache": "tests/L14tour.html",
+   "sha256": "66803758bea7a29f5b84f095df55ba74e4a53e53634bfd91c55ffdea0e5ed3bb",
+   "bytes": 731,
+   "source": "https://lccos.ucl.ac.uk/library/articulate/special-collections/"
+  },
+  {
+   "cache": "tests/L14tour5.html",
+   "sha256": "e3472083e750ad2962d0bd8b5867bc02fa625ed041fda995f2f496e1353b27b0",
+   "bytes": 18936,
+   "source": "https://lccos.ucl.ac.uk/library/articulate/special-collections/"
+  }
+ ]
+}

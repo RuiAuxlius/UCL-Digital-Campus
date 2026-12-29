@@ -1,0 +1,6 @@
+[
+ {"label":"river","route":3201,"at":702,"ticks":103,"checkRate":1},
+ {"label":"across","route":3201,"at":736,"ticks":130,"shift":true,"checkRate":2},
+ {"label":"bridge","route":3201,"at":2398,"ticks":83,"slow":true,"checkRate":0.5},
+ {"label":"arrive","route":3201,"at":5211,"ticks":97,"arrived":true}
+]

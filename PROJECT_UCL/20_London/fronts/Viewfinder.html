@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>对准实景 · UCL / Viewfinder</title>
+<link rel="stylesheet" href="finder16.css"></head>
+<body>
+<header>
+ <a class="id" href="Three%20Halls.html"><svg width="33" height="35" viewBox="0 0 36 38" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+  <path d="M2 37h32M4 34V11h28v23M1 8h34M4 5h28M7 2h22M7 36V11m22 25V11M11 22v-8l14 8v-8l-14 8m1-8h12M11 36V25h14v11M17 25v11m2-11v11"/>
+ </svg><span>PROJECT UCL<small>PHOTOGRAPHIC STUDIES</small></span></a>
+ <nav><a href="Three%20Halls.html">三处场馆 ↗</a><a href="../video/Campus/index.html">电影 ↗</a></nav>
+</header>
+<main>
+ <div class="lead"><div><span class="kicker">VIEWFINDER　 /　 016</span>
+ <h1>对准实景</h1></div>
+ <div class="pair"><button id="prev" aria-label="上一组">←</button><span id="count">01　/　07</span><button id="next" aria-label="下一组">→</button></div></div>
+ <div id="row" role="group" aria-label="选择拍摄角度"></div>
+ <div class="plate">
+  <section class="table" aria-label="对照画面">
+   <div id="sizing">
+    <div id="glass">
+     <div class="plane" id="base"><img id="render" alt="修订后的模型"></div>
+     <div class="plane" id="paper"></div>
+     <svg id="pins" preserveAspectRatio="none" aria-hidden="true"></svg>
+     <span id="ruler" aria-hidden="true"><i>‹　›</i></span>
+     <input type="range" aria-label="左右拖动分界线" min="0" max="100" step="0.1" id="bar" value="50">
+     <div id="legend"><span id="before">现场</span><span id="after">修订</span></div>
+    </div>
+   </div>
+   <div class="buttons" role="group" aria-label="对照方式">
+    <div><button data-mode="photo" id="showA">现场</button><button data-mode="split" aria-pressed="true">拖动</button><button data-mode="veil">叠影</button><button data-mode="model">模型</button></div>
+    <button id="targets" aria-pressed="false" type="button">＋ 参照点</button>
+   </div>
+   <div id="slider" hidden><span>模型</span><input id="fade" aria-label="左图不透明度" type="range" min="0" max="100" value="50"><span id="left">现场</span></div>
+   <div id="pair" hidden><span>左图</span><button id="site" aria-pressed="true">原照片</button><button id="repeat" aria-pressed="false">修订前模型</button></div>
+   <p id="warning" role="status"></p>
+   <div id="readout" hidden>
+    <p><span class="dot"></span> <span id="what">照片读数</span>　<span class="cross">＋</span> <span id="phase">修订后投影</span>　<span id="key">虚线为复核点</span></p>
+    <label for="focus">逐点查看</label> <select id="focus"></select><p id="details"></p>
+   </div>
+  </section>
+  <aside>
+   <div class="kicker"><span id="cam"></span><span id="dimensions"></span></div>
+   <h2 id="name"></h2><div id="venue"></div><p id="note"></p>
+   <table><caption>与照片的像素偏差 <small>RMS</small></caption><thead><tr><th>取点</th><th id="prevCol">修订前</th><th>本次</th></tr></thead><tbody id="means"></tbody></table>
+   <p id="hint">按原照片像素计算。相同机位下拟合点越近，轮廓对得越齐。复核点没有参与这一步拟合。</p>
+   <div id="metadata">
+    <a id="web" target="_blank" rel="noopener"></a>
+    <a id="original" target="_blank" rel="noopener"></a>
+    <a id="alt" target="_blank" rel="noopener">查看同角度修订前模型 ↗</a>
+    <a id="later" hidden></a>
+    <a id="illuminated" href="Light.html">原图与局部 · 1∶1 ↗</a>
+    <a id="single" download>打开这一栋 · Blender ↓</a>
+    <a id="movieLink" href="../video/Campus/index.html">在《课间》里看这处场馆 ↗</a>
+    <a href="../../17_Exports/London/Workshop/Viewfinder.blend">七个机位合订本 · Blender ↗</a>
+   </div>
+  </aside>
+ </div>
+ <details>
+  <summary>这些偏差代表什么</summary>
+  <p>每处读数对应校园坐标下的一个三维位置。每张图使用原照片或原书页的画幅。主点偏移由 Blender 的镜头移轴实现。画面只作等比例展示，门窗、灯具和坐阶均为三维几何。</p>
+  <p>图一用墙面的交点确定相机，另看屋顶折线。图二和图六同时调整镜头与少数构件的尺寸。图三到图五沿用门框、展柜和拱窗的已有相机。图七的高位门和楼座边缘仍有明显差异。<a href="Horseshoe.html">查看以 2018 年平面图重新构造的观众厅 ↗</a>个别照片的转角被人群、设备或横幅遮住，只能推算。</p>
+  <p>左图可切到同一台相机拍下的 016 版模型。之前与本次都按同一组像素坐标计算二维欧氏距离的均方根，未对照片局部拉伸。楼梯和售票窗的尺寸变化仅用于这组独立研究。照片也用于建模，数字不能外推为实测精度。场馆和动线应以学校信息为准。</p>
+  <p>方向键切换机位，数字 1 到 4 切换画面，按 P 显示参照点。摄影作品归原作者和机构所有，仅供本机建筑研究，未嵌入三维工程、影片或发布包。<a href="../logs/Halls16/Resections.json">阅读完整数据 ↗</a></p>
+ </details>
+</main>
+<footer><span>PROJECT UCL　 /　 VIEWFINDER</span><a href="Three%20Halls.html">返回三处场馆 ↑</a></footer>
+<script src="Viewfinder.js"></script><script src="finder16.js"></script></body></html>

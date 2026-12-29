@@ -1,0 +1,84 @@
+{
+ "file": "Gordon Square.glb",
+ "sha256": "35308fd68d65a1e296dbeb84884edc1d109b88df4425ee25067a333165b6c5f8",
+ "bytes": 6875176,
+ "foot": [
+  [
+   134.575,
+   86.449
+  ],
+  [
+   63.484,
+   87.70304524
+  ]
+ ],
+ "yaw": 3.1239544829255133,
+ "materials": 95,
+ "triangles": 1580194,
+ "unique_triangles": 386308,
+ "unique_vertices": 246278,
+ "instances": 2403,
+ "meshes": 1273,
+ "nodes": 10368,
+ "degenerates": [],
+ "lower": [
+  -0.05143992602825165,
+  -6.114999771118164,
+  -2.628000020980835
+ ],
+ "upper": [
+  78.80030059814453,
+  30.21631673196611,
+  20.101145518739
+ ],
+ "closed_bounds": 41052,
+ "envelopes": {
+  "eyes": {
+   "tracks": 1660,
+   "samples": 306739,
+   "nearby": [
+    {
+     "track": "357",
+     "frames": 612,
+     "radius": 0.405,
+     "frame": 856,
+     "closest": [
+      17.67567,
+      30.91199,
+      1.665
+     ],
+     "clearance": 0.40289
+    },
+    {
+     "track": "667",
+     "frames": 1,
+     "radius": 0.405,
+     "frame": 1,
+     "closest": [
+      56.48386,
+      -7.54495,
+      1.644
+     ],
+     "clearance": 1.02495
+    },
+    {
+     "track": "355",
+     "frames": 139,
+     "radius": 0.405,
+     "frame": 1226,
+     "closest": [
+      -1.76756,
+      29.73077,
+      2.13976
+     ],
+     "clearance": 1.31112
+    }
+   ]
+  },
+  "motion": {
+   "tracks": 276,
+   "samples": 1326528,
+   "nearby": []
+  }
+ }
+}

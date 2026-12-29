@@ -1,0 +1,6 @@
+{
+  "request": "https://opendata.camden.gov.uk/resource/csqp-kdss.json?%24limit=26000&%24select=identifier%2Cscientific_name%2Ccommon_name%2Cheight_in_metres%2Cspread_in_metres%2Ccrown_in_metres%2Cdiameter_in_centimetres_at_breast_height%2Cmaturity%2Csite_name%2Cinspection_date%2Ctree_set_to_be_removed%2Clongitude%2Clatitude%2Cspatial_accuracy%2Clast_uploaded%2Ceasting%2Cnorthing&%24where=easting+between+528120+and+531120+AND+northing+between+180800+and+183800&%24order=identifier",
+  "source": "https://opendata.camden.gov.uk/d/csqp-kdss",
+  "rights": "Contains public sector information licensed under the Open Government Licence v3.0. \u00a9 London Borough of Camden.",
+  "sha256": "e713206f9d4f1c3a4b0d1e6ab2bb210bab7a0aa4dcf1754144db7fa2ea74f225"
+}

@@ -1,0 +1,16 @@
+{
+  "scenes": [
+    "UCL_010",
+    "UCL_East_001"
+  ],
+  "base": "UCL_008",
+  "scope": "11 Bloomsbury destinations with selected interiors, 2 East exteriors, context massing",
+  "coverage": "coverage/coverage.json",
+  "routes": 34,
+  "fieldbook_positions": 21,
+  "limits": [
+    "Not field surveyed",
+    "Furniture, dimensions and sections partly inferred",
+    "Not all UCL buildings or rooms modeled"
+  ]
+}

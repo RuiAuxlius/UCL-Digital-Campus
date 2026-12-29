@@ -1,0 +1,3183 @@
+{
+ "blend": "Reading Rooms.blend",
+ "bytes": 7770448,
+ "sha256": "d6a070b6e8f1f3c8ab64554ff67a60f11c26633ebd1fecc7b5065dc6df4dbaf0",
+ "version": "5.2.5 LTS",
+ "support_sha256": {
+  "build.py": "629da35d6a4e2020bbdece2215006fe22c00b2f3c835a0b7c7ed093c03086ce9",
+  "rrcraft.py": "87b269191e0c83f7ea359b394ca8b279544febcaeed5d2cdc42dc97cb5c380cb",
+  "l06_joinery.py": "f9f4e51fcd2e299f7f1d55519ecc3ded25d138806f9ae7e83fb3e65f1568c5d1",
+  "rrpaths.py": "851159160469da23fbb91fbf86f20e0e059b2335b9e1ac221d21116e5fe187aa",
+  "rrcheck.py": "d8fcc296f6a48a866fe711020539fd58640351bd4af12ccaa4a112146fe9b9f6",
+  "rrfinish.py": "e8405355312d06e4985c1de6243a0557ebae8f1c2d2c99e1cfda0f603e0aee8e",
+  "NOTES.txt": "5ace2463b4fb71945a12ba721d133c40f86633c8ba9380e7a38216e9a2f85e1f",
+  "select_view.py": "985840a5a951844b326e91adafe8dce2f4248ed6c491d820432d034d25fbcb6c",
+  "../04_Scripts/geo.py": "4e9feaa2e60aa646853d77504ea762dcecb077abebff7f93fc4a8ea83f701709",
+  "../19_Campus/campus_api.py": "8afa7f42e5faf0b2a05a8e3155b44a541fdcfc21605063d6a4c1924dc4bd2c5a",
+  "../20_London/fastcurves.py": "e5bdbacb775a5fb484f43a045725810da8aab3988638b77c2cce360a63ab91a1"
+ },
+ "scenes": {
+  "L06": {
+   "code": "L06",
+   "title": "Joint Library of Ophthalmology · Bath Street 2023",
+   "zh": "眼科联合图书馆 · 2023 年巴斯街旧藏",
+   "address": "Lower ground floor, UCL Institute of Ophthalmology, 11–43 Bath Street, London EC1V 9EL",
+   "approximate_lonlat": [
+    -0.0911,
+    51.52734
+   ],
+   "datum": "2023 interpretation. Z=0 at the library entrance, +Y into the library. Address centroid only. Print collections relocated in 2026.",
+   "source": "l06.py",
+   "module_sha256": "26bcf194506e29c4cacf9022f2fbd599aae07820dfadb592f74158e56a273c86",
+   "fps": 24,
+   "unique_faces": 71185,
+   "vertices": 95532,
+   "mesh_batches": 856,
+   "instances": 392,
+   "signs": 60,
+   "lights": 36,
+   "materials": [
+    "l6Amber",
+    "l6Black",
+    "l6Blue",
+    "l6Brass",
+    "l6Burgundy",
+    "l6Card",
+    "l6Case",
+    "l6CaseDoor",
+    "l6Ceiling",
+    "l6Clear",
+    "l6Copper",
+    "l6Cove",
+    "l6Cut",
+    "l6Cyan",
+    "l6Dark",
+    "l6Diode",
+    "l6Drop",
+    "l6Drum",
+    "l6Edge",
+    "l6Fern",
+    "l6Filter",
+    "l6Frame",
+    "l6Frost",
+    "l6Gilt",
+    "l6GlassShelf",
+    "l6Glow",
+    "l6Grey",
+    "l6Greyblue",
+    "l6Ink",
+    "l6Inlay",
+    "l6Lead",
+    "l6Liner",
+    "l6Lobby",
+    "l6Maple",
+    "l6Mask",
+    "l6Monitor",
+    "l6Mustard",
+    "l6Navy",
+    "l6Neoprene",
+    "l6Oak",
+    "l6Oat",
+    "l6Olive",
+    "l6Paper",
+    "l6Patina",
+    "l6Pearl",
+    "l6Pink",
+    "l6Plinth",
+    "l6Plum",
+    "l6Polish",
+    "l6Red",
+    "l6Rose",
+    "l6Rug",
+    "l6Rug2",
+    "l6Rug3",
+    "l6Satin",
+    "l6Sea",
+    "l6Seat2",
+    "l6Sepia",
+    "l6Slip",
+    "l6Soft",
+    "l6Steel",
+    "l6Teal",
+    "l6Trim",
+    "l6Tube",
+    "l6Varnish",
+    "l6Vintage",
+    "l6Wall",
+    "l6Wallpaper",
+    "l6White",
+    "l6Wire"
+   ],
+   "cameras": {
+    "601": {
+     "name": "L06 • From the lower ground threshold",
+     "eye": [
+      0.235,
+      -1.995,
+      1.596
+     ],
+     "target": [
+      -0.168,
+      4.023,
+      1.928
+     ],
+     "lens": 19.2
+    },
+    "602": {
+     "name": "L06 • Down the central stack aisle",
+     "eye": [
+      7.033,
+      4.028,
+      1.017
+     ],
+     "target": [
+      -3.973,
+      4.007,
+      1.058
+     ],
+     "lens": 74.0
+    },
+    "603": {
+     "name": "L06 • Moorfields collection",
+     "eye": [
+      -1.411,
+      2.683,
+      1.51
+     ],
+     "target": [
+      -3.681,
+      0.431,
+      1.193
+     ],
+     "lens": 24.8
+    },
+    "604": {
+     "name": "L06 • An optical study",
+     "eye": [
+      -2.837,
+      1.878,
+      1.073
+     ],
+     "target": [
+      -3.314,
+      0.347,
+      0.648
+     ],
+     "lens": 32.84
+    },
+    "605": {
+     "name": "L06 • The reading islands",
+     "eye": [
+      -0.382,
+      6.032,
+      1.489
+     ],
+     "target": [
+      -2.817,
+      10.429,
+      1.093
+     ],
+     "lens": 21.5
+    },
+    "606": {
+     "name": "L06 • Pods beyond the shelves",
+     "eye": [
+      0.238,
+      10.291,
+      1.629
+     ],
+     "target": [
+      3.921,
+      12.954,
+      1.125
+     ],
+     "lens": 20.5
+    },
+    "607": {
+     "name": "L06 • Inside a study pod",
+     "eye": [
+      2.504,
+      12.537,
+      1.559
+     ],
+     "target": [
+      2.921,
+      13.686,
+      0.966
+     ],
+     "lens": 23.2
+    },
+    "608": {
+     "name": "L06 • Desk and trolleys",
+     "eye": [
+      -1.865,
+      6.905,
+      1.488
+     ],
+     "target": [
+      -1.889,
+      3.545,
+      1.021
+     ],
+     "lens": 21.2
+    }
+   },
+   "walks": [
+    {
+     "name": "L06 • Vitrines and the joint collections",
+     "eye_nodes": [
+      [
+       0.087,
+       -1.56,
+       1.58
+      ],
+      [
+       0.07,
+       0.691,
+       1.58
+      ],
+      [
+       -0.893,
+       1.704,
+       1.58
+      ],
+      [
+       -1.908,
+       1.763,
+       1.58
+      ],
+      [
+       -2.684,
+       1.608,
+       1.58
+      ],
+      [
+       -2.846,
+       1.899,
+       1.58
+      ],
+      [
+       -2.361,
+       2.511,
+       1.58
+      ],
+      [
+       -1.673,
+       3.094,
+       1.58
+      ],
+      [
+       -1.698,
+       4.008,
+       1.58
+      ]
+     ],
+     "length_m": 8.233,
+     "first": 1,
+     "last": 240,
+     "frames": 240,
+     "peak_turn_deg": 2.2457,
+     "peak_step_m": 0.04367,
+     "target": [
+      -2.74,
+      3.8,
+      0.964
+     ],
+     "animation_max_abs_error": 2.1e-07
+    },
+    {
+     "name": "L06 • The central aisle to silent study",
+     "eye_nodes": [
+      [
+       0.082,
+       -1.61,
+       1.58
+      ],
+      [
+       0.084,
+       1.141,
+       1.58
+      ],
+      [
+       -0.927,
+       2.057,
+       1.58
+      ],
+      [
+       -1.054,
+       3.512,
+       1.58
+      ],
+      [
+       -0.599,
+       4.014,
+       1.58
+      ],
+      [
+       4.662,
+       4.014,
+       1.58
+      ],
+      [
+       6.409,
+       4.049,
+       1.58
+      ],
+      [
+       6.726,
+       4.64,
+       1.58
+      ],
+      [
+       6.589,
+       5.739,
+       1.58
+      ],
+      [
+       6.262,
+       7.177,
+       1.58
+      ],
+      [
+       6.512,
+       8.138,
+       1.58
+      ],
+      [
+       6.589,
+       10.45,
+       1.58
+      ],
+      [
+       5.929,
+       10.832,
+       1.58
+      ],
+      [
+       3.161,
+       10.863,
+       1.58
+      ],
+      [
+       2.824,
+       11.234,
+       1.58
+      ],
+      [
+       2.85,
+       12.225,
+       1.58
+      ],
+      [
+       2.942,
+       12.388,
+       1.58
+      ]
+     ],
+     "length_m": 24.736,
+     "first": 241,
+     "last": 838,
+     "frames": 598,
+     "peak_turn_deg": 2.2495,
+     "peak_step_m": 0.04374,
+     "target": [
+      3.164,
+      13.16,
+      1.074
+     ],
+     "animation_max_abs_error": 4.8e-07
+    },
+    {
+     "name": "L06 • A desk beyond the museum",
+     "eye_nodes": [
+      [
+       0.073,
+       -1.41,
+       1.58
+      ],
+      [
+       0.071,
+       0.986,
+       1.58
+      ],
+      [
+       -0.991,
+       2.278,
+       1.58
+      ],
+      [
+       -1.283,
+       4.918,
+       1.58
+      ],
+      [
+       -1.921,
+       6.025,
+       1.58
+      ],
+      [
+       -3.729,
+       6.12,
+       1.58
+      ],
+      [
+       -4.016,
+       6.615,
+       1.58
+      ],
+      [
+       -4.003,
+       9.387,
+       1.58
+      ],
+      [
+       -3.597,
+       10.007,
+       1.58
+      ],
+      [
+       -2.867,
+       10.114,
+       1.58
+      ]
+     ],
+     "length_m": 14.457,
+     "first": 839,
+     "last": 1193,
+     "frames": 355,
+     "peak_turn_deg": 2.246,
+     "peak_step_m": 0.04367,
+     "target": [
+      -4.292,
+      10.544,
+      0.796
+     ],
+     "animation_max_abs_error": 4.7e-07
+    }
+   ],
+   "audit": {
+    "mesh_placements": 8311,
+    "instanced_faces": 510178,
+    "samples": 1201,
+    "narrow": 9015,
+    "bounds_m": [
+     [
+      -6.14,
+      -2.182,
+      -0.106
+     ],
+     [
+      7.73,
+      14.177,
+      2.931
+     ]
+    ],
+    "probes": {
+     "L06 • Vitrines and the joint collections": {
+      "samples": 240,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.20346,
+      "clear_eye": 0.21352,
+      "ground": [
+       1.574,
+       1.583
+      ],
+      "flags": [],
+      "closest_frame": 69,
+      "closest_surface": "L06 / 01 Shell / Lower ground library / Spigot • l6Polish"
+     },
+     "L06 • The central aisle to silent study": {
+      "samples": 598,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.24004,
+      "clear_eye": 0.29237,
+      "ground": [
+       1.5585,
+       1.58
+      ],
+      "flags": [],
+      "closest_frame": 637,
+      "closest_surface": "L06 / 03 Bookstacks / Pre-transfer collection 2023 / L06 • Book trolley / End shield • l6Plinth"
+     },
+     "L06 • A desk beyond the museum": {
+      "samples": 355,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": [
+       1.574,
+       1.58
+      ],
+      "flags": []
+     },
+     "CAM 601": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": null,
+      "flags": []
+     },
+     "CAM 602": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": null,
+      "flags": []
+     },
+     "CAM 603": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": null,
+      "flags": []
+     },
+     "CAM 604": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": null,
+      "flags": []
+     },
+     "CAM 605": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": null,
+      "flags": []
+     },
+     "CAM 606": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": null,
+      "flags": []
+     },
+     "CAM 607": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": null,
+      "flags": []
+     },
+     "CAM 608": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": null,
+      "flags": []
+     }
+    },
+    "contacts": 0,
+    "support": 0,
+    "scope": "Mesh source. Vertical test cylinders, .175 m walk and .11 m camera. Lateral readings capped .32 m. No bevel/labels."
+   },
+   "scene": "L06 · Joint Library of Ophthalmology · Bath Street 2023",
+   "objects": 647
+  },
+  "L07": {
+   "code": "L07",
+   "title": "Language & Speech Science • Chandler House",
+   "zh": "语言与言语科学图书馆 · 钱德勒楼",
+   "address": "Chandler House, 2 Wakefield Street, London WC1N 1PF",
+   "approximate_lonlat": [
+    -0.1228306,
+    51.5258658
+   ],
+   "datum": "Centre of the outer white library entrance on level 2, +Y towards the interior glazing.",
+   "source": "l07.py",
+   "module_sha256": "3dc6c2d804ad62dd672f53420cfd003393ebcf12c0cab52b2cf97a75a7633f41",
+   "fps": 24,
+   "unique_faces": 44398,
+   "vertices": 64800,
+   "mesh_batches": 759,
+   "instances": 695,
+   "signs": 54,
+   "lights": 45,
+   "materials": [
+    "cBacklight",
+    "cBark",
+    "cBase",
+    "cBinding0",
+    "cBinding1",
+    "cBinding10",
+    "cBinding11",
+    "cBinding12",
+    "cBinding13",
+    "cBinding14",
+    "cBinding15",
+    "cBinding16",
+    "cBinding17",
+    "cBinding18",
+    "cBinding19",
+    "cBinding2",
+    "cBinding20",
+    "cBinding21",
+    "cBinding22",
+    "cBinding23",
+    "cBinding24",
+    "cBinding25",
+    "cBinding26",
+    "cBinding27",
+    "cBinding28",
+    "cBinding29",
+    "cBinding3",
+    "cBinding4",
+    "cBinding5",
+    "cBinding6",
+    "cBinding7",
+    "cBinding8",
+    "cBinding9",
+    "cBlack",
+    "cBlackSeat",
+    "cBlue",
+    "cBrick",
+    "cBright",
+    "cCap",
+    "cChalk",
+    "cCharcoal",
+    "cChart",
+    "cClay",
+    "cCord",
+    "cCup",
+    "cDay",
+    "cDoor",
+    "cEdge",
+    "cFascia",
+    "cFelt",
+    "cFern",
+    "cFlint",
+    "cFrost",
+    "cGallery",
+    "cGlaze",
+    "cGrass",
+    "cGreen",
+    "cGrey",
+    "cHall",
+    "cHinge",
+    "cIce",
+    "cIceBack",
+    "cIceTop",
+    "cInk",
+    "cJade",
+    "cLCD",
+    "cLamp",
+    "cLaurel",
+    "cLeaf",
+    "cLed",
+    "cLemon",
+    "cLime",
+    "cLimeSeat",
+    "cMarine",
+    "cMauve",
+    "cMortar",
+    "cMoss",
+    "cNews",
+    "cNickel",
+    "cPage",
+    "cPale",
+    "cPaleBrick",
+    "cPaleLeaf",
+    "cPanel",
+    "cPaper",
+    "cPatina",
+    "cPine",
+    "cPipe",
+    "cPortland",
+    "cPot",
+    "cPrint",
+    "cPuck",
+    "cQuiet",
+    "cRailTop",
+    "cRed",
+    "cRedBrick",
+    "cReveal",
+    "cRug",
+    "cRugGrey",
+    "cSeam",
+    "cSeat",
+    "cSeatGrey",
+    "cShadow",
+    "cSky",
+    "cSkyBlue",
+    "cSoffit",
+    "cTraffic",
+    "cTube",
+    "cViolet",
+    "cWall",
+    "cWallBlue",
+    "cWallCoral",
+    "cWallGreen",
+    "cWallPink",
+    "cWheel",
+    "cWhite",
+    "cYellow"
+   ],
+   "cameras": {
+    "701": {
+     "name": "Green wall and Library entrance",
+     "eye": [
+      0.852,
+      -4.188,
+      1.568
+     ],
+     "target": [
+      -0.488,
+      -1.201,
+      1.368
+     ],
+     "lens": 23
+    },
+    "702": {
+     "name": "Checkouts and wheeled stools",
+     "eye": [
+      0.154,
+      0.717,
+      1.532
+     ],
+     "target": [
+      1.818,
+      4.479,
+      1.193
+     ],
+     "lens": 21
+    },
+    "703": {
+     "name": "From the reading aisle",
+     "eye": [
+      0.357,
+      5.711,
+      1.514
+     ],
+     "target": [
+      1.068,
+      13.642,
+      1.231
+     ],
+     "lens": 25
+    },
+    "704": {
+     "name": "Between the window tables",
+     "eye": [
+      -1.977,
+      13.983,
+      1.431
+     ],
+     "target": [
+      -1.908,
+      5.882,
+      1.139
+     ],
+     "lens": 33.0
+    },
+    "705": {
+     "name": "Six places near the group room",
+     "eye": [
+      -0.371,
+      10.719,
+      1.497
+     ],
+     "target": [
+      -0.593,
+      16.912,
+      1.189
+     ],
+     "lens": 25
+    },
+    "706": {
+     "name": "Recovered courtyard window",
+     "eye": [
+      4.65,
+      14.453,
+      1.573
+     ],
+     "target": [
+      5.593,
+      18.232,
+      1.009
+     ],
+     "lens": 24
+    },
+    "707": {
+     "name": "Assessment kits facing the table",
+     "eye": [
+      7.262,
+      5.793,
+      1.586
+     ],
+     "target": [
+      9.868,
+      8.527,
+      1.244
+     ],
+     "lens": 23
+    },
+    "708": {
+     "name": "Language and phonetics shelving",
+     "eye": [
+      7.433,
+      13.502,
+      1.468
+     ],
+     "target": [
+      11.383,
+      13.52,
+      1.253
+     ],
+     "lens": 28
+    },
+    "709": {
+     "name": "Spider plant, handout and desk screen",
+     "eye": [
+      -1.812,
+      8.396,
+      1.096
+     ],
+     "target": [
+      -1.233,
+      7.263,
+      0.849
+     ],
+     "lens": 49
+    },
+    "710": {
+     "name": "Seminar room by the stacks",
+     "eye": [
+      -3.001,
+      19.393,
+      1.574
+     ],
+     "target": [
+      -0.488,
+      21.247,
+      1.243
+     ],
+     "lens": 23
+    }
+   },
+   "walks": [
+    {
+     "name": "L07 • Green approach to the reading room",
+     "eye_nodes": [
+      [
+       -3.343,
+       -5.658,
+       1.588
+      ],
+      [
+       -0.026,
+       -5.707,
+       1.58
+      ],
+      [
+       -0.038,
+       -4.431,
+       1.589
+      ],
+      [
+       -0.068,
+       -0.36,
+       1.598
+      ],
+      [
+       -0.049,
+       0.836,
+       1.589
+      ],
+      [
+       0.096,
+       2.402,
+       1.6
+      ],
+      [
+       -0.083,
+       4.121,
+       1.587
+      ],
+      [
+       -0.092,
+       5.919,
+       1.583
+      ],
+      [
+       -0.082,
+       7.711,
+       1.581
+      ]
+     ],
+     "length_m": 16.677,
+     "first": 1,
+     "last": 429,
+     "frames": 429,
+     "peak_turn_deg": 2.2474,
+     "peak_step_m": 0.04079,
+     "target": [
+      1.679,
+      11.23,
+      1.212
+     ],
+     "animation_max_abs_error": 2.4e-07
+    },
+    {
+     "name": "L07 • Reading desks and the courtyard window",
+     "eye_nodes": [
+      [
+       -0.082,
+       7.711,
+       1.581
+      ],
+      [
+       -0.064,
+       10.462,
+       1.587
+      ],
+      [
+       -0.082,
+       13.869,
+       1.58
+      ],
+      [
+       -0.113,
+       15.814,
+       1.583
+      ],
+      [
+       0.023,
+       16.905,
+       1.58
+      ],
+      [
+       0.512,
+       17.204,
+       1.589
+      ],
+      [
+       1.742,
+       17.209,
+       1.594
+      ],
+      [
+       2.691,
+       16.691,
+       1.585
+      ],
+      [
+       3.246,
+       15.578,
+       1.587
+      ],
+      [
+       4.28,
+       15.209,
+       1.585
+      ],
+      [
+       5.277,
+       15.436,
+       1.589
+      ],
+      [
+       5.48,
+       16.485,
+       1.598
+      ]
+     ],
+     "length_m": 16.402,
+     "first": 430,
+     "last": 847,
+     "frames": 418,
+     "peak_turn_deg": 2.247,
+     "peak_step_m": 0.04078,
+     "target": [
+      6.149,
+      18.583,
+      1.337
+     ],
+     "animation_max_abs_error": 9.5e-07
+    },
+    {
+     "name": "L07 • Assessment tests and study aisles",
+     "eye_nodes": [
+      [
+       1.297,
+       5.696,
+       1.585
+      ],
+      [
+       2.068,
+       5.818,
+       1.583
+      ],
+      [
+       2.057,
+       8.198,
+       1.596
+      ],
+      [
+       2.04,
+       11.285,
+       1.591
+      ],
+      [
+       3.724,
+       11.437,
+       1.58
+      ],
+      [
+       5.32,
+       11.469,
+       1.58
+      ],
+      [
+       6.778,
+       11.435,
+       1.579
+      ],
+      [
+       7.191,
+       12.047,
+       1.587
+      ],
+      [
+       7.16,
+       13.434,
+       1.579
+      ],
+      [
+       8.476,
+       13.501,
+       1.597
+      ],
+      [
+       10.688,
+       13.483,
+       1.581
+      ]
+     ],
+     "length_m": 16.383,
+     "first": 848,
+     "last": 1279,
+     "frames": 432,
+     "peak_turn_deg": 2.2479,
+     "peak_step_m": 0.04079,
+     "target": [
+      10.528,
+      14.708,
+      1.38
+     ],
+     "animation_max_abs_error": 4.8e-07
+    }
+   ],
+   "audit": {
+    "mesh_placements": 13229,
+    "instanced_faces": 487703,
+    "samples": 1289,
+    "narrow": 28019,
+    "bounds_m": [
+     [
+      -16.3925,
+      -7.178,
+      -7.4871
+     ],
+     [
+      13.049,
+      23.9957,
+      8.7575
+     ]
+    ],
+    "probes": {
+     "L07 • Green approach to the reading room": {
+      "samples": 429,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": [
+       1.5803,
+       1.6003
+      ],
+      "flags": []
+     },
+     "L07 • Reading desks and the courtyard window": {
+      "samples": 418,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.31946,
+      "clear_eye": 0.32,
+      "ground": [
+       1.5802,
+       1.598
+      ],
+      "flags": [],
+      "closest_frame": 847,
+      "closest_surface": "L07 / 05 Light from the courtyard / Glazed tables / L07 Glass armature / Upholstered face • cSeatGrey"
+     },
+     "L07 • Assessment tests and study aisles": {
+      "samples": 432,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.19202,
+      "clear_eye": 0.32,
+      "ground": [
+       1.5792,
+       1.596
+      ],
+      "flags": [],
+      "closest_frame": 1034,
+      "closest_surface": "L07 / 04 Quiet reading / Shared terminals / L07 Screens and trays / L07 Ergonomic / Back • cBlackSeat"
+     },
+     "CAM 701": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.2315,
+      "clear_eye": 0.2315,
+      "ground": null,
+      "flags": [],
+      "closest_frame": 701,
+      "closest_surface": "L07 / 02 Second floor / Sign wall / Service wall • cWall"
+     },
+     "CAM 702": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": null,
+      "flags": []
+     },
+     "CAM 703": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": null,
+      "flags": []
+     },
+     "CAM 704": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": null,
+      "flags": []
+     },
+     "CAM 705": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": null,
+      "flags": []
+     },
+     "CAM 706": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": null,
+      "flags": []
+     },
+     "CAM 707": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": null,
+      "flags": []
+     },
+     "CAM 708": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": null,
+      "flags": []
+     },
+     "CAM 709": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": null,
+      "flags": []
+     },
+     "CAM 710": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": null,
+      "flags": []
+     }
+    },
+    "contacts": 0,
+    "support": 0,
+    "scope": "Mesh source. Vertical test cylinders, .175 m walk and .11 m camera. Lateral readings capped .32 m. No bevel/labels."
+   },
+   "scene": "L07 · Language & Speech Science • Chandler House",
+   "objects": 989
+  },
+  "L10": {
+   "code": "L10",
+   "title": "Royal Free Hospital Medical Library",
+   "zh": "皇家自由医院医学图书馆 · 阅览层与研讨室",
+   "address": "Rowland Hill Street, Hampstead, London NW3 2PF · library Ground and First",
+   "approximate_lonlat": [
+    -0.16629,
+    51.55298
+   ],
+   "datum": "Royal Free library only. Ground-floor threshold z=0. First study level +3.168 m, estimated. Origin is local, location is a postcode centroid.",
+   "source": "l10.py",
+   "module_sha256": "18cded02da4c20f0ae50b261a6fa37ba4085c9465b433f510fc0a0a10395ee17",
+   "fps": 24,
+   "unique_faces": 125772,
+   "vertices": 171272,
+   "mesh_batches": 982,
+   "instances": 1007,
+   "signs": 130,
+   "lights": 37,
+   "materials": [
+    "l10Amber",
+    "l10Art0",
+    "l10Art1",
+    "l10Art2",
+    "l10Art3",
+    "l10Art4",
+    "l10Art5",
+    "l10Art6",
+    "l10Art7",
+    "l10BayRed",
+    "l10Black",
+    "l10Blue",
+    "l10Card",
+    "l10Ceiling",
+    "l10Clear",
+    "l10Cove",
+    "l10Cut",
+    "l10Cyan",
+    "l10Dark",
+    "l10DarkRed",
+    "l10Diode",
+    "l10Duct",
+    "l10Eggshell",
+    "l10Fern",
+    "l10Frame",
+    "l10Frost",
+    "l10Gilt",
+    "l10Glow",
+    "l10Grey",
+    "l10Greyblue",
+    "l10Guard",
+    "l10Ink",
+    "l10Iris",
+    "l10Lead",
+    "l10Liner",
+    "l10Lobby",
+    "l10Maple",
+    "l10Mask",
+    "l10Mesh",
+    "l10Monitor",
+    "l10Mustard",
+    "l10Navy",
+    "l10Neoprene",
+    "l10Oak",
+    "l10Oat",
+    "l10Olive",
+    "l10Paper",
+    "l10Pearl",
+    "l10Plinth",
+    "l10Plum",
+    "l10PodFrame",
+    "l10Polish",
+    "l10Portal",
+    "l10QCarpet",
+    "l10Red",
+    "l10Rose",
+    "l10Rug",
+    "l10Rug2",
+    "l10Rug3",
+    "l10Satin",
+    "l10Sea",
+    "l10Seat2",
+    "l10Slab",
+    "l10Slip",
+    "l10Soft",
+    "l10Steel",
+    "l10Teal",
+    "l10Tread",
+    "l10Trim",
+    "l10Tube",
+    "l10Wall",
+    "l10Warm",
+    "l10White",
+    "l10Wire"
+   ],
+   "cameras": {
+    "1001": {
+     "name": "L10 • Ground-floor reading hall",
+     "eye": [
+      -0.278,
+      1.747,
+      1.589
+     ],
+     "target": [
+      -4.087,
+      8.189,
+      1.193
+     ],
+     "lens": 21.5
+    },
+    "1002": {
+     "name": "L10 • Pod A",
+     "eye": [
+      7.573,
+      2.971,
+      1.398
+     ],
+     "target": [
+      11.264,
+      2.61,
+      1.114
+     ],
+     "lens": 24.1
+    },
+    "1003": {
+     "name": "L10 • Under the picture rail",
+     "eye": [
+      -9.267,
+      2.591,
+      1.536
+     ],
+     "target": [
+      -11.225,
+      7.216,
+      1.437
+     ],
+     "lens": 25.8
+    },
+    "1004": {
+     "name": "L10 • The book stacks",
+     "eye": [
+      -1.211,
+      16.981,
+      1.42
+     ],
+     "target": [
+      -6.856,
+      16.961,
+      1.337
+     ],
+     "lens": 37.3
+    },
+    "1005": {
+     "name": "L10 • From the intermediate landing",
+     "eye": [
+      0.112,
+      8.782,
+      3.196
+     ],
+     "target": [
+      -0.903,
+      14.277,
+      4.612
+     ],
+     "lens": 23.1
+    },
+    "1006": {
+     "name": "L10 • Meeting Room 1",
+     "eye": [
+      -4.747,
+      14.859,
+      4.634
+     ],
+     "target": [
+      -5.934,
+      18.138,
+      4.392
+     ],
+     "lens": 23.5
+    },
+    "1007": {
+     "name": "L10 • Projector and teaching desk",
+     "eye": [
+      -1.913,
+      14.995,
+      4.665
+     ],
+     "target": [
+      0.311,
+      18.066,
+      4.2940000000000005
+     ],
+     "lens": 22.1
+    },
+    "1008": {
+     "name": "L10 • Meeting Room 3",
+     "eye": [
+      3.224,
+      15.575,
+      4.505
+     ],
+     "target": [
+      6.127,
+      18.454,
+      4.406000000000001
+     ],
+     "lens": 24.4
+    },
+    "1009": {
+     "name": "L10 • Training room",
+     "eye": [
+      3.992,
+      1.803,
+      4.846
+     ],
+     "target": [
+      8.545,
+      8.346,
+      4.232
+     ],
+     "lens": 22.7
+    },
+    "1010": {
+     "name": "L10 • Quiet study",
+     "eye": [
+      -4.353,
+      4.087,
+      4.759
+     ],
+     "target": [
+      -8.546,
+      9.19,
+      4.272
+     ],
+     "lens": 24.3
+    }
+   },
+   "walks": [
+    {
+     "name": "L10 • From the library entrance to Pod A",
+     "eye_nodes": [
+      [
+       0.04,
+       -1.714,
+       1.58
+      ],
+      [
+       0.038,
+       1.687,
+       1.58
+      ],
+      [
+       0.047,
+       2.54,
+       1.58
+      ],
+      [
+       0.767,
+       3.524,
+       1.58
+      ],
+      [
+       2.585,
+       3.639,
+       1.58
+      ],
+      [
+       5.601,
+       3.707,
+       1.58
+      ],
+      [
+       6.711,
+       3.407,
+       1.58
+      ],
+      [
+       7.116,
+       2.941,
+       1.58
+      ],
+      [
+       7.729,
+       2.78,
+       1.58
+      ],
+      [
+       8.901,
+       2.746,
+       1.58
+      ],
+      [
+       9.579,
+       2.736,
+       1.58
+      ]
+     ],
+     "length_m": 14.478,
+     "first": 1,
+     "last": 344,
+     "frames": 344,
+     "peak_turn_deg": 1.8394,
+     "peak_step_m": 0.04365,
+     "target": [
+      11.605,
+      2.774,
+      1.264
+     ],
+     "animation_max_abs_error": 4.7e-07
+    },
+    {
+     "name": "L10 • Up to Meeting Room 1",
+     "eye_nodes": [
+      [
+       0.0,
+       -1.704,
+       1.58
+      ],
+      [
+       0.0,
+       2.193,
+       1.58
+      ],
+      [
+       -0.182,
+       4.079,
+       1.58
+      ],
+      [
+       -0.191,
+       5.1370000000000005,
+       1.58
+      ],
+      [
+       -0.186,
+       5.338223,
+       1.756
+      ],
+      [
+       -0.186,
+       5.615223,
+       1.9320000000000002
+      ],
+      [
+       -0.186,
+       5.892223,
+       2.108
+      ],
+      [
+       -0.186,
+       6.169223000000001,
+       2.2840000000000003
+      ],
+      [
+       -0.186,
+       6.446223,
+       2.46
+      ],
+      [
+       -0.186,
+       6.723223,
+       2.636
+      ],
+      [
+       -0.186,
+       7.000223,
+       2.8120000000000003
+      ],
+      [
+       -0.186,
+       7.277223,
+       2.9880000000000004
+      ],
+      [
+       -0.186,
+       7.554223,
+       3.164
+      ],
+      [
+       -0.186,
+       7.8020000000000005,
+       3.164
+      ],
+      [
+       -0.186,
+       8.819,
+       3.164
+      ],
+      [
+       -0.186,
+       9.125223,
+       3.3400000000000003
+      ],
+      [
+       -0.186,
+       9.402223,
+       3.516
+      ],
+      [
+       -0.186,
+       9.679223,
+       3.692
+      ],
+      [
+       -0.186,
+       9.956223,
+       3.8680000000000003
+      ],
+      [
+       -0.186,
+       10.233223,
+       4.0440000000000005
+      ],
+      [
+       -0.186,
+       10.510223,
+       4.220000000000001
+      ],
+      [
+       -0.186,
+       10.787223000000001,
+       4.396000000000001
+      ],
+      [
+       -0.186,
+       11.064223,
+       4.572
+      ],
+      [
+       -0.186,
+       11.341223,
+       4.748
+      ],
+      [
+       -0.186,
+       11.589,
+       4.748
+      ],
+      [
+       -0.135,
+       12.276,
+       4.748
+      ],
+      [
+       -0.728,
+       13.081,
+       4.748
+      ],
+      [
+       -2.403,
+       13.182,
+       4.748
+      ],
+      [
+       -3.638,
+       13.206,
+       4.748
+      ],
+      [
+       -4.174,
+       13.497,
+       4.748
+      ],
+      [
+       -4.246,
+       14.365,
+       4.748
+      ],
+      [
+       -4.257,
+       14.912,
+       4.748
+      ],
+      [
+       -4.179,
+       15.418,
+       4.748
+      ],
+      [
+       -4.096,
+       16.811,
+       4.748
+      ]
+     ],
+     "length_m": 22.636,
+     "first": 345,
+     "last": 877,
+     "frames": 533,
+     "peak_turn_deg": 2.248,
+     "peak_step_m": 0.04371,
+     "target": [
+      -6.555,
+      19.21,
+      4.801
+     ],
+     "animation_max_abs_error": 9.3e-07
+    },
+    {
+     "name": "L10 • Through the book collection to a lamplit desk",
+     "eye_nodes": [
+      [
+       0.0,
+       -1.749,
+       1.58
+      ],
+      [
+       0.0,
+       0.648,
+       1.58
+      ],
+      [
+       -0.813,
+       1.836,
+       1.58
+      ],
+      [
+       -1.812,
+       2.515,
+       1.58
+      ],
+      [
+       -1.893,
+       3.647,
+       1.58
+      ],
+      [
+       -1.892,
+       9.879,
+       1.58
+      ],
+      [
+       -1.793,
+       11.664,
+       1.58
+      ],
+      [
+       -1.362,
+       11.979,
+       1.58
+      ],
+      [
+       -0.487,
+       12.029,
+       1.58
+      ],
+      [
+       -0.341,
+       12.649,
+       1.58
+      ],
+      [
+       -0.443,
+       13.391,
+       1.58
+      ],
+      [
+       -1.277,
+       13.527,
+       1.58
+      ],
+      [
+       -3.454,
+       13.527,
+       1.58
+      ],
+      [
+       -7.466,
+       13.516,
+       1.58
+      ],
+      [
+       -8.811,
+       13.46,
+       1.58
+      ],
+      [
+       -9.247,
+       13.026,
+       1.58
+      ],
+      [
+       -9.286,
+       11.33,
+       1.58
+      ],
+      [
+       -9.166,
+       9.415,
+       1.58
+      ],
+      [
+       -9.062,
+       7.158,
+       1.58
+      ]
+     ],
+     "length_m": 31.577,
+     "first": 878,
+     "last": 1632,
+     "frames": 755,
+     "peak_turn_deg": 2.2487,
+     "peak_step_m": 0.04372,
+     "target": [
+      -7.868,
+      7.193,
+      0.883
+     ],
+     "animation_max_abs_error": 4.8e-07
+    }
+   ],
+   "audit": {
+    "mesh_placements": 21371,
+    "instanced_faces": 1462502,
+    "samples": 1642,
+    "narrow": 25536,
+    "bounds_m": [
+     [
+      -11.97,
+      -2.18,
+      -0.2571
+     ],
+     [
+      11.97,
+      19.43,
+      6.141
+     ]
+    ],
+    "probes": {
+     "L10 • From the library entrance to Pod A": {
+      "samples": 344,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": [
+       1.562,
+       1.58
+      ],
+      "flags": []
+     },
+     "L10 • Up to Meeting Room 1": {
+      "samples": 533,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.31509,
+      "clear_eye": 0.32,
+      "ground": [
+       1.4869,
+       1.6686
+      ],
+      "flags": [],
+      "closest_frame": 508,
+      "closest_surface": "L10 / 02 Connection / Two open flights / Tread • l10Tread"
+     },
+     "L10 • Through the book collection to a lamplit desk": {
+      "samples": 755,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.17599,
+      "clear_eye": 0.32,
+      "ground": [
+       1.57,
+       1.583
+      ],
+      "flags": [],
+      "closest_frame": 1618,
+      "closest_surface": "L10 / 01 Ground / Telephone-free reading / L10 • Reader / Seat cushion • l10Seat2"
+     },
+     "CAM 1001": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": null,
+      "flags": []
+     },
+     "CAM 1002": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": null,
+      "flags": []
+     },
+     "CAM 1003": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": null,
+      "flags": []
+     },
+     "CAM 1004": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": null,
+      "flags": []
+     },
+     "CAM 1005": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": null,
+      "flags": []
+     },
+     "CAM 1006": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": null,
+      "flags": []
+     },
+     "CAM 1007": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": null,
+      "flags": []
+     },
+     "CAM 1008": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": null,
+      "flags": []
+     },
+     "CAM 1009": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.313,
+      "clear_eye": 0.313,
+      "ground": null,
+      "flags": [],
+      "closest_frame": 1009,
+      "closest_surface": "L10 / 03 First / Landing and circulation / Wall • l10Wall"
+     },
+     "CAM 1010": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": null,
+      "flags": []
+     }
+    },
+    "contacts": 0,
+    "support": 0,
+    "scope": "Mesh source. Vertical test cylinders, .175 m walk and .11 m camera. Lateral readings capped .32 m. No bevel/labels."
+   },
+   "scene": "L10 · Royal Free Hospital Medical Library",
+   "objects": 1456
+  },
+  "L14": {
+   "code": "L14",
+   "title": "Special Collections • South Junction",
+   "zh": "特藏阅览室 · 威尔金斯楼南连接楼",
+   "address": "South Junction, Wilkins Building, Gower Street, London WC1E 6BT",
+   "approximate_lonlat": [
+    -0.1330394,
+    51.5243051
+   ],
+   "datum": "Lower-ground corridor at the reading-room arch. Local +Y points through the arch.",
+   "source": "l14.py",
+   "module_sha256": "a7e769bc9c2c583de25075ce3aedbda051e4d5a34e4e7b1634089a5a804fe300",
+   "fps": 24,
+   "unique_faces": 46283,
+   "vertices": 64950,
+   "mesh_batches": 241,
+   "instances": 25,
+   "signs": 16,
+   "lights": 31,
+   "materials": [
+    "rAlu",
+    "rBlack",
+    "rBlind",
+    "rBlue",
+    "rBlueLED",
+    "rBluestone",
+    "rBook",
+    "rBookcloth",
+    "rBox",
+    "rBoxLid",
+    "rBrown",
+    "rBuff",
+    "rCarbon",
+    "rCedar",
+    "rCord",
+    "rCourt",
+    "rCream",
+    "rCreamLeaf",
+    "rCrow",
+    "rCyan",
+    "rDark",
+    "rDesk",
+    "rDeskLED",
+    "rDoor",
+    "rEarth",
+    "rEdge",
+    "rEgg",
+    "rFelt",
+    "rFitting",
+    "rFrame",
+    "rGlaze",
+    "rGlazeBlue",
+    "rGold",
+    "rGrain",
+    "rHalftone",
+    "rHide",
+    "rIndigo",
+    "rInk",
+    "rIvory",
+    "rLime",
+    "rLining",
+    "rMat",
+    "rMortar",
+    "rMoss",
+    "rOak",
+    "rOakCut",
+    "rOchre",
+    "rOlive",
+    "rOnion",
+    "rOpal",
+    "rPad",
+    "rPale",
+    "rPaper",
+    "rParchment",
+    "rPeach",
+    "rPipe",
+    "rPortland",
+    "rRail",
+    "rRoof",
+    "rRubber",
+    "rRug",
+    "rSapele",
+    "rSatin",
+    "rSill",
+    "rSilver",
+    "rSlate",
+    "rSlip",
+    "rSnow",
+    "rSteel",
+    "rStock",
+    "rStock2",
+    "rStock3",
+    "rStock4",
+    "rStock5",
+    "rTeak",
+    "rTeal",
+    "rTie",
+    "rTile0",
+    "rTile1",
+    "rTile2",
+    "rTile3",
+    "rTile4",
+    "rVermilion",
+    "rWeather",
+    "rWhite"
+   ],
+   "cameras": {
+    "1401": {
+     "name": "Two lamps at the well",
+     "eye": [
+      1.003,
+      3.048,
+      1.177
+     ],
+     "target": [
+      2.457,
+      6.242,
+      1.202
+     ],
+     "lens": 31.8
+    },
+    "1402": {
+     "name": "From the corridor • the map and the bird",
+     "eye": [
+      0.038,
+      -3.348,
+      1.568
+     ],
+     "target": [
+      0,
+      0.2,
+      1.576
+     ],
+     "lens": 19.05
+    },
+    "1403": {
+     "name": "Dado and cross rails",
+     "eye": [
+      -7.183,
+      -2.355,
+      1.562
+     ],
+     "target": [
+      2.73,
+      -2.519,
+      1.501
+     ],
+     "lens": 25
+    },
+    "1404": {
+     "name": "The paired fanlights",
+     "eye": [
+      -9.185,
+      -9.569,
+      1.558
+     ],
+     "target": [
+      -9.185,
+      -5.09,
+      1.453
+     ],
+     "lens": 20
+    },
+    "1405": {
+     "name": "Malet Place • lower entrance",
+     "eye": [
+      -7.7700000000000005,
+      -12.768,
+      1.544
+     ],
+     "target": [
+      -9.021,
+      -9.99,
+      1.497
+     ],
+     "lens": 24
+    },
+    "1406": {
+     "name": "Archival study • two desks",
+     "eye": [
+      0.014,
+      0.982,
+      1.662
+     ],
+     "target": [
+      0,
+      5.871,
+      1.303
+     ],
+     "lens": 22
+    },
+    "1407": {
+     "name": "On a foam cradle",
+     "eye": [
+      0.922,
+      3.871,
+      1.164
+     ],
+     "target": [
+      1.363,
+      4.292,
+      0.835
+     ],
+     "lens": 39
+    },
+    "1408": {
+     "name": "Desk lamp against a shaded high window",
+     "eye": [
+      -1.869,
+      4.953,
+      1.223
+     ],
+     "target": [
+      -1.739,
+      5.978,
+      1.185
+     ],
+     "lens": 53
+    },
+    "1409": {
+     "name": "From the inner aisle",
+     "eye": [
+      -0.017,
+      6.763,
+      1.632
+     ],
+     "target": [
+      -0.382,
+      0.232,
+      1.213
+     ],
+     "lens": 21
+    }
+   },
+   "walks": [
+    {
+     "name": "L14 • Malet Place to the arch",
+     "eye_nodes": [
+      [
+       -8.704,
+       -12.17,
+       1.6
+      ],
+      [
+       -9.185,
+       -10.66,
+       1.599
+      ],
+      [
+       -9.185,
+       -9.079,
+       1.592
+      ],
+      [
+       -9.185,
+       -7.295,
+       1.587
+      ],
+      [
+       -9.185,
+       -4.79,
+       1.596
+      ],
+      [
+       -9.185,
+       -2.272,
+       1.604
+      ],
+      [
+       -7.325,
+       -2.372,
+       1.591
+      ],
+      [
+       -3.131,
+       -2.51,
+       1.595
+      ],
+      [
+       -0.436,
+       -2.724,
+       1.596
+      ]
+     ],
+     "length_m": 18.585,
+     "first": 1,
+     "last": 472,
+     "frames": 472,
+     "peak_turn_deg": 2.2498,
+     "peak_step_m": 0.04108,
+     "target": [
+      0.03,
+      0.35,
+      1.525
+     ],
+     "animation_max_abs_error": 4.7e-07
+    },
+    {
+     "name": "L14 • Book support and lightwell",
+     "eye_nodes": [
+      [
+       -0.436,
+       -2.724,
+       1.596
+      ],
+      [
+       -0.351,
+       -0.769,
+       1.594
+      ],
+      [
+       -0.35,
+       0.713,
+       1.59
+      ],
+      [
+       -0.291,
+       1.724,
+       1.601
+      ],
+      [
+       -0.011,
+       2.712,
+       1.585
+      ],
+      [
+       0.061,
+       3.291,
+       1.586
+      ],
+      [
+       0.076,
+       3.83,
+       1.593
+      ],
+      [
+       0.023,
+       4.613,
+       1.573
+      ],
+      [
+       0.005,
+       5.071,
+       1.557
+      ],
+      [
+       0.005,
+       6.247,
+       1.552
+      ]
+     ],
+     "length_m": 9.018,
+     "first": 473,
+     "last": 704,
+     "frames": 232,
+     "peak_turn_deg": 1.2427,
+     "peak_step_m": 0.04105,
+     "target": [
+      1.69,
+      7.44,
+      1.84
+     ],
+     "animation_max_abs_error": 2.4e-07
+    }
+   ],
+   "audit": {
+    "mesh_placements": 382,
+    "instanced_faces": 59721,
+    "samples": 713,
+    "narrow": 2634,
+    "bounds_m": [
+     [
+      -12.461,
+      -13.894,
+      -0.107
+     ],
+     [
+      6.0115,
+      9.7255,
+      4.7
+     ]
+    ],
+    "probes": {
+     "L14 • Malet Place to the arch": {
+      "samples": 472,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": [
+       1.5772,
+       1.6072
+      ],
+      "flags": []
+     },
+     "L14 • Book support and lightwell": {
+      "samples": 232,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.3032,
+      "clear_eye": 0.32,
+      "ground": [
+       1.554,
+       1.6084
+      ],
+      "flags": [],
+      "closest_frame": 566,
+      "closest_surface": "L14 / 03 Special Collections / Reading-room entrance / L14 Reading leaf / Brass pull • rGold"
+     },
+     "CAM 1401": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": null,
+      "flags": []
+     },
+     "CAM 1402": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": null,
+      "flags": []
+     },
+     "CAM 1403": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": null,
+      "flags": []
+     },
+     "CAM 1404": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": null,
+      "flags": []
+     },
+     "CAM 1405": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": null,
+      "flags": []
+     },
+     "CAM 1406": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": null,
+      "flags": []
+     },
+     "CAM 1407": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": null,
+      "flags": []
+     },
+     "CAM 1408": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": null,
+      "flags": []
+     },
+     "CAM 1409": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": null,
+      "flags": []
+     }
+    },
+    "contacts": 0,
+    "support": 0,
+    "scope": "Mesh source. Vertical test cylinders, .175 m walk and .11 m camera. Lateral readings capped .32 m. No bevel/labels."
+   },
+   "scene": "L14 · Special Collections • South Junction",
+   "objects": 260
+  },
+  "L17": {
+   "code": "L17",
+   "title": "Whittington Health Library",
+   "zh": "惠廷顿健康图书馆 · 高门翼一层",
+   "address": "Level 1, Highgate Wing, Dartmouth Park Hill, London N19 5JG",
+   "approximate_lonlat": [
+    -0.14231,
+    51.56662
+   ],
+   "datum": "Local origin at library threshold looking down the main room towards quiet study. Level 1 floor z=0. Postcode centroid, not a doorway coordinate.",
+   "source": "l17.py",
+   "module_sha256": "f74ed2b491bdf2ce039ab4d5b5d036d8ef339b163c5efa21a4b8910e0c207f2d",
+   "fps": 24,
+   "unique_faces": 85712,
+   "vertices": 115454,
+   "mesh_batches": 1070,
+   "instances": 412,
+   "signs": 67,
+   "lights": 40,
+   "materials": [
+    "l17Alabaster",
+    "l17Amber",
+    "l17Arch",
+    "l17Ash",
+    "l17Black",
+    "l17Blind",
+    "l17Blue",
+    "l17BookCloth",
+    "l17Card",
+    "l17Ceiling",
+    "l17Chartreuse",
+    "l17Chrome",
+    "l17Clear",
+    "l17Concrete",
+    "l17Cord",
+    "l17Cove",
+    "l17Cut",
+    "l17Cyan",
+    "l17Dark",
+    "l17Day",
+    "l17Diode",
+    "l17Dove",
+    "l17Duct",
+    "l17Exit",
+    "l17Fern",
+    "l17Flame",
+    "l17Flex",
+    "l17Flower",
+    "l17Frame",
+    "l17Gilt",
+    "l17Glow",
+    "l17Graphite",
+    "l17Grey",
+    "l17Greyblue",
+    "l17Ink",
+    "l17Lead",
+    "l17Leaf",
+    "l17Leaf2",
+    "l17LimeInside",
+    "l17Line",
+    "l17Liner",
+    "l17Loam",
+    "l17Maple",
+    "l17Mask",
+    "l17Mist",
+    "l17Monitor",
+    "l17Mustard",
+    "l17NHS",
+    "l17Navy",
+    "l17Neoprene",
+    "l17Night",
+    "l17Oat",
+    "l17Offwhite",
+    "l17Olive",
+    "l17Orchid",
+    "l17Paper",
+    "l17Pearl",
+    "l17Petals",
+    "l17Plinth",
+    "l17Plum",
+    "l17Polish",
+    "l17Pumpkin",
+    "l17Punch",
+    "l17RawEdge",
+    "l17Red",
+    "l17Rose",
+    "l17Rug",
+    "l17Rug2",
+    "l17Rug3",
+    "l17Satin",
+    "l17Sea",
+    "l17Seat",
+    "l17Seat2",
+    "l17Slip",
+    "l17Soft",
+    "l17Spot",
+    "l17Spring",
+    "l17Steel",
+    "l17Sunflower",
+    "l17Surf",
+    "l17Teal",
+    "l17TealFelt",
+    "l17Trim",
+    "l17Tube",
+    "l17Velour",
+    "l17Velvet",
+    "l17Violet",
+    "l17Wall",
+    "l17White",
+    "l17Wire"
+   ],
+   "cameras": {
+    "1701": {
+     "name": "L17 • Under the chartreuse lights",
+     "eye": [
+      0.124,
+      6.614,
+      1.734
+     ],
+     "target": [
+      2.221,
+      14.148,
+      1.383
+     ],
+     "lens": 19.67
+    },
+    "1702": {
+     "name": "L17 • Looking back to the library desk",
+     "eye": [
+      0.585,
+      18.628,
+      1.534
+     ],
+     "target": [
+      1.713,
+      8.928,
+      1.312
+     ],
+     "lens": 19.7
+    },
+    "1703": {
+     "name": "L17 • Library enquiries",
+     "eye": [
+      -0.663,
+      4.699,
+      1.498
+     ],
+     "target": [
+      2.463,
+      1.719,
+      1.276
+     ],
+     "lens": 20.4
+    },
+    "1704": {
+     "name": "L17 • Study at the sill",
+     "eye": [
+      0.273,
+      9.701,
+      1.517
+     ],
+     "target": [
+      -1.43,
+      13.013,
+      1.142
+     ],
+     "lens": 27.6
+    },
+    "1705": {
+     "name": "L17 • Mike Clift Wellbeing Room",
+     "eye": [
+      6.443,
+      1.386,
+      1.411
+     ],
+     "target": [
+      8.742,
+      1.428,
+      0.789
+     ],
+     "lens": 21.3
+    },
+    "1706": {
+     "name": "L17 • Networked workstations",
+     "eye": [
+      0.751,
+      8.034,
+      1.568
+     ],
+     "target": [
+      3.128,
+      9.53,
+      1.124
+     ],
+     "lens": 29.1
+    },
+    "1707": {
+     "name": "L17 • Meeting Room",
+     "eye": [
+      6.132,
+      3.645,
+      1.567
+     ],
+     "target": [
+      10.644,
+      4.981,
+      1.233
+     ],
+     "lens": 22.5
+    },
+    "1708": {
+     "name": "L17 • Quiet Study Room",
+     "eye": [
+      -0.27,
+      21.306,
+      1.588
+     ],
+     "target": [
+      1.155,
+      27.649,
+      1.112
+     ],
+     "lens": 21.6
+    },
+    "1709": {
+     "name": "L17 • By the study booths",
+     "eye": [
+      3.717,
+      24.095,
+      1.472
+     ],
+     "target": [
+      4.063,
+      28.596,
+      1.194
+     ],
+     "lens": 21.6
+    },
+    "1710": {
+     "name": "L17 • Little Room on the Left",
+     "eye": [
+      -3.229,
+      21.398,
+      1.381
+     ],
+     "target": [
+      -6.573,
+      21.516,
+      1.08
+     ],
+     "lens": 19.5
+    }
+   },
+   "walks": [
+    {
+     "name": "L17 • Main room to quiet study",
+     "eye_nodes": [
+      [
+       0.0,
+       -1.392,
+       1.58
+      ],
+      [
+       0.0,
+       2.49,
+       1.58
+      ],
+      [
+       0.247,
+       4.277,
+       1.58
+      ],
+      [
+       0.463,
+       6.504,
+       1.58
+      ],
+      [
+       0.421,
+       8.387,
+       1.58
+      ],
+      [
+       0.123,
+       10.121,
+       1.58
+      ],
+      [
+       0.031,
+       13.745,
+       1.58
+      ],
+      [
+       0.216,
+       16.43,
+       1.58
+      ],
+      [
+       0.017,
+       18.78,
+       1.58
+      ],
+      [
+       0.002,
+       20.576,
+       1.58
+      ],
+      [
+       -0.306,
+       21.79,
+       1.58
+      ],
+      [
+       -0.332,
+       24.045,
+       1.58
+      ],
+      [
+       -0.346,
+       27.252,
+       1.58
+      ],
+      [
+       -0.246,
+       29.181,
+       1.58
+      ],
+      [
+       0.285,
+       29.93,
+       1.58
+      ],
+      [
+       1.218,
+       30.184,
+       1.58
+      ],
+      [
+       2.009,
+       30.454,
+       1.58
+      ]
+     ],
+     "length_m": 33.36,
+     "first": 1,
+     "last": 775,
+     "frames": 775,
+     "peak_turn_deg": 1.8647,
+     "peak_step_m": 0.04374,
+     "target": [
+      2.544,
+      32.32,
+      1.024
+     ],
+     "animation_max_abs_error": 9.5e-07
+    },
+    {
+     "name": "L17 • Inside the meeting room",
+     "eye_nodes": [
+      [
+       0.0,
+       0.201,
+       1.58
+      ],
+      [
+       0.047,
+       2.437,
+       1.58
+      ],
+      [
+       0.213,
+       3.49,
+       1.58
+      ],
+      [
+       0.815,
+       4.083,
+       1.58
+      ],
+      [
+       1.414,
+       4.14,
+       1.58
+      ],
+      [
+       2.46,
+       4.137,
+       1.58
+      ],
+      [
+       3.692,
+       4.017,
+       1.58
+      ],
+      [
+       4.438,
+       3.776,
+       1.58
+      ],
+      [
+       5.795,
+       3.766,
+       1.58
+      ],
+      [
+       6.546,
+       3.789,
+       1.58
+      ],
+      [
+       7.177,
+       3.466,
+       1.58
+      ],
+      [
+       8.135,
+       3.432,
+       1.58
+      ],
+      [
+       9.288,
+       3.497,
+       1.58
+      ]
+     ],
+     "length_m": 12.683,
+     "first": 776,
+     "last": 1078,
+     "frames": 303,
+     "peak_turn_deg": 2.1635,
+     "peak_step_m": 0.04363,
+     "target": [
+      10.83,
+      5.223,
+      1.756
+     ],
+     "animation_max_abs_error": 4.8e-07
+    },
+    {
+     "name": "L17 • Along the book bays to the Little Room on the Left",
+     "eye_nodes": [
+      [
+       3.708,
+       27.797,
+       1.58
+      ],
+      [
+       3.727,
+       24.292,
+       1.58
+      ],
+      [
+       3.714,
+       22.741,
+       1.58
+      ],
+      [
+       3.603,
+       21.98,
+       1.58
+      ],
+      [
+       2.823,
+       21.432,
+       1.58
+      ],
+      [
+       1.202,
+       21.379,
+       1.58
+      ],
+      [
+       -0.136,
+       21.342,
+       1.58
+      ],
+      [
+       -1.492,
+       21.37,
+       1.58
+      ],
+      [
+       -2.89,
+       21.354,
+       1.58
+      ],
+      [
+       -3.523,
+       21.405,
+       1.58
+      ],
+      [
+       -4.63,
+       21.443,
+       1.58
+      ]
+     ],
+     "length_m": 14.192,
+     "first": 1079,
+     "last": 1415,
+     "frames": 337,
+     "peak_turn_deg": 2.1018,
+     "peak_step_m": 0.04371,
+     "target": [
+      -6.62,
+      21.802,
+      1.075
+     ],
+     "animation_max_abs_error": 9.5e-07
+    }
+   ],
+   "audit": {
+    "mesh_placements": 6442,
+    "instanced_faces": 513778,
+    "samples": 1425,
+    "narrow": 12745,
+    "bounds_m": [
+     [
+      -7.1224,
+      -1.893,
+      -0.106
+     ],
+     [
+      11.788,
+      32.5355,
+      3.865
+     ]
+    ],
+    "probes": {
+     "L17 • Main room to quiet study": {
+      "samples": 775,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.31549,
+      "clear_eye": 0.31549,
+      "ground": [
+       1.574,
+       1.583
+      ],
+      "flags": [],
+      "closest_frame": 1,
+      "closest_surface": "L17 / 01 Highgate Wing / Main room / L17 • Colour study 0 / Glazing • l17Clear"
+     },
+     "L17 • Inside the meeting room": {
+      "samples": 303,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.18708,
+      "clear_eye": 0.32,
+      "ground": [
+       1.576,
+       1.58
+      ],
+      "flags": [],
+      "closest_frame": 1010,
+      "closest_surface": "L17 / 07 Meeting room / Ten places / L17 • Visitor / Seat cushion • l17Seat"
+     },
+     "L17 • Along the book bays to the Little Room on the Left": {
+      "samples": 337,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.30766,
+      "clear_eye": 0.32,
+      "ground": [
+       1.576,
+       1.58
+      ],
+      "flags": [],
+      "closest_frame": 1402,
+      "closest_surface": "L17 / 09 Little Room / Two shared terminals / L17 • Visitor / Seat cushion • l17Seat"
+     },
+     "CAM 1701": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": null,
+      "flags": []
+     },
+     "CAM 1702": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": null,
+      "flags": []
+     },
+     "CAM 1703": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": null,
+      "flags": []
+     },
+     "CAM 1704": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": null,
+      "flags": []
+     },
+     "CAM 1705": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": null,
+      "flags": []
+     },
+     "CAM 1706": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": null,
+      "flags": []
+     },
+     "CAM 1707": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": null,
+      "flags": []
+     },
+     "CAM 1708": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": null,
+      "flags": []
+     },
+     "CAM 1709": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": null,
+      "flags": []
+     },
+     "CAM 1710": {
+      "samples": 1,
+      "contacts": 0,
+      "support": 0,
+      "clear_body": 0.32,
+      "clear_eye": 0.32,
+      "ground": null,
+      "flags": []
+     }
+    },
+    "contacts": 0,
+    "support": 0,
+    "scope": "Mesh source. Vertical test cylinders, .175 m walk and .11 m camera. Lateral readings capped .32 m. No bevel/labels."
+   },
+   "scene": "L17 · Whittington Health Library",
+   "objects": 823
+  }
+ }
+}

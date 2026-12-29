@@ -1,0 +1,277 @@
+{
+ "sheet": "https://registers.camden.gov.uk/RegisterFiles/Licensing/CC/PREMISES%20LICENCE/BLOOMSBURY%20THEATRE/Current%20Plans.pdf",
+ "sha": "cc3055c2195c7a6a5442f391a2aaf62ef2a4592a0e49e0a4f56c9345ec35aef2",
+ "pages": [
+  3,
+  5
+ ],
+ "date": "2018",
+ "scale": "1:100 A1",
+ "units": "m",
+ "reference": "Same plan origin as pit_fit at the stage edge. Towards the proscenium is positive.",
+ "basis": [
+  1202.04,
+  912.24
+ ],
+ "facade": {
+  "half_m": [
+   [
+    0.0,
+    -11.90413
+   ],
+   [
+    0.28363,
+    -11.8999
+   ],
+   [
+    0.5715,
+    -11.88297
+   ],
+   [
+    0.85937,
+    -11.85757
+   ],
+   [
+    1.143,
+    -11.81947
+   ],
+   [
+    1.42663,
+    -11.76867
+   ],
+   [
+    1.71027,
+    -11.7094
+   ],
+   [
+    1.97697,
+    -11.59933
+   ],
+   [
+    2.2479,
+    -11.5189
+   ],
+   [
+    2.51883,
+    -11.43
+   ],
+   [
+    2.78553,
+    -11.33263
+   ],
+   [
+    3.03953,
+    -11.23103
+   ],
+   [
+    3.2893,
+    -11.12097
+   ],
+   [
+    3.53483,
+    -10.9982
+   ],
+   [
+    3.77613,
+    -10.86273
+   ],
+   [
+    4.00897,
+    -10.71457
+   ],
+   [
+    4.23333,
+    -10.56217
+   ],
+   [
+    4.45347,
+    -10.39283
+   ],
+   [
+    4.66513,
+    -10.21927
+   ],
+   [
+    4.86833,
+    -10.033
+   ],
+   [
+    5.05883,
+    -9.83827
+   ],
+   [
+    5.2451,
+    -9.63507
+   ],
+   [
+    5.41867,
+    -9.4234
+   ],
+   [
+    5.58377,
+    -9.20327
+   ],
+   [
+    5.7404,
+    -8.9789
+   ],
+   [
+    5.88433,
+    -8.74607
+   ],
+   [
+    6.0198,
+    -8.50477
+   ],
+   [
+    6.13833,
+    -8.25923
+   ],
+   [
+    6.25263,
+    -8.00947
+   ],
+   [
+    6.35,
+    -7.75123
+   ],
+   [
+    6.4389,
+    -7.493
+   ],
+   [
+    6.5151,
+    -7.2263
+   ]
+  ],
+  "length": 17.26444,
+  "joint_gap_mm": 9.472,
+  "span": 13.0302,
+  "sag": 4.67783,
+  "width_samples": 32
+ },
+ "stalls": [
+  {
+   "station": -6.6845,
+   "radius": 23.6948,
+   "count": 28,
+   "rms_mm": 5.37,
+   "range": 7.6539
+  },
+  {
+   "station": -7.6914,
+   "radius": 24.7632,
+   "count": 28,
+   "rms_mm": 2.818,
+   "range": 7.9502
+  },
+  {
+   "station": -8.7009,
+   "radius": 26.01,
+   "count": 28,
+   "rms_mm": 1.594,
+   "range": 7.7724
+  },
+  {
+   "station": -9.7288,
+   "radius": 26.6546,
+   "count": 57,
+   "rms_mm": 4.094,
+   "range": 7.9248
+  },
+  {
+   "station": -10.7451,
+   "radius": 27.4629,
+   "count": 69,
+   "rms_mm": 4.686,
+   "range": 8.0264
+  },
+  {
+   "station": -11.7454,
+   "radius": 29.4435,
+   "count": 69,
+   "rms_mm": 1.679,
+   "range": 7.8994
+  },
+  {
+   "station": -12.7641,
+   "radius": 29.7339,
+   "count": 71,
+   "rms_mm": 5.233,
+   "range": 7.874
+  },
+  {
+   "station": -13.7857,
+   "radius": 29.849,
+   "count": 72,
+   "rms_mm": 1.51,
+   "range": 8.056
+  },
+  {
+   "station": -14.8088,
+   "radius": 30.9018,
+   "count": 69,
+   "rms_mm": 4.46,
+   "range": 7.929
+  },
+  {
+   "station": -15.8297,
+   "radius": 32.2275,
+   "count": 49,
+   "rms_mm": 7.573,
+   "range": 6.8411
+  },
+  {
+   "station": -16.8436,
+   "radius": 33.0222,
+   "count": 49,
+   "rms_mm": 7.298,
+   "range": 7.7766
+  }
+ ],
+ "circle": [
+  {
+   "station": -12.9469,
+   "radius": 8.4862,
+   "count": 36,
+   "rms_mm": 5.973,
+   "range": 5.7997
+  },
+  {
+   "station": -13.787,
+   "radius": 9.2753,
+   "count": 56,
+   "rms_mm": 6.63,
+   "range": 6.6082
+  },
+  {
+   "station": -14.6146,
+   "radius": 10.1111,
+   "count": 90,
+   "rms_mm": 5.707,
+   "range": 6.7395
+  },
+  {
+   "station": -15.4552,
+   "radius": 11.0015,
+   "count": 96,
+   "rms_mm": 4.15,
+   "range": 6.6421
+  }
+ ],
+ "levels_mm": {
+  "base": 27474,
+  "stalls": [
+   27684,
+   28134,
+   29014,
+   29464
+  ],
+  "circle": [
+   31884,
+   34139
+  ]
+ },
+ "level_source": "Spot heights transcribed from the published audience plans. Elevation between annotations is interpolated.",
+ "caveat": "Based on the licensing drawings. The theatre may have changed. Not an as-built survey."
+}

@@ -1,0 +1,97 @@
+<!doctype html><html lang="zh-Hans"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f4ee">
+<title>Three Halls · 伦敦大学学院的三个室内空间</title>
+<link rel="stylesheet" href="three16.css">
+</head><body>
+<header><a href="../London.html" class="brand">UCL <i>London</i></a>
+<span>ARCHITECTURE &nbsp;/&nbsp; BLOOMSBURY</span>
+<nav><a href="#screening" id="openFilm" hidden>开场前 ▸</a><a href="../video/Campus/index.html">观看《课间》 <b>↗</b></a><a href="#files">工程文件 ↓</a></nav>
+</header>
+<main>
+<section class="intro">
+ <div><p class="cap">ARCHITECTURAL STUDIES &emsp; 016</p><h1>Three <i>Halls</i></h1></div>
+ <p class="dek">雨天从戈登街进来，坐在大阶梯上。转过一排拱窗，再走到剧院的乐池旁。三个空间，三种光线。</p>
+</section>
+<div class="sections" role="group" aria-label="选择建筑"></div>
+<div class="station">
+ <div class="summary"><span id="addr"></span><h2></h2></div>
+ <div class="switches" role="group" aria-label="显示模式">
+  <button id="compare" aria-pressed="true">新旧模型</button>
+  <button id="real" aria-pressed="false">现场照片</button>
+  <button id="single" aria-pressed="false">单幅</button>
+ </div>
+</div>
+<section id="stage" aria-label="模型对照">
+ <div id="wipe">
+  <img id="new" alt="016 渲染">
+  <img id="old" alt="015 同机位渲染">
+  <span class="tag a">015 &nbsp; 旧版</span><span class="tag b">016 &nbsp; 重建</span>
+  <div class="seam" aria-hidden="true"><span>‹ &nbsp; ›</span></div>
+  <input type="range" min="0" max="1000" value="385" id="cut" aria-label="拖动比较旧版与新版">
+ </div>
+ <div id="duet" hidden>
+  <div><img alt="现场参考照片"><a id="source" class="tag" target="_blank" rel="noopener noreferrer"></a></div>
+  <div><img alt="新版模型"><span class="tag">016 &nbsp; 近似视角</span></div>
+ </div>
+ <div id="one" hidden><img alt="模型单幅渲染"><a class="tag" target="_blank" rel="noopener">原尺寸 ↗</a><button hidden id="trace" aria-pressed="false">Cycles</button><button hidden id="time">切换至夜景</button></div>
+</section>
+<div class="details">
+ <div><strong id="number"></strong><span id="optics"></span></div>
+ <div class="explain"><p id="remark"></p><p id="limits"></p></div>
+ <nav><button id="prev" title="上一处" aria-label="上一处">←</button><button id="next" title="下一处" aria-label="下一处">→</button></nav>
+</div>
+<div class="rail" role="group" aria-label="浏览机位"></div>
+<section id="screening" aria-labelledby="film-name" hidden>
+ <div class="credit">
+   <div><p class="cap">UCL &nbsp;/&nbsp; A SHORT FILM &emsp; 00′48″</p>
+   <h3 id="film-name">Before the <i>Curtain</i></h3></div>
+   <p>开场前 &nbsp; · &nbsp; 原创配乐 <a href="../score/Overtones.m4a"><i>Overtones</i> ↗</a></p>
+ </div>
+ <video id="ribbon" playsinline controls preload="none" aria-label="《开场前》48 秒宽银幕短片"></video>
+ <div class="cues" aria-label="跳至影片中的建筑">
+  <button type="button" data-shot="8011"><small>00′00″</small>Student Centre</button>
+  <button type="button" data-shot="8017"><small>00′15.75″</small>Jeremy Bentham Room</button>
+  <button type="button" data-shot="8024"><small>00′30.75″</small>Bloomsbury Theatre</button>
+ </div>
+ <nav class="download" aria-label="短片文件">
+  <a href="../video/Campus/Before%20the%20Curtain.zip" download>发片包 ↓</a>
+  <a href="../video/Before%20the%20Curtain%204K.mp4" download>4K 宽银幕 ↓</a>
+  <a href="../video/Campus/Before%20the%20Curtain.mp4" download>分享版 ↓</a>
+  <a href="../video/Campus/Before%20the%20Curtain.jpg" download>横版封面 ↓</a>
+  <a href="../video/Campus/开场前.txt" download>发布文案 ↓</a>
+  <a href="../../17_Exports/London/Workshop/Before%20the%20Curtain%20Edit.blend">Blender 剪辑 ↗</a>
+ </nav>
+ <details id="listen">
+   <summary>换个位置，听同一句钢琴 <span>建议戴耳机</span></summary>
+   <div class="hearing">
+    <div>
+     <p id="about">取自配乐开头的九个音。选一个机位，听琴声怎样沿楼板、拱窗和楼座反射。每段已匹配音量，便于比较尾音。</p>
+     <button type="button" data-listen="0" aria-pressed="false">近录钢琴</button>
+     <p id="listening" role="status" aria-live="polite"></p>
+     <audio id="sound" controls preload="none" aria-label="试听同一句钢琴"></audio>
+    </div>
+    <div id="places"></div>
+   </div>
+   <p class="ac-note">试听使用三维几何和估计的材料吸声系数。六个听音位置取自片中相机，按均方根电平匹配音量。采样保留录制环境的本底声。片中混音只混入少量反射声。这里的结果是模拟，未经现场测量。</p>
+ </details>
+</section>
+<div id="files">
+ <div><p class="cap">INSIDE THE MODEL</p><h3>查看工程</h3></div>
+ <div class="links">
+  <a href="../../17_Exports/London/Workshop/Three%20Halls.blend"><strong>Three Halls</strong>独立三场景 <b>↗</b></a>
+  <a href="../../10_Master_Scenes/UCL_016.blend"><strong>UCL 016</strong>完整主校区 <b>↗</b></a>
+  <a id="finder" href="Viewfinder.html"><strong>Viewfinder</strong><span>同角度对照</span> <b>↗</b></a>
+  <a id="localstudy" hidden><strong>Blender</strong><span>单独打开</span> <b>↗</b></a>
+  <a id="exhibit" hidden><strong>Section</strong><span>镜头与剖面</span> <b>↗</b></a>
+  <a id="solid" hidden><strong>GLB</strong><span>室内模型</span> <b>↗</b></a>
+  <a id="module"><strong>Layer</strong><span>建筑增补层</span> <b>↗</b></a>
+  <a id="info"><strong>Sources</strong>资料与局限 <b>↗</b></a>
+ </div>
+</div>
+<p class="fine">新旧渲染共用相机矩阵。现场照片保留原始画幅，供本地研究核对，版权归各来源方。室内 GLB 保留主体和家具，增补层只含本次新增构件。局部尺寸、家具位置与照明依据公开材料推断。完整资料见 <a href="UCL_016.md">本版说明</a>。</p>
+</main>
+<footer><span>UCL LONDON &nbsp; / &nbsp; THREE HALLS</span><a href="https://www.openstreetmap.org/copyright">Map data © OpenStreetMap contributors · ODbL 1.0</a></footer>
+<script src="three16.data.js"></script><script src="three16.js"></script>
+</body></html>

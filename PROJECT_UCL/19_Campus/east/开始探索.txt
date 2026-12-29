@@ -1,0 +1,55 @@
+UCL EAST
+Stratford   ·   两岸之间   ·   UCL_East_001
+
+在 Finder 中双击 UCL East.app。应用在本地读取旁边的 data 文件夹，不需要安装 Blender 或 Python。首次打开时会生成场景的碰撞网格和光照，请稍等片刻。若要移到另一台 Apple 芯片 Mac，请将 UCL East.app 和 data 一起复制到同一文件夹。
+
+第一次游览
+
+打开后站在 Thornton Bridge 上，面向 Marshgate，默认是夏日晴天。拖动鼠标环顾，或者按 2 直接看向 One Pool Street 的双塔。
+
+按 V 从 Marshgate 一侧开始步行。镜头沿 Waterworks River 向北，转上 Thornton Bridge，过河走到 One Pool Street，约 2 分 43 秒。途中随时按空格暂停，再按 W 就可以自行走动。按 G 能看到路线、自己的位置和朝向。点击地图上的编号或右侧名称可跳转，按 G 返回。
+
+想从另一座桥看两岸，可以在右上角「漫游路线」选择 CAM 91，从 Iron Bridge 向 Marshgate 走。用「沿河停靠」可以直接到达 9 个步行点，均取自实际轨迹。另有 25 台摄影机位，包括高处俯瞰和建筑表面特写。
+
+4 条路线
+
+90   Thornton Bridge     Marshgate 至 One Pool Street       163 秒
+91   Iron Bridge         向西过桥，抵达 Marshgate 河岸         84 秒
+92   Marshgate           沿河入口的靠近视角                 约 21 秒
+93   One Pool Street     北门前庭                          约 11 秒
+
+操作
+
+W A S D          移动，按住 Shift 加快
+拖动鼠标或方向键    环顾，滚轮或触控板双指滚动调整视野
+P 或空格          播放或暂停，移动、拖动或滚动也会暂停回放
+N / M            上一条或下一条路线
+J / K            向后或向前跳转约 10 秒，并继续播放
+V                从头播放 90 号过桥路线
+G                显示或收起位置图，青色箭头指示朝向，橙线为正在播放的路线
+F                切换步行与飞行。飞行时再按 F 尝试落到脚下的表面
+Q / E            下降或上升，会自动进入飞行
+[ / ]            上一个或下一个机位，包含沿河停靠点
+T                切换夏日、金秋、蓝调、夜景、阴天、小雨、冬晨、降雪及雨后
+R                回到 Thornton Bridge 的初始机位
+H                显示或隐藏界面
+⌘ Q              退出
+
+数字键直达
+
+1   Thornton Bridge 西望                     6   One Pool Street 北门
+2   Thornton Bridge 东望                     7   One Pool Street 南侧工作院
+3   Marshgate 架空廊道                       8   One Pool Street 咖啡区
+4   Marshgate 河畔平台                       9   Iron Bridge
+5   Marshgate 耐候钢入口                     0   两岸鸟瞰
+
+关于范围
+
+本场景使用独立的东校区坐标，地图上方为北。它重点表现两座教学楼的外观、两座桥、公园和临河步道。玻璃后可见部分入口陈设，楼内教学空间及住宅没有贯通。上层平台和屋顶机位只用于观察模型。周围街区为简化背景，位置图仅供浏览作品。
+
+实时版采用 Metal 光照、近似玻璃、河面反射与简化的几何碰撞，固定路线以外仍可能遇到模型缝隙或狭窄台阶。若卡住，请按 R 或使用「沿河停靠」。详细来源和尺寸推断见 East_Marshgate.md、East_Pool.md。
+
+Apple Silicon   ·   macOS 13 或更新版本   ·   Metal
+地图与建筑轮廓 © OpenStreetMap contributors，ODbL 1.0
+https://www.openstreetmap.org/copyright
+环境图与表面纹理由 Poly Haven 按 CC0 提供。

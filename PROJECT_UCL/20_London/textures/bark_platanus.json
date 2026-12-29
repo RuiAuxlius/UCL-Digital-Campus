@@ -1,0 +1,44 @@
+[
+  {
+    "file": "bark_platanus_Diffuse.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_platanus/bark_platanus_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/bark_platanus",
+    "rights": "CC0-1.0",
+    "authors": {
+      "Dimitrios Savva": "All"
+    },
+    "mm": [
+      1500.0001192092896,
+      1500.0001192092896
+    ],
+    "sha256": "68b2a75c71674dce0a1139aa0602df7b7e6d26cc0b3286f6e1e6bf33965cfd17"
+  },
+  {
+    "file": "bark_platanus_Rough.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_platanus/bark_platanus_rough_1k.jpg",
+    "source": "https://polyhaven.com/a/bark_platanus",
+    "rights": "CC0-1.0",
+    "authors": {
+      "Dimitrios Savva": "All"
+    },
+    "mm": [
+      1500.0001192092896,
+      1500.0001192092896
+    ],
+    "sha256": "778135a767d90cdcdc486d4351956652c41645b8fd205ee86d73bfd7134bd1de"
+  },
+  {
+    "file": "bark_platanus_Displacement.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_platanus/bark_platanus_disp_2k.jpg",
+    "source": "https://polyhaven.com/a/bark_platanus",
+    "rights": "CC0-1.0",
+    "authors": {
+      "Dimitrios Savva": "All"
+    },
+    "mm": [
+      1500.0001192092896,
+      1500.0001192092896
+    ],
+    "sha256": "fdadbf8c51cc8660fa585b525a135113f7155b31810940877ef7bf28c10c001a"
+  }
+]

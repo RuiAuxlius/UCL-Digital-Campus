@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#10191e">
+<title>庭院的一天 · UCL Main Quad</title>
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="study.css?v=3">
+</head>
+<body>
+<svg hidden width="0" height="0" style="display:none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+<symbol id="ico-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="ico-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+<symbol id="ico-home" viewBox="0 0 24 24"><path d="M3 9V4h5m8 0h5v5M3 15v5h5m8 0h5v-5M7 12h10M12 7v10"/></symbol>
+<symbol id="ico-reset" viewBox="0 0 24 24"><path d="M4 7v5h5M4 12a8 8 0 1 1 2.8 6"/></symbol>
+<symbol id="ico-view" viewBox="0 0 24 24"><path d="M12 2 2 7.5v9L12 22l10-5.5v-9ZM2 7.5l10 5.4 10-5.4m-10 5.4V22"/></symbol>
+<symbol id="ico-plan" viewBox="0 0 24 24"><path d="M4 4h16v16H4zM4 11h7V4m4 16v-5h5"/></symbol>
+<symbol id="ico-save" viewBox="0 0 24 24"><path d="M3 16v4h18v-4M12 3v12m-5-5 5 5 5-5"/></symbol>
+<symbol id="ico-play" viewBox="0 0 24 24"><path d="M7 4.5v15l12-7.5z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="ico-pause" viewBox="0 0 24 24"><path d="M7.5 5v14M16.5 5v14" stroke-width="4"/></symbol>
+<symbol id="ico-step" viewBox="0 0 24 24"><path d="M10 6l6 6-6 6"/></symbol>
+<symbol id="ico-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.5"/></symbol>
+<symbol id="ico-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+<symbol id="ico-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+<symbol id="ico-wind" viewBox="0 0 24 24"><path d="M3 8h9a3 3 0 1 0-3-3M2 12h17a2.5 2.5 0 1 0-2.5-2.5M4 16h9a2.6 2.6 0 1 1-2.6 2.6"/></symbol>
+<symbol id="ico-temp" viewBox="0 0 24 24"><path d="M14.5 5v8a4.6 4.6 0 1 1-5 0V5a2.5 2.5 0 0 1 5 0ZM12 9v8"/><circle cx="12" cy="17" r="1"/></symbol>
+<symbol id="ico-flow" viewBox="0 0 24 24"><path d="M9 3v18M15 3v18M2 12h20m-4-4 4 4-4 4"/></symbol>
+</defs></svg>
+<header>
+ <div class="signature">
+  <svg class="seal" viewBox="0 0 44 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.55"><path d="M2 32h40M6 37h32M4 28a18 18 0 0 1 36 0M10 28a12 12 0 0 1 24 0M16 28a6 6 0 0 1 12 0M22 1v5M5 6l3.5 4m30.5-4-3.5 4"/></g></svg>
+  <b>UCL</b><i></i><div><strong>庭院的一天</strong><span>MAIN QUAD &nbsp; / &nbsp; BLOOMSBURY</span></div>
+ </div>
+ <div class="run"><span class="dot"></span>模拟数据<span class="dash">·</span><time>2026.06.22</time></div>
+ <nav><button id="save" class="text" aria-label="保存图像"><svg><use href="#ico-save"/></svg><span>保存图像</span></button>
+ <button id="info" class="text" aria-label="关于计算"><svg><use href="#ico-info"/></svg><span>关于计算</span></button></nav>
+</header>
+<main>
+ <section id="spatial" aria-label="主庭院可旋转三维数值图">
+  <div class="graphpaper"></div>
+  <canvas id="world" tabindex="0" aria-label="拖动旋转，按住 Shift 拖动平移，滚轮缩放，点选表面读取数据。方向键也能转动视图。"></canvas>
+  <canvas id="trail"></canvas>
+  <svg id="marker" width="136" height="86" viewBox="0 0 136 86" aria-hidden="true"><path d="M68 72V31"/><circle cx="68" cy="72" r="6"/><circle class="pip" cx="68" cy="72" r="2"/></svg>
+  <div class="flag" id="floater" hidden></div>
+  <div class="tabs" role="group" aria-label="数值层">
+   <button data-m="0" aria-pressed="true"><svg><use href="#ico-temp"/></svg>表面温度</button>
+   <button data-m="1" aria-pressed="false"><svg><use href="#ico-sun"/></svg>日照</button>
+   <button data-m="2" aria-pressed="false"><svg><use href="#ico-flow"/></svg>热流</button>
+   <button data-m="3" aria-pressed="false"><svg><use href="#ico-wind"/></svg>风速</button>
+  </div>
+  <div id="loading" role="status"><span></span>载入三维采样点</div>
+  <div class="navstack">
+   <div id="compass" aria-hidden="true"><div><b>N</b><svg viewBox="-9 -13 18 30"><path d="M0 -11 7 14 0 10 -7 14Z"/></svg></div></div>
+   <div class="tools">
+    <button data-act="+" title="放大" aria-label="放大"><svg><use href="#ico-plus"/></svg></button>
+    <button data-act="-" title="缩小" aria-label="缩小"><svg><use href="#ico-minus"/></svg></button>
+    <button data-act="top" title="切换俯视图" aria-label="切换俯视图"><svg><use href="#ico-plan"/></svg></button>
+    <button data-act="reset" title="复位" aria-label="复位"><svg><use href="#ico-home"/></svg></button>
+   </div>
+  </div>
+  <div id="legend">
+   <div><strong id="keyName">表面温度</strong> <span id="keyUnit">°C</span></div>
+   <div id="bar"></div><div id="ticks"></div>
+  </div>
+  <div class="hint" id="hint">拖动旋转 &nbsp; · &nbsp; 滚轮缩放 &nbsp; · &nbsp; 点击表面取样</div>
+  <label class="windOpt"><input type="checkbox" id="stream"> 风迹</label>
+  <div class="scale" id="distance"><div></div><span></span></div>
+ </section>
+ <aside>
+  <div class="where">
+   <h2>取样位置</h2>
+   <div class="select"><select id="site" aria-label="选择测点"><option>Wilkins 主立面</option></select><svg><use href="#ico-step"/></svg></div>
+   <div id="location" class="small"></div>
+  </div>
+  <div class="metric">
+   <span id="metricName">表面温度</span>
+   <div><strong id="value">–</strong><span id="unit">°C</span></div>
+   <div class="chart" id="plot"><canvas id="chart" aria-label="点按曲线选择时间"></canvas></div>
+   <div id="occurrence"></div>
+  </div>
+  <div id="readings" aria-label="测点读数"></div>
+  <div class="memo" id="note"></div>
+  <a href="stations.csv" download><svg><use href="#ico-save"/></svg>下载八处测点的全天数据</a>
+ </aside>
+ <section class="timebar">
+  <button id="start" class="round" title="播放全天" aria-label="播放全天"><svg><use href="#ico-play"/></svg></button>
+  <div class="clock"><strong id="time">15:00</strong><small>UTC</small></div>
+  <button class="step back" data-step="-1" aria-label="提前半小时"><svg><use href="#ico-step"/></svg></button>
+  <div id="day">
+   <canvas id="solar"></canvas>
+   <input type="range" aria-label="UTC 时刻，半小时一格" id="hour" min="0" max="48" value="30">
+   <div class="stamps"><span>00</span><span>03</span><span>06</span><span>09</span><span>12</span><span>15</span><span>18</span><span>21</span><span>24</span></div>
+  </div>
+  <button class="step" data-step="1" aria-label="推后半小时"><svg><use href="#ico-step"/></svg></button>
+  <div class="zenith"><svg><use href="#ico-sun"/></svg><div><span>太阳高度角</span><strong id="elevation">—</strong></div></div>
+ </section>
+</main>
+<dialog id="help" aria-labelledby="memoTitle">
+ <div><button id="close" aria-label="关闭"><svg><use href="#ico-close"/></svg></button>
+ <div class="cap">UCL &nbsp; / &nbsp; MAIN QUAD</div><h1 id="memoTitle">怎样读这一天</h1>
+ <p>选一块立面或铺地。把下方的时间从正午拖到傍晚，观察光照已经转弱时，表面温度和背面热流的变化。切换取样位置可比较相对两翼。选风速时，白线表示近地面或屋顶上方的局部流向。</p>
+ <h3>这是一个受控实验</h3>
+ <p id="conditions"></p>
+ <h3>取样与时间</h3>
+ <p id="resolution"></p>
+ <p>通过三维风场得到表面附近的风速，用它估计对流换热。立面按三角面的水平法线取样。水平面保留从上方可见的最外一层，因此树下、廊下和狭窄孔洞会损失细节。显示的采样面有少量扩宽，便于看到曲面轮廓。图中高度相对校园局部基准。</p>
+ <p>太阳辐射含直射、散射及立面的一次近似反射。正热流表示热量通过构件背面进入房间或土壤。玻璃后面的透射光、室内气流、人体舒适度、蒸发及雨水均未计入。构造取典型干燥材料，不能据此推算真实建筑的能耗。</p>
+ <h3>关于风</h3>
+ <p id="windTime"></p>
+ <p>拖动三维视图可旋转，按住 Shift 拖动可平移，双击可聚焦，按 Home 可复位。手机支持双指平移和缩放。下方时间与菜单均可用键盘控制。</p>
+ <div class="downloads"><a href="stations.csv" download>测点表</a><a href="sky.csv" download>太阳位置</a><a href="flow.csv" download>风场记录</a><a href="../wake/index.html">三维风迹</a><a href="days.csv" download>热启动记录</a><a href="audit.json" download>计算记录</a></div>
+ <p class="credit">基于 PROJECT UCL 的 Blender 校园网格。校园位置参考 OpenStreetMap contributors、Environment Agency 和 Ordnance Survey。独立建模研究。</p>
+ </div>
+</dialog>
+<script src="day.js"></script>
+<script src="render.js?v=3"></script>
+<script src="study.js?v=3"></script>
+</body></html>
+

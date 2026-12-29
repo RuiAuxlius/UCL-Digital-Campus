@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Between Lectures · 课间 · 门里</title>
+<link rel="icon" href="20_London/observatory/mark.svg">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f3ec;color:#232c28;font:16px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.27em}
+header,main,footer{width:min(1240px,90%);margin:auto}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:1em}
+header{padding:26px 0;font-size:13px}
+header b{letter-spacing:.16em;font-size:12px}
+.hero{position:relative;isolation:isolate;min-height:clamp(360px,48vw,630px);display:flex;align-items:end;overflow:hidden;background:#1f2928}
+.hero img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:center 42%}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(13,22,18,.84),rgba(14,23,18,.01) 61%)}
+.hero div{padding:clamp(22px,4vw,54px);color:white}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-family:Georgia,'Songti SC',serif;font-weight:400;line-height:1.05}
+h1{font-size:clamp(40px,7.5vw,103px);letter-spacing:-.048em}
+.hero p{font-size:clamp(15px,1.8vw,23px);letter-spacing:.12em;margin-top:10px}
+.row{align-items:baseline;margin:46px 0 24px;border-top:1px solid #c6c9be;padding-top:24px}
+h2{font-size:clamp(25px,3vw,42px)}.row p{color:#525d54;font-size:14px}
+nav{display:grid;grid-template-columns:1fr 1fr;gap:34px 22px}
+nav a{text-decoration:none;display:block}
+nav img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover;background:#dfded6;transition:filter .22s}
+nav a:hover img{filter:brightness(1.08)}
+nav a:focus-visible{outline:3px solid #96391f;outline-offset:5px}
+h3{font-size:clamp(23px,2.4vw,36px);margin:17px 0 9px;display:flex;justify-content:space-between}
+h3 i{font:20px sans-serif;color:#9c3d20}
+nav p{color:#455049;font-size:15px}
+aside{margin-top:42px;display:flex;gap:24px;color:#8b361e;flex-wrap:wrap}
+footer{margin:37px auto 28px;border-top:1px solid #c6c9be;padding-top:22px;font-size:13px;color:#4f5a52;align-items:start}
+@media (max-width:750px){header{padding:18px 0}nav{grid-template-columns:1fr;gap:26px}.row,footer{flex-direction:column;gap:12px}.row{margin-top:24px}.hero{min-height:54vh}.hero div{padding:20px}h1{font-size:clamp(35px,11vw,70px)}aside{gap:14px 26px}}
+</style>
+</head>
+<body>
+<header><b>UCL　 /　 BLOOMSBURY</b><a href="20_London/fronts/Details.html">室内图册 · 27 views ↗</a></header>
+<main>
+<section class="hero"><img alt="雨后，从树下望向 Wilkins 门廊和主庭院" src="stills/quad.jpg">
+<div><h1>Between Lectures</h1><p>课间 · 门里　 /　London</p></div></section>
+<div class="row"><h2>从哪里开始走？</h2><p>拖动转头，用 WASD 走动，按空格沿路线漫游。手机可用屏幕摇杆。</p></div>
+<nav>
+<a href="20_London/sections/rooms/index.html#3001"><img src="stills/stair.jpg" alt="学生中心一层的宽木台阶"><h3>Student Centre <i>01 ↗</i></h3><p>从大阶梯往夹层走，转身看看天窗下的长凳。</p></a>
+<a href="20_London/sections/rooms/index.html#3101"><img src="20_London/tests/Prints17/3101-C.png" alt="Jeremy Bentham Room 的挑高大厅与拱窗"><h3>Jeremy Bentham Room <i>02 ↗</i></h3><p>从讲台看向一排拱窗。切到 3109 号机位，从露台回望。</p></a>
+<a href="20_London/sections/rooms/index.html#3209"><img src="stills/theatre.jpg" alt="从观众席俯看剧院乐池和舞台"><h3>Bloomsbury Theatre <i>03 ↗</i></h3><p>俯瞰乐池，再按 T，看看乐池收起后前两排座椅的位置。</p></a>
+<a href="20_London/windroom/index.html"><img src="stills/dusk.jpg" alt="傍晚的 Wilkins 穹顶和旗帜"><h3>Weather Room <i>04 ↗</i></h3><p>在主庭院改变风向和时间，观察风迹、日照与墙面的温度变化。</p></a>
+</nav>
+<aside><a href="20_London/sections/rooms/index.html#3303">看剧场前排 ↗</a><a href="20_London/fronts/Details.html#3202">从楼座看舞台 ↗</a><a href="https://github.com/RuiAuxlius/UCL-Between-Lectures/releases/tag/v1.0.0">成片与 Blender 文件 ↗</a></aside>
+</main>
+<footer><p>独立三维创作，部分细节为推定。模拟结果只作可视化研究。<br>画面需要 WebGL 2，进入房间时将加载本地模型。下载链接和外部资料需要联网。</p><p>Map data © OpenStreetMap contributors<br><a href="CREDITS.md">素材来源与署名</a>　·　<a href="https://github.com/RuiAuxlius/UCL-Between-Lectures">GitHub</a></p></footer>
+</body></html>

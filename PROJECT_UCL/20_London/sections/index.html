@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>打开楼层 · UCL in Section</title>
+<link rel="icon" href="../observatory/mark.svg">
+<link rel="stylesheet" href="folio.css">
+</head><body>
+<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0" aria-hidden="true">
+ <symbol id="book" viewBox="0 0 24 24"><path d="m2 8 10-5 10 5-10 5Zm0 5 10 5 10-5M2 17l10 5 10-5"/></symbol>
+ <symbol id="prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+ <symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+ <symbol id="reset" viewBox="0 0 24 24"><path d="M5 10a7.5 7.5 0 1 1 1 7M5 4v6h6"/></symbol>
+ <symbol id="jump" viewBox="0 0 24 24"><path d="M5 19 19 5M7 5h12v12"/></symbol>
+ <symbol id="open" viewBox="0 0 24 24"><path d="M3 10V4h6m6 0h6v6M3 14v6h6m6 0h6v-6"/></symbol>
+ <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-4-4 4 4 4-4M5 16v4h14v-4"/></symbol>
+ <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7v.65"/></symbol>
+ <symbol id="play" viewBox="0 0 24 24"><path d="m7 5 12 7-12 7Z" fill="currentColor"/></symbol>
+ <symbol id="stop" viewBox="0 0 24 24"><path d="M9 6v12m6-12v12" stroke-width="4"/></symbol>
+ <symbol id="trace" viewBox="0 0 24 24"><path d="M7 17h10a3 3 0 1 0 0-6H8a3 3 0 1 1 0-6h3m0-2 3 2-3 2"/><circle cx="5" cy="17" r="2"/></symbol>
+ <symbol id="locate" viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 16 0 8 8 0 1 0-16 0Zm8 0h.1M2 12h4m12 0h4M12 2v4m0 12v4"/></symbol>
+ <symbol id="close" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></symbol>
+ <symbol id="pic" viewBox="0 0 24 24"><path d="M3 7h4l2-3h6l2 3h4v13H3Z"/><circle cx="12" cy="13" r="4"/></symbol>
+</svg>
+<header>
+ <a class="brand" href="../London.html"><svg><use href="#book"/></svg><span>UCL <i>in Section</i></span></a>
+ <span class="sub">伦敦大学学院　/　建筑剖面集</span>
+ <nav><a href="../stage/index.html">乐池升降<svg><use href="#jump"/></svg></a><a href="../wake/index.html">风过主院<svg><use href="#jump"/></svg></a><button id="help"><svg><use href="#info"/></svg>图例</button></nav>
+</header>
+<main>
+ <aside>
+  <div class="locator">
+   <div class="row"><span class="serial" id="folio"></span><div class="pair"><button id="back" aria-label="上一处"><svg><use href="#prev"/></svg></button><button aria-label="下一处" id="nextSite"><svg><use href="#next"/></svg></button></div></div>
+   <h1 id="title"></h1>
+   <div class="select"><select id="plate" aria-label="切换空间"></select></div>
+  </div>
+  <p class="note" id="note"></p>
+  <section class="slice">
+   <div class="row"><label for="height">水平剖切</label><strong id="hText"></strong></div>
+   <input type="range" step=".01" value="4" min="-2" max="20" id="height">
+   <div id="stops"></div>
+   <div class="row trim"><label for="axis">移去侧墙</label><div class="select mini"><select id="axis"><option value="0">关闭</option><option value="1">沿 Y 轴</option><option value="2">沿 X 轴</option></select></div></div>
+   <input type="range" min="0" max="98" step=".1" id="lateral" value="30" aria-label="侧切比例" hidden>
+  </section>
+  <div id="tools">
+   <label><input type="checkbox" id="traces" checked>橙色路线</label>
+   <label><input type="checkbox" id="china">白模</label>
+   <label><input type="checkbox" id="glass">玻璃</label>
+  </div>
+  <div class="base"><span id="source"></span><a id="part" href="#">模型 <svg><use href="#down"/></svg></a></div>
+ </aside>
+ <div class="screen" id="screen">
+  <canvas id="model" aria-label="室内三维剖面"></canvas>
+  <canvas id="overlay" aria-hidden="true"></canvas>
+  <div class="topLeft group" role="group" aria-label="查看方式"><button id="axon" aria-pressed="true">轴测</button><button id="plan">平面</button><button id="eye">人视</button></div>
+  <div class="topRight group"><button id="snap" aria-label="保存当前视图" title="保存当前视图"><svg><use href="#pic"/></svg></button><button id="home" aria-label="重置视图" title="重置视图"><svg><use href="#reset"/></svg></button><button id="zoom" aria-label="放大视窗" title="放大视窗"><svg><use href="#open"/></svg></button></div>
+  <div id="hint">拖动旋转　⇧ 拖动平移　滚轮缩放</div>
+  <div id="loader" role="status">正在打开剖面…</div>
+  <button id="playFocus" aria-label="开启视窗播放" title="播放或暂停"><svg><use href="#play"/></svg></button>
+ </div>
+ <footer>
+  <div class="route">
+   <div class="row"><label for="walk" id="trackTag">漫游路线</label><button id="csv" title="下载逐帧坐标">CSV <svg><use href="#down"/></svg></button></div>
+   <div class="select"><select id="walk"></select></div>
+  </div>
+  <div class="transport">
+   <button id="toggle" aria-label="播放"><svg><use id="status" href="#play"/></svg></button>
+   <div class="line">
+    <div class="row"><span id="distance"></span><span id="clock"></span></div>
+    <div class="scrub"><canvas id="profile" aria-hidden="true"></canvas><input id="frame" type="range" min="1" value="1" step="1" aria-label="预览路线进度"></div>
+   </div>
+   <div class="readout"><span>视点标高</span><strong id="elevation"></strong></div>
+   <div class="follow"><button aria-pressed="false" id="follow" title="切面移动到视线上方"><svg><use href="#locate"/></svg>跟随</button>
+    <div class="select mini"><select id="rate" aria-label="播放倍速"><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option></select></div>
+   </div>
+  </div>
+ </footer>
+</main>
+<dialog id="explainer">
+ <button class="close" aria-label="关闭图例"><svg><use href="#close"/></svg></button>
+ <div class="serial">FIELD NOTES　/　UCL 011</div>
+ <h2>剖面怎么看？</h2>
+ <p>橙线标出相机实际走过的路线。橙点是当前视点，箭头表示朝向。底部曲线是沿途标高，拖动即可定位。</p>
+ <p><b>轴测</b> 可旋转，<b>平面</b> 可平移，双击建筑重新取景。滚轮或双指捏合缩放。<b>跟随</b> 会将水平切面放在视点上方，再沿路线移动。<b>人视</b> 会打开上方楼层并使用原相机的方向与镜头，拖动可环视。</p>
+ <p>高度以工程原点为基准，单位为米。数字按钮是有用的观察高度，并非楼层编号。构件从三维分区逐帧裁切，不补画截断面；装饰、室内尺寸与部分楼层关系按公开资料推定，不能用作测绘或通行依据。</p>
+ <p>按空格播放，方向键前后逐帧，按 R 复位。<a href="README.md">制作记录</a></p>
+ <p class="credit" id="credit"></p>
+</dialog>
+<script src="book.js"></script><script src="graph.js"></script><script src="reader.js"></script>
+</body></html>

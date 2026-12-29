@@ -1,0 +1,1632 @@
+[
+ {
+  "corrected": false,
+  "file": "Keys/Upright Piano/Player_dyn1_rr1_004.wav",
+  "unit": "p1",
+  "root": 29,
+  "tuned": 29.02674,
+  "rate": 44100,
+  "duration": 15.601,
+  "rms": 0.01089474,
+  "attack": 0,
+  "partials": [
+   48.003,
+   56.918,
+   60.138,
+   53.012
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Keys/Upright Piano/Player_dyn1_rr1_006.wav",
+  "unit": "p1",
+  "root": 33,
+  "tuned": 32.92457,
+  "rate": 44100,
+  "duration": 15.354,
+  "rms": 0.00705328,
+  "attack": 0,
+  "partials": [
+   44.876,
+   51.931,
+   56.942,
+   60.839
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Keys/Upright Piano/Player_dyn1_rr1_008.wav",
+  "unit": "p1",
+  "root": 37,
+  "tuned": 36.87092,
+  "rate": 44100,
+  "duration": 20.673,
+  "rms": 0.01790069,
+  "attack": 0,
+  "partials": [
+   55.918,
+   48.81,
+   60.915,
+   64.803
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Keys/Upright Piano/Player_dyn1_rr1_010.wav",
+  "unit": "p1",
+  "root": 41,
+  "tuned": 40.96735,
+  "rate": 44100,
+  "duration": 21.806,
+  "rms": 0.01023042,
+  "attack": 0,
+  "partials": [
+   65.007,
+   68.867,
+   60.012,
+   52.951
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Keys/Upright Piano/Player_dyn1_rr1_012.wav",
+  "unit": "p1",
+  "root": 45,
+  "tuned": 44.87593,
+  "rate": 44100,
+  "duration": 14.625,
+  "rms": 0.01085581,
+  "attack": 0,
+  "partials": [
+   44.86,
+   63.969,
+   56.903
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Keys/Upright Piano/Player_dyn1_rr1_014.wav",
+  "unit": "p1",
+  "root": 49,
+  "tuned": 49.03183,
+  "rate": 44100,
+  "duration": 8.58,
+  "rms": 0.01413907,
+  "attack": 0,
+  "partials": [
+   60.979,
+   49.094,
+   68.011,
+   73.011
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Keys/Upright Piano/Player_dyn1_rr1_016.wav",
+  "unit": "p1",
+  "root": 53,
+  "tuned": 52.98907,
+  "rate": 44100,
+  "duration": 13.402,
+  "rms": 0.00693739,
+  "attack": 0,
+  "partials": [
+   52.986,
+   64.996,
+   72.012
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Keys/Upright Piano/Player_dyn1_rr1_018.wav",
+  "unit": "p1",
+  "root": 57,
+  "tuned": 57.00497,
+  "rate": 44100,
+  "duration": 11.343,
+  "rms": 0.00406177,
+  "attack": 0,
+  "partials": [
+   57.001,
+   69.012,
+   76.036,
+   57.573
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Keys/Upright Piano/Player_dyn1_rr1_020.wav",
+  "unit": "p1",
+  "root": 61,
+  "tuned": 61.01566,
+  "rate": 44100,
+  "duration": 11.842,
+  "rms": 0.00489966,
+  "attack": 0,
+  "partials": [
+   61.011,
+   73.036
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Keys/Upright Piano/Player_dyn1_rr1_022.wav",
+  "unit": "p1",
+  "root": 65,
+  "tuned": 65.01931,
+  "rate": 44100,
+  "duration": 15.594,
+  "rms": 0.01077087,
+  "attack": 0,
+  "partials": [
+   65.019,
+   77.026
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Keys/Upright Piano/Player_dyn1_rr1_024.wav",
+  "unit": "p1",
+  "root": 69,
+  "tuned": 69.02304,
+  "rate": 44100,
+  "duration": 8.399,
+  "rms": 0.00568527,
+  "attack": 0,
+  "partials": [
+   69.023
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Keys/Upright Piano/Player_dyn1_rr1_026.wav",
+  "unit": "p1",
+  "root": 73,
+  "tuned": 73.05166,
+  "rate": 44100,
+  "duration": 13.444,
+  "rms": 0.00739256,
+  "attack": 0,
+  "partials": [
+   73.052
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Keys/Upright Piano/Player_dyn1_rr1_028.wav",
+  "unit": "p1",
+  "root": 77,
+  "tuned": 77.04967,
+  "rate": 44100,
+  "duration": 7.311,
+  "rms": 0.00141815,
+  "attack": 0,
+  "partials": [
+   77.048,
+   31.859,
+   89.066,
+   22.066
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Keys/Upright Piano/Player_dyn1_rr1_030.wav",
+  "unit": "p1",
+  "root": 81,
+  "tuned": 81.0503,
+  "rate": 44100,
+  "duration": 11.791,
+  "rms": 0.00234479,
+  "attack": 0,
+  "partials": [
+   81.047,
+   93.118
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Keys/Upright Piano/Player_dyn1_rr1_032.wav",
+  "unit": "p1",
+  "root": 85,
+  "tuned": 85.13352,
+  "rate": 44100,
+  "duration": 6.596,
+  "rms": 0.00054048,
+  "attack": 0,
+  "partials": [
+   85.134,
+   43.362
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Keys/Upright Piano/Player_dyn1_rr1_034.wav",
+  "unit": "p1",
+  "root": 89,
+  "tuned": 89.13634,
+  "rate": 44100,
+  "duration": 4.924,
+  "rms": 0.00072216,
+  "attack": 0,
+  "partials": [
+   89.136,
+   55.779,
+   43.34,
+   62.367
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Keys/Upright Piano/Player_dyn1_rr1_036.wav",
+  "unit": "p1",
+  "root": 93,
+  "tuned": 93.11279,
+  "rate": 44100,
+  "duration": 4.926,
+  "rms": 0.00043087,
+  "attack": 0,
+  "partials": [
+   93.083,
+   93.148,
+   22.193,
+   43.245
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Keys/Upright Piano/Player_dyn2_rr1_004.wav",
+  "unit": "p2",
+  "root": 29,
+  "tuned": 29.03942,
+  "rate": 44100,
+  "duration": 21.256,
+  "rms": 0.03556485,
+  "attack": 0,
+  "partials": [
+   48.01,
+   56.924,
+   60.146,
+   53.019
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Keys/Upright Piano/Player_dyn2_rr1_006.wav",
+  "unit": "p2",
+  "root": 33,
+  "tuned": 32.93019,
+  "rate": 44100,
+  "duration": 18.655,
+  "rms": 0.04328059,
+  "attack": 0,
+  "partials": [
+   44.876,
+   51.933,
+   60.843,
+   56.949
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Keys/Upright Piano/Player_dyn2_rr1_008.wav",
+  "unit": "p2",
+  "root": 37,
+  "tuned": 36.88176,
+  "rate": 44100,
+  "duration": 25.932,
+  "rms": 0.06209806,
+  "attack": 0,
+  "partials": [
+   55.906,
+   48.795,
+   60.93,
+   68.003
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Keys/Upright Piano/Player_dyn2_rr1_010.wav",
+  "unit": "p2",
+  "root": 41,
+  "tuned": 40.97391,
+  "rate": 44100,
+  "duration": 28.617,
+  "rms": 0.04558636,
+  "attack": 0,
+  "partials": [
+   65.004,
+   60.018,
+   52.948,
+   68.865
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Keys/Upright Piano/Player_dyn2_rr1_012.wav",
+  "unit": "p2",
+  "root": 45,
+  "tuned": 44.89691,
+  "rate": 44100,
+  "duration": 23.83,
+  "rms": 0.0433181,
+  "attack": 0,
+  "partials": [
+   63.961,
+   44.853,
+   68.936,
+   56.916
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Keys/Upright Piano/Player_dyn2_rr1_014.wav",
+  "unit": "p2",
+  "root": 49,
+  "tuned": 49.00573,
+  "rate": 44100,
+  "duration": 23.356,
+  "rms": 0.03678761,
+  "attack": 0,
+  "partials": [
+   60.97,
+   68.004,
+   49.07,
+   73.003
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Keys/Upright Piano/Player_dyn2_rr1_016.wav",
+  "unit": "p2",
+  "root": 53,
+  "tuned": 52.98497,
+  "rate": 44100,
+  "duration": 17.545,
+  "rms": 0.02083219,
+  "attack": 0,
+  "partials": [
+   52.974,
+   64.99,
+   72.004,
+   77.01
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Keys/Upright Piano/Player_dyn2_rr1_018.wav",
+  "unit": "p2",
+  "root": 57,
+  "tuned": 56.99737,
+  "rate": 44100,
+  "duration": 21.721,
+  "rms": 0.01978174,
+  "attack": 0,
+  "partials": [
+   56.99,
+   69.002,
+   76.024,
+   81.027
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Keys/Upright Piano/Player_dyn2_rr1_020.wav",
+  "unit": "p2",
+  "root": 61,
+  "tuned": 61.00569,
+  "rate": 44100,
+  "duration": 16.425,
+  "rms": 0.01753678,
+  "attack": 0,
+  "partials": [
+   60.995,
+   73.025,
+   80.045
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Keys/Upright Piano/Player_dyn2_rr1_022.wav",
+  "unit": "p2",
+  "root": 65,
+  "tuned": 65.01193,
+  "rate": 44100,
+  "duration": 16.915,
+  "rms": 0.02587075,
+  "attack": 0,
+  "partials": [
+   65.008,
+   77.033,
+   84.06
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Keys/Upright Piano/Player_dyn2_rr1_024.wav",
+  "unit": "p2",
+  "root": 69,
+  "tuned": 69.01617,
+  "rate": 44100,
+  "duration": 12.11,
+  "rms": 0.0268091,
+  "attack": 0,
+  "partials": [
+   69.015,
+   81.035
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Keys/Upright Piano/Player_dyn2_rr1_026.wav",
+  "unit": "p2",
+  "root": 73,
+  "tuned": 73.0453,
+  "rate": 44100,
+  "duration": 10.038,
+  "rms": 0.01826494,
+  "attack": 0,
+  "partials": [
+   73.045,
+   85.045
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Keys/Upright Piano/Player_dyn2_rr1_028.wav",
+  "unit": "p2",
+  "root": 77,
+  "tuned": 77.03771,
+  "rate": 44100,
+  "duration": 11.369,
+  "rms": 0.00979622,
+  "attack": 0,
+  "partials": [
+   77.038,
+   89.039
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Keys/Upright Piano/Player_dyn2_rr1_030.wav",
+  "unit": "p2",
+  "root": 81,
+  "tuned": 81.04312,
+  "rate": 44100,
+  "duration": 11.881,
+  "rms": 0.00614548,
+  "attack": 0,
+  "partials": [
+   81.043
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Keys/Upright Piano/Player_dyn2_rr1_032.wav",
+  "unit": "p2",
+  "root": 85,
+  "tuned": 85.13497,
+  "rate": 44100,
+  "duration": 10.914,
+  "rms": 0.00752614,
+  "attack": 0,
+  "partials": [
+   85.131,
+   97.198
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Keys/Upright Piano/Player_dyn2_rr1_034.wav",
+  "unit": "p2",
+  "root": 89,
+  "tuned": 89.13452,
+  "rate": 44100,
+  "duration": 9.844,
+  "rms": 0.0052109,
+  "attack": 0,
+  "partials": [
+   89.135
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Keys/Upright Piano/Player_dyn2_rr1_036.wav",
+  "unit": "p2",
+  "root": 93,
+  "tuned": 93.10623,
+  "rate": 44100,
+  "duration": 8.519,
+  "rms": 0.00686959,
+  "attack": 0,
+  "partials": [
+   93.079,
+   93.145,
+   55.771
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Percussion/Glock/glock_medium_C5.wav",
+  "unit": "glock",
+  "root": 84,
+  "tuned": 84.11756,
+  "rate": 44100,
+  "duration": 7.207,
+  "rms": 0.00565863,
+  "attack": 0,
+  "partials": [
+   84.118,
+   102.784,
+   119.265
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Percussion/Glock/glock_medium_C6.wav",
+  "unit": "glock",
+  "root": 96,
+  "tuned": 96.15323,
+  "rate": 44100,
+  "duration": 7.207,
+  "rms": 0.00373624,
+  "attack": 0,
+  "partials": [
+   96.153
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Percussion/Glock/glock_medium_C7.wav",
+  "unit": "glock",
+  "root": 108,
+  "tuned": 108.24061,
+  "rate": 44100,
+  "duration": 2.791,
+  "rms": 0.00232108,
+  "attack": 0,
+  "partials": [
+   108.243,
+   108.207
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Percussion/Glock/glock_medium_G4.wav",
+  "unit": "glock",
+  "root": 79,
+  "tuned": 79.08677,
+  "rate": 44100,
+  "duration": 7.207,
+  "rms": 0.00488503,
+  "attack": 0,
+  "partials": [
+   79.082,
+   109.188,
+   116.996,
+   98.31
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Percussion/Glock/glock_medium_G5.wav",
+  "unit": "glock",
+  "root": 91,
+  "tuned": 91.11858,
+  "rate": 44100,
+  "duration": 6.954,
+  "rms": 0.00446511,
+  "attack": 0,
+  "partials": [
+   91.119,
+   109.444
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Percussion/Glock/glock_medium_G6.wav",
+  "unit": "glock",
+  "root": 103,
+  "tuned": 103.15706,
+  "rate": 44100,
+  "duration": 4.779,
+  "rms": 0.00526956,
+  "attack": 0,
+  "partials": [
+   103.157
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Cello Section/susvib/susvib_A2_v1_1.wav",
+  "unit": "cello",
+  "root": 57,
+  "tuned": 56.97067,
+  "rate": 44100,
+  "duration": 8.688,
+  "rms": 0.02180312,
+  "attack": 6314,
+  "partials": [
+   56.96,
+   68.995,
+   76.039,
+   80.88
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Cello Section/susvib/susvib_B1_v1_1.wav",
+  "unit": "cello",
+  "root": 47,
+  "tuned": 47.01619,
+  "rate": 44100,
+  "duration": 8.753,
+  "rms": 0.03698509,
+  "attack": 9394,
+  "partials": [
+   66.034,
+   47.043,
+   58.98,
+   70.949
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Cello Section/susvib/susvib_B3_v1_1.wav",
+  "unit": "cello",
+  "root": 71,
+  "tuned": 70.97628,
+  "rate": 44100,
+  "duration": 6.321,
+  "rms": 0.01557084,
+  "attack": 2926,
+  "partials": [
+   70.94,
+   82.902,
+   83.086,
+   89.888
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Cello Section/susvib/susvib_C1_v1_1.wav",
+  "unit": "cello",
+  "root": 36,
+  "tuned": 35.9852,
+  "rate": 44100,
+  "duration": 8.676,
+  "rms": 0.02062698,
+  "attack": 8624,
+  "partials": [
+   54.995,
+   63.83,
+   47.99,
+   66.989
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Cello Section/susvib/susvib_C3_v1_1.wav",
+  "unit": "cello",
+  "root": 60,
+  "tuned": 60.0204,
+  "rate": 44100,
+  "duration": 9.146,
+  "rms": 0.019797,
+  "attack": 4004,
+  "partials": [
+   60.033,
+   79.016,
+   83.998,
+   71.953
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Cello Section/susvib/susvib_D2_v1_1.wav",
+  "unit": "cello",
+  "root": 50,
+  "tuned": 50.07621,
+  "rate": 44100,
+  "duration": 9.463,
+  "rms": 0.02225116,
+  "attack": 7854,
+  "partials": [
+   62.05,
+   50.188,
+   69.066,
+   73.901
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Cello Section/susvib/susvib_D4_v1_1.wav",
+  "unit": "cello",
+  "root": 74,
+  "tuned": 74.00778,
+  "rate": 44100,
+  "duration": 7.963,
+  "rms": 0.01343025,
+  "attack": 7700,
+  "partials": [
+   73.962,
+   74.147,
+   85.967,
+   86.142
+  ]
+ },
+ {
+  "corrected": true,
+  "file": "Strings/Cello Section/susvib/susvib_E1_v1_1.wav",
+  "unit": "cello",
+  "root": 40,
+  "tuned": 39.94322,
+  "rate": 44100,
+  "duration": 9.259,
+  "rms": 0.01539385,
+  "attack": 3080,
+  "partials": [
+   63.89,
+   52.017,
+   59.016,
+   75.889
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Cello Section/susvib/susvib_E1_v1_2.wav",
+  "unit": "cello",
+  "root": 40,
+  "tuned": 39.96882,
+  "rate": 44100,
+  "duration": 9.062,
+  "rms": 0.01143502,
+  "attack": 6930,
+  "partials": [
+   63.991,
+   51.896,
+   58.929,
+   40.013
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Cello Section/susvib/susvib_E3_v1_1.wav",
+  "unit": "cello",
+  "root": 64,
+  "tuned": 63.99085,
+  "rate": 44100,
+  "duration": 9.253,
+  "rms": 0.02234967,
+  "attack": 1386,
+  "partials": [
+   63.919,
+   75.915,
+   83.052,
+   64.282
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Cello Section/susvib/susvib_F2_v1_1.wav",
+  "unit": "cello",
+  "root": 53,
+  "tuned": 53.00441,
+  "rate": 44100,
+  "duration": 8.062,
+  "rms": 0.01931767,
+  "attack": 8778,
+  "partials": [
+   65.018,
+   80.87,
+   77.004,
+   53.008
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Cello Section/susvib/susvib_F4_v1_1.wav",
+  "unit": "cello",
+  "root": 77,
+  "tuned": 76.99029,
+  "rate": 44100,
+  "duration": 7.089,
+  "rms": 0.01613887,
+  "attack": 7854,
+  "partials": [
+   77.07,
+   76.825,
+   100.886,
+   89.07
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Cello Section/susvib/susvib_G1_v1_1.wav",
+  "unit": "cello",
+  "root": 43,
+  "tuned": 42.98114,
+  "rate": 44100,
+  "duration": 8.005,
+  "rms": 0.03804208,
+  "attack": 7238,
+  "partials": [
+   42.977,
+   54.983,
+   62.069,
+   66.978
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Cello Section/susvib/susvib_G3_v1_1.wav",
+  "unit": "cello",
+  "root": 67,
+  "tuned": 67.00299,
+  "rate": 44100,
+  "duration": 9.155,
+  "rms": 0.02079533,
+  "attack": 1540,
+  "partials": [
+   67.002,
+   79.005,
+   91.069,
+   91.002
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Harp/KSHarp_A2_mf.wav",
+  "unit": "harp",
+  "root": 45,
+  "tuned": 44.94023,
+  "rate": 44100,
+  "duration": 11.35,
+  "rms": 0.00978613,
+  "attack": 1386,
+  "partials": [
+   44.937,
+   63.968,
+   68.962,
+   56.895
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Harp/KSHarp_A4_mf.wav",
+  "unit": "harp",
+  "root": 69,
+  "tuned": 68.9107,
+  "rate": 44100,
+  "duration": 12.138,
+  "rms": 0.01443681,
+  "attack": 616,
+  "partials": [
+   68.913,
+   87.916
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Harp/KSHarp_A6_mf.wav",
+  "unit": "harp",
+  "root": 93,
+  "tuned": 92.81018,
+  "rate": 44100,
+  "duration": 3.589,
+  "rms": 0.00615501,
+  "attack": 924,
+  "partials": [
+   92.81
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Harp/KSHarp_B3_mf.wav",
+  "unit": "harp",
+  "root": 59,
+  "tuned": 58.86264,
+  "rate": 44100,
+  "duration": 11.203,
+  "rms": 0.01819828,
+  "attack": 1232,
+  "partials": [
+   58.86,
+   77.919
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Harp/KSHarp_B5_mf.wav",
+  "unit": "harp",
+  "root": 83,
+  "tuned": 82.91555,
+  "rate": 44100,
+  "duration": 4.402,
+  "rms": 0.01100141,
+  "attack": 616,
+  "partials": [
+   82.916,
+   94.907
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Harp/KSHarp_B6_mf.wav",
+  "unit": "harp",
+  "root": 95,
+  "tuned": 94.89665,
+  "rate": 44100,
+  "duration": 2.729,
+  "rms": 0.00369872,
+  "attack": 616,
+  "partials": [
+   94.895,
+   94.827,
+   94.991
+  ]
+ },
+ {
+  "corrected": true,
+  "file": "Strings/Harp/KSHarp_C3_mf.wav",
+  "unit": "harp",
+  "root": 48,
+  "tuned": 47.9745,
+  "rate": 44100,
+  "duration": 8.963,
+  "rms": 0.005606,
+  "attack": 0,
+  "partials": [
+   66.99,
+   47.976,
+   59.973,
+   75.872
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Harp/KSHarp_C5_mf.wav",
+  "unit": "harp",
+  "root": 72,
+  "tuned": 71.88809,
+  "rate": 44100,
+  "duration": 6.996,
+  "rms": 0.02379715,
+  "attack": 770,
+  "partials": [
+   71.888
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Harp/KSHarp_D2_mf.wav",
+  "unit": "harp",
+  "root": 38,
+  "tuned": 37.93578,
+  "rate": 44100,
+  "duration": 9.842,
+  "rms": 0.00524097,
+  "attack": 1232,
+  "partials": [
+   56.95,
+   61.933,
+   68.96,
+   75.997
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Harp/KSHarp_D4_mf.wav",
+  "unit": "harp",
+  "root": 62,
+  "tuned": 61.87141,
+  "rate": 44100,
+  "duration": 10.876,
+  "rms": 0.01844054,
+  "attack": 770,
+  "partials": [
+   61.871,
+   80.893,
+   73.862,
+   89.754
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Harp/KSHarp_D6_mf.wav",
+  "unit": "harp",
+  "root": 86,
+  "tuned": 85.93724,
+  "rate": 44100,
+  "duration": 3.885,
+  "rms": 0.01088221,
+  "attack": 616,
+  "partials": [
+   85.93,
+   86.028,
+   97.885
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Harp/KSHarp_D7_f.wav",
+  "unit": "harp",
+  "root": 98,
+  "tuned": 97.91617,
+  "rate": 44100,
+  "duration": 2.2,
+  "rms": 0.01014268,
+  "attack": 2002,
+  "partials": [
+   97.92,
+   97.872
+  ]
+ },
+ {
+  "corrected": true,
+  "file": "Strings/Harp/KSHarp_E1_f.wav",
+  "unit": "harp",
+  "root": 28,
+  "tuned": 27.84286,
+  "rate": 44100,
+  "duration": 22.668,
+  "rms": 0.00789801,
+  "attack": 616,
+  "partials": [
+   55.633,
+   27.798,
+   69.368,
+   67.706
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Harp/KSHarp_E3_mf.wav",
+  "unit": "harp",
+  "root": 52,
+  "tuned": 51.95063,
+  "rate": 44100,
+  "duration": 13.91,
+  "rms": 0.00878956,
+  "attack": 1848,
+  "partials": [
+   51.943,
+   70.967,
+   75.965,
+   79.84
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Harp/KSHarp_E5_mf.wav",
+  "unit": "harp",
+  "root": 76,
+  "tuned": 75.87849,
+  "rate": 44100,
+  "duration": 6.624,
+  "rms": 0.02643939,
+  "attack": 770,
+  "partials": [
+   75.88,
+   94.893,
+   87.866
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Harp/KSHarp_F2_mf.wav",
+  "unit": "harp",
+  "root": 41,
+  "tuned": 40.91797,
+  "rate": 44100,
+  "duration": 17.473,
+  "rms": 0.00377686,
+  "attack": 1078,
+  "partials": [
+   59.946,
+   40.904,
+   64.926,
+   52.915
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Harp/KSHarp_F4_mf.wav",
+  "unit": "harp",
+  "root": 65,
+  "tuned": 64.98697,
+  "rate": 44100,
+  "duration": 10.84,
+  "rms": 0.02844339,
+  "attack": 308,
+  "partials": [
+   64.987,
+   84.002,
+   76.985
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Harp/KSHarp_F6_mf.wav",
+  "unit": "harp",
+  "root": 89,
+  "tuned": 88.93894,
+  "rate": 44100,
+  "duration": 2.338,
+  "rms": 0.00682671,
+  "attack": 154,
+  "partials": [
+   88.939
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Harp/KSHarp_F7_f.wav",
+  "unit": "harp",
+  "root": 101,
+  "tuned": 100.70854,
+  "rate": 44100,
+  "duration": 1.857,
+  "rms": 0.00905267,
+  "attack": 1232,
+  "partials": [
+   100.697,
+   100.854
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Harp/KSHarp_G1_mp.wav",
+  "unit": "harp",
+  "root": 31,
+  "tuned": 30.7536,
+  "rate": 44100,
+  "duration": 6.745,
+  "rms": 0.000738,
+  "attack": 0,
+  "partials": [
+   66.747,
+   58.598,
+   73.832,
+   30.763
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Harp/KSHarp_G3_mf.wav",
+  "unit": "harp",
+  "root": 55,
+  "tuned": 54.90205,
+  "rate": 44100,
+  "duration": 10.183,
+  "rms": 0.01792677,
+  "attack": 2618,
+  "partials": [
+   54.897,
+   73.944,
+   66.936
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Harp/KSHarp_G5_mf.wav",
+  "unit": "harp",
+  "root": 79,
+  "tuned": 78.9446,
+  "rate": 44100,
+  "duration": 5.937,
+  "rms": 0.01221708,
+  "attack": 616,
+  "partials": [
+   78.946,
+   90.93
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Viola Section/susvib/ViolaEns_susvib_A3_v1_1.wav",
+  "unit": "viola",
+  "root": 69,
+  "tuned": 69.01271,
+  "rate": 44100,
+  "duration": 9.241,
+  "rms": 0.01498164,
+  "attack": 7700,
+  "partials": [
+   69.013,
+   81.009,
+   93.023,
+   88.027
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Viola Section/susvib/ViolaEns_susvib_B2_v1_1.wav",
+  "unit": "viola",
+  "root": 59,
+  "tuned": 58.98767,
+  "rate": 44100,
+  "duration": 10.713,
+  "rms": 0.00835746,
+  "attack": 4466,
+  "partials": [
+   58.982,
+   70.967,
+   83.008,
+   77.978
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Viola Section/susvib/ViolaEns_susvib_B4_v1_1.wav",
+  "unit": "viola",
+  "root": 83,
+  "tuned": 83.03431,
+  "rate": 44100,
+  "duration": 8.193,
+  "rms": 0.00593095,
+  "attack": 5852,
+  "partials": [
+   95.01,
+   83.097,
+   95.156,
+   94.937
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Viola Section/susvib/ViolaEns_susvib_C2_v1_1.wav",
+  "unit": "viola",
+  "root": 48,
+  "tuned": 48.00837,
+  "rate": 44100,
+  "duration": 9.801,
+  "rms": 0.01066957,
+  "attack": 8162,
+  "partials": [
+   67.028,
+   60.01,
+   71.992,
+   79.029
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Viola Section/susvib/ViolaEns_susvib_C4_v1_1.wav",
+  "unit": "viola",
+  "root": 72,
+  "tuned": 71.96908,
+  "rate": 44100,
+  "duration": 8.402,
+  "rms": 0.01256294,
+  "attack": 11088,
+  "partials": [
+   71.934,
+   91.026,
+   95.999,
+   83.937
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Viola Section/susvib/ViolaEns_susvib_D2_v1_1.wav",
+  "unit": "viola",
+  "root": 50,
+  "tuned": 49.98911,
+  "rate": 44100,
+  "duration": 8.814,
+  "rms": 0.00927064,
+  "attack": 4620,
+  "partials": [
+   61.978,
+   68.996,
+   73.987,
+   77.807
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Viola Section/susvib/ViolaEns_susvib_D3_v1_1.wav",
+  "unit": "viola",
+  "root": 62,
+  "tuned": 61.97181,
+  "rate": 44100,
+  "duration": 10.075,
+  "rms": 0.00848982,
+  "attack": 20636,
+  "partials": [
+   74.093,
+   61.881,
+   89.937,
+   73.878
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Viola Section/susvib/ViolaEns_susvib_D5_v1_1.wav",
+  "unit": "viola",
+  "root": 86,
+  "tuned": 85.95635,
+  "rate": 44100,
+  "duration": 7.607,
+  "rms": 0.01013952,
+  "attack": 12474,
+  "partials": [
+   85.903,
+   85.99,
+   98.021,
+   97.96
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Viola Section/susvib/ViolaEns_susvib_E2_v1_1.wav",
+  "unit": "viola",
+  "root": 52,
+  "tuned": 52.01481,
+  "rate": 44100,
+  "duration": 9.136,
+  "rms": 0.00978523,
+  "attack": 17094,
+  "partials": [
+   79.854,
+   64.051,
+   71.075,
+   75.99
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Viola Section/susvib/ViolaEns_susvib_E4_v1_1.wav",
+  "unit": "viola",
+  "root": 76,
+  "tuned": 75.98508,
+  "rate": 44100,
+  "duration": 7.398,
+  "rms": 0.01053844,
+  "attack": 14476,
+  "partials": [
+   95.084,
+   76.064,
+   75.895,
+   88.065
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Viola Section/susvib/ViolaEns_susvib_F3_v1_1.wav",
+  "unit": "viola",
+  "root": 65,
+  "tuned": 65.0061,
+  "rate": 44100,
+  "duration": 9.119,
+  "rms": 0.01103597,
+  "attack": 12474,
+  "partials": [
+   64.995,
+   76.998,
+   88.971,
+   92.831
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Viola Section/susvib/ViolaEns_susvib_G2_v1_1.wav",
+  "unit": "viola",
+  "root": 55,
+  "tuned": 54.99041,
+  "rate": 44100,
+  "duration": 7.219,
+  "rms": 0.00868108,
+  "attack": 15246,
+  "partials": [
+   67.019,
+   74.042,
+   55.017,
+   73.799
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Viola Section/susvib/ViolaEns_susvib_G4_v1_1.wav",
+  "unit": "viola",
+  "root": 79,
+  "tuned": 79.00869,
+  "rate": 44100,
+  "duration": 9.361,
+  "rms": 0.01692405,
+  "attack": 10934,
+  "partials": [
+   79.042,
+   91.086,
+   90.992,
+   97.986
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Violin Section/susVib/VlnEns_susVib_A2_v1.wav",
+  "unit": "violin",
+  "root": 57,
+  "tuned": 57.0141,
+  "rate": 44100,
+  "duration": 10.56,
+  "rms": 0.01065645,
+  "attack": 29106,
+  "partials": [
+   69.034,
+   76.055,
+   80.935,
+   84.979
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Violin Section/susVib/VlnEns_susVib_A3_v1.wav",
+  "unit": "violin",
+  "root": 69,
+  "tuned": 68.95038,
+  "rate": 44100,
+  "duration": 10.335,
+  "rms": 0.01165953,
+  "attack": 16786,
+  "partials": [
+   68.947,
+   80.932,
+   96.893,
+   68.606
+  ]
+ },
+ {
+  "corrected": true,
+  "file": "Strings/Violin Section/susVib/VlnEns_susVib_B2_v1.wav",
+  "unit": "violin",
+  "root": 59,
+  "tuned": 58.998,
+  "rate": 44100,
+  "duration": 12.411,
+  "rms": 0.00788463,
+  "attack": 31262,
+  "partials": [
+   71.0,
+   82.998,
+   78.016,
+   70.706
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Violin Section/susVib/VlnEns_susVib_B4_v1.wav",
+  "unit": "violin",
+  "root": 83,
+  "tuned": 82.98498,
+  "rate": 44100,
+  "duration": 11.343,
+  "rms": 0.0057868,
+  "attack": 14014,
+  "partials": [
+   83.078,
+   82.918,
+   95.024,
+   95.1
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Violin Section/susVib/VlnEns_susVib_C4_v1.wav",
+  "unit": "violin",
+  "root": 72,
+  "tuned": 72.0196,
+  "rate": 44100,
+  "duration": 11.438,
+  "rms": 0.02109396,
+  "attack": 11396,
+  "partials": [
+   72.044,
+   83.982,
+   91.008,
+   95.991
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Violin Section/susVib/VlnEns_susVib_D3_v1.wav",
+  "unit": "violin",
+  "root": 62,
+  "tuned": 61.97631,
+  "rate": 44100,
+  "duration": 11.377,
+  "rms": 0.00822535,
+  "attack": 13706,
+  "partials": [
+   74.026,
+   61.919,
+   80.981,
+   73.8
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Violin Section/susVib/VlnEns_susVib_D5_v1.wav",
+  "unit": "violin",
+  "root": 86,
+  "tuned": 86.00748,
+  "rate": 44100,
+  "duration": 11.662,
+  "rms": 0.01567528,
+  "attack": 14784,
+  "partials": [
+   98.024,
+   86.025,
+   86.159,
+   85.906
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Violin Section/susVib/VlnEns_susVib_E4_v1.wav",
+  "unit": "violin",
+  "root": 76,
+  "tuned": 76.01738,
+  "rate": 44100,
+  "duration": 12.746,
+  "rms": 0.0100069,
+  "attack": 16786,
+  "partials": [
+   76.055,
+   87.971,
+   99.936,
+   103.909
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Violin Section/susVib/VlnEns_susVib_F#3_v1.wav",
+  "unit": "violin",
+  "root": 66,
+  "tuned": 66.00031,
+  "rate": 44100,
+  "duration": 8.545,
+  "rms": 0.01293378,
+  "attack": 19558,
+  "partials": [
+   77.997,
+   65.99,
+   84.944,
+   85.041
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Violin Section/susVib/VlnEns_susVib_G2_v1.wav",
+  "unit": "violin",
+  "root": 55,
+  "tuned": 54.98241,
+  "rate": 44100,
+  "duration": 12.933,
+  "rms": 0.00831556,
+  "attack": 15092,
+  "partials": [
+   66.991,
+   74.004,
+   78.979,
+   82.823
+  ]
+ },
+ {
+  "corrected": false,
+  "file": "Strings/Violin Section/susVib/VlnEns_susVib_G4_v1.wav",
+  "unit": "violin",
+  "root": 79,
+  "tuned": 78.97857,
+  "rate": 44100,
+  "duration": 12.752,
+  "rms": 0.01168394,
+  "attack": 20174,
+  "partials": [
+   79.023,
+   98.094,
+   103.06,
+   90.942
+  ]
+ }
+]

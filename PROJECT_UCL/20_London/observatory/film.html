@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>跟着镜头读天气 · Weather in the Quad</title>
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="film.css">
+</head>
+<body>
+<svg viewBox="0 0 24 24" style="position:absolute;width:0;height:0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+ <symbol id="home" viewBox="0 0 24 24"><path d="M4 12h15m-9-6-6 6 6 6"/></symbol>
+ <symbol id="arrow" viewBox="0 0 24 24"><path d="m5 19 14-14M6 5h13v13"/></symbol>
+ <symbol id="save" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+ <symbol id="dot" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M1 12h5M12 1v5m6 6h5m-11 6v5"/><circle cx="12" cy="12" r="1"/></symbol>
+ <symbol id="help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v5m0-9v1"/></symbol>
+ <symbol id="forward" viewBox="0 0 24 24"><path d="m6 6 9 6-9 6ZM19 6v12"/></symbol>
+</svg>
+<header>
+ <a href="../London.html"><svg><use href="#home"/></svg>校园影集</a>
+ <div>UCL　/　MAIN QUAD</div>
+ <nav><a href="index.html">全天模拟<svg><use href="#arrow"/></svg></a><button id="method"><svg><use href="#help"/></svg>读数说明</button></nav>
+</header>
+<main>
+ <div class="headline">
+  <div><h1>Weather <i>in the Quad</i></h1><p>校园气候短片　/　逐帧观测</p></div>
+  <div class="clock"><span id="sky">04:24:00</span><div><em>UTC</em><small>2026 年 6 月 14 日　·　模拟</small></div></div>
+ </div>
+ <article>
+  <section class="screen">
+   <div class="viewer">
+    <video src="../video/Weather%20in%20the%20Quad%204K.mp4" poster="opening.jpg" id="weather" controls playsinline preload="metadata" aria-label="气象模拟影片，配乐 The Weatherglass"></video>
+    <div class="mark" id="A" hidden>A</div><div class="mark" id="B" hidden>B</div>
+   </div>
+   <div class="chapters"><button id="sun">01　日照<span>00:00</span></button><button id="wind">02　风场<span>00:16</span></button><button id="heat">03　表温<span>00:32</span></button></div>
+   <div class="filmline"><button id="prev" aria-label="上一帧"><svg><use href="#forward"/></svg></button><span id="picture"></span><button id="next" aria-label="下一帧"><svg><use href="#forward"/></svg></button>
+    <label><input id="marks" type="checkbox" checked>测点投影</label>
+    <a href="../video/Weather%20in%20the%20Quad%204K.mp4" download>4K <svg><use href="#save"/></svg></a>
+   </div>
+  </section>
+  <section class="instruments">
+   <div class="row"><h2>对比两个测点</h2><button id="wings">比较南北翼</button></div>
+   <div class="stations"><label><b>A</b><select id="one" aria-label="测点 A"></select></label><label><b>B</b><select id="two" aria-label="测点 B"></select></label></div>
+   <div class="location"><span id="spotA"></span><span id="spotB"></span></div>
+   <div class="titleRow"><small>逐帧读数　·　点选曲线</small><i>A</i><i>B</i></div>
+   <div id="rows"></div>
+   <div id="sights"></div><p id="note"></p>
+  </section>
+ </article>
+ <section class="plotSection">
+  <div class="row"><h2 id="chartTitle"></h2><div class="legend"><b id="la"></b><b id="lb"></b></div></div>
+  <div class="chart" id="chart"><canvas id="graph" aria-label="测点随模拟时刻变化的曲线"></canvas><input id="scrub" type="range" min="1" value="1" max="1152" aria-label="跳转到影片帧" step="1"></div>
+  <div class="row"><span id="stat"></span><a href="../video/Weather%20in%20the%20Quad%204K.csv" download>数据表 <svg><use href="#save"/></svg></a></div>
+ </section>
+ <div class="foot"><span>影片 48 秒　·　太阳时钟推进近 16 小时　·　风场推进 32.23 秒</span><span id="flow"></span></div>
+ <p class="foot">曲线的横轴为影片进度。点击曲线换帧，按方向键微调。画面右上角是影片自己的采样点，A、B 可以另选。</p>
+</main>
+<dialog id="guide">
+ <button id="close" aria-label="关闭">×</button>
+ <h2>这段演算如何读？</h2>
+ <p>镜头从早晨的柱廊滑向南侧。晨光、绕流和表温共用同一轮模拟，换色时热状态与风场都继续发展。短片开头和结尾每帧推进 60 秒日照与传热，中间每帧推进 30 秒。风场每帧只前进 0.028 秒，风速变化不能当作一天内的天气预报。</p>
+ <p>影片设定为 2026 年 6 月 14 日，10 m 来流 4.5 m/s，来自 237°，云量 27%，外温 17.5 °C。固定边界下，热预演 6 小时，流场预演约 20 秒。这里与<a href="index.html">全天模拟</a>的日期、预热和边界条件不同。</p>
+ <p>短波为直射与间接入射之和。表温在固体外表面取值，背面热流正值表示从材料流向背侧空间或土体。风速从相邻空气格点取样，墙面沿法向找空气，地表和屋面从上方取值。A、B 标记只依据相机投影，不进行遮挡判断。离开画框的测点继续记录。</p>
+ <p>每一帧都有 8 条原始记录。时刻以 UTC 表示。温度、风速和热流为数值演算，未用校园实测值校准。浏览器可因设备性能跳过显示帧。暂停后可逐帧核对。</p>
+ <p><a href="../climate/README.md">模拟方法</a>　<a href="timecode.json">文件校验</a>　<a href="../wake/index.html">三维风迹 ↗</a></p>
+</dialog>
+<script src="film_data.js"></script><script src="film.js"></script>
+</body></html>

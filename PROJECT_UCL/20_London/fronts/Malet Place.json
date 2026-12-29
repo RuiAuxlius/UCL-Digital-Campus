@@ -1,0 +1,73 @@
+{
+ "file": "Malet Place.glb",
+ "sha256": "0401443585440190f9ed9d70e7c1786319eb33fa7dd18d5e7cd1a9bdf51536a6",
+ "bytes": 9403068,
+ "foot": [
+  [
+   189.457,
+   -2.455
+  ],
+  [
+   219.182,
+   -2.729
+  ]
+ ],
+ "yaw": -0.009217569047910823,
+ "materials": 48,
+ "triangles": 662112,
+ "unique_triangles": 655308,
+ "unique_vertices": 433824,
+ "instances": 10,
+ "meshes": 369,
+ "nodes": 449,
+ "degenerates": [],
+ "lower": [
+  0.0,
+  -2.2102713584899902,
+  -2.509999990463257
+ ],
+ "upper": [
+  48.990000031471254,
+  12.46399998855591,
+  16.020000457763672
+ ],
+ "closed_bounds": 9851,
+ "envelopes": {
+  "eyes": {
+   "tracks": 1636,
+   "samples": 306715,
+   "nearby": [
+    {
+     "track": "210",
+     "frames": 1,
+     "radius": 0.405,
+     "frame": 1,
+     "closest": [
+      21.10476,
+      -1.82855,
+      1.883
+     ],
+     "clearance": 0.20943
+    }
+   ]
+  },
+  "motion": {
+   "tracks": 276,
+   "samples": 1326528,
+   "nearby": [
+    {
+     "track": "p148",
+     "frames": 1,
+     "radius": 0.405,
+     "frame": 1,
+     "closest": [
+      42.40371,
+      -3.5693,
+      0.0112
+     ],
+     "clearance": 2.0153
+    }
+   ]
+  }
+ }
+}

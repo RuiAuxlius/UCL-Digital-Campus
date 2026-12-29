@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>现场配准 · UCL</title>
+<style>
+:root{color-scheme:light;--paper:#f6f5ef;--ink:#203433;--green:#185d52;--soft:#dfece6;--grey:#535f5d;--edge:#d9dcd4;--rust:#9f431c;--red:#f3e5dc;--white:#fffefa;--mono:"SFMono-Regular","Cascadia Code",Menlo,monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:14px/1.59 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}header,main,footer{max-width:1460px;margin:auto;padding:0 clamp(18px,4.5vw,64px)}
+header,header div,nav,.bar,.line,.notice,.actions,.chip,.key{display:flex;align-items:center;flex-wrap:wrap;gap:10px}header{min-height:82px;justify-content:space-between;border-bottom:1px solid var(--edge);margin-bottom:24px;padding-block:11px}
+.word{font:34px/1 Georgia,serif;letter-spacing:-.05em}header small,.label{font:12px/1.55 var(--mono);letter-spacing:.055em}
+nav{gap:17px}a{color:var(--green);text-underline-offset:3px}nav a{text-decoration:none}a:hover{text-decoration:underline}
+h1{font-size:clamp(25px,3vw,38px);line-height:1.24;letter-spacing:-.025em;margin:8px 0 12px;font-weight:640}h2{margin:0;font-size:17px;font-weight:610;line-height:1.38}
+p{margin:5px 0 8px}main>p{max-width:75ch}p,.label,.tag,summary,footer{color:var(--grey)}strong{font-weight:610}
+button,select,input{color:var(--ink);font:inherit}button,select{line-height:1.3;padding:9px 13px;border:1px solid #aeb9b2;background:var(--white);border-radius:7px;cursor:pointer}
+button:not(:disabled):hover,select:hover{border-color:var(--green);box-shadow:inset 0 0 0 1px var(--green)}
+button:disabled{cursor:default;opacity:.42}button[aria-pressed=true],button.primary{color:white;background:var(--green);border-color:var(--green)}
+button:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #cf702d;outline-offset:2px}
+.bar{justify-content:space-between;gap:10px;margin:22px 0 17px}
+.grid{display:grid;grid-template-columns:minmax(320px,5fr) minmax(573px,7fr);gap:20px;align-items:start}
+.panel{background:var(--white);border:1px solid var(--edge);border-radius:10px;padding:18px 19px;margin-bottom:16px}
+.line{justify-content:space-between;gap:8px}.art{margin:13px 0 6px;display:grid;grid-template-columns:1fr 1fr;gap:6px}
+figure{margin:0}figcaption{font-size:12px;text-align:center;color:var(--grey);padding:4px 0 0}svg{width:100%;height:auto;background:var(--paper);display:block;border-radius:6px}
+svg g{cursor:pointer}svg g line{stroke:var(--ink);stroke-width:2}svg g .pin{stroke:white;stroke-width:1.7;fill:var(--ink)}svg .badge{fill:var(--green)}svg [data-kind=check] .badge{fill:var(--rust)}
+svg g[data-kind=skip] .badge{fill:#7d8783}svg g text{font:600 25px var(--mono);text-anchor:middle;fill:white}
+svg g:focus-visible .badge,svg g:hover .badge,svg [data-on=yes] .badge{stroke:#efa85a;stroke-width:6}
+.key{font-size:13px;padding:10px 0 4px;gap:13px}.chip{gap:7px;white-space:nowrap}.dot{display:inline-block;width:8px;height:8px;background:var(--green);border-radius:50%}.check{background:var(--rust)}
+.notice{background:#f6f5ee;border-radius:7px;padding:9px 12px;margin:13px 0;font-size:13px}
+.notice.warn{color:#7b3719;background:#f6e9db}.notice.good{color:var(--green);background:var(--soft)}
+.tag{font:12px var(--mono)}.tag strong{color:var(--ink);font-weight:550}
+.sticky{position:sticky;top:12px}details{border-top:1px solid var(--edge);padding-top:11px;margin-top:13px}
+summary{cursor:pointer}details p{font-size:13px}.inputs{display:grid;grid-template-columns:29px minmax(98px,1.59fr) 73px repeat(3,minmax(65px,1fr)) 53px;gap:6px;padding:7px 4px;border-radius:6px;align-items:center}
+.inputs.active{background:var(--soft)}.inputs:nth-child(odd):not(.active){background:#f5f5ef}.inputs.skipped{opacity:.67}
+.inputs span{font-size:12px}.inputs .count,.inputs .num{font:12px var(--mono);text-align:center}
+input:not([type=checkbox]),.inputs select{width:100%;min-width:0;line-height:1.47;border:1px solid #c6cec9;padding:7px 6px;border-radius:5px;background:white;font-size:13px}
+input:not([type=checkbox]){font-family:var(--mono);font-variant-numeric:tabular-nums}input.bad{border-color:var(--rust)!important}
+input[type=checkbox]{accent-color:var(--green)}.coord{grid-column:3/8;font:12px var(--mono);color:var(--grey);word-break:break-all}
+.name{font:13px/1.45 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}.scroll{overflow-x:auto}.contain{min-width:517px}
+.actions{margin-top:15px}.actions button{font-size:13px}.facts{display:grid;grid-template-columns:1fr 1fr 1fr;margin:15px 0}
+.facts div{display:grid;gap:5px;padding:4px 9px;border-left:2px solid var(--edge);min-width:0}
+.facts span{font-size:12px;color:var(--grey)}.facts strong{font:clamp(14px,1.5vw,20px)/1.4 var(--mono);overflow-wrap:anywhere}
+.sub{font-size:13px;color:var(--grey)}.sub.good{color:var(--green)}.sub.alert{color:var(--rust)}
+code{font:13px/1.6 var(--mono)}pre{background:#eef0ea;color:var(--green);font:12px/1.6 var(--mono);padding:9px;overflow:auto}
+footer{font-size:12px;line-height:1.75;border-top:1px solid var(--edge);padding-block:15px 40px;margin-top:10px}
+[hidden]{display:none!important}
+@media(max-width:1090px){.grid{grid-template-columns:1fr}.sticky{position:static}.art{max-width:735px;margin-inline:auto}}
+@media(max-width:590px){header{gap:7px}nav{font-size:13px}.panel{padding:14px 11px}.bar{margin-top:12px}.actions{gap:6px}
+.art{gap:4px}button{font-size:13px;padding:9px 10px}.contain{min-width:0}.inputs{grid-template-columns:24px 1fr 1fr 1fr;gap:5px;padding:9px 4px}.inputs .name{grid-column:2/4}.inputs select{grid-column:4}.inputs .num{grid-column:1;grid-row:2;font-size:10.5px;overflow-wrap:anywhere}.inputs .coord{grid-column:2/5;display:flex;gap:5px;flex-wrap:wrap}.inputs>input:nth-of-type(1){grid-column:2}.inputs.head{display:none}input:not([type=checkbox]){font-size:14px}.sub.mobile{display:block}}
+@media(min-width:591px){.mobile{display:none}}
+</style>
+</head>
+<body>
+<header><div><span class="word">UCL</span><small>LONDON · FIELD NOTES</small></div><nav><a href="../index.html">分区目录</a><a href="README.md">配准说明</a><a href="index.json">轻量模型清单</a></nav></header>
+<main>
+<div class="label">LOCAL XYZ · METRES · Z UP</div>
+<h1>把扫描件放回校园</h1>
+<p>选择一组模型角点，在自己的扫描件上找出同一位置并填入世界坐标。页面在本机计算旋转和平移，检查点独立保留。可先试算示例，再换成自己的数据。</p>
+<div class="bar">
+ <div class="line" role="group" aria-label="切换项目">
+  <button id="east">Marshgate · 东区</button><button id="garden">日本庭园 · 主校区</button><button id="custom">自选地标</button>
+ </div>
+ <div class="actions" style="margin:0">
+  <button id="example">试填模拟坐标</button><button id="upload">导入 CSV</button><button id="reset">清空本页</button>
+  <input hidden type="file" id="csv" accept=".csv,text/csv">
+ </div>
+</div>
+<div class="grid">
+ <div class="sticky">
+  <section class="panel">
+   <div class="line"><h2 id="place"></h2><span class="tag" id="area"></span></div>
+   <div class="art" id="art"></div>
+   <p id="instructions"></p>
+   <div class="key"><span class="chip"><i class="dot"></i>拟合点</span><span class="chip"><i class="dot check"></i>独立检查点</span><span>左右均以面向当前一侧为准</span></div>
+   <p class="sub" id="details"></p>
+   <p class="sub" id="landmark"></p>
+   <details><summary>如何选择点位</summary>
+   <p>尽量覆盖两侧、上下与进深。至少填三组不共线的拟合点。检查点用来发现拍摄或模型的局部偏差，留在另一面通常更有用。模板中的数值来自模型，不能代替实测。</p>
+   <p>请按所在场所的规定采集，避免摄入人脸、个人资料、屏幕或私人物品。若现场与模板不同，可将该点设为跳过。</p></details>
+  </section>
+  <section class="panel">
+   <div class="line"><h2>配准结果</h2><label><input type="checkbox" id="scale"> 允许统一缩放</label></div>
+   <div id="status" role="status" aria-live="polite" class="notice"></div>
+   <div class="facts"><div><span>拟合 RMS · mm</span><strong id="fit">—</strong></div><div><span>检查 RMS · mm</span><strong id="check">—</strong></div><div><span>应用比例</span><strong id="factor">—</strong></div></div>
+   <p id="notes" class="sub"></p><div class="actions"><button class="primary" id="save" disabled>保存矩阵 JSON</button><button id="export">保存输入 CSV</button></div>
+   <details><summary>Blender 世界矩阵</summary><pre id="result">填入对应点后显示。</pre><p>第一行至第四行为左乘矩阵。JSON 包含逆矩阵与 glTF 的列主序表示，请只应用一次。<a href="README.md">操作步骤与 Python 示例</a></p></details>
+  </section>
+ </div>
+ <section class="panel">
+  <div class="line"><h2>对应角点</h2><span class="label">XYZ · 米</span></div>
+  <div class="notice" id="mode"></div>
+  <p class="sub mobile">每一排三个输入框依次为 X、Y、Z，左侧数字表示误差毫米数。</p>
+  <div class="scroll"><div class="contain">
+   <div class="inputs head"><span></span><span>编号与部位</span><span>作用</span><span>扫描 X</span><span>扫描 Y</span><span>扫描 Z</span><span>误差 mm</span></div>
+   <div id="rows"></div>
+  </div></div>
+  <button id="more" hidden>加一行</button>
+  <details><summary>CSV 规则与本地数据</summary>
+   <p>文件头为 <code>point,role,scan_x,scan_y,scan_z,model_x,model_y,model_z</code>。每行用英文逗号分隔，名称不含引号、换行或逗号。role 可选 fit 或 check。文件可包含未填值。跳过的行不参与保存。</p>
+   <p>导入的表格在自选地标页展开。页面不联网，不保存浏览器缓存副本。刷新或关闭前请手动保存。矩阵 JSON 仅在所有未跳过的点都有完整坐标时可用。</p>
+  </details>
+ </section>
+</div>
+</main>
+<footer>本地辅助配准工具 · 模型基于建筑参考和局部推断 · 坐标与底图归属见 <a href="../README.md">来源说明</a>。真实数据可能与模型偏离，RMS 仅表示输入的两组点是否吻合。</footer>
+<script id="plates" type="application/json">/*PORTRAITS*/</script>
+<script>
+/*SOLVER*/
+</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),sites=JSON.parse($('plates').textContent);
+const headings=[
+ ['Marshgate 河岸入口','外侧 · 面向中庭','内侧 · 面向河岸','门廊上缘取两侧门框之间的深棕雨篷下沿外角，门脚取铜色立框与铺地相交的最外角。可优先检查前后两道门的相对位置。','采用 East 本地原点。应与 East_Study 或以 --local-east 合并的 E02 叠放。'],
+ ['日本庭园双面碑','日文面 · 朝庭院','英文面 · 朝楼房','上方取黑色主石的上缘角点，不含顶部薄盖。下方取灰色斜座靠近地面的外角。环形铺地有助于识别基座。','采用 Bloomsbury 原点。可与 B06 或 Bloomsbury_Study 叠放。'],
+ ['自选地标','','','用固定构件上的同名点比较两份局部模型。填写扫描和目标模型的两组 XYZ，按图纸或场所固定两者的左右关系。','坐标使用 Blender 世界空间，单位米。']
+];
+const CSV_HEADER='point,role,scan_x,scan_y,scan_z,model_x,model_y,model_z';
+const chars=['X','Y','Z'];
+const numeric=/^[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:[eE][+-]?\d+)?$/;
+const validName=x=>x.length>0&&x.length<100&&!/^[=+@-]|[,"\x00-\x1f]/.test(x);
+const number=x=>numeric.test(x.trim())&&Math.abs(Number(x))<1e8?Number(x):NaN;
+const element=(type,text='',cls='')=>{const a=document.createElement(type);a.textContent=text;a.className=cls;return a;};
+const svg=(type,attrs={})=>{const n=document.createElementNS('http://www.w3.org/2000/svg',type);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,v);return n;};
+function neutral(i){return {point:'P'+String(i+1).padStart(2,'0'),role:i>3?'check':'fit',scan:['','',''],model:['','','']};}
+function fresh(id){
+ const rows=id===2?Array.from({length:6},(_,i)=>neutral(i)):
+  sites[id].controls.map(q=>({point:q.point,role:q.role,model:q.model.map(String),scan:['','','']}));
+ return {rows,similarity:false,simulated:false,edited:false};
+}
+let states=[fresh(0),fresh(1),fresh(2)],current=location.hash==='#garden'?1:0,inputs=[],pins=[],result=null;
+const state=()=>states[current];
+function describe(i){
+ if(current===2)return state().rows[i].point;
+ const a=current===0?['外侧','内侧','篷底','门脚']:['日文','英文','碑顶','座脚'];
+ const side=[0,2,5,6].includes(i)?'左':'右';
+ return a[Number(i>=4)]+' · '+side+a[2+Number(i%4>=2)];
+}
+function activate(i,pointClick=false){
+ inputs.forEach((e,k)=>e.node.classList.toggle('active',k===i));
+ pins.forEach((e,k)=>{if(e)e.dataset.on=k===i?'yes':'no';});
+ if(pointClick)inputs[i].first.focus();
+ const q=state().rows[i];$('landmark').textContent='点 '+(i+1)+' · '+q.point+' · 模型  '+q.model.map(x=>x||'—').join(' / ')+' m';
+}
+function drawings(){
+ const box=$('art'),labels=headings[current];box.replaceChildren();pins=[];
+ $('place').textContent=labels[0];$('instructions').textContent=labels[3];$('details').textContent=labels[4];$('landmark').textContent='';
+ $('area').textContent=current===2?'LOCAL XYZ':sites[current].part.split('_')[0]+' · 08 PTS';
+ box.hidden=current===2;if(box.hidden)return;
+ for(const [a,img] of sites[current].images.entries()){
+  const f=element('figure'),pic=svg('svg',{viewBox:'0 0 '+img.w+' '+img.h,'aria-label':labels[a+1]});
+  pic.append(svg('image',{width:img.w,height:img.h,href:img.src}));
+  for(const [i,x,y,cx,cy] of img.markers){
+   const g=svg('g',{role:'button',tabindex:'0','aria-label':'选择 '+(i+1)+' '+describe(i)});
+   const t=svg('text',{x:cx,y:cy+9});t.textContent=String(i+1);
+   g.append(svg('line',{x1:x,y1:y,x2:cx,y2:cy}),svg('circle',{cx:x,cy:y,r:4.4,class:'pin'}),svg('circle',{cx,cy,r:20,class:'badge'}),t);
+   g.onclick=()=>activate(i,true);
+   g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();activate(i,true);}};
+   pic.append(g);pins[i]=g;
+  }
+  f.append(pic,element('figcaption',labels[a+1]));box.append(f);
+ }
+}
+function fill(){
+ const group=$('rows');group.replaceChildren();inputs=[];
+ for(const [i,row] of state().rows.entries()){
+  let node=element('div','','inputs'),label=describe(i),bundle={node,fields:[]};
+  inputs.push(bundle);group.append(node);
+  node.append(element('span',String(i+1).padStart(2,'0'),'count'));
+  const input=(value,name,write,coord=true)=>{
+   let q=element('input');q.value=value;q.type='text';
+   if(coord)q.inputMode='decimal';
+   q.autocomplete='off';q.spellcheck=false;q.setAttribute('aria-label','点 '+(i+1)+' '+name);
+   q.onfocus=()=>activate(i);
+   q.oninput=()=>{write(q.value);state().edited=true;activate(i);update();};
+   if(coord)bundle.fields.push(q);return q;
+  };
+  if(current===2){
+   const q=input(row.point,'名称',v=>row.point=v,false);q.className='name';node.append(q);bundle.name=q;
+  } else node.append(element('div',label,'name'));
+  const role=element('select');role.setAttribute('aria-label','点 '+(i+1)+' 作用');
+  for(const [k,t] of [['fit','拟合'],['check','检查'],['skip','跳过']]){
+   const o=element('option',t);o.value=k;role.append(o);
+  }
+  role.value=row.role;role.onchange=()=>{row.role=role.value;state().edited=true;activate(i);update();};
+  node.append(role);bundle.role=role;
+  chars.forEach((letter,j)=>{
+   const q=input(row.scan[j],'扫描 '+letter,v=>row.scan[j]=v);
+   if(!j)bundle.first=q;q.placeholder=letter;node.append(q);
+  });
+  bundle.error=element('span','—','num');node.append(bundle.error);
+  const cell=element('div','','coord');node.append(cell);
+  if(current===2){
+   cell.style.display='grid';cell.style.gridTemplateColumns='repeat(3,minmax(0,1fr))';cell.style.gap='6px';
+   chars.forEach((letter,j)=>{
+    let q=input(row.model[j],'模型 '+letter,v=>row.model[j]=v);q.placeholder='模型 '+letter;cell.append(q);
+   });
+  }else cell.textContent='模型  '+row.model.join('  /  ');
+ }
+}
+const mm=x=>x==null?'—':(x*1000>=1e4?(x*1000).toExponential(1):(x*1000).toFixed(2));
+function text(id,value){$(id).textContent=value;}
+function message(value,status=''){text('status',value);$('status').className='notice '+status;}
+function update(){
+ result=null;
+ $('save').disabled=true;
+ for(let key of ['fit','check','factor'])text(key,'—');
+ text('notes','');text('result','填入对应点后显示。');
+ const data=state();
+ const tag=data.simulated?'模拟数据 · 仅用于测试 ':'';
+ text('mode',data.simulated?'当前用模型反算了模拟扫描，另在最后一个点加入 12 mm 的偏差。它们不代表现场测量。点击“清空本页”后再填入实际数据。':'点击图中编号可定位到相应输入。未采集的点请设为跳过。切换项目会保留本次填写的数据。');
+ $('mode').className='notice '+(data.simulated?'warn':'');
+ if(current===2&&!data.simulated)text('mode','每一行同时填写扫描件与目标模型的 XYZ。使用能区分各个角点的名称。');
+ let used=[],missing=0,invalid=0;
+ for(const [i,q] of data.rows.entries()){
+  const e=inputs[i];e.node.classList.toggle('skipped',q.role==='skip');e.error.textContent='—';
+  if(pins[i])pins[i].dataset.kind=q.role;
+  e.fields.forEach(o=>o.classList.toggle('bad',q.role!=='skip'&&!!o.value.trim()&&!Number.isFinite(number(o.value))));
+  if(q.role==='skip')continue;
+  const s={point:q.point.trim(),role:q.role,scan:q.scan.map(number),model:q.model.map(number)};
+  if(!validName(s.point))invalid++;
+  if(![...s.scan,...s.model].every(Number.isFinite)){missing++;continue;}
+  used.push([s,e]);
+ }
+ if(invalid){message('请检查点名，使用简短且不带逗号、引号及公式符号的名称。','warn');return;}
+ if(missing){message(tag+'已填 '+used.length+' 组，尚有 '+missing+' 组坐标不完整或不是数字。');return;}
+ try{
+  const fit=Controls.solve(used.map(([s])=>s),data.similarity);
+  result={...fit,site:current===2?'Local':sites[current].site,synthetic:data.simulated,source:current===2?'User input':sites[current].part,
+          observations:used.map(([s])=>s)};
+  $('save').disabled=false;
+  text('fit',mm(fit.fit.rmsM));text('check',mm(fit.check?.rmsM));text('factor',fit.appliedScale.toFixed(5));
+  fit.controls.forEach((r,i)=>{used[i][1].error.textContent=mm(r.errorM);});
+  const summary=fit.check||fit.fit;
+  const at=data.rows.findIndex(q=>q.role!=='skip'&&q.point.trim()===summary.largest);
+  message(tag+(fit.check?'最大检查偏差':'最大拟合偏差')+' '+mm(summary.maxM)+' mm，位于第 '+(at+1)+' 点。',data.simulated||!fit.check?'warn':'good');
+  text('notes','拟合 '+fit.fit.count+' 点，检查 '+(fit.check?.count||0)+' 点。'+fit.notes.join(' '));
+  text('result',fit.blenderMatrixRows.map(row=>row.map(t=>t.toFixed(7).padStart(13)).join(' ')).join('\n'));
+ }catch(err){message(tag+err.message,'warn');}
+}
+function openSite(i){
+ current=i;
+ ['east','garden','custom'].forEach((id,k)=>$(id).setAttribute('aria-pressed',String(i===k)));
+ $('scale').checked=state().similarity;$('example').hidden=i===2;$('more').hidden=i!==2;
+ drawings();fill();update();if(inputs.length)activate(0);
+ try{history.replaceState(null,'','#'+['east','garden','custom'][i]);}catch{}
+}
+function example(){
+ if(current>1)return;
+ if(state().edited&&!confirm('用模拟坐标替换本页输入？需要保留的坐标请先导出 CSV。'))return;
+ const data=states[current]=fresh(current);data.simulated=true;
+ data.rows.forEach((q,i)=>{
+  const [x,y,z]=q.model.map(Number);const a=current ? .401 : -.739;
+  const v=x-(current?42:-45),w=y-(current?42:-73);
+  q.scan=[Math.cos(a)*v-Math.sin(a)*w,Math.sin(a)*v+Math.cos(a)*w,z-.5+(i===7 ? .012 : 0)].map(x=>x.toFixed(7));
+ });
+ openSite(current);
+}
+function asCSV(){
+ let all=[CSV_HEADER];
+ for(const q of state().rows){
+   if(q.role==='skip')continue;
+   let name=q.point.trim();
+   if(!validName(name))throw Error('点名只支持 1–99 个字符，不能含引号、逗号或公式开头。');
+   const values=[...q.scan,...q.model].map(t=>t.trim());
+   if(!values.every(t=>!t||Number.isFinite(number(t))))throw Error('请先修正坐标的数字格式。');
+   if(state().simulated&&!name.startsWith('SIM_'))name='SIM_'+name;
+   all.push([name,q.role,...values].join(','));
+ }
+ if(all.length===1)throw Error('请至少保留一行。');
+ return all.join('\r\n')+'\r\n';
+}
+function readCSV(value){
+ const lines=value.replace(/^\uFEFF/,'').trim().split(/\r?\n/);
+ if(lines.shift()!==CSV_HEADER||!lines.length||lines.length>150)throw Error('请按模板导入 1–150 组点。');
+ return lines.map((line,i)=>{
+  const [p,role,...a]=line.split(',').map(s=>s.trim());
+  if(!['fit','check'].includes(role)||!validName(p)||a.length!==6||!a.every(t=>!t||Number.isFinite(number(t))))throw Error('第 '+(i+2)+' 行格式有误。');
+  return {point:p,role,scan:a.slice(0,3),model:a.slice(3)};
+ });
+}
+function download(name,type,body){
+ const url=URL.createObjectURL(new Blob([body],{type}));
+ const link=element('a');link.download=(state().simulated?'SYNTHETIC_':'')+['East_','Bloomsbury_','Local_'][current]+name;link.href=url;
+ document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),2000);
+}
+$('example').onclick=example;
+$('save').onclick=()=>{if(result)download('fit.json','application/json',JSON.stringify(result,null,2)+'\n');};
+$('export').onclick=()=>{try{download('controls.csv','text/csv;charset=utf-8',asCSV());}catch(e){message(e.message,'warn');}};
+$('scale').onchange=()=>{state().similarity=$('scale').checked;update();};
+$('more').onclick=()=>{
+ if(state().rows.length>=150){message('最多 150 组点。','warn');return;}
+ state().rows.push(neutral(state().rows.length));state().edited=true;fill();update();activate(inputs.length-1,true);
+};
+$('upload').onclick=()=>$('csv').click();
+$('csv').onchange=async()=>{
+ const f=$('csv').files[0];$('csv').value='';if(!f)return;
+ try{
+   if(f.size>100000)throw Error('请使用小于 100 kB 的点位表。');
+   const rows=readCSV(await f.text());
+   if(states[2].edited&&!confirm('替换自选地标中的点位？需要保留的输入请先导出 CSV。'))return;
+   states[2]={rows,edited:true,simulated:rows.some(q=>q.point.startsWith('SIM_')),similarity:false};openSite(2);
+ }catch(e){message(e.message,'warn');}
+};
+$('reset').onclick=()=>{
+ if(state().edited&&!confirm('确认清空本页已填坐标？'))return;
+ states[current]=fresh(current);openSite(current);
+};
+['east','garden','custom'].forEach((id,i)=>$(id).onclick=()=>openSite(i));
+openSite(current);
+</script>
+</body>
+</html>

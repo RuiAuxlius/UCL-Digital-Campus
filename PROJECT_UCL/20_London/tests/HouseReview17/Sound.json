@@ -1,0 +1,232 @@
+{
+  "source": "https://www.bloomsburytheatre.com/sites/default/files/2026-08/Technical%20specifications%20rev%20K%20June%202026%20%28003%29.pdf#page=9",
+  "installation": "https://emacoustics.co.uk/bloomsbury-theatre-re-opens-with-halo-c-from-em-acoustics/",
+  "photo": {
+    "path": "tests/Theatre16-VS-08-115.jpg",
+    "sha256": "94c412a25e6ae21cf28a27e01bf4b7243bfc767025431722c1107e626bbf7d99",
+    "url": "https://www.bloomsburytheatre.com/sites/default/files/2026-01/Bloomsbury%20Theatre%20Visual%20Story.pdf#page=8"
+  },
+  "note": "Auditorium visualization only. The equipment names and counts follow the current venue rider. The older installation article differs on the upper LR model but the two published cabinet envelopes are identical. Product data follow the manufacturer. HALO-C body is 492 mm wide, lateral pins extend to 524 mm. The 220 mm silhouette spacing is an artistic estimate.",
+  "position_note": "Suggested visual placements only. No rigging, load, installation or acoustic calculations. These dark silhouettes in the photograph are consistent with the three flown HALO-C elements beneath each low slip, seven at centre and a floor cabinet on each side. The exact equipment locations are not published. A centre array may be partly occluded at its upper edge. The stage-floor monitor inventory need not be present in full.",
+  "basis": "Local coordinates same as Slips.json. For paired objects in the positive half mirror X and reverse the heading. Z is absolute.",
+  "catalogue": [
+    {
+      "model": "HALO-C",
+      "count": 13,
+      "source": "https://emacoustics.co.uk/docs/products/halo-c/",
+      "room_role": "3 per side at stalls and 7 central",
+      "body_WDH_m": [
+        0.492,
+        0.4,
+        0.216
+      ]
+    },
+    {
+      "model": "EMS-118",
+      "count": 2,
+      "source": "https://emacoustics.co.uk/docs/products/ems-118/",
+      "room_role": "ground, one per side",
+      "body_WDH_m": [
+        0.59,
+        0.65,
+        0.635
+      ]
+    },
+    {
+      "model": "EMS-61",
+      "count": 4,
+      "source": "https://emacoustics.co.uk/docs/products/ems-61/",
+      "room_role": "front fills",
+      "body_WDH_m": [
+        0.195,
+        0.208,
+        0.368
+      ]
+    },
+    {
+      "model": "EMS-129",
+      "count": 2,
+      "source": "https://emacoustics.co.uk/docs/products/ems-129/",
+      "room_role": "left and right, current venue rider",
+      "body_WDH_m": [
+        0.38,
+        0.364,
+        0.622
+      ]
+    },
+    {
+      "model": "EMS-126",
+      "count": 0,
+      "source": "https://emacoustics.co.uk/docs/products/ems-126/",
+      "room_role": "reference only, previous installation article identifies this model instead of EMS-129",
+      "body_WDH_m": [
+        0.38,
+        0.364,
+        0.622
+      ]
+    },
+    {
+      "model": "EMS-81X",
+      "count": 2,
+      "source": "https://emacoustics.co.uk/docs/products/ems-81x/",
+      "room_role": "balcony fills",
+      "body_WDH_m": [
+        0.262,
+        0.261,
+        0.462
+      ]
+    },
+    {
+      "model": "M-10",
+      "count": 6,
+      "source": "https://emacoustics.co.uk/docs/products/m-10/",
+      "room_role": "onstage monitor inventory, placement varies by show",
+      "body_WDH_m": [
+        0.56,
+        0.4,
+        0.297
+      ]
+    }
+  ],
+  "suggestions": [
+    {
+      "role": "centre",
+      "photo_bounds_px": [
+        932,
+        110,
+        978,
+        212
+      ],
+      "rough_fit_m": [
+        -0.0,
+        -2.1868,
+        10.2965
+      ],
+      "proposed_centre_m": [
+        0.0,
+        -2.19,
+        10.3
+      ],
+      "F_angle_rad": 0.0,
+      "mirror_for_positive_X": false,
+      "display_extent_WDH_m": [
+        0.524,
+        0.4,
+        1.536
+      ],
+      "projected_bounds_px": {
+        "architecture": [
+          921.3,
+          105.9,
+          989.0,
+          216.4
+        ],
+        "composition": [
+          908.6,
+          113.0,
+          978.0,
+          223.5
+        ]
+      },
+      "module_count": 7,
+      "module_centres_z_m": [
+        10.96,
+        10.74,
+        10.52,
+        10.3,
+        10.08,
+        9.86,
+        9.64
+      ]
+    },
+    {
+      "role": "stalls",
+      "photo_bounds_px": [
+        679,
+        398,
+        703,
+        428
+      ],
+      "rough_fit_m": [
+        -5.8184,
+        -1.7486,
+        4.6299
+      ],
+      "proposed_centre_m": [
+        -5.84,
+        -1.73,
+        4.62
+      ],
+      "F_angle_rad": 0.79,
+      "mirror_for_positive_X": true,
+      "display_extent_WDH_m": [
+        0.524,
+        0.4,
+        0.656
+      ],
+      "projected_bounds_px": {
+        "architecture": [
+          678.1,
+          396.4,
+          703.8,
+          429.6
+        ],
+        "composition": [
+          676.4,
+          402.0,
+          702.7,
+          434.7
+        ]
+      },
+      "module_count": 3,
+      "module_centres_z_m": [
+        4.84,
+        4.62,
+        4.4
+      ],
+      "approx_gap_to_soffit_m": 0.119
+    },
+    {
+      "role": "sub",
+      "photo_bounds_px": [
+        647,
+        460,
+        679,
+        493
+      ],
+      "rough_fit_m": [
+        -6.8192,
+        -1.7965,
+        2.6555
+      ],
+      "proposed_centre_m": [
+        -6.84,
+        -1.85,
+        2.6555
+      ],
+      "F_angle_rad": 0.26,
+      "mirror_for_positive_X": true,
+      "display_extent_WDH_m": [
+        0.59,
+        0.65,
+        0.635
+      ],
+      "projected_bounds_px": {
+        "architecture": [
+          637.5,
+          458.8,
+          673.3,
+          495.0
+        ],
+        "composition": [
+          637.5,
+          462.7,
+          673.1,
+          497.8
+        ]
+      },
+      "gap_to_C8_wall_m": 0.095,
+      "gap_to_pit_side_m": 0.0874
+    }
+  ]
+}

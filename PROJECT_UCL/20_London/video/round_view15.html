@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#141a1d">
+<title>UCL in the Round · 环顾伦敦大学学院</title>
+<style>/*DESIGN*/</style>
+</head>
+<body>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+ <symbol id="compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.2"/><path d="m8 16 2-6 6-2-2 6zM10 10l4 4"/></symbol>
+ <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6M21 9V3h-6M3 15v6h6M21 15v6h-6"/></symbol>
+ <symbol id="bars" viewBox="0 0 24 24"><path d="M3 5h2m4 0h12M3 12h2m4 0h12M3 19h2m4 0h12"/></symbol>
+ <symbol id="left" viewBox="0 0 24 24"><path d="M4 12h16M11 5l-7 7 7 7"/></symbol>
+ <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+</svg>
+<main aria-label="UCL 三维校园全景">
+ <canvas tabindex="0" id="sphere" aria-label="拖动画面向任意方向看，方向键旋转，滚轮或双指变焦"></canvas>
+ <img id="plain" hidden alt="建筑正面">
+ <div id="wash"></div>
+ <header>
+  <div class="identity">UCL <em>in the Round</em></div>
+  <div class="controls">
+   <button id="home" title="回到初始角度 · 0" aria-label="恢复角度"><svg><use href="#compass"/></svg></button>
+   <button id="full" title="全屏" aria-label="全屏"><svg><use href="#expand"/></svg></button>
+   <button id="choose"><svg><use href="#bars"/></svg><span>地点</span><b></b></button>
+  </div>
+ </header>
+ <aside class="direction" aria-hidden="true"><div><i></i></div><span>0°</span></aside>
+ <div class="explore" role="status">正在读取全景</div>
+ <footer>
+  <section aria-live="polite">
+   <div class="mono"><span id="count"></span><span id="district"></span><span id="stamp"></span></div>
+   <h1></h1>
+   <div class="line"><strong></strong><span class="tip"></span></div>
+  </section>
+  <nav aria-label="切换地点">
+   <button id="prev" title="上一站 · [" aria-label="上一站"><svg><use href="#left"/></svg></button>
+   <button id="next" title="下一站 · ]" aria-label="下一站"><svg><use href="#left"/></svg></button>
+  </nav>
+  <div id="marks" aria-hidden="true"></div>
+ </footer>
+</main>
+<dialog id="contents" aria-labelledby="contents-title">
+ <div class="top"><div><div class="mono">BETWEEN LECTURES</div><h2 id="contents-title">校园全景</h2></div>
+ <button id="back" title="收起" aria-label="收起目录"><svg><use href="#close"/></svg></button></div>
+ <input type="search" autocomplete="off" placeholder="查找地点、英文名或机位编号" aria-label="查找地点">
+ <div id="locations"></div>
+ <p class="about">拖动环顾，滚轮或双指缩放。用方括号键换地点，数字 0 键回到正面。轻点画面可隐藏控件。<br>每处全景由同一时刻、同一视点的六幅三维渲染组成。地点与服装是模型表现，部分细节为推测。时间码对应《课间》横版。</p>
+ <small>UCL London · 3D study · Map data © OpenStreetMap contributors · ODbL 1.0</small>
+</dialog>
+<noscript>请在可运行 JavaScript 的浏览器中打开此文件。</noscript>
+<script type="application/json" id="store">/*ARCHIVE*/</script>
+<script>/*READER*/</script>
+</body></html>

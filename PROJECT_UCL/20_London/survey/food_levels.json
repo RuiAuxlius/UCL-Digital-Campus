@@ -1,0 +1,272 @@
+{
+ "dsm": "EA 2022 Composite Last Return 1m",
+ "data": "dsm.source.json",
+ "reference": 27.003002166748047,
+ "points": [
+  {
+   "id": "centre",
+   "label": "Main Quad • central axis",
+   "local_xy": [
+    0.0,
+    -28.0
+   ],
+   "intended_z": 0.0,
+   "xy_OSGB": [
+    529546.162,
+    182272.432
+   ],
+   "pixel": [
+    1426,
+    1527
+   ],
+   "ODN": 27.003,
+   "nearby_range": [
+    26.948001861572266,
+    27.040000915527344
+   ],
+   "above_quad": 0.0,
+   "model_minus_surface": 0.0
+  },
+  {
+   "id": "gate",
+   "label": "Main Quad • towards Gower",
+   "local_xy": [
+    0.0,
+    -47.0
+   ],
+   "intended_z": 0.0,
+   "xy_OSGB": [
+    529530.747,
+    182261.331
+   ],
+   "pixel": [
+    1410,
+    1538
+   ],
+   "ODN": 27.02,
+   "nearby_range": [
+    26.968000411987305,
+    27.066001892089844
+   ],
+   "above_quad": 0.017,
+   "model_minus_surface": -0.017
+  },
+  {
+   "id": "north",
+   "label": "Wilkins Terrace • upper paving",
+   "local_xy": [
+    -28.0,
+    40.0
+   ],
+   "intended_z": 0.794,
+   "xy_OSGB": [
+    529584.97,
+    182334.881
+   ],
+   "pixel": [
+    1464,
+    1465
+   ],
+   "ODN": 27.906,
+   "nearby_range": [
+    27.889001846313477,
+    27.95100212097168
+   ],
+   "above_quad": 0.903,
+   "model_minus_surface": -0.109
+  },
+  {
+   "id": "ref",
+   "label": "Wilkins Terrace • outside tables",
+   "local_xy": [
+    -18.0,
+    41.0
+   ],
+   "intended_z": -3.474,
+   "xy_OSGB": [
+    529591.625,
+    182327.352
+   ],
+   "pixel": [
+    1471,
+    1472
+   ],
+   "ODN": 23.596,
+   "nearby_range": [
+    23.588001251220703,
+    23.93800163269043
+   ],
+   "above_quad": -3.407,
+   "model_minus_surface": -0.067
+  },
+  {
+   "id": "cafe",
+   "label": "Wilkins Terrace • entrance platform",
+   "local_xy": [
+    -18.0,
+    37.0
+   ],
+   "intended_z": -3.474,
+   "xy_OSGB": [
+    529588.38,
+    182325.015
+   ],
+   "pixel": [
+    1468,
+    1474
+   ],
+   "ODN": 23.73,
+   "nearby_range": [
+    23.595001220703125,
+    24.28700065612793
+   ],
+   "above_quad": -3.273,
+   "model_minus_surface": -0.201
+  },
+  {
+   "id": "bridge",
+   "label": "South Cloister • bridge",
+   "local_xy": [
+    32.0,
+    27.0
+   ],
+   "intended_z": 0.704,
+   "xy_OSGB": [
+    529609.482,
+    182278.607
+   ],
+   "pixel": [
+    1489,
+    1521
+   ],
+   "ODN": 27.671,
+   "nearby_range": [
+    23.79800033569336,
+    27.692001342773438
+   ],
+   "above_quad": 0.668,
+   "model_minus_surface": 0.036
+  },
+  {
+   "id": "well",
+   "label": "South Cloister • below bridge approach",
+   "local_xy": [
+    25.0,
+    27.0
+   ],
+   "intended_z": -3.474,
+   "xy_OSGB": [
+    529605.392,
+    182284.286
+   ],
+   "pixel": [
+    1485,
+    1515
+   ],
+   "ODN": 23.783,
+   "nearby_range": [
+    23.73600196838379,
+    24.501001358032227
+   ],
+   "above_quad": -3.22,
+   "model_minus_surface": -0.254
+  },
+  {
+   "id": "lower",
+   "label": "Japanese Garden • lower terrace",
+   "local_xy": [
+    35.0,
+    34.0
+   ],
+   "intended_z": 0.704,
+   "xy_OSGB": [
+    529616.914,
+    182280.263
+   ],
+   "pixel": [
+    1496,
+    1519
+   ],
+   "ODN": 27.614,
+   "nearby_range": [
+    27.595001220703125,
+    27.630001068115234
+   ],
+   "above_quad": 0.611,
+   "model_minus_surface": 0.093
+  },
+  {
+   "id": "upper",
+   "label": "Japanese Garden • Student Centre end",
+   "local_xy": [
+    35.0,
+    54.0
+   ],
+   "intended_z": 1.364,
+   "xy_OSGB": [
+    529633.141,
+    182291.949
+   ],
+   "pixel": [
+    1513,
+    1508
+   ],
+   "ODN": 28.401,
+   "nearby_range": [
+    28.373001098632812,
+    38.0880012512207
+   ],
+   "above_quad": 1.398,
+   "model_minus_surface": -0.034
+  },
+  {
+   "id": "jbr",
+   "label": "Jeremy Bentham Room • terrace link",
+   "local_xy": [
+    -18.0,
+    49.0
+   ],
+   "intended_z": 0.794,
+   "xy_OSGB": [
+    529598.115,
+    182332.027
+   ],
+   "pixel": [
+    1478,
+    1467
+   ],
+   "ODN": 28.028,
+   "nearby_range": [
+    27.97300148010254,
+    33.717002868652344
+   ],
+   "above_quad": 1.025,
+   "model_minus_surface": -0.231
+  },
+  {
+   "id": "gordon",
+   "label": "Gordon Street • pavement",
+   "local_xy": [
+    35.0,
+    93.0
+   ],
+   "intended_z": 0.021,
+   "xy_OSGB": [
+    529664.781,
+    182314.737
+   ],
+   "pixel": [
+    1544,
+    1485
+   ],
+   "ODN": 25.12,
+   "nearby_range": [
+    25.06100082397461,
+    25.184001922607422
+   ],
+   "above_quad": -1.883,
+   "model_minus_surface": 1.904
+  }
+ ],
+ "limits": "DSM returns are not a survey of finished floors. Central datum is deliberately flattened across street connections. See research/food.md."
+}

@@ -1,0 +1,11 @@
+Your geo module may define
+  def omit(group,name,mat,center,size): # return True to discard an 008 primitive (box, prism, any mesh, instance or label) during generation. center,size are world AABB centre and size, all 3-tuples. Label or instance called with name and mat 'TEXT'/'INSTANCE', size=(0,0,0). Skips prototypes.
+  def prepare(): # optional, called before building 008 to monkeypatch functions if needed
+  PALETTE = {'yourkey':'ffeedd'} # optional new sRGB per module, will be added to finishes
+  def build(): # required. called after building 008, before geo.compile_scene
+Within build() import from campus_api:
+  camera(number, title, eye, target, lens=26) # explicit integer number, xyz tuples, titles in English.
+  area(title, xyz, watts, width, depth=None, target=None, color=(1,.89,.73)) # downward rectangular area by default, 5m*4m patch circa 250-450W. For interior aim reasonably bright. Default target points down. Avoid enormous counts.
+  route(title, points) # list of (x,y,z) eye locations. Supply ordered points at walking eye elevation, outdoors through door inward or interior aisle, for each facility. I will build Blender playback + clearance checks.
+For MAIN LIBRARY, WILKINS/PORTICO, JBR, GARDEN ROOM use 40-49 incl; STUDENT CENTRE & SCIENCE use 50-59; IOE and ARCHAEOLOGY 60-69. Main campus extension & Cruciform 70-89.
+Shared additional material keys: oakLight oakMid oakDark (timber grain), clearPane (transparent), opalGlow (backlit ceiling luminous white), opalWarm (pendant), wallIvory plasterWhite concreteFine terrazzo carpetGrey carpetBlue fabricTeal fabricRed screenBlue (display) boardGreen brushedMetal. Or use own PALETTE. Please set realistic exposure and window fill with area(). Build collections e.g. '20 Wilkins / Octagon / Lantern'. Please give me exclusions set EXCLUDE={OSM_int_id,...} if you add new buildings outside old model. Keep plain python importable without bpy. In 19_Campus run ../..//.venv/bin/python with sys.path.insert(0,'../04_Scripts').

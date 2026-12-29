@@ -1,0 +1,62 @@
+{
+  "references_only": true,
+  "use": "Photographs and the consultation sheet were viewed for measured modelling. No imagery from the references is used as a texture, image plane or backdrop in the model.",
+  "root": "PROJECT_UCL/20_London/research/maths14/",
+  "accessable": {
+    "index": "https://www.accessable.co.uk/ucl/access-guides/gordon-street-25",
+    "photos": {
+      "access73.jpg": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/a964eb49-acc7-d142-8fa2-e26994986768",
+      "access74.jpg": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/56f91f0e-af7a-9441-b4f3-8f669d06e785",
+      "access75.jpg": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/5f5ec8a9-69a2-8e4d-8ddc-4cf3fa58bb76",
+      "access76.jpg": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/24bf873b-52a6-5c41-83e3-31f7872e914a",
+      "access77.jpg": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/1c052c16-eda6-6241-953e-0597195dd38c",
+      "access78.jpg": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/250e0f8d-c234-da45-beb5-52c87e7576b7",
+      "access79.jpg": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/c932a4b9-467b-1c4a-939a-6b3fb0eb9109",
+      "access89.jpg": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/267dda42-d7b7-1f49-b640-e39edff78cb8",
+      "access90.jpg": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/fd364ab4-7ef2-594b-9f8f-8a376900af50",
+      "access91.jpg": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/4212fb8c-1547-054c-8f41-3bbe3b843e38",
+      "access95.jpg": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/2e910647-31b6-8c4e-84a9-2ecc25c10acc",
+      "access96.jpg": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/badf2723-5392-e146-a022-5394b6652d89",
+      "access97.jpg": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/40831920-d093-294e-85cf-e8db6bea4384",
+      "access98.jpg": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/271c6c3d-13a3-7346-9f78-e08476fb97ee",
+      "access99.jpg": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/dc08c0bb-25ca-0c4b-9759-05700ec1a925",
+      "access100.jpg": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/4d50fa1c-36a2-1c46-886e-ace836a50774",
+      "access101.jpg": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/f4fba29b-35cf-9449-91e7-c472503c65d9",
+      "access102.jpg": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/74ebe7c6-be91-ae42-b7e8-5e387a202529",
+      "access132.jpg": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/91f3affa-a129-954f-bcdb-0587a2abc77b",
+      "access133.jpg": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/2bc669c2-ff1e-9e45-80e9-fc77b5b2ffb5",
+      "access134.jpg": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/f603e3af-33dd-134e-a91d-a426a274d0df",
+      "access135.jpg": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/0b434949-bb1f-b843-867f-25813731aece",
+      "access136.jpg": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/4c3267e0-c948-4f4a-803d-39d85a6c1aaf",
+      "access137.jpg": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/0943c9cc-5c22-3d4f-8a91-ae43bce203d5",
+      "access138.jpg": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/c395c6d3-e793-3b4f-9b10-5972883d2d5b",
+      "access139.jpg": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/deeab908-827f-9a4c-802b-a2f83957961f",
+      "access140.jpg": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/8e9e09f7-e95e-d948-abd4-d6cd120074d5",
+      "access141.jpg": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/a0332c5f-6d0f-9246-a114-d7feb8da9f5a",
+      "access142.jpg": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/3843ce7f-c28f-ce41-8913-bc772ea6369b",
+      "access143.jpg": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/4258a1d4-6ea1-dd48-84c6-19325502fc42"
+    }
+  },
+  "triton": {
+    "index": "https://www.tritonrestoration.co.uk/projects/ucl-student-union/",
+    "photos": {
+      "20260106_155608834_iOS.png": "https://www.tritonrestoration.co.uk/wp-content/uploads/2026/01/20260106_155608834_iOS.png",
+      "2.png": "https://www.tritonrestoration.co.uk/wp-content/uploads/2026/01/2.png",
+      "after-photo.png": "https://www.tritonrestoration.co.uk/wp-content/uploads/2026/01/after-photo.png",
+      "Picture2.png": "https://www.tritonrestoration.co.uk/wp-content/uploads/2026/01/Picture2.png",
+      "Mid-works.png": "https://www.tritonrestoration.co.uk/wp-content/uploads/2026/01/Mid-works.png",
+      "44f34bf7-08a2-421d-bb2d-5fb4bce5543e.jpg": "https://www.tritonrestoration.co.uk/wp-content/uploads/2026/01/44f34bf7-08a2-421d-bb2d-5fb4bce5543e.jpg",
+      "IMG-20250909-WA0019.jpg": "https://www.tritonrestoration.co.uk/wp-content/uploads/2026/01/IMG-20250909-WA0019.jpg"
+    }
+  },
+  "hawkins_brown": {
+    "file": "support_hub.pdf",
+    "url": "https://studentsunionucl.org/sites/default/files/u203992/support_hub.pdf",
+    "date": "2017-09",
+    "status": "Consultation board only. Later evidence supersedes the proposed ground-floor use."
+  },
+  "department": {
+    "visitor": "https://www.ucl.ac.uk/mathematical-physical-sciences/maths/contact-information/how-find-us",
+    "extension": "https://www.ucl.ac.uk/mathematical-physical-sciences/news/2020/mar/4th-floor-opening-30th-october-2019"
+  }
+}

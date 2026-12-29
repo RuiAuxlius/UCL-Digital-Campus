@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#eeeee8">
+<link rel="icon" href="data:,"><title>74 Huntley Street · 一日西光 | UCL</title>
+<link rel="stylesheet" href="street.css">
+</head>
+<body>
+<header>
+ <a href="../London.html" aria-label="回到校园影集">←　UCL <em>London</em></a>
+ <h1>74 Huntley Street</h1>
+ <button id="about" aria-haspopup="dialog">图纸与方法 ↗</button>
+</header>
+<main>
+ <section class="left" aria-label="立面观察">
+  <div class="view" id="frame">
+   <canvas id="wall" tabindex="0" aria-label="三维街景。拖动旋转，Shift 加拖动平移，滚轮缩放。轻点砖石放置探针。"></canvas>
+   <div id="pin" hidden aria-hidden="true"><span></span></div>
+   <div class="scope">
+    <div class="toggle" role="group" aria-label="比较版本"><button id="old" aria-pressed="false">原墙面</button><button id="new" aria-pressed="true">复原立面</button></div>
+    <span id="compass" title="真北方向"><svg viewBox="0 0 30 30" width="27" height="27"><path d="M15 1 L21 25 L15 20 L9 25Z" fill="none" stroke="currentColor"/><path d="M15 1V20L9 25Z" fill="currentColor"/></svg>N</span>
+   </div>
+   <div id="note">正在载入实景模型…</div>
+   <div id="viewTools">
+    <button id="decrease" aria-label="缩小">−</button><button id="increase" aria-label="放大">＋</button>
+    <button id="home" aria-label="恢复视角" title="恢复视角">↺</button>
+   </div>
+   <img id="flat" hidden src="view.jpg" alt="Huntley Street 临街立面三维预览">
+  </div>
+  <div class="angle">
+   <nav id="cameras" aria-label="机位"><button aria-pressed="true">街角</button><button>正立面</button><button>拱廊</button><button>凸窗</button><button>砖墙</button></nav>
+   <select id="style" aria-label="视图样式"><option value="0">自然光</option><option value="1">石膏白模</option><option value="2">直射光分布</option></select>
+  </div>
+  <div class="caption">
+   <span id="caption">从 University Street 转入 Huntley Street</span>
+   <div><label><input type="checkbox" id="lamp"> 街灯</label><label><input type="checkbox" id="street" checked> 邻楼</label></div>
+  </div>
+ </section>
+ <aside aria-label="热环境实验">
+  <div class="inner">
+   <div class="kicker"><span><i></i> BLOOMSBURY</span><span>51.525° N　0.134° W</span></div>
+   <h2>一日西光</h2>
+   <p class="subtitle">轻点砖石，跟踪一天里阳光怎样加热外墙。</p>
+   <div class="row clock">
+    <button id="play" aria-label="播放一天" aria-pressed="false">▶</button>
+    <time id="clock">15:25</time><span>UTC</span>
+    <input type="date" id="date" value="2026-06-22" min="2020-01-01" max="2040-12-31" aria-label="观测日期">
+   </div>
+   <input type="range" id="hour" min="0" max="287" value="185" aria-label="协调世界时">
+   <div class="row compass-data" id="solar"><span>方位角 <b id="az"></b></span><span>高度角 <b id="elev"></b></span><span id="state"></span></div>
+   <div id="sensors">
+    <div class="row probe"><select id="choice" aria-label="测点"><option>凸窗上方的砖墙</option><option>拱廊左墩</option><option>入口题字旁</option><option>南侧上层红砖</option><option>转角砌石</option><option disabled>当前选点</option></select><span id="z">8.99 m</span></div>
+    <div class="readings" aria-label="现场计算">
+     <button aria-pressed="true" data-curve="sw"><label>入射短波</label><strong id="sw">—</strong><small>W/m²</small></button>
+     <button aria-pressed="false" data-curve="skin"><label>外表温度</label><strong id="skin">—</strong><small>°C</small></button>
+     <button aria-pressed="false" data-curve="q"><label>向内热流</label><strong id="q">—</strong><small>W/m²</small></button>
+    </div>
+    <div class="row graphtext"><span id="metric">入射短波</span><button id="peak" title="跳到峰值时间"></button></div>
+    <svg id="plot" viewBox="0 0 306 92" role="img" aria-label="测点全天曲线，可拖动切换时刻"></svg>
+    <div class="row stats"><div>日辐照量 <strong id="energy">—</strong> kWh/m²</div><div>直射 <strong id="hours">—</strong> h</div></div>
+    <p id="model"></p>
+   </div>
+   <details id="conditions">
+    <summary>调整气象与墙体</summary>
+    <div class="grid">
+     <label>云量<input id="cloud" type="range" min="0" max="100" value="27"><output for="cloud">27%</output></label>
+     <label>墙前风速<input id="wind" type="range" min="0" max="14" value="3.7" step=".1"><output for="wind">3.7 m/s</output></label>
+     <label>室外气温<input id="air" type="range" min="-8" max="39" value="17.5" step=".5"><output for="air">17.5°C</output></label>
+     <label>室内气温<input id="inside" type="range" min="10" max="30" value="21" step=".5"><output for="inside">21°C</output></label>
+     <label>保温层<input id="insulation" type="range" min="1" max="200" value="78"><output for="insulation">78 mm</output></label>
+    </div>
+    <button id="reset">恢复 6 月 22 日情景</button>
+   </details>
+   <div class="row links"><button id="download">导出测点 CSV ↓</button><a href="../../17_Exports/London/Workshop/Huntley%20Street.glb" download>立面 GLB ↓</a></div>
+  </div>
+ </aside>
+</main>
+<dialog id="methods">
+ <form method="dialog"><button aria-label="关闭说明">×</button></form>
+ <p class="rubric">01　/　STREET SURVEY</p>
+ <h2>74 号的西立面</h2>
+ <p>从 University Street 转过街角，先看到圆弧凸窗，再看到拱廊上的题字。这是 UCL Medical School 的街面，和 Gower Place 的 The Huntley 酒吧在不同位置。</p>
+ <p>建筑轮廓沿用校园坐标。参照 <a href="https://discovery.ucl.ac.uk/id/eprint/10220500/1/University-College-London.pdf#page=410" target="_blank" rel="noopener">《伦敦建筑史》平面图</a>、<a href="https://discovery.ucl.ac.uk/id/eprint/10220500/1/University-College-London.pdf#page=417" target="_blank" rel="noopener">街景照片</a>和 <a href="https://historicengland.org.uk/listing/the-list/list-entry/1113060" target="_blank" rel="noopener">Historic England 保护记录</a>，复原护士宿舍旧立面。门扇、颜色、屋顶和部分窗格是推定。原墙面指 UCL_011 中的几何。点「复原立面」切回本次增补。</p>
+ <h3>操作</h3><p>拖动旋转，按住 Shift 或用双指平移，滚轮或捏合缩放。点砖石选择新测点。按 1 到 5 换机位，空格播放，左右方向键移动五分钟。点数值切换曲线，点峰值跳到对应时刻。时间采用 UTC，伦敦夏令时需加一小时。</p>
+ <h3>计算范围</h3>
+ <p>每次选点都会对当地三维构件及周围建筑的高度场投射光线。太阳按几何角度计算。用 360 条半球射线估算天空和地面贡献。远处楼宇为高度近似，未计树冠透光和多次镜面反射。直射光视图由深蓝至橙红，对应从无直射至约 760 W/m²。图中用阴影贴图实时绘制，曲线采用独立光线检测。</p>
+ <p>热传导采用 16 个控制体、五分钟步长，反复计算同一天直到温度可按日循环。云量、空气温度和墙前风速在一天内取常数。点击日期仅改变太阳几何。曲线默认比较典型外墙构造，室内方向为正。石雕、窗、金属等非墙体选点仅展示入射短波。不能据此判断建筑的实际能耗。</p>
+ <p><a href="measurements.json">数值检查</a>　·　<a href="../observatory/index.html">主院观测台</a>　·　<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a></p>
+</dialog>
+<script src="../stage/vectors.js"></script>
+<script src="74.b64.js"></script>
+<script src="optics.js"></script>
+<script src="thermal.js"></script>
+<script src="display3.js"></script>
+<script src="street.js"></script>
+</body>
+</html>

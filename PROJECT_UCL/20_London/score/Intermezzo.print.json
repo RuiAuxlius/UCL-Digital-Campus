@@ -1,0 +1,186 @@
+{
+  "pre_gain_db": 4.925,
+  "soft_knee_fraction": 0.0010013,
+  "levels": {
+    "i": -17.6,
+    "range": 5.1,
+    "tp": -3.5
+  },
+  "samples": 4608000,
+  "rate": 48000,
+  "peak_trim_db": -1.0,
+  "sha256": "c20ea234d910e6da3527f4eda3d36217a1078d6b52a915806ee1eda2f50c88f6",
+  "events": 707,
+  "tracks": 14,
+  "midi_sha256": "128437996a803f328ba7a9063149af00a3163f6fcd5b842316b2cc8d014d5de9",
+  "preview_sha256": "c564f023854a58cf7594a3d49f72dcd8eee3d81f1826a1adf3b2b6437925f21d",
+  "preview_levels": {
+    "i": -17.6,
+    "range": 5.1,
+    "tp": -3.5
+  },
+  "chapters": [
+    {
+      "title": "Main Quad in the rain | the Portico",
+      "frame": 1,
+      "at_s": 0,
+      "rms_dbfs": -19.742,
+      "peak_dbfs": -4.359
+    },
+    {
+      "title": "Ramsay Hall, the Cruciform and Gower Street",
+      "frame": 289,
+      "at_s": 12,
+      "rms_dbfs": -19.52,
+      "peak_dbfs": -4.61
+    },
+    {
+      "title": "Under the dome | Main Library",
+      "frame": 577,
+      "at_s": 24,
+      "rms_dbfs": -23.371,
+      "peak_dbfs": -6.874
+    },
+    {
+      "title": "Physics and mathematics | the refectory and the garden",
+      "frame": 865,
+      "at_s": 36,
+      "rms_dbfs": -19.775,
+      "peak_dbfs": -4.595
+    },
+    {
+      "title": "South Gate and Darwin | Science Library and the workshop",
+      "frame": 1153,
+      "at_s": 48,
+      "rms_dbfs": -21.162,
+      "peak_dbfs": -4.666
+    },
+    {
+      "title": "Gordon Square, IOE and the Student Centre",
+      "frame": 1441,
+      "at_s": 60,
+      "rms_dbfs": -19.31,
+      "peak_dbfs": -4.436
+    },
+    {
+      "title": "UCL East | Gaia",
+      "frame": 1729,
+      "at_s": 72,
+      "rms_dbfs": -19.576,
+      "peak_dbfs": -4.843
+    },
+    {
+      "title": "Bloomsbury Theatre | the pit and the evening dome",
+      "frame": 2017,
+      "at_s": 84,
+      "rms_dbfs": -19.003,
+      "peak_dbfs": -3.508
+    }
+  ],
+  "trim_db": [
+    0.51,
+    -0.6,
+    -0.33,
+    -0.68,
+    0.09,
+    0.29,
+    -0.2,
+    -0.48,
+    -0.69,
+    0.26,
+    -0.39,
+    -0.76,
+    -0.72,
+    0.24
+  ],
+  "overlap_samples": 6000,
+  "joins": [
+    {
+      "at_sample": 576000,
+      "max_delta": 6.551295518875122e-05,
+      "rms": 2.4027294784900732e-05
+    },
+    {
+      "at_sample": 1152000,
+      "max_delta": 4.8667192459106445e-05,
+      "rms": 1.7086862499127164e-05
+    },
+    {
+      "at_sample": 1728000,
+      "max_delta": 3.968551754951477e-05,
+      "rms": 1.2514814443420619e-05
+    },
+    {
+      "at_sample": 2304000,
+      "max_delta": 1.9442755728960037e-05,
+      "rms": 6.37169159745099e-06
+    },
+    {
+      "at_sample": 2880000,
+      "max_delta": 4.4211745262145996e-05,
+      "rms": 1.4293005733634345e-05
+    },
+    {
+      "at_sample": 3456000,
+      "max_delta": 4.451721906661987e-05,
+      "rms": 1.4664755326521117e-05
+    },
+    {
+      "at_sample": 4032000,
+      "max_delta": 8.344650268554688e-05,
+      "rms": 3.059917798964307e-05
+    }
+  ],
+  "final_sync": [
+    {
+      "title": "Bloomsbury Theatre",
+      "frame": 2017,
+      "seconds": 84.0,
+      "part": 1,
+      "note": "D2",
+      "written_attack_s": 84.01157,
+      "start_sample": 4031979,
+      "lead_ms": 0.438
+    },
+    {
+      "title": "Into the pit",
+      "frame": 2089,
+      "seconds": 87.0,
+      "part": 0,
+      "note": "A4",
+      "written_attack_s": 87.01011,
+      "start_sample": 4176130,
+      "lead_ms": -2.708
+    },
+    {
+      "title": "Keyboard and music stands",
+      "frame": 2143,
+      "seconds": 89.25,
+      "part": 0,
+      "note": "F#5",
+      "written_attack_s": 89.25877,
+      "start_sample": 4284066,
+      "lead_ms": -1.375
+    },
+    {
+      "title": "Twilight dome",
+      "frame": 2197,
+      "seconds": 91.5,
+      "part": 0,
+      "note": "G4",
+      "written_attack_s": 91.50529,
+      "start_sample": 4391899,
+      "lead_ms": 2.104
+    },
+    {
+      "title": "Evening lights in the Quad",
+      "frame": 2233,
+      "seconds": 93.0,
+      "part": 1,
+      "note": "D2",
+      "written_attack_s": 93.0137,
+      "start_sample": 4464082,
+      "lead_ms": -1.708
+    }
+  ]
+}

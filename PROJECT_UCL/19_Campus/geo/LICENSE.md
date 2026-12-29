@@ -1,0 +1,3 @@
+# Bloomsbury network
+
+© [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), under [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). This archive covers an area larger than the geometry. [Public source area](https://api.openstreetmap.org/api/0.6/map?bbox=-0.1401,51.5185,-0.1229,51.5301). Snapshot SHA-256 29b26ec622b5694858f91c21c5434198bd95c926640328fcb247305cd7a1984b. The ways and points are projected by parse.py into the grid in 02_GIS/transform.json. The original OSM export has public contributor metadata. The projected geometry files retain feature tags and no author names. Heights, occupied floors, historic adaptations, access and the building occupants change. This artwork is unsuitable for surveying, emergency planning or routing.

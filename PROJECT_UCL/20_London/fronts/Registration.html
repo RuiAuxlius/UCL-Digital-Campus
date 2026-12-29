@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>九个取景点 · UCL / Between Two Gates</title>
+<link rel="stylesheet" href="Registration.css"></head>
+<body>
+<header>
+ <a class="id" href="South.html"><svg width="33" height="35" viewBox="0 0 36 38" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+  <path d="M2 37h32M4 34V11h28v23M1 8h34M4 5h28M7 2h22M7 36V11m22 25V11M11 22v-8l14 8v-8l-14 8m1-8h12M11 36V25h14v11M17 25v11m2-11v11"/>
+ </svg><span>PROJECT UCL<small>PHOTOGRAPHIC STUDIES</small></span></a>
+ <nav><a href="South.html#angles">机位与漫游 ↗</a><a href="../video/Share/index.html">电影 ↗</a></nav>
+</header>
+<main>
+ <div class="lead"><div><span class="kicker">BLOOMSBURY　 /　 015</span>
+ <h1>现场与模型</h1></div>
+ <div class="pair"><button id="prev" aria-label="上一组">←</button><span id="count">01　/　09</span><button id="next" aria-label="下一组">→</button></div></div>
+ <div id="row" role="group" aria-label="选择拍摄角度"></div>
+ <div class="plate">
+ <section class="table">
+  <div id="sizing">
+   <div id="glass">
+    <div class="plane" id="base"><img id="render" alt="Blender 模型"></div>
+    <div class="plane" id="paper"><img id="photo" alt="现场参考照片"></div>
+    <svg id="pins" preserveAspectRatio="none" aria-hidden="true"></svg>
+    <span id="ruler" aria-hidden="true"><i>‹　›</i></span>
+    <input type="range" aria-label="左右拖动分界线" min="0" max="100" step="0.1" id="bar" value="50">
+    <div id="legend"><span id="before">现场</span><span id="after">渲染</span></div>
+   </div>
+  </div>
+  <div class="buttons" role="group" aria-label="对照方式"><div><button data-mode="photo">照片</button><button data-mode="split" aria-pressed="true">拖动</button><button data-mode="veil">叠影</button><button data-mode="model">渲染</button></div>
+   <button id="targets" aria-pressed="false" type="button"><svg viewBox="0 0 20 20" width="18" height="18" stroke="currentColor" stroke-width="1.6" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="5.8"/><path d="M10 0v7m0 6v7M0 10h7m6 0h7"/></svg>参照点</button>
+  </div>
+  <div id="slider" hidden><span>渲染</span><input id="fade" aria-label="照片不透明度" type="range" min="0" max="100" value="50"><span>照片</span></div>
+  <p id="warning" role="status"></p>
+ </section>
+ <aside>
+  <div class="kicker"><span id="cam"></span><span id="dimensions"></span></div>
+  <h2 id="name"></h2><p id="note"></p>
+  <div class="numbers">
+   <span id="metric"></span><span id="marks"></span>
+  </div>
+  <p id="readout" hidden><span class="dot"></span>照片位置　<span class="cross">＋</span>模型投影<br>虚线圈为估计这一步的相机时留出的点。</p>
+  <div id="metadata">
+    <a id="web" target="_blank" rel="noopener"></a>
+    <a id="licence" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">照片 · CC BY-SA 4.0 ↗</a>
+    <a id="original" target="_blank" rel="noopener">打开 Cycles 大图 ↗</a>
+  </div>
+  <label id="load">换成自己的照片<input type="file" id="local" accept="image/jpeg,image/png,image/webp,image/avif"></label>
+  <button id="reset" hidden>恢复原参考图</button>
+  <p id="hint">只在本机显示，居中裁切以适应当前画幅。尽量用同一机位和相同的视野。</p>
+ </aside>
+ </div>
+ <details>
+  <summary>如何看这些对照</summary>
+  <p>按左右方向键换一组，按数字 1 到 4 切换模式。拖动分界线查看材质差异，叠影模式适合观察透视。打开参照点，可查看照片读数和空间点的投影。</p>
+  <p>这里的像素数采用每组的观测网格。均方根残差只描述用于估计视角的点在画面中的距离。各组画幅和像素数不同，不能据此比较两栋建筑的实际精度。悬挑、室内进深、展品、遮挡和不同时期的改造都会造成差异。通过反投影得到的砖拱轮廓单列说明。</p>
+  <p>照片从本机研究目录读取。铁门的两个取景保留了原照片的局部裁切，其余按测量画幅显示。摄影作品的权利属于各摄影师和来源机构，引用仅用于建筑研究。自选照片不上传，切换地点或关闭页面即释放。<a href="South.md">研究与复建记录 ↗</a></p>
+ </details>
+</main>
+<footer><span>UNIVERSITY COLLEGE LONDON　 /　个人三维重建</span><a href="South.html">回到南区 ↑</a></footer>
+<script src="Registration.js"></script><script src="registration-viewer.js"></script></body></html>

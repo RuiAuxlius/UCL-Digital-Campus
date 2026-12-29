@@ -1,0 +1,32 @@
+[
+  {
+    "file": "mixed_brick_wall_Diffuse.jpg",
+    "source": "https://polyhaven.com/a/mixed_brick_wall",
+    "authors": {
+      "Dimitrios Savva": "All"
+    },
+    "licence": "CC0-1.0",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/mixed_brick_wall/mixed_brick_wall_diff_1k.jpg",
+    "sha256": "1eb497b35a79fef16d53186e8fc2a419c2233585c15eb8900193c6a9e0dd85eb"
+  },
+  {
+    "file": "mixed_brick_wall_Rough.jpg",
+    "source": "https://polyhaven.com/a/mixed_brick_wall",
+    "authors": {
+      "Dimitrios Savva": "All"
+    },
+    "licence": "CC0-1.0",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/mixed_brick_wall/mixed_brick_wall_rough_1k.jpg",
+    "sha256": "b5ea4ee7e0a6b8ec67e5486a1a3d573aebb02cd24e5646c224c8b12a05098178"
+  },
+  {
+    "file": "mixed_brick_wall_Displacement.jpg",
+    "source": "https://polyhaven.com/a/mixed_brick_wall",
+    "authors": {
+      "Dimitrios Savva": "All"
+    },
+    "licence": "CC0-1.0",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/mixed_brick_wall/mixed_brick_wall_disp_1k.jpg",
+    "sha256": "7ade96efd3ca3d6dfecfa56a549e0f41784c94615a8aecc5a495aae619ae7125"
+  }
+]

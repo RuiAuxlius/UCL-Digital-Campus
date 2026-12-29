@@ -1,0 +1,546 @@
+{
+  "photo": "tests/Theatre16-VS-07-104.jpg",
+  "proof": "proofs/Halls/Horseshoe/Horseshoe 2807.png",
+  "size": [
+    980,
+    653
+  ],
+  "units": "Display-referred 8-bit sRGB code values after thumbnail resampling. No synthetic exposure correction.",
+  "warning": "Comparison of corresponding materials at approximate screen positions, not a registered pixel pair or a radiometric measurement. JPEG, focus, glare, view and local light can affect the results.",
+  "samples": {
+    "Back wall over upper stalls": {
+      "photo": {
+        "window": [
+          71,
+          207,
+          153,
+          224
+        ],
+        "median_RGB": [
+          27.0,
+          23.0,
+          20.0
+        ],
+        "luma_10_50_90": [
+          4.3,
+          23.2,
+          60.6
+        ],
+        "median_horizontal_abs_step": 16.0
+      },
+      "proof": {
+        "window": [
+          71,
+          186,
+          153,
+          209
+        ],
+        "median_RGB": [
+          7.0,
+          6.0,
+          6.0
+        ],
+        "luma_10_50_90": [
+          0.0,
+          6.2,
+          21.9
+        ],
+        "median_horizontal_abs_step": 8.0
+      }
+    },
+    "Side wall pool above stalls": {
+      "photo": {
+        "window": [
+          688,
+          231,
+          722,
+          268
+        ],
+        "median_RGB": [
+          108.0,
+          95.0,
+          89.0
+        ],
+        "luma_10_50_90": [
+          56.1,
+          97.8,
+          138.1
+        ],
+        "median_horizontal_abs_step": 16.07
+      },
+      "proof": {
+        "window": [
+          682,
+          245,
+          713,
+          282
+        ],
+        "median_RGB": [
+          26.0,
+          25.0,
+          27.0
+        ],
+        "luma_10_50_90": [
+          4.3,
+          25.4,
+          48.7
+        ],
+        "median_horizontal_abs_step": 20.43
+      }
+    },
+    "Distal wall between doors": {
+      "photo": {
+        "window": [
+          748,
+          235,
+          766,
+          294
+        ],
+        "median_RGB": [
+          24.0,
+          20.0,
+          18.0
+        ],
+        "luma_10_50_90": [
+          14.1,
+          20.8,
+          31.5
+        ],
+        "median_horizontal_abs_step": 7.0
+      },
+      "proof": {
+        "window": [
+          748,
+          247,
+          766,
+          297
+        ],
+        "median_RGB": [
+          21.0,
+          17.0,
+          17.0
+        ],
+        "luma_10_50_90": [
+          1.2,
+          17.9,
+          40.0
+        ],
+        "median_horizontal_abs_step": 19.92
+      }
+    },
+    "Mid-level inset door panel": {
+      "photo": {
+        "window": [
+          788,
+          284,
+          839,
+          314
+        ],
+        "median_RGB": [
+          182.0,
+          96.0,
+          36.0
+        ],
+        "luma_10_50_90": [
+          84.6,
+          109.5,
+          140.8
+        ],
+        "median_horizontal_abs_step": 3.15
+      },
+      "proof": {
+        "window": [
+          784,
+          280,
+          836,
+          307
+        ],
+        "median_RGB": [
+          189.0,
+          99.0,
+          53.0
+        ],
+        "luma_10_50_90": [
+          96.0,
+          114.7,
+          133.6
+        ],
+        "median_horizontal_abs_step": 5.21
+      }
+    },
+    "Seat back in aisle block": {
+      "photo": {
+        "window": [
+          234,
+          409,
+          292,
+          449
+        ],
+        "median_RGB": [
+          205.0,
+          79.0,
+          86.0
+        ],
+        "luma_10_50_90": [
+          67.2,
+          106.2,
+          157.4
+        ],
+        "median_horizontal_abs_step": 4.01
+      },
+      "proof": {
+        "window": [
+          155,
+          416,
+          207,
+          453
+        ],
+        "median_RGB": [
+          209.0,
+          92.0,
+          93.0
+        ],
+        "luma_10_50_90": [
+          110.7,
+          116.9,
+          121.6
+        ],
+        "median_horizontal_abs_step": 1.72
+      }
+    },
+    "Second red seat": {
+      "photo": {
+        "window": [
+          556,
+          472,
+          582,
+          504
+        ],
+        "median_RGB": [
+          224.0,
+          117.0,
+          113.0
+        ],
+        "luma_10_50_90": [
+          120.9,
+          139.0,
+          153.6
+        ],
+        "median_horizontal_abs_step": 2.0
+      },
+      "proof": {
+        "window": [
+          538,
+          539,
+          579,
+          583
+        ],
+        "median_RGB": [
+          212.0,
+          98.0,
+          102.0
+        ],
+        "luma_10_50_90": [
+          117.9,
+          122.5,
+          130.3
+        ],
+        "median_horizontal_abs_step": 1.5
+      }
+    },
+    "Front black seat cheek": {
+      "photo": {
+        "window": [
+          382,
+          528,
+          404,
+          551
+        ],
+        "median_RGB": [
+          54.0,
+          43.0,
+          39.0
+        ],
+        "luma_10_50_90": [
+          28.1,
+          45.0,
+          94.9
+        ],
+        "median_horizontal_abs_step": 2.01
+      },
+      "proof": {
+        "window": [
+          235,
+          546,
+          264,
+          575
+        ],
+        "median_RGB": [
+          25.0,
+          16.0,
+          14.0
+        ],
+        "luma_10_50_90": [
+          17.0,
+          17.8,
+          18.8
+        ],
+        "median_horizontal_abs_step": 0.0
+      }
+    },
+    "Raked aisle carpet": {
+      "photo": {
+        "window": [
+          738,
+          583,
+          796,
+          630
+        ],
+        "median_RGB": [
+          186.0,
+          167.0,
+          144.0
+        ],
+        "luma_10_50_90": [
+          158.0,
+          169.5,
+          181.0
+        ],
+        "median_horizontal_abs_step": 4.0
+      },
+      "proof": {
+        "window": [
+          773,
+          583,
+          833,
+          630
+        ],
+        "median_RGB": [
+          155.0,
+          135.0,
+          120.0
+        ],
+        "luma_10_50_90": [
+          131.1,
+          138.1,
+          153.8
+        ],
+        "median_horizontal_abs_step": 0.79
+      }
+    },
+    "Curved plaster foreground": {
+      "photo": {
+        "window": [
+          260,
+          103,
+          307,
+          123
+        ],
+        "median_RGB": [
+          98.0,
+          63.0,
+          62.0
+        ],
+        "luma_10_50_90": [
+          32.7,
+          70.3,
+          80.7
+        ],
+        "median_horizontal_abs_step": 1.0
+      },
+      "proof": {
+        "window": [
+          259,
+          115,
+          306,
+          135
+        ],
+        "median_RGB": [
+          49.0,
+          27.0,
+          24.0
+        ],
+        "luma_10_50_90": [
+          29.6,
+          31.5,
+          32.5
+        ],
+        "median_horizontal_abs_step": 0.0
+      }
+    },
+    "Vertical walnut field": {
+      "photo": {
+        "window": [
+          825,
+          148,
+          874,
+          165
+        ],
+        "median_RGB": [
+          124.0,
+          89.0,
+          70.0
+        ],
+        "luma_10_50_90": [
+          50.6,
+          94.3,
+          178.1
+        ],
+        "median_horizontal_abs_step": 11.79
+      },
+      "proof": {
+        "window": [
+          824,
+          174,
+          873,
+          189
+        ],
+        "median_RGB": [
+          128.0,
+          77.0,
+          54.0
+        ],
+        "luma_10_50_90": [
+          30.7,
+          86.9,
+          186.7
+        ],
+        "median_horizontal_abs_step": 69.14
+      }
+    }
+  },
+  "points": {
+    "Horizontal rail pin 1": {
+      "photo": {
+        "point": [
+          824,
+          174
+        ],
+        "bright_pixels_over_210": 38,
+        "bright_pixels_over_170": 80,
+        "median_3_7": 164.0,
+        "median_8_10": 111.0
+      },
+      "proof": {
+        "point": [
+          836,
+          170
+        ],
+        "bright_pixels_over_210": 35,
+        "bright_pixels_over_170": 112,
+        "median_3_7": 151.8,
+        "median_8_10": 104.5
+      }
+    },
+    "Horizontal rail pin 2": {
+      "photo": {
+        "point": [
+          855,
+          175
+        ],
+        "bright_pixels_over_210": 37,
+        "bright_pixels_over_170": 69,
+        "median_3_7": 141.8,
+        "median_8_10": 110.7
+      },
+      "proof": {
+        "point": [
+          918,
+          170
+        ],
+        "bright_pixels_over_210": 30,
+        "bright_pixels_over_170": 140,
+        "median_3_7": 156.1,
+        "median_8_10": 131.1
+      }
+    },
+    "Rightward rail lamp": {
+      "photo": {
+        "point": [
+          922,
+          171
+        ],
+        "bright_pixels_over_210": 41,
+        "bright_pixels_over_170": 78,
+        "median_3_7": 156.2,
+        "median_8_10": 96.9
+      },
+      "proof": {
+        "point": [
+          947,
+          170
+        ],
+        "bright_pixels_over_210": 33,
+        "bright_pixels_over_170": 142,
+        "median_3_7": 149.1,
+        "median_8_10": 123.9
+      }
+    },
+    "Soffit recessed 1": {
+      "photo": {
+        "point": [
+          182,
+          69
+        ],
+        "bright_pixels_over_210": 87,
+        "bright_pixels_over_170": 135,
+        "median_3_7": 209.1,
+        "median_8_10": 125.6
+      },
+      "proof": {
+        "point": [
+          218,
+          78
+        ],
+        "bright_pixels_over_210": 25,
+        "bright_pixels_over_170": 28,
+        "median_3_7": 43.5,
+        "median_8_10": 40.9
+      }
+    },
+    "Soffit recessed 2": {
+      "photo": {
+        "point": [
+          367,
+          99
+        ],
+        "bright_pixels_over_210": 54,
+        "bright_pixels_over_170": 83,
+        "median_3_7": 163.2,
+        "median_8_10": 107.9
+      },
+      "proof": {
+        "point": [
+          410,
+          117
+        ],
+        "bright_pixels_over_210": 14,
+        "bright_pixels_over_170": 18,
+        "median_3_7": 31.3,
+        "median_8_10": 35.2
+      }
+    },
+    "Soffit recessed 3": {
+      "photo": {
+        "point": [
+          481,
+          154
+        ],
+        "bright_pixels_over_210": 40,
+        "bright_pixels_over_170": 64,
+        "median_3_7": 147.0,
+        "median_8_10": 101.9
+      },
+      "proof": {
+        "point": [
+          473,
+          151
+        ],
+        "bright_pixels_over_210": 6,
+        "bright_pixels_over_170": 11,
+        "median_3_7": 51.2,
+        "median_8_10": 49.1
+      }
+    }
+  }
+}

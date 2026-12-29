@@ -1,0 +1,44 @@
+[
+  {
+    "file": "worn_asphalt_Diffuse.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/worn_asphalt/worn_asphalt_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/worn_asphalt",
+    "rights": "CC0-1.0",
+    "authors": {
+      "Amal Kumar": "All"
+    },
+    "mm": [
+      2000,
+      2000
+    ],
+    "sha256": "8313d3f8d25515d6ef0be59d461cdeb0feb484694eae385711ecf688c0afa4de"
+  },
+  {
+    "file": "worn_asphalt_Rough.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/worn_asphalt/worn_asphalt_rough_1k.jpg",
+    "source": "https://polyhaven.com/a/worn_asphalt",
+    "rights": "CC0-1.0",
+    "authors": {
+      "Amal Kumar": "All"
+    },
+    "mm": [
+      2000,
+      2000
+    ],
+    "sha256": "ad63ece01a94cb43f57a9d628fa9d28a560bffc8878749998ad3601831ab843f"
+  },
+  {
+    "file": "worn_asphalt_Displacement.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/worn_asphalt/worn_asphalt_disp_2k.jpg",
+    "source": "https://polyhaven.com/a/worn_asphalt",
+    "rights": "CC0-1.0",
+    "authors": {
+      "Amal Kumar": "All"
+    },
+    "mm": [
+      2000,
+      2000
+    ],
+    "sha256": "6051d3ca6a2ed587074651536b0b50fac9974c16aa89b273f2656a19426a38e1"
+  }
+]

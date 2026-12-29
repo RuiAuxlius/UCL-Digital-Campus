@@ -1,0 +1,88 @@
+{
+ "source": "https://atlive-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/ATWEB-NickHareArchitects-UCL-DRGS.pdf#page=1",
+ "sha256": "5d88754bd81d72905b677a9365388dff17d218c9b8fc7faa9299a491c11ff337",
+ "notes": "Measured from the published plan. Origin lies at the corner of the lowest tread next to the bench. X positive toward the concrete cheek. Depth increases up the stairs. Local distances in stair goings.",
+ "ordinary_intervals": 20,
+ "max_deviation": 0.013067,
+ "riser_offsets": [
+  0.0,
+  1.00138,
+  2.00276,
+  3.00414,
+  4.00552,
+  5.00689,
+  6.00827,
+  6.99586,
+  7.99724,
+  17.99724,
+  18.99862,
+  20.0,
+  21.00138,
+  22.00276,
+  22.98969,
+  23.99173,
+  24.99245,
+  25.99448,
+  26.99586,
+  27.99724,
+  28.99862
+ ],
+ "terrace_offsets": [
+  0.0,
+  3.00414,
+  6.00827,
+  17.99724,
+  21.00138,
+  23.99173,
+  26.99586
+ ],
+ "benches": [
+  [
+   -9.48848,
+   0.0,
+   8.99862,
+   12.00276
+  ],
+  [
+   -9.48848,
+   0.0,
+   30.0,
+   32.98969
+  ]
+ ],
+ "x_guard": -11.49123,
+ "x_spine": 2.67362,
+ "x_cheek": 10.49314,
+ "x_cheek_outside": 11.4978,
+ "cheek_foot_to_head": [
+  -1.41047,
+  33.99107
+ ],
+ "post_blocks": [
+  [
+   -12.4959,
+   -11.49123,
+   3.00414,
+   6.99586
+  ],
+  [
+   11.4978,
+   12.4959,
+   3.00414,
+   6.99586
+  ],
+  [
+   -12.4959,
+   -11.49123,
+   30.0,
+   33.99107
+  ],
+  [
+   11.4978,
+   12.4959,
+   30.0,
+   33.99107
+  ]
+ ],
+ "gap_in_goings": 10.0
+}

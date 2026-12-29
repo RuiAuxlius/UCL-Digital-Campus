@@ -1,0 +1,139 @@
+[
+ {
+  "unit": "horn",
+  "file": "../Chamber/Brass/F Horn/sus/MOHorn_sus_A#1_v1_1.wav",
+  "root": 46,
+  "tuned": 46.045725,
+  "attack": 0,
+  "rate": 44100,
+  "rms": 0.004671514837751351,
+  "duration": 13.704921,
+  "partials": [
+   58.045,
+   73.913,
+   65.054,
+   77.066
+  ],
+  "blob": "573db456092f7eff6af7245819f162828f749e10"
+ },
+ {
+  "unit": "horn",
+  "file": "../Chamber/Brass/F Horn/sus/MOHorn_sus_A2_v1_1.wav",
+  "root": 57,
+  "tuned": 56.927225,
+  "attack": 1716,
+  "rate": 44100,
+  "rms": 0.023201909630187013,
+  "duration": 15.10932,
+  "partials": [
+   68.928,
+   75.947,
+   56.925,
+   80.927
+  ],
+  "blob": "d358aadfb3bb1e0f28ab742d96f5418dc750057b"
+ },
+ {
+  "unit": "horn",
+  "file": "../Chamber/Brass/F Horn/sus/MOHorn_sus_C3_v1_1.wav",
+  "root": 60,
+  "tuned": 60.006904,
+  "attack": 3432,
+  "rate": 44100,
+  "rms": 0.023904113259646066,
+  "duration": 14.204512,
+  "partials": [
+   60.006,
+   72.008,
+   79.032
+  ],
+  "blob": "e53d2d03f0902c9f3a6add7c6bf51122bcc7d573"
+ },
+ {
+  "unit": "horn",
+  "file": "../Chamber/Brass/F Horn/sus/MOHorn_sus_D2_v1_1.wav",
+  "root": 50,
+  "tuned": 50.012471,
+  "attack": 3696,
+  "rate": 44100,
+  "rms": 0.004622184547297457,
+  "duration": 14.090317,
+  "partials": [
+   69.014,
+   62.032,
+   50.01,
+   73.995
+  ],
+  "blob": "e63cadc76d2b3e56ee26ad558e52fd633cc8c4b1"
+ },
+ {
+  "unit": "horn",
+  "file": "../Chamber/Brass/F Horn/sus/MOHorn_sus_F2_v1_1.wav",
+  "root": 53,
+  "tuned": 52.958614,
+  "attack": 0,
+  "rate": 44100,
+  "rms": 0.009623346549490706,
+  "duration": 12.262358,
+  "partials": [
+   71.979,
+   64.958,
+   52.957,
+   76.963
+  ],
+  "blob": "90c68f7833a7aa2325dea7159aad8af4c9b13a76"
+ },
+ {
+  "unit": "horn",
+  "file": "../Chamber/Brass/F Horn/sus/MOHorn_sus_G1_v1_1.wav",
+  "root": 43,
+  "tuned": 43.009039,
+  "attack": 0,
+  "rate": 44100,
+  "rms": 0.01043034427476607,
+  "duration": 11.557166,
+  "partials": [
+   66.978,
+   73.986,
+   62.04,
+   70.841
+  ],
+  "blob": "587133d2ed466473bd29438555973d9e75c3285a"
+ },
+ {
+  "unit": "susp",
+  "file": "../Chamber/VSCO 1 Percussion/varMetal/Cymbals/susp/susp_hit_softmall_p.wav",
+  "root": 49,
+  "tuned": 49,
+  "attack": 0,
+  "rate": 44100,
+  "rms": 0.0020878447590772986,
+  "duration": 5.684467,
+  "partials": [],
+  "blob": "40cd4622fc2c53e44580e0ee963bb6b719fcc9a3"
+ },
+ {
+  "unit": "susp",
+  "file": "../Chamber/VSCO 1 Percussion/varMetal/Cymbals/susp/susp_hit_softmall_roll2_cresc.wav",
+  "root": 55,
+  "tuned": 55,
+  "attack": 0,
+  "rate": 44100,
+  "rms": 0.011916738075852133,
+  "duration": 9.627778,
+  "partials": [],
+  "blob": "36232dc58de4b92e8399133dc640ada927d4c64b"
+ },
+ {
+  "unit": "susp",
+  "file": "../Chamber/VSCO 1 Percussion/varMetal/Cymbals/susp/susp_hit_woodmall_p.wav",
+  "root": 51,
+  "tuned": 51,
+  "attack": 0,
+  "rate": 44100,
+  "rms": 0.0004423060112618978,
+  "duration": 7.169615,
+  "partials": [],
+  "blob": "fb1c628b5ddba7b613c1613affeeb0980698813d"
+ }
+]

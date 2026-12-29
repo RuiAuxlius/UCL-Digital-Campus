@@ -1,0 +1,1772 @@
+{
+  "stats": {
+    "source": "UCL_008.blend",
+    "sha256": "308764702ac4ea68941c29164493ffdb4ff31f814697d2996a7c194bf5c9979e",
+    "blender": "5.2.5 LTS",
+    "objects": 2797,
+    "collections": 186,
+    "prototypes": 37,
+    "placements": 1070,
+    "materials": 88,
+    "cameras": 32,
+    "node_groups": 2,
+    "lights": 28,
+    "packed_images": 15,
+    "unpacked_file_images": 0,
+    "external_libraries": 0,
+    "vertices": 1974171,
+    "mesh_polygons": 1349543,
+    "weather_presets_checked": 9,
+    "library_headers_checked": 14
+  },
+  "geography": "© OpenStreetMap contributors · ODbL 1.0 · https://www.openstreetmap.org/copyright",
+  "artwork": "Original geometry and procedural studies for this project. UCL identities and lettering retain their own rights. Reference photographs are not textures.",
+  "packed_images": {
+    "asphalt_02_Diffuse.jpg": {
+      "bytes": 731707,
+      "colorspace": "sRGB"
+    },
+    "asphalt_02_Displacement.jpg": {
+      "bytes": 354943,
+      "colorspace": "Non-Color"
+    },
+    "asphalt_02_Rough.jpg": {
+      "bytes": 544032,
+      "colorspace": "Non-Color"
+    },
+    "kloofendal_38d_partly_cloudy_puresky_hdri.hdr": {
+      "bytes": 5294817,
+      "colorspace": "Linear Rec.709"
+    },
+    "kloofendal_overcast_puresky_hdri.hdr": {
+      "bytes": 4335717,
+      "colorspace": "Linear Rec.709"
+    },
+    "old_sandstone_02_Diffuse.jpg": {
+      "bytes": 3149934,
+      "colorspace": "sRGB"
+    },
+    "old_sandstone_02_Displacement.jpg": {
+      "bytes": 793210,
+      "colorspace": "Non-Color"
+    },
+    "old_sandstone_02_Rough.jpg": {
+      "bytes": 2506137,
+      "colorspace": "Non-Color"
+    },
+    "qwantani_dusk_2_puresky_hdri.hdr": {
+      "bytes": 4612798,
+      "colorspace": "Linear Rec.709"
+    },
+    "rough_plaster_03_Diffuse.jpg": {
+      "bytes": 631540,
+      "colorspace": "sRGB"
+    },
+    "rough_plaster_03_Displacement.jpg": {
+      "bytes": 162146,
+      "colorspace": "Non-Color"
+    },
+    "rough_plaster_03_Rough.jpg": {
+      "bytes": 341554,
+      "colorspace": "Non-Color"
+    },
+    "tree_bark_03_Diffuse.jpg": {
+      "bytes": 1046404,
+      "colorspace": "sRGB"
+    },
+    "tree_bark_03_Displacement.jpg": {
+      "bytes": 350805,
+      "colorspace": "Non-Color"
+    },
+    "tree_bark_03_Rough.jpg": {
+      "bytes": 464563,
+      "colorspace": "Non-Color"
+    }
+  },
+  "source_maps": {
+    "asphalt_02_Diffuse.jpg": {
+      "file": "asphalt_02_Diffuse.jpg",
+      "source": "https://polyhaven.com/a/asphalt_02",
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "licence": "CC0-1.0",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_02/asphalt_02_diff_1k.jpg",
+      "sha256": "1aa5ce99f58a625c71d48cfc3e68b65ca85ccb00f39e045c0a928608a0ea25ed"
+    },
+    "asphalt_02_Rough.jpg": {
+      "file": "asphalt_02_Rough.jpg",
+      "source": "https://polyhaven.com/a/asphalt_02",
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "licence": "CC0-1.0",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_02/asphalt_02_rough_1k.jpg",
+      "sha256": "70ba3edc65525eb4dc366cf010ca7ae0bd34e0251ff0225c2dad627a873d0712"
+    },
+    "asphalt_02_Displacement.jpg": {
+      "file": "asphalt_02_Displacement.jpg",
+      "source": "https://polyhaven.com/a/asphalt_02",
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "licence": "CC0-1.0",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_02/asphalt_02_disp_1k.jpg",
+      "sha256": "9e651a0fdb6f9749e9cd7a85b0f470b76c4b1a96837bd7ff30fb5f6bea92d3f1"
+    },
+    "kloofendal_38d_partly_cloudy_puresky_hdri.hdr": {
+      "file": "kloofendal_38d_partly_cloudy_puresky_hdri.hdr",
+      "source": "https://polyhaven.com/a/kloofendal_38d_partly_cloudy_puresky",
+      "authors": {
+        "Greg Zaal": "Original",
+        "Jarod Guest": "Sky edits"
+      },
+      "licence": "CC0-1.0",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/kloofendal_38d_partly_cloudy_puresky_2k.hdr",
+      "sha256": "a24bde75b46707fb51770626fad7dbd6986eb80754e4b05bc76739d4f3122cd7"
+    },
+    "kloofendal_overcast_puresky_hdri.hdr": {
+      "file": "kloofendal_overcast_puresky_hdri.hdr",
+      "source": "https://polyhaven.com/a/kloofendal_overcast_puresky",
+      "authors": {
+        "Greg Zaal": "All"
+      },
+      "licence": "CC0-1.0",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/kloofendal_overcast_puresky_2k.hdr",
+      "sha256": "312b1b04b7f10057a4f1418abc59d1166c8933cc93fc72051502edaf8d6b2fcd"
+    },
+    "mixed_brick_wall_Diffuse.jpg": {
+      "file": "mixed_brick_wall_Diffuse.jpg",
+      "source": "https://polyhaven.com/a/mixed_brick_wall",
+      "authors": {
+        "Dimitrios Savva": "All"
+      },
+      "licence": "CC0-1.0",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/mixed_brick_wall/mixed_brick_wall_diff_1k.jpg",
+      "sha256": "1eb497b35a79fef16d53186e8fc2a419c2233585c15eb8900193c6a9e0dd85eb"
+    },
+    "mixed_brick_wall_Rough.jpg": {
+      "file": "mixed_brick_wall_Rough.jpg",
+      "source": "https://polyhaven.com/a/mixed_brick_wall",
+      "authors": {
+        "Dimitrios Savva": "All"
+      },
+      "licence": "CC0-1.0",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/mixed_brick_wall/mixed_brick_wall_rough_1k.jpg",
+      "sha256": "b5ea4ee7e0a6b8ec67e5486a1a3d573aebb02cd24e5646c224c8b12a05098178"
+    },
+    "mixed_brick_wall_Displacement.jpg": {
+      "file": "mixed_brick_wall_Displacement.jpg",
+      "source": "https://polyhaven.com/a/mixed_brick_wall",
+      "authors": {
+        "Dimitrios Savva": "All"
+      },
+      "licence": "CC0-1.0",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/mixed_brick_wall/mixed_brick_wall_disp_1k.jpg",
+      "sha256": "7ade96efd3ca3d6dfecfa56a549e0f41784c94615a8aecc5a495aae619ae7125"
+    },
+    "old_sandstone_02_Diffuse.jpg": {
+      "file": "old_sandstone_02_Diffuse.jpg",
+      "source": "https://polyhaven.com/a/old_sandstone_02",
+      "authors": {
+        "Dimitrios Savva": "All"
+      },
+      "licence": "CC0-1.0",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/old_sandstone_02/old_sandstone_02_diff_2k.jpg",
+      "sha256": "6cb1d16af8cbcfccc72e1466e3f288f1e74a8befb1281460b8520ab754becb0a"
+    },
+    "old_sandstone_02_Rough.jpg": {
+      "file": "old_sandstone_02_Rough.jpg",
+      "source": "https://polyhaven.com/a/old_sandstone_02",
+      "authors": {
+        "Dimitrios Savva": "All"
+      },
+      "licence": "CC0-1.0",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/old_sandstone_02/old_sandstone_02_rough_2k.jpg",
+      "sha256": "45f4411cfe86daa1637c0a38510a1a27683e71f06037b84543b85a569b76d1cf"
+    },
+    "old_sandstone_02_Displacement.jpg": {
+      "file": "old_sandstone_02_Displacement.jpg",
+      "source": "https://polyhaven.com/a/old_sandstone_02",
+      "authors": {
+        "Dimitrios Savva": "All"
+      },
+      "licence": "CC0-1.0",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/old_sandstone_02/old_sandstone_02_disp_2k.jpg",
+      "sha256": "190c2dc83f8b0f53706d04f68d5665f2d5af22767402f07c090e8eced00e49c4"
+    },
+    "qwantani_dusk_2_puresky_hdri.hdr": {
+      "file": "qwantani_dusk_2_puresky_hdri.hdr",
+      "source": "https://polyhaven.com/a/qwantani_dusk_2_puresky",
+      "authors": {
+        "Greg Zaal": "Photography",
+        "Jarod Guest": "Processing"
+      },
+      "licence": "CC0-1.0",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/qwantani_dusk_2_puresky_2k.hdr",
+      "sha256": "440d1b5d29c79bea0985a13777642df6829e80399602a9d5f39bc20203ae6d1b"
+    },
+    "rough_plaster_03_Diffuse.jpg": {
+      "file": "rough_plaster_03_Diffuse.jpg",
+      "source": "https://polyhaven.com/a/rough_plaster_03",
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "licence": "CC0-1.0",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_plaster_03/rough_plaster_03_diff_1k.jpg",
+      "sha256": "0d4eb2248bbef9637e6a9e6a636e93e3d533f5c434103eaa35f023f51444b81f"
+    },
+    "rough_plaster_03_Rough.jpg": {
+      "file": "rough_plaster_03_Rough.jpg",
+      "source": "https://polyhaven.com/a/rough_plaster_03",
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "licence": "CC0-1.0",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_plaster_03/rough_plaster_03_rough_1k.jpg",
+      "sha256": "91eab98aa1dd5efd311dd21f633a0bdf1f115ba5e631a7b1c209b5ba6dd34754"
+    },
+    "rough_plaster_03_Displacement.jpg": {
+      "file": "rough_plaster_03_Displacement.jpg",
+      "source": "https://polyhaven.com/a/rough_plaster_03",
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "licence": "CC0-1.0",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_plaster_03/rough_plaster_03_disp_1k.jpg",
+      "sha256": "48111c24ef7c0b66b26b26eda35c0b35fa149ec1e5b53a964e83fb4a44a289e2"
+    },
+    "tree_bark_03_Diffuse.jpg": {
+      "file": "tree_bark_03_Diffuse.jpg",
+      "source": "https://polyhaven.com/a/tree_bark_03",
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "licence": "CC0-1.0",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/tree_bark_03/tree_bark_03_diff_1k.jpg",
+      "sha256": "2b48c669a1787d708b1c10b3c726fddf9007099d5eb8873e316d388a8079a12b"
+    },
+    "tree_bark_03_Rough.jpg": {
+      "file": "tree_bark_03_Rough.jpg",
+      "source": "https://polyhaven.com/a/tree_bark_03",
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "licence": "CC0-1.0",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/tree_bark_03/tree_bark_03_rough_1k.jpg",
+      "sha256": "109a881a79323e6b66311880884d4b6a2001dfb0ec3a6c51d107dd109a655d9a"
+    },
+    "tree_bark_03_Displacement.jpg": {
+      "file": "tree_bark_03_Displacement.jpg",
+      "source": "https://polyhaven.com/a/tree_bark_03",
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "licence": "CC0-1.0",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/tree_bark_03/tree_bark_03_disp_1k.jpg",
+      "sha256": "236b1d29c961caa81172fed25b32a90b77722c48dce74b0cf3aeb9f627c4f63d"
+    },
+    "worn_mossy_plasterwall_Diffuse.jpg": {
+      "file": "worn_mossy_plasterwall_Diffuse.jpg",
+      "source": "https://polyhaven.com/a/worn_mossy_plasterwall",
+      "authors": {
+        "Amal Kumar": "All"
+      },
+      "licence": "CC0-1.0",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/worn_mossy_plasterwall/worn_mossy_plasterwall_diff_1k.jpg",
+      "sha256": "415cbcbe8f70269569aa4f2f1efc13ca1bd5f2fabc791dff428ef0fa243e1e9e"
+    },
+    "worn_mossy_plasterwall_Rough.jpg": {
+      "file": "worn_mossy_plasterwall_Rough.jpg",
+      "source": "https://polyhaven.com/a/worn_mossy_plasterwall",
+      "authors": {
+        "Amal Kumar": "All"
+      },
+      "licence": "CC0-1.0",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/worn_mossy_plasterwall/worn_mossy_plasterwall_rough_1k.jpg",
+      "sha256": "b33938d0ac7889b7b8580b8e3920958c0aa13a1154d6ad783676a540afd628e9"
+    },
+    "worn_mossy_plasterwall_Displacement.jpg": {
+      "file": "worn_mossy_plasterwall_Displacement.jpg",
+      "source": "https://polyhaven.com/a/worn_mossy_plasterwall",
+      "authors": {
+        "Amal Kumar": "All"
+      },
+      "licence": "CC0-1.0",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/worn_mossy_plasterwall/worn_mossy_plasterwall_disp_1k.jpg",
+      "sha256": "2c5be543964bc8a9b09c16b9ef4ba8de709f4f51db2c7028688cc88a0d924f41"
+    }
+  },
+  "libraries": {
+    "05_Buildings/Wilkins_Portico.blend": {
+      "bytes": 12164424,
+      "sha256": "40de971bb194df36796ead94cc34c66225fbb9b09d4789d3075ae61c1e40bf57",
+      "roots": [
+        "02 Wilkins"
+      ]
+    },
+    "05_Buildings/Cloisters_and_Library.blend": {
+      "bytes": 9137400,
+      "sha256": "00c63560454a76569236f6b35e7aa8e7a6784a8fbb8fb129e43848848bf015f1",
+      "roots": [
+        "03 Wilkins",
+        "06 Main Library"
+      ]
+    },
+    "05_Buildings/Wings.blend": {
+      "bytes": 9708654,
+      "sha256": "82a0dff849e66db7535bd884b75766e147276c5109cbac0ea740fb7b50f46b39",
+      "roots": [
+        "04 Quadrangle"
+      ]
+    },
+    "05_Buildings/Gower_and_Lodges.blend": {
+      "bytes": 12067530,
+      "sha256": "8207dc3316bb7a847b7cd6518b9c1ee5ef9f531d476edb65c51385e19c43b528",
+      "roots": [
+        "05 Gower",
+        "08 Gower Street"
+      ]
+    },
+    "05_Buildings/Cruciform_and_West.blend": {
+      "bytes": 1784088,
+      "sha256": "a60552948ce78d5d9a90c7d6899262a2c27091280c551513e5c1179b35d591dc",
+      "roots": [
+        "06 Cruciform",
+        "06 West street"
+      ]
+    },
+    "05_Buildings/Central_Campus.blend": {
+      "bytes": 22092228,
+      "sha256": "a5646884d4457aaee1aa80bd97ed6bb6a16d030bf99e7f2c60a266ddda06cd83",
+      "roots": [
+        "10 Central Campus"
+      ]
+    },
+    "05_Buildings/Bloomsbury.blend": {
+      "bytes": 12379908,
+      "sha256": "9792f6e23868efe24f511f16ac811bf91780cece3b023a7f13202d5446079112",
+      "roots": [
+        "09 Bloomsbury"
+      ]
+    },
+    "06_Environment/Main_Quad.blend": {
+      "bytes": 24806892,
+      "sha256": "b78d9c14b7aa2b594df53485cfaea92a8bbb1f8b3a500add3b5c57f1c5917eca",
+      "roots": [
+        "01 Site",
+        "07 Gardens",
+        "08 Court"
+      ]
+    },
+    "09_Assets/People.blend": {
+      "bytes": 549372,
+      "sha256": "6d9467bfe29de18425b26ec66d0e14eefc9636416b9caf2f9f391aab9547413d",
+      "roots": [
+        "10 Life"
+      ]
+    },
+    "05_Buildings/Malet_Street.blend": {
+      "bytes": 20409533,
+      "sha256": "26d335e96384a3fa53e9e3bed0b16bb52337cf6585584df3004cc48f8bce1903",
+      "roots": [
+        "11 Malet Street"
+      ]
+    },
+    "11_Lighting/London.blend": {
+      "bytes": 3399277,
+      "sha256": "0bb2e419dab83fd927229ac513229f144c056424c3491c30f7b04c9b5e26c5c7",
+      "roots": [
+        "11 Lighting • London",
+        "11 Rain • Droplets",
+        "11 Rain • Droplets",
+        "11 Snow • Flurries",
+        "11 Snow • Flurries",
+        "London • Cloud radiance"
+      ]
+    },
+    "12_Cameras/College_Walks.blend": {
+      "bytes": 352543,
+      "sha256": "46d8b01fb4a31780e7617eea1cbd974ba2789ff484577ca3ae9c5135e428039b",
+      "roots": [
+        "12 Cameras • Architectural plates"
+      ]
+    },
+    "07_Materials/Bloomsbury_PBR.blend": {
+      "bytes": 11380916,
+      "sha256": "c7319c70b11ed8bfd6b03e896a3c437b528fe145f79048ea6eec59329b8955f5",
+      "roots": [
+        "Condensate",
+        "Snow crystals",
+        "aggregate",
+        "asphalt",
+        "auburn",
+        "band",
+        "bark",
+        "black",
+        "bluejean",
+        "blush",
+        "brass",
+        "brick",
+        "bronze",
+        "copper",
+        "cotton",
+        "cream",
+        "darkglass",
+        "door",
+        "ebony",
+        "forest",
+        "glass",
+        "glow",
+        "granite",
+        "grass",
+        "greybrick",
+        "hairGold",
+        "inkwhite",
+        "iron",
+        "lashes",
+        "lead",
+        "leaf1",
+        "leaf2",
+        "leaf3",
+        "leaf4",
+        "leaf5",
+        "lilac",
+        "litter",
+        "lodgebrick",
+        "london",
+        "meadow",
+        "mortar",
+        "mustard",
+        "navy",
+        "oat",
+        "ochre",
+        "olive",
+        "oxblood",
+        "pale",
+        "parka",
+        "paving",
+        "paving0",
+        "paving1",
+        "paving2",
+        "paving3",
+        "paving4",
+        "paving5",
+        "puffer",
+        "rainlining",
+        "raspberry",
+        "redbrick",
+        "rust",
+        "sash",
+        "satchel",
+        "shadow",
+        "sidewalk",
+        "signalGreen",
+        "signalRed",
+        "slate",
+        "slipper",
+        "sole",
+        "soot",
+        "steel",
+        "step",
+        "stock",
+        "stone",
+        "teal",
+        "terra",
+        "terracotta",
+        "trim",
+        "ucl",
+        "umber",
+        "warm01",
+        "warm02",
+        "warm03",
+        "warm04",
+        "washed",
+        "wood",
+        "wool"
+      ]
+    },
+    "09_Assets/Components.blend": {
+      "bytes": 13404251,
+      "sha256": "b82baf00e7c326dfc1ed354a82f797d368b6c5378a68154ced48e4cfaff96905",
+      "roots": [
+        "Asset · Bicycle 00",
+        "Asset · Bicycle 01",
+        "Asset · Bicycle 02",
+        "Asset · Bicycle 03",
+        "Asset · Figure 01 · steps",
+        "Asset · Figure 02 · discuss",
+        "Asset · Figure 03 · reading",
+        "Asset · Figure 04 · phone",
+        "Asset · Figure 05 · listen",
+        "Asset · Figure 06 · chat",
+        "Asset · Figure 07 · listen",
+        "Asset · Figure 08 · umbrella",
+        "Asset · Figure 09 · cross",
+        "Asset · Figure 10 · cross",
+        "Asset · Figure 11 · phone",
+        "Asset · Figure 12 · cross",
+        "Asset · Gordon • plane 0",
+        "Asset · Gordon • plane 1",
+        "Asset · Gordon • plane 2",
+        "Asset · Malet plane 0",
+        "Asset · Malet plane 1",
+        "Asset · Malet plane 2",
+        "Asset · Tilia • 0",
+        "Asset · Tilia • 1",
+        "Asset · Tilia • 2",
+        "Asset · UCH | Grant",
+        "Asset · UCH | attic",
+        "Asset · UCH | iron panel",
+        "Asset · UCH | landing",
+        "Asset · UCH | lodge arch",
+        "Asset · UCH | pavilion tower",
+        "Asset · UCH | porters",
+        "Asset · UCH | small",
+        "Asset · UCH | stack",
+        "Asset · UCH | ward",
+        "Asset · UCH | ward lit",
+        "Asset · W01 · Corinthian order / 1825 elevation"
+      ]
+    }
+  },
+  "materials": {
+    "aggregate": [],
+    "asphalt": [
+      "Diffuse",
+      "Displacement",
+      "Rough"
+    ],
+    "auburn": [],
+    "band": [
+      "Diffuse",
+      "Displacement",
+      "Rough"
+    ],
+    "bark": [
+      "Diffuse",
+      "Displacement",
+      "Rough"
+    ],
+    "black": [],
+    "bluejean": [],
+    "blush": [],
+    "brass": [],
+    "brick": [],
+    "bronze": [],
+    "Condensate": [],
+    "copper": [],
+    "cotton": [],
+    "cream": [],
+    "darkglass": [],
+    "door": [],
+    "ebony": [],
+    "forest": [],
+    "glass": [],
+    "glow": [],
+    "granite": [
+      "Diffuse",
+      "Displacement",
+      "Rough"
+    ],
+    "grass": [],
+    "greybrick": [],
+    "hairGold": [],
+    "inkwhite": [],
+    "iron": [],
+    "lashes": [],
+    "lead": [],
+    "leaf1": [],
+    "leaf2": [],
+    "leaf3": [],
+    "leaf4": [],
+    "leaf5": [],
+    "lilac": [],
+    "litter": [],
+    "lodgebrick": [],
+    "london": [],
+    "meadow": [],
+    "mortar": [
+      "Diffuse",
+      "Displacement",
+      "Rough"
+    ],
+    "mustard": [],
+    "navy": [],
+    "oat": [],
+    "ochre": [],
+    "olive": [],
+    "oxblood": [],
+    "pale": [
+      "Diffuse",
+      "Displacement",
+      "Rough"
+    ],
+    "parka": [],
+    "paving": [
+      "Diffuse",
+      "Displacement",
+      "Rough"
+    ],
+    "paving0": [
+      "Diffuse",
+      "Displacement",
+      "Rough"
+    ],
+    "paving1": [
+      "Diffuse",
+      "Displacement",
+      "Rough"
+    ],
+    "paving2": [
+      "Diffuse",
+      "Displacement",
+      "Rough"
+    ],
+    "paving3": [
+      "Diffuse",
+      "Displacement",
+      "Rough"
+    ],
+    "paving4": [
+      "Diffuse",
+      "Displacement",
+      "Rough"
+    ],
+    "paving5": [
+      "Diffuse",
+      "Displacement",
+      "Rough"
+    ],
+    "puffer": [],
+    "rainlining": [],
+    "raspberry": [],
+    "redbrick": [],
+    "rust": [],
+    "sash": [],
+    "satchel": [],
+    "shadow": [],
+    "sidewalk": [
+      "Diffuse",
+      "Displacement",
+      "Rough"
+    ],
+    "signalGreen": [],
+    "signalRed": [],
+    "slate": [],
+    "slipper": [],
+    "Snow crystals": [],
+    "sole": [],
+    "soot": [
+      "Diffuse",
+      "Displacement",
+      "Rough"
+    ],
+    "steel": [],
+    "step": [
+      "Diffuse",
+      "Displacement",
+      "Rough"
+    ],
+    "stock": [],
+    "stone": [
+      "Diffuse",
+      "Displacement",
+      "Rough"
+    ],
+    "teal": [],
+    "terra": [],
+    "terracotta": [],
+    "trim": [
+      "Diffuse",
+      "Displacement",
+      "Rough"
+    ],
+    "ucl": [],
+    "umber": [],
+    "warm01": [],
+    "warm02": [],
+    "warm03": [],
+    "warm04": [],
+    "washed": [],
+    "wood": [],
+    "wool": []
+  },
+  "collections": {
+    "01 Return flights and cenotaph": {
+      "children": [],
+      "objects": 36,
+      "direct_mesh_polygons": 26132
+    },
+    "01 Site": {
+      "children": [
+        "Datum",
+        "Reclaimed Yorkstone • staggered courses",
+        "Bronze datum and drainage"
+      ],
+      "objects": 0,
+      "direct_mesh_polygons": 0
+    },
+    "02 Corinthian order": {
+      "children": [],
+      "objects": 12,
+      "direct_mesh_polygons": 0
+    },
+    "02 Wilkins": {
+      "children": [
+        "01 Return flights and cenotaph",
+        "03 Octagon and library portal",
+        "04 Pediment and entablature",
+        "05 Drum and glazed cupola",
+        "06 Lantern and flag",
+        "08 Bicentenary freestanding sign",
+        "09 UCL200 hangings",
+        "02 Corinthian order"
+      ],
+      "objects": 0,
+      "direct_mesh_polygons": 0
+    },
+    "03 Octagon and library portal": {
+      "children": [],
+      "objects": 18,
+      "direct_mesh_polygons": 1094
+    },
+    "03 Wilkins": {
+      "children": [
+        "North Cloister",
+        "North Junction",
+        "South Cloister",
+        "South Junction"
+      ],
+      "objects": 0,
+      "direct_mesh_polygons": 0
+    },
+    "04 Pediment and entablature": {
+      "children": [],
+      "objects": 10,
+      "direct_mesh_polygons": 20587
+    },
+    "04 Quadrangle": {
+      "children": [
+        "North Wing",
+        "South Wing"
+      ],
+      "objects": 0,
+      "direct_mesh_polygons": 0
+    },
+    "05 Drum and glazed cupola": {
+      "children": [],
+      "objects": 7,
+      "direct_mesh_polygons": 55970
+    },
+    "05 Gower": {
+      "children": [
+        "North-West Wing",
+        "Chadwick Building"
+      ],
+      "objects": 0,
+      "direct_mesh_polygons": 0
+    },
+    "06 Cruciform": {
+      "children": [
+        "Diagonal ward ranges",
+        "Stair lantern and central spire",
+        "Entrance lodge • Gower",
+        "Terrace parapet and cast iron",
+        "Corbelled corner towers"
+      ],
+      "objects": 0,
+      "direct_mesh_polygons": 0
+    },
+    "06 Lantern and flag": {
+      "children": [],
+      "objects": 11,
+      "direct_mesh_polygons": 7797
+    },
+    "06 Main Library": {
+      "children": [
+        "Donaldson range"
+      ],
+      "objects": 0,
+      "direct_mesh_polygons": 0
+    },
+    "06 West street": {
+      "children": [
+        "Rockefeller • University Street",
+        "Elizabeth Garrett Anderson Wing"
+      ],
+      "objects": 0,
+      "direct_mesh_polygons": 0
+    },
+    "07 Gardens": {
+      "children": [
+        "Lawns • March 2026 outlines",
+        "North Observatory",
+        "South Observatory",
+        "Canopy • OSM tree positions",
+        "Seat walls and meadow",
+        "Windfall"
+      ],
+      "objects": 0,
+      "direct_mesh_polygons": 0
+    },
+    "08 Bicentenary freestanding sign": {
+      "children": [],
+      "objects": 6,
+      "direct_mesh_polygons": 950
+    },
+    "08 Court": {
+      "children": [
+        "Seating and wayfinding",
+        "Cycle stores"
+      ],
+      "objects": 0,
+      "direct_mesh_polygons": 0
+    },
+    "08 Gower Street": {
+      "children": [
+        "Front Lodge • north",
+        "Front Lodge • south",
+        "Cast iron • principal gates",
+        "Kerbs • crossings • cycle lanes"
+      ],
+      "objects": 0,
+      "direct_mesh_polygons": 0
+    },
+    "09 Bloomsbury": {
+      "children": [
+        "The Wellcome Building",
+        "The Bartlett",
+        "Christopher Ingold Building",
+        "UCL Institute of Archaeology",
+        "Gordon House",
+        "Department of Anthropology",
+        "School of Slavonic and East European Studies",
+        "Campbell House West",
+        "Drayton House",
+        "Foster Court",
+        "Medawar Building",
+        "Henry Morley Building",
+        "Dr Williams's Library",
+        "Gordon terrace 557814831",
+        "Gordon terrace 557814834",
+        "London International Development Centre",
+        "Birkbeck College School of Arts",
+        "Gordon terrace 557814833",
+        "Gordon terrace 557814837",
+        "Gordon terrace 557814844",
+        "Gordon terrace 557814845",
+        "Gordon terrace 131667333",
+        "Gordon terrace 48161698",
+        "Gordon Square • garden precinct",
+        "Gibbs • Euston Road"
+      ],
+      "objects": 0,
+      "direct_mesh_polygons": 0
+    },
+    "09 UCL200 hangings": {
+      "children": [],
+      "objects": 50,
+      "direct_mesh_polygons": 6770
+    },
+    "10 Central Campus": {
+      "children": [
+        "Public realm",
+        "Kathleen Lonsdale Building",
+        "Lewis Building",
+        "Physics Building",
+        "Physics • Ramsay upper level",
+        "London Centre for Nanotechnology",
+        "25 Gordon Street",
+        "Bloomsbury Theatre",
+        "Student Centre",
+        "Bernard Katz Building",
+        "Japanese Garden • ACBE roof",
+        "Wilkins Terrace",
+        "Anatomy Building",
+        "Darwin Building",
+        "Medical Sciences Building",
+        "Andrew Huxley Building",
+        "MRC Building",
+        "Petrie Museum of Egyptian Archeology",
+        "DMS Watson Building",
+        "South Gate • 1923",
+        "South Gate range",
+        "Malet passage",
+        "Malet Place • pavement",
+        "Malet Place Engineering Building",
+        "Roberts Building",
+        "Engineering Front Building",
+        "Malet Place • houses 1",
+        "Malet Place • houses 2",
+        "Malet Place • houses 3",
+        "Waterstones",
+        "Student Central (ULU)",
+        "Torrington Place • South entrance"
+      ],
+      "objects": 0,
+      "direct_mesh_polygons": 0
+    },
+    "10 Life": {
+      "children": [
+        "Upper flight",
+        "Peristyle",
+        "Courtyard"
+      ],
+      "objects": 0,
+      "direct_mesh_polygons": 0
+    },
+    "11 Lighting • London": {
+      "children": [],
+      "objects": 28,
+      "direct_mesh_polygons": 0
+    },
+    "11 Malet Street": {
+      "children": [
+        "Footways and carriageways",
+        "Dilke House",
+        "College Hall",
+        "RADA • Jerwood Vanbrugh Theatre",
+        "Malet Street • south of RADA",
+        "London School of Hygiene and Tropical Medicine",
+        "Birkbeck College • north block",
+        "Birkbeck College • south block",
+        "British Museum • Montague Place west volume",
+        "British Museum • Montague Place return",
+        "Malet Street Gardens",
+        "Senate House • Tower",
+        "Senate House • Tower • intermediate setback",
+        "Senate House • Tower • crown",
+        "Senate House • South shoulder",
+        "Senate House • North shoulder",
+        "Senate House • North stair",
+        "Senate House • South stair",
+        "Senate House • North block spine",
+        "Senate House • South block spine",
+        "Senate House • North Malet wing",
+        "Senate House • South Malet wing",
+        "Senate House • North court return",
+        "Senate House • South court return",
+        "Senate House • North east return",
+        "Senate House • South east return",
+        "Senate House • North wing link",
+        "Senate House • South wing link",
+        "Senate House • North courtyard glazing",
+        "Senate House • South courtyard glazing",
+        "Plane avenue"
+      ],
+      "objects": 0,
+      "direct_mesh_polygons": 0
+    },
+    "11 Rain • Droplets": {
+      "children": [],
+      "objects": 1,
+      "direct_mesh_polygons": 0
+    },
+    "11 Snow • Flurries": {
+      "children": [],
+      "objects": 1,
+      "direct_mesh_polygons": 0
+    },
+    "12 Cameras • Architectural plates": {
+      "children": [],
+      "objects": 32,
+      "direct_mesh_polygons": 0
+    },
+    "25 Gordon Street": {
+      "children": [],
+      "objects": 9,
+      "direct_mesh_polygons": 17201
+    },
+    "Anatomy Building": {
+      "children": [],
+      "objects": 17,
+      "direct_mesh_polygons": 3745
+    },
+    "Andrew Huxley Building": {
+      "children": [],
+      "objects": 10,
+      "direct_mesh_polygons": 1752
+    },
+    "Asset · Bicycle 00": {
+      "children": [],
+      "objects": 7,
+      "direct_mesh_polygons": 1296
+    },
+    "Asset · Bicycle 01": {
+      "children": [],
+      "objects": 8,
+      "direct_mesh_polygons": 1360
+    },
+    "Asset · Bicycle 02": {
+      "children": [],
+      "objects": 6,
+      "direct_mesh_polygons": 1296
+    },
+    "Asset · Bicycle 03": {
+      "children": [],
+      "objects": 7,
+      "direct_mesh_polygons": 1360
+    },
+    "Asset · Figure 01 · steps": {
+      "children": [],
+      "objects": 13,
+      "direct_mesh_polygons": 3116
+    },
+    "Asset · Figure 02 · discuss": {
+      "children": [],
+      "objects": 12,
+      "direct_mesh_polygons": 2516
+    },
+    "Asset · Figure 03 · reading": {
+      "children": [],
+      "objects": 14,
+      "direct_mesh_polygons": 2415
+    },
+    "Asset · Figure 04 · phone": {
+      "children": [],
+      "objects": 16,
+      "direct_mesh_polygons": 2990
+    },
+    "Asset · Figure 05 · listen": {
+      "children": [],
+      "objects": 15,
+      "direct_mesh_polygons": 3215
+    },
+    "Asset · Figure 06 · chat": {
+      "children": [],
+      "objects": 14,
+      "direct_mesh_polygons": 2522
+    },
+    "Asset · Figure 07 · listen": {
+      "children": [],
+      "objects": 15,
+      "direct_mesh_polygons": 2823
+    },
+    "Asset · Figure 08 · umbrella": {
+      "children": [],
+      "objects": 18,
+      "direct_mesh_polygons": 3499
+    },
+    "Asset · Figure 09 · cross": {
+      "children": [],
+      "objects": 16,
+      "direct_mesh_polygons": 2545
+    },
+    "Asset · Figure 10 · cross": {
+      "children": [],
+      "objects": 14,
+      "direct_mesh_polygons": 2984
+    },
+    "Asset · Figure 11 · phone": {
+      "children": [],
+      "objects": 15,
+      "direct_mesh_polygons": 2976
+    },
+    "Asset · Figure 12 · cross": {
+      "children": [],
+      "objects": 14,
+      "direct_mesh_polygons": 3229
+    },
+    "Asset · Gordon • plane 0": {
+      "children": [],
+      "objects": 4,
+      "direct_mesh_polygons": 755
+    },
+    "Asset · Gordon • plane 1": {
+      "children": [],
+      "objects": 4,
+      "direct_mesh_polygons": 755
+    },
+    "Asset · Gordon • plane 2": {
+      "children": [],
+      "objects": 4,
+      "direct_mesh_polygons": 755
+    },
+    "Asset · Malet plane 0": {
+      "children": [],
+      "objects": 5,
+      "direct_mesh_polygons": 1767
+    },
+    "Asset · Malet plane 1": {
+      "children": [],
+      "objects": 5,
+      "direct_mesh_polygons": 1767
+    },
+    "Asset · Malet plane 2": {
+      "children": [],
+      "objects": 5,
+      "direct_mesh_polygons": 1767
+    },
+    "Asset · Tilia • 0": {
+      "children": [],
+      "objects": 6,
+      "direct_mesh_polygons": 101500
+    },
+    "Asset · Tilia • 1": {
+      "children": [],
+      "objects": 6,
+      "direct_mesh_polygons": 101500
+    },
+    "Asset · Tilia • 2": {
+      "children": [],
+      "objects": 6,
+      "direct_mesh_polygons": 101500
+    },
+    "Asset · UCH | attic": {
+      "children": [],
+      "objects": 4,
+      "direct_mesh_polygons": 83
+    },
+    "Asset · UCH | Grant": {
+      "children": [],
+      "objects": 4,
+      "direct_mesh_polygons": 96
+    },
+    "Asset · UCH | iron panel": {
+      "children": [],
+      "objects": 3,
+      "direct_mesh_polygons": 218
+    },
+    "Asset · UCH | landing": {
+      "children": [],
+      "objects": 4,
+      "direct_mesh_polygons": 83
+    },
+    "Asset · UCH | lodge arch": {
+      "children": [],
+      "objects": 6,
+      "direct_mesh_polygons": 137
+    },
+    "Asset · UCH | pavilion tower": {
+      "children": [],
+      "objects": 86,
+      "direct_mesh_polygons": 2669
+    },
+    "Asset · UCH | porters": {
+      "children": [],
+      "objects": 4,
+      "direct_mesh_polygons": 96
+    },
+    "Asset · UCH | small": {
+      "children": [],
+      "objects": 4,
+      "direct_mesh_polygons": 66
+    },
+    "Asset · UCH | stack": {
+      "children": [],
+      "objects": 4,
+      "direct_mesh_polygons": 78
+    },
+    "Asset · UCH | ward": {
+      "children": [],
+      "objects": 4,
+      "direct_mesh_polygons": 66
+    },
+    "Asset · UCH | ward lit": {
+      "children": [],
+      "objects": 4,
+      "direct_mesh_polygons": 66
+    },
+    "Asset · W01 · Corinthian order / 1825 elevation": {
+      "children": [],
+      "objects": 10,
+      "direct_mesh_polygons": 45276
+    },
+    "Bernard Katz Building": {
+      "children": [],
+      "objects": 10,
+      "direct_mesh_polygons": 4494
+    },
+    "Birkbeck College School of Arts": {
+      "children": [],
+      "objects": 8,
+      "direct_mesh_polygons": 3747
+    },
+    "Birkbeck College • north block": {
+      "children": [],
+      "objects": 9,
+      "direct_mesh_polygons": 2226
+    },
+    "Birkbeck College • south block": {
+      "children": [],
+      "objects": 9,
+      "direct_mesh_polygons": 3588
+    },
+    "Bloomsbury Theatre": {
+      "children": [],
+      "objects": 13,
+      "direct_mesh_polygons": 2420
+    },
+    "British Museum • Montague Place return": {
+      "children": [],
+      "objects": 7,
+      "direct_mesh_polygons": 1686
+    },
+    "British Museum • Montague Place west volume": {
+      "children": [],
+      "objects": 8,
+      "direct_mesh_polygons": 1464
+    },
+    "Bronze datum and drainage": {
+      "children": [],
+      "objects": 5,
+      "direct_mesh_polygons": 15616
+    },
+    "Campbell House West": {
+      "children": [],
+      "objects": 5,
+      "direct_mesh_polygons": 2632
+    },
+    "Canopy • OSM tree positions": {
+      "children": [],
+      "objects": 33,
+      "direct_mesh_polygons": 9082
+    },
+    "Cast iron • principal gates": {
+      "children": [],
+      "objects": 9,
+      "direct_mesh_polygons": 23096
+    },
+    "Chadwick Building": {
+      "children": [],
+      "objects": 21,
+      "direct_mesh_polygons": 50315
+    },
+    "Christopher Ingold Building": {
+      "children": [],
+      "objects": 5,
+      "direct_mesh_polygons": 4360
+    },
+    "College Hall": {
+      "children": [],
+      "objects": 11,
+      "direct_mesh_polygons": 3635
+    },
+    "Corbelled corner towers": {
+      "children": [],
+      "objects": 4,
+      "direct_mesh_polygons": 0
+    },
+    "Courtyard": {
+      "children": [],
+      "objects": 7,
+      "direct_mesh_polygons": 0
+    },
+    "Cycle stores": {
+      "children": [],
+      "objects": 26,
+      "direct_mesh_polygons": 4824
+    },
+    "Darwin Building": {
+      "children": [],
+      "objects": 14,
+      "direct_mesh_polygons": 16296
+    },
+    "Datum": {
+      "children": [],
+      "objects": 4,
+      "direct_mesh_polygons": 30
+    },
+    "Department of Anthropology": {
+      "children": [],
+      "objects": 8,
+      "direct_mesh_polygons": 3964
+    },
+    "Diagonal ward ranges": {
+      "children": [],
+      "objects": 592,
+      "direct_mesh_polygons": 10408
+    },
+    "Dilke House": {
+      "children": [],
+      "objects": 10,
+      "direct_mesh_polygons": 989
+    },
+    "DMS Watson Building": {
+      "children": [],
+      "objects": 10,
+      "direct_mesh_polygons": 2172
+    },
+    "Donaldson range": {
+      "children": [],
+      "objects": 16,
+      "direct_mesh_polygons": 14755
+    },
+    "Dr Williams's Library": {
+      "children": [],
+      "objects": 8,
+      "direct_mesh_polygons": 4055
+    },
+    "Drayton House": {
+      "children": [],
+      "objects": 8,
+      "direct_mesh_polygons": 3210
+    },
+    "Elizabeth Garrett Anderson Wing": {
+      "children": [],
+      "objects": 5,
+      "direct_mesh_polygons": 2546
+    },
+    "Engineering Front Building": {
+      "children": [],
+      "objects": 9,
+      "direct_mesh_polygons": 1376
+    },
+    "Entrance lodge • Gower": {
+      "children": [],
+      "objects": 53,
+      "direct_mesh_polygons": 1558
+    },
+    "Footways and carriageways": {
+      "children": [],
+      "objects": 6,
+      "direct_mesh_polygons": 1218
+    },
+    "Foster Court": {
+      "children": [],
+      "objects": 8,
+      "direct_mesh_polygons": 7161
+    },
+    "Front Lodge • north": {
+      "children": [],
+      "objects": 45,
+      "direct_mesh_polygons": 4579
+    },
+    "Front Lodge • south": {
+      "children": [],
+      "objects": 45,
+      "direct_mesh_polygons": 4605
+    },
+    "Gibbs • Euston Road": {
+      "children": [],
+      "objects": 4,
+      "direct_mesh_polygons": 1812
+    },
+    "Gordon House": {
+      "children": [],
+      "objects": 8,
+      "direct_mesh_polygons": 2690
+    },
+    "Gordon Square • garden precinct": {
+      "children": [],
+      "objects": 43,
+      "direct_mesh_polygons": 430
+    },
+    "Gordon terrace 131667333": {
+      "children": [],
+      "objects": 8,
+      "direct_mesh_polygons": 8580
+    },
+    "Gordon terrace 48161698": {
+      "children": [],
+      "objects": 9,
+      "direct_mesh_polygons": 5415
+    },
+    "Gordon terrace 557814831": {
+      "children": [],
+      "objects": 8,
+      "direct_mesh_polygons": 3403
+    },
+    "Gordon terrace 557814833": {
+      "children": [],
+      "objects": 8,
+      "direct_mesh_polygons": 1789
+    },
+    "Gordon terrace 557814834": {
+      "children": [],
+      "objects": 8,
+      "direct_mesh_polygons": 1493
+    },
+    "Gordon terrace 557814837": {
+      "children": [],
+      "objects": 8,
+      "direct_mesh_polygons": 2144
+    },
+    "Gordon terrace 557814844": {
+      "children": [],
+      "objects": 8,
+      "direct_mesh_polygons": 2054
+    },
+    "Gordon terrace 557814845": {
+      "children": [],
+      "objects": 8,
+      "direct_mesh_polygons": 2364
+    },
+    "Henry Morley Building": {
+      "children": [],
+      "objects": 6,
+      "direct_mesh_polygons": 1256
+    },
+    "Japanese Garden • ACBE roof": {
+      "children": [],
+      "objects": 15,
+      "direct_mesh_polygons": 4001
+    },
+    "Kathleen Lonsdale Building": {
+      "children": [],
+      "objects": 20,
+      "direct_mesh_polygons": 14987
+    },
+    "Kerbs • crossings • cycle lanes": {
+      "children": [],
+      "objects": 16,
+      "direct_mesh_polygons": 48642
+    },
+    "Lawns • March 2026 outlines": {
+      "children": [],
+      "objects": 1,
+      "direct_mesh_polygons": 84
+    },
+    "Lewis Building": {
+      "children": [],
+      "objects": 11,
+      "direct_mesh_polygons": 2749
+    },
+    "London Centre for Nanotechnology": {
+      "children": [],
+      "objects": 9,
+      "direct_mesh_polygons": 3808
+    },
+    "London International Development Centre": {
+      "children": [],
+      "objects": 8,
+      "direct_mesh_polygons": 1946
+    },
+    "London School of Hygiene and Tropical Medicine": {
+      "children": [],
+      "objects": 9,
+      "direct_mesh_polygons": 3874
+    },
+    "Malet passage": {
+      "children": [],
+      "objects": 12,
+      "direct_mesh_polygons": 346
+    },
+    "Malet Place Engineering Building": {
+      "children": [],
+      "objects": 11,
+      "direct_mesh_polygons": 4386
+    },
+    "Malet Place • houses 1": {
+      "children": [],
+      "objects": 10,
+      "direct_mesh_polygons": 3469
+    },
+    "Malet Place • houses 2": {
+      "children": [],
+      "objects": 10,
+      "direct_mesh_polygons": 883
+    },
+    "Malet Place • houses 3": {
+      "children": [],
+      "objects": 12,
+      "direct_mesh_polygons": 3117
+    },
+    "Malet Place • pavement": {
+      "children": [],
+      "objects": 12,
+      "direct_mesh_polygons": 1428
+    },
+    "Malet Street Gardens": {
+      "children": [],
+      "objects": 3,
+      "direct_mesh_polygons": 3859
+    },
+    "Malet Street • south of RADA": {
+      "children": [],
+      "objects": 9,
+      "direct_mesh_polygons": 3748
+    },
+    "Medawar Building": {
+      "children": [],
+      "objects": 5,
+      "direct_mesh_polygons": 2468
+    },
+    "Medical Sciences Building": {
+      "children": [],
+      "objects": 14,
+      "direct_mesh_polygons": 8967
+    },
+    "MRC Building": {
+      "children": [],
+      "objects": 10,
+      "direct_mesh_polygons": 2170
+    },
+    "North Cloister": {
+      "children": [],
+      "objects": 22,
+      "direct_mesh_polygons": 24124
+    },
+    "North Junction": {
+      "children": [],
+      "objects": 14,
+      "direct_mesh_polygons": 3176
+    },
+    "North Observatory": {
+      "children": [],
+      "objects": 13,
+      "direct_mesh_polygons": 9030
+    },
+    "North Wing": {
+      "children": [],
+      "objects": 26,
+      "direct_mesh_polygons": 43786
+    },
+    "North-West Wing": {
+      "children": [],
+      "objects": 21,
+      "direct_mesh_polygons": 51560
+    },
+    "Peristyle": {
+      "children": [],
+      "objects": 2,
+      "direct_mesh_polygons": 0
+    },
+    "Petrie Museum of Egyptian Archeology": {
+      "children": [],
+      "objects": 7,
+      "direct_mesh_polygons": 1129
+    },
+    "Physics Building": {
+      "children": [],
+      "objects": 3,
+      "direct_mesh_polygons": 164
+    },
+    "Physics • Ramsay upper level": {
+      "children": [],
+      "objects": 16,
+      "direct_mesh_polygons": 5900
+    },
+    "Plane avenue": {
+      "children": [],
+      "objects": 44,
+      "direct_mesh_polygons": 980
+    },
+    "Public realm": {
+      "children": [],
+      "objects": 13,
+      "direct_mesh_polygons": 1875
+    },
+    "RADA • Jerwood Vanbrugh Theatre": {
+      "children": [],
+      "objects": 8,
+      "direct_mesh_polygons": 1280
+    },
+    "Reclaimed Yorkstone • staggered courses": {
+      "children": [],
+      "objects": 7,
+      "direct_mesh_polygons": 113085
+    },
+    "Roberts Building": {
+      "children": [],
+      "objects": 11,
+      "direct_mesh_polygons": 2880
+    },
+    "Rockefeller • University Street": {
+      "children": [],
+      "objects": 114,
+      "direct_mesh_polygons": 1330
+    },
+    "School of Slavonic and East European Studies": {
+      "children": [],
+      "objects": 5,
+      "direct_mesh_polygons": 1996
+    },
+    "Seat walls and meadow": {
+      "children": [],
+      "objects": 4,
+      "direct_mesh_polygons": 22946
+    },
+    "Seating and wayfinding": {
+      "children": [],
+      "objects": 46,
+      "direct_mesh_polygons": 4728
+    },
+    "Senate House • North block spine": {
+      "children": [],
+      "objects": 9,
+      "direct_mesh_polygons": 3108
+    },
+    "Senate House • North court return": {
+      "children": [],
+      "objects": 8,
+      "direct_mesh_polygons": 1958
+    },
+    "Senate House • North courtyard glazing": {
+      "children": [],
+      "objects": 3,
+      "direct_mesh_polygons": 52
+    },
+    "Senate House • North east return": {
+      "children": [],
+      "objects": 8,
+      "direct_mesh_polygons": 1966
+    },
+    "Senate House • North Malet wing": {
+      "children": [],
+      "objects": 8,
+      "direct_mesh_polygons": 2340
+    },
+    "Senate House • North shoulder": {
+      "children": [],
+      "objects": 9,
+      "direct_mesh_polygons": 1041
+    },
+    "Senate House • North stair": {
+      "children": [],
+      "objects": 9,
+      "direct_mesh_polygons": 1574
+    },
+    "Senate House • North wing link": {
+      "children": [],
+      "objects": 7,
+      "direct_mesh_polygons": 564
+    },
+    "Senate House • South block spine": {
+      "children": [],
+      "objects": 9,
+      "direct_mesh_polygons": 2225
+    },
+    "Senate House • South court return": {
+      "children": [],
+      "objects": 8,
+      "direct_mesh_polygons": 1908
+    },
+    "Senate House • South courtyard glazing": {
+      "children": [],
+      "objects": 3,
+      "direct_mesh_polygons": 132
+    },
+    "Senate House • South east return": {
+      "children": [],
+      "objects": 8,
+      "direct_mesh_polygons": 1966
+    },
+    "Senate House • South Malet wing": {
+      "children": [],
+      "objects": 8,
+      "direct_mesh_polygons": 4360
+    },
+    "Senate House • South shoulder": {
+      "children": [],
+      "objects": 9,
+      "direct_mesh_polygons": 1041
+    },
+    "Senate House • South stair": {
+      "children": [],
+      "objects": 9,
+      "direct_mesh_polygons": 1590
+    },
+    "Senate House • South wing link": {
+      "children": [],
+      "objects": 8,
+      "direct_mesh_polygons": 192
+    },
+    "Senate House • Tower": {
+      "children": [],
+      "objects": 9,
+      "direct_mesh_polygons": 3588
+    },
+    "Senate House • Tower • crown": {
+      "children": [],
+      "objects": 8,
+      "direct_mesh_polygons": 452
+    },
+    "Senate House • Tower • intermediate setback": {
+      "children": [],
+      "objects": 8,
+      "direct_mesh_polygons": 516
+    },
+    "South Cloister": {
+      "children": [],
+      "objects": 22,
+      "direct_mesh_polygons": 24516
+    },
+    "South Gate range": {
+      "children": [],
+      "objects": 13,
+      "direct_mesh_polygons": 742
+    },
+    "South Gate • 1923": {
+      "children": [],
+      "objects": 10,
+      "direct_mesh_polygons": 2274
+    },
+    "South Junction": {
+      "children": [],
+      "objects": 14,
+      "direct_mesh_polygons": 3176
+    },
+    "South Observatory": {
+      "children": [],
+      "objects": 13,
+      "direct_mesh_polygons": 9030
+    },
+    "South Wing": {
+      "children": [],
+      "objects": 26,
+      "direct_mesh_polygons": 40839
+    },
+    "Stair lantern and central spire": {
+      "children": [],
+      "objects": 61,
+      "direct_mesh_polygons": 1324
+    },
+    "Student Central (ULU)": {
+      "children": [],
+      "objects": 8,
+      "direct_mesh_polygons": 4972
+    },
+    "Student Centre": {
+      "children": [],
+      "objects": 13,
+      "direct_mesh_polygons": 8196
+    },
+    "Terrace parapet and cast iron": {
+      "children": [],
+      "objects": 42,
+      "direct_mesh_polygons": 1386
+    },
+    "The Bartlett": {
+      "children": [],
+      "objects": 7,
+      "direct_mesh_polygons": 7464
+    },
+    "The Wellcome Building": {
+      "children": [],
+      "objects": 8,
+      "direct_mesh_polygons": 5344
+    },
+    "Torrington Place • South entrance": {
+      "children": [],
+      "objects": 14,
+      "direct_mesh_polygons": 2196
+    },
+    "UCL Institute of Archaeology": {
+      "children": [],
+      "objects": 7,
+      "direct_mesh_polygons": 3472
+    },
+    "Upper flight": {
+      "children": [],
+      "objects": 3,
+      "direct_mesh_polygons": 0
+    },
+    "Waterstones": {
+      "children": [],
+      "objects": 13,
+      "direct_mesh_polygons": 4243
+    },
+    "Wilkins Terrace": {
+      "children": [],
+      "objects": 8,
+      "direct_mesh_polygons": 1418
+    },
+    "Windfall": {
+      "children": [],
+      "objects": 3,
+      "direct_mesh_polygons": 4800
+    }
+  }
+}

@@ -1,0 +1,4068 @@
+[
+ {
+  "id": 4960726,
+  "name": "University College Hospital",
+  "kind": "hospital",
+  "xy": [
+   -144.04,
+   -153.34
+  ],
+  "street": "Euston Road",
+  "number": "235",
+  "material": "glass",
+  "roof": "flat",
+  "levels": 5.0,
+  "h": 23.21,
+  "ground": 27.23,
+  "basis": "DSM",
+  "ratio": 0.99,
+  "operator": "University College London Hospitals NHS Foundation Trust"
+ },
+ {
+  "id": 15703989,
+  "name": "Drayton House",
+  "kind": "office",
+  "xy": [
+   -112.64,
+   133.23
+  ],
+  "street": "Gordon Street",
+  "number": "30",
+  "material": "brick",
+  "roof": "",
+  "levels": 4.0,
+  "h": 15.56,
+  "ground": 22.96,
+  "basis": "DSM",
+  "ratio": 0.9,
+  "operator": "University College London"
+ },
+ {
+  "id": 23613977,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1632.45,
+   298.02
+  ],
+  "street": "Houghton Street",
+  "number": "",
+  "material": "stone",
+  "roof": "hipped",
+  "levels": 6.0,
+  "h": 20.01,
+  "ground": 18.9,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "London School of Economics and Political Science (LSE)"
+ },
+ {
+  "id": 23613978,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1675.41,
+   263.67
+  ],
+  "street": "Aldwych",
+  "number": "63–65",
+  "material": "stone",
+  "roof": "mansard",
+  "levels": 7.0,
+  "h": 31.82,
+  "ground": 18.11,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "London School of Economics and Political Science (LSE)"
+ },
+ {
+  "id": 23613985,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1593.04,
+   263.35
+  ],
+  "street": "Kingsway",
+  "number": "20",
+  "material": "brick",
+  "roof": "",
+  "levels": 5.0,
+  "h": 23.61,
+  "ground": 19.25,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "London School of Economics and Political Science (LSE)"
+ },
+ {
+  "id": 23613987,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1463.02,
+   296.15
+  ],
+  "street": "Lincoln's Inn Fields",
+  "number": "54",
+  "material": "stone",
+  "roof": "quadruple_saltbox",
+  "levels": 6.0,
+  "h": 24.79,
+  "ground": 20.54,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "London School of Economics and Political Science (LSE)"
+ },
+ {
+  "id": 23613988,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1576.1,
+   306.5
+  ],
+  "street": "Sheffield Street",
+  "number": "",
+  "material": "brick",
+  "roof": "gabled",
+  "levels": 2.0,
+  "h": 8.91,
+  "ground": 19.18,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "London School of Economics and Political Science (LSE)"
+ },
+ {
+  "id": 23613989,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1561.39,
+   332.71
+  ],
+  "street": "Portsmouth Street",
+  "number": "2–4",
+  "material": "brick",
+  "roof": "",
+  "levels": 3.0,
+  "h": 14.11,
+  "ground": 18.67,
+  "basis": "DSM",
+  "ratio": 0.97,
+  "operator": "London School of Economics and Political Science (LSE)"
+ },
+ {
+  "id": 23613990,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1573.05,
+   325.9
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 14.12,
+  "ground": 18.93,
+  "basis": "DSM",
+  "ratio": 0.97,
+  "operator": "London School of Economics and Political Science (LSE)"
+ },
+ {
+  "id": 23613991,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1552.18,
+   327.68
+  ],
+  "street": "Portsmouth Street",
+  "number": "1",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 14.29,
+  "ground": 19.43,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "London School of Economics and Political Science (LSE)"
+ },
+ {
+  "id": 23613992,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1560.07,
+   316.62
+  ],
+  "street": "Sheffield Street",
+  "number": "9–10",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 16.52,
+  "ground": 19.12,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "London School of Economics and Political Science (LSE)"
+ },
+ {
+  "id": 25904239,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1741.71,
+   200.14
+  ],
+  "street": "Aldwych",
+  "number": "30",
+  "material": "stone",
+  "roof": "",
+  "levels": 8.0,
+  "h": 30.46,
+  "ground": 14.75,
+  "basis": "DSM",
+  "ratio": 0.96,
+  "operator": "King's College London"
+ },
+ {
+  "id": 27702973,
+  "name": "Darwin Building",
+  "kind": "university",
+  "xy": [
+   177.14,
+   -58.75
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "quadruple_saltbox",
+  "levels": 5.0,
+  "h": 22.79,
+  "ground": 26.21,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "UCL"
+ },
+ {
+  "id": 27702997,
+  "name": "Anatomy Building",
+  "kind": "university",
+  "xy": [
+   94.5,
+   -50.42
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 8.35,
+  "ground": 25.77,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "UCL"
+ },
+ {
+  "id": 27703019,
+  "name": "Malet Place Engineering Building",
+  "kind": "university",
+  "xy": [
+   185.57,
+   -28.48
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 8.0,
+  "h": 33.66,
+  "ground": 24.97,
+  "basis": "DSM",
+  "ratio": 0.97,
+  "operator": "UCL"
+ },
+ {
+  "id": 27703085,
+  "name": "Petrie Museum of Egyptian Archeology",
+  "kind": "university",
+  "xy": [
+   127.28,
+   -27.02
+  ],
+  "street": "Malet Place",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 8.87,
+  "ground": 24.7,
+  "basis": "DSM",
+  "ratio": 0.99,
+  "operator": "UCL"
+ },
+ {
+  "id": 27703112,
+  "name": "Andrew Huxley Building",
+  "kind": "university",
+  "xy": [
+   82.68,
+   20.87
+  ],
+  "street": "Gower Street",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 4.0,
+  "h": 15.19,
+  "ground": 24.41,
+  "basis": "DSM",
+  "ratio": 0.99,
+  "operator": "UCL"
+ },
+ {
+  "id": 27703147,
+  "name": "Medical Sciences Building",
+  "kind": "university",
+  "xy": [
+   103.48,
+   -6.0
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "gabled",
+  "levels": 4.0,
+  "h": 16.42,
+  "ground": 24.66,
+  "basis": "DSM",
+  "ratio": 0.99,
+  "operator": "UCL"
+ },
+ {
+  "id": 27703173,
+  "name": "Foster Court",
+  "kind": "university",
+  "xy": [
+   148.37,
+   8.03
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "hipped",
+  "levels": 4.0,
+  "h": 15.14,
+  "ground": 24.66,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "UCL"
+ },
+ {
+  "id": 28226880,
+  "name": "Institute of Child Health",
+  "kind": "university",
+  "xy": [
+   674.09,
+   693.05
+  ],
+  "street": "Guilford Street",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 18.29,
+  "ground": 20.03,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": ""
+ },
+ {
+  "id": 28270162,
+  "name": "UCL School of Pharmacy",
+  "kind": "university",
+  "xy": [
+   395.38,
+   671.73
+  ],
+  "street": "Brunswick Square",
+  "number": "29-39",
+  "material": "",
+  "roof": "",
+  "levels": 4.0,
+  "h": 17.96,
+  "ground": 22.01,
+  "basis": "DSM",
+  "ratio": 0.97,
+  "operator": ""
+ },
+ {
+  "id": 32882967,
+  "name": "The Wolfson Centre",
+  "kind": "university",
+  "xy": [
+   514.77,
+   848.87
+  ],
+  "street": "Mecklenburgh Square",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 2.0,
+  "h": 5.96,
+  "ground": 21.67,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": ""
+ },
+ {
+  "id": 40205764,
+  "name": "Christopher Ingold Building",
+  "kind": "university",
+  "xy": [
+   -12.76,
+   129.08
+  ],
+  "street": "Gordon Street",
+  "number": "20",
+  "material": "concrete",
+  "roof": "",
+  "levels": 5.0,
+  "h": 18.5,
+  "ground": 21.94,
+  "basis": "DSM",
+  "ratio": 0.99,
+  "operator": "University College London"
+ },
+ {
+  "id": 40205767,
+  "name": "25 Gordon Street",
+  "kind": "university",
+  "xy": [
+   -76.06,
+   79.39
+  ],
+  "street": "Gordon Street",
+  "number": "25",
+  "material": "brick",
+  "roof": "",
+  "levels": 7.0,
+  "h": 16.2,
+  "ground": 25.48,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "UCL"
+ },
+ {
+  "id": 40205769,
+  "name": "Medawar Building",
+  "kind": "yes",
+  "xy": [
+   150.68,
+   34.81
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 14.31,
+  "ground": 24.6,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "UCL"
+ },
+ {
+  "id": 40205772,
+  "name": "UCL Institute of Archaeology",
+  "kind": "university",
+  "xy": [
+   58.16,
+   135.76
+  ],
+  "street": "Gordon Square",
+  "number": "31-34",
+  "material": "brick",
+  "roof": "flat",
+  "levels": 7.0,
+  "h": 24.01,
+  "ground": 23.93,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "UCL"
+ },
+ {
+  "id": 40253189,
+  "name": "Gordon House",
+  "kind": "yes",
+  "xy": [
+   39.28,
+   116.77
+  ],
+  "street": "Gordon Square",
+  "number": "29",
+  "material": "plaster",
+  "roof": "",
+  "levels": 4.0,
+  "h": 16.25,
+  "ground": 23.11,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "UCL"
+ },
+ {
+  "id": 40253191,
+  "name": "Department of Anthropology",
+  "kind": "university",
+  "xy": [
+   42.0,
+   145.62
+  ],
+  "street": "Taviton Street",
+  "number": "4",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 19.83,
+  "ground": 22.44,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "UCL"
+ },
+ {
+  "id": 40253192,
+  "name": "Campbell House West",
+  "kind": "house",
+  "xy": [
+   -37.32,
+   157.36
+  ],
+  "street": "Taviton Street",
+  "number": "20-24",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 18.28,
+  "ground": 22.2,
+  "basis": "DSM",
+  "ratio": 0.98,
+  "operator": "UCL"
+ },
+ {
+  "id": 40253193,
+  "name": "Campbell House East",
+  "kind": "house",
+  "xy": [
+   -1.9,
+   194.72
+  ],
+  "street": "Taviton Street",
+  "number": "5-10",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 19.32,
+  "ground": 22.14,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "UCL"
+ },
+ {
+  "id": 40253194,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   -59.92,
+   274.35
+  ],
+  "street": "Endsleigh Gardens",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 13.7,
+  "ground": 24.09,
+  "basis": "DSM",
+  "ratio": 0.98,
+  "operator": "UCL"
+ },
+ {
+  "id": 40253195,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   -41.26,
+   273.72
+  ],
+  "street": "Endsleigh Street",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 20.42,
+  "ground": 21.79,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": ""
+ },
+ {
+  "id": 40269405,
+  "name": "Kathleen Lonsdale Building",
+  "kind": "university",
+  "xy": [
+   -86.88,
+   5.42
+  ],
+  "street": "Gower Place",
+  "number": "5",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 20.63,
+  "ground": 23.93,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "UCL"
+ },
+ {
+  "id": 40269406,
+  "name": "Lewis Building",
+  "kind": "university",
+  "xy": [
+   -91.9,
+   -54.39
+  ],
+  "street": "Gower Street",
+  "number": "134-136",
+  "material": "",
+  "roof": "",
+  "levels": 3.0,
+  "h": 10.18,
+  "ground": 26.66,
+  "basis": "DSM",
+  "ratio": 0.99,
+  "operator": "UCL"
+ },
+ {
+  "id": 40768584,
+  "name": "Philips Building",
+  "kind": "university",
+  "xy": [
+   371.31,
+   122.93
+  ],
+  "street": "",
+  "number": "",
+  "material": "concrete",
+  "roof": "",
+  "levels": 0,
+  "h": 18.21,
+  "ground": 24.42,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "SOAS University of London"
+ },
+ {
+  "id": 40770437,
+  "name": "Birkbeck College",
+  "kind": "university",
+  "xy": [
+   333.22,
+   23.35
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 16.34,
+  "ground": 24.52,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "Birkbeck, University of London"
+ },
+ {
+  "id": 40836223,
+  "name": "Courtauld Building",
+  "kind": "university",
+  "xy": [
+   247.85,
+   -557.64
+  ],
+  "street": "Cleveland Street",
+  "number": "33",
+  "material": "",
+  "roof": "",
+  "levels": 5.0,
+  "h": 23.9,
+  "ground": 27.58,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": ""
+ },
+ {
+  "id": 40836227,
+  "name": "Charles Bell House",
+  "kind": "university",
+  "xy": [
+   256.8,
+   -627.16
+  ],
+  "street": "Foley Street",
+  "number": "67-73",
+  "material": "",
+  "roof": "",
+  "levels": 3.0,
+  "h": 20.48,
+  "ground": 25.99,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "University College London"
+ },
+ {
+  "id": 40916732,
+  "name": "Rockefeller Building",
+  "kind": "university",
+  "xy": [
+   73.17,
+   -116.72
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 13.12,
+  "ground": 26.67,
+  "basis": "DSM",
+  "ratio": 0.99,
+  "operator": "UCL"
+ },
+ {
+  "id": 42155126,
+  "name": "",
+  "kind": "yes",
+  "xy": [
+   328.65,
+   -61.99
+  ],
+  "street": "Gower Street",
+  "number": "66-72",
+  "material": "",
+  "roof": "",
+  "levels": 5.0,
+  "h": 22.48,
+  "ground": 24.52,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "UCL"
+ },
+ {
+  "id": 48161697,
+  "name": "Paul O'Gorman Building",
+  "kind": "university",
+  "xy": [
+   93.66,
+   -139.39
+  ],
+  "street": "Huntley Street",
+  "number": "72",
+  "material": "",
+  "roof": "",
+  "levels": 5.0,
+  "h": 25.17,
+  "ground": 26.69,
+  "basis": "DSM",
+  "ratio": 0.99,
+  "operator": "University College London"
+ },
+ {
+  "id": 50059489,
+  "name": "North Wing",
+  "kind": "university",
+  "xy": [
+   -62.76,
+   -23.32
+  ],
+  "street": "Gower Street",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 5.24,
+  "ground": 23.94,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "UCL"
+ },
+ {
+  "id": 50059492,
+  "name": "Chadwick Building",
+  "kind": "university",
+  "xy": [
+   43.08,
+   -56.77
+  ],
+  "street": "Gower Street",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 3.0,
+  "h": 15.59,
+  "ground": 27.1,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "UCL"
+ },
+ {
+  "id": 50059493,
+  "name": "South Wing",
+  "kind": "university",
+  "xy": [
+   59.09,
+   -21.85
+  ],
+  "street": "Gower Street",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 3.0,
+  "h": 16.09,
+  "ground": 25.65,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "UCL"
+ },
+ {
+  "id": 50059498,
+  "name": "North-West Wing",
+  "kind": "university",
+  "xy": [
+   -45.72,
+   -57.1
+  ],
+  "street": "Gower Street",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 3.0,
+  "h": 16.05,
+  "ground": 27.07,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "UCL"
+ },
+ {
+  "id": 50059831,
+  "name": "London Centre for Nanotechnology",
+  "kind": "university",
+  "xy": [
+   -33.42,
+   78.83
+  ],
+  "street": "Gordon Street",
+  "number": "17-19",
+  "material": "",
+  "roof": "",
+  "levels": 5.0,
+  "h": 25.68,
+  "ground": 23.5,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "UCL"
+ },
+ {
+  "id": 51517608,
+  "name": "UCL Institute of Education",
+  "kind": "university",
+  "xy": [
+   358.74,
+   211.21
+  ],
+  "street": "Bedford Way",
+  "number": "20",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 8.68,
+  "ground": 24.58,
+  "basis": "DSM",
+  "ratio": 0.97,
+  "operator": "UCL"
+ },
+ {
+  "id": 51517611,
+  "name": "",
+  "kind": "terrace",
+  "xy": [
+   240.08,
+   192.9
+  ],
+  "street": "Gordon Square",
+  "number": "55-59",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 16.39,
+  "ground": 24.62,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "UCL"
+ },
+ {
+  "id": 51517614,
+  "name": "Rubin Building",
+  "kind": "university",
+  "xy": [
+   95.23,
+   226.24
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 5.4,
+  "ground": 23.07,
+  "basis": "DSM",
+  "ratio": 0.95,
+  "operator": "University College London"
+ },
+ {
+  "id": 61452977,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1543.71,
+   364.33
+  ],
+  "street": "Lincoln's Inn Fields",
+  "number": "44",
+  "material": "",
+  "roof": "flat",
+  "levels": 9.0,
+  "h": 31.92,
+  "ground": 19.71,
+  "basis": "DSM",
+  "ratio": 0.99,
+  "operator": "London School of Economics and Political Science (LSE)"
+ },
+ {
+  "id": 61452981,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1575.69,
+   508.68
+  ],
+  "street": "Lincoln's Inn Fields",
+  "number": "32",
+  "material": "brick",
+  "roof": "",
+  "levels": 6.0,
+  "h": 19.72,
+  "ground": 18.53,
+  "basis": "DSM",
+  "ratio": 0.98,
+  "operator": "London School of Economics and Political Science (LSE)"
+ },
+ {
+  "id": 80888177,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   -573.68,
+   -1339.7
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 3.96,
+  "ground": 26.54,
+  "basis": "DSM",
+  "ratio": 0.92,
+  "operator": ""
+ },
+ {
+  "id": 87071672,
+  "name": "Schafer House",
+  "kind": "residential",
+  "xy": [
+   -417.54,
+   -258.77
+  ],
+  "street": "Drummond Street",
+  "number": "168-182",
+  "material": "",
+  "roof": "",
+  "levels": 7.0,
+  "h": 17.44,
+  "ground": 27.08,
+  "basis": "DSM",
+  "ratio": 0.99,
+  "operator": "UCL"
+ },
+ {
+  "id": 90016554,
+  "name": "Advanced Centre for Biochemical Engineering",
+  "kind": "university",
+  "xy": [
+   31.93,
+   42.06
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 3.95,
+  "ground": 23.8,
+  "basis": "DSM",
+  "ratio": 0.97,
+  "operator": ""
+ },
+ {
+  "id": 90016556,
+  "name": "",
+  "kind": "yes",
+  "xy": [
+   81.9,
+   60.27
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 3.85,
+  "ground": 23.98,
+  "basis": "DSM",
+  "ratio": 0.95,
+  "operator": "UCL"
+ },
+ {
+  "id": 107005572,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   -112.12,
+   253.34
+  ],
+  "street": "Euston Road",
+  "number": "169",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 19.94,
+  "ground": 23.6,
+  "basis": "DSM",
+  "ratio": 0.95,
+  "operator": "UCL"
+ },
+ {
+  "id": 108251973,
+  "name": "Institute of Orthopaedics",
+  "kind": "university",
+  "xy": [
+   -232.71,
+   -621.41
+  ],
+  "street": "Bolsover Street",
+  "number": "50",
+  "material": "",
+  "roof": "",
+  "levels": 7.0,
+  "h": 20.57,
+  "ground": 27.83,
+  "basis": "DSM",
+  "ratio": 0.83,
+  "operator": ""
+ },
+ {
+  "id": 115809005,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1893.09,
+   219.92
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 8.0,
+  "h": 19.04,
+  "ground": 8.73,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": ""
+ },
+ {
+  "id": 115809008,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1914.18,
+   215.18
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 8.0,
+  "h": 7.23,
+  "ground": 6.56,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": ""
+ },
+ {
+  "id": 115809009,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1901.75,
+   182.47
+  ],
+  "street": "Strand",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 8.0,
+  "h": 26.67,
+  "ground": 8.94,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "King's College London"
+ },
+ {
+  "id": 115809010,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1903.38,
+   228.49
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 8.0,
+  "h": 22.63,
+  "ground": 9.04,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": ""
+ },
+ {
+  "id": 115809011,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1926.81,
+   197.27
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 2.0,
+  "h": 7.9,
+  "ground": 5.45,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": ""
+ },
+ {
+  "id": 115809012,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1966.94,
+   193.43
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 2.0,
+  "h": 7.97,
+  "ground": 4.98,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": ""
+ },
+ {
+  "id": 115809013,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1884.66,
+   229.74
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 8.0,
+  "h": 5.65,
+  "ground": 10.42,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": ""
+ },
+ {
+  "id": 115809016,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1953.71,
+   212.53
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 8.0,
+  "h": 26.84,
+  "ground": 5.63,
+  "basis": "DSM",
+  "ratio": 0.99,
+  "operator": ""
+ },
+ {
+  "id": 125297704,
+  "name": "Wellcome Trust Centre for Neuroimaging",
+  "kind": "university",
+  "xy": [
+   694.11,
+   428.56
+  ],
+  "street": "Queen Square",
+  "number": "8-11",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 27.47,
+  "ground": 23.13,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": ""
+ },
+ {
+  "id": 132165777,
+  "name": "Chandler House",
+  "kind": "university",
+  "xy": [
+   314.14,
+   698.55
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 3.0,
+  "h": 16.26,
+  "ground": 22.09,
+  "basis": "DSM",
+  "ratio": 0.99,
+  "operator": ""
+ },
+ {
+  "id": 132165780,
+  "name": "Institute of Neurology",
+  "kind": "university",
+  "xy": [
+   277.55,
+   700.43
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 5.0,
+  "h": 25.7,
+  "ground": 20.24,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": ""
+ },
+ {
+  "id": 136629911,
+  "name": "Frances Quarter",
+  "kind": "dormitory",
+  "xy": [
+   536.84,
+   1133.47
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 5.0,
+  "h": 13.94,
+  "ground": 17.95,
+  "basis": "DSM",
+  "ratio": 0.97,
+  "operator": "UCL"
+ },
+ {
+  "id": 137355516,
+  "name": "London School of Hygiene and Tropical Medicine",
+  "kind": "university",
+  "xy": [
+   205.32,
+   487.95
+  ],
+  "street": "Tavistock Place",
+  "number": "15-17",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 13.45,
+  "ground": 24.29,
+  "basis": "DSM",
+  "ratio": 0.99,
+  "operator": ""
+ },
+ {
+  "id": 139515782,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1841.21,
+   195.29
+  ],
+  "street": "Strand",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 9.0,
+  "h": 31.1,
+  "ground": 14.41,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": ""
+ },
+ {
+  "id": 140088941,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1845.26,
+   246.21
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 8.0,
+  "h": 17.64,
+  "ground": 14.05,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": ""
+ },
+ {
+  "id": 148388412,
+  "name": "Drury Lane Building (KCL)",
+  "kind": "university",
+  "xy": [
+   1313.07,
+   7.74
+  ],
+  "street": "Drury Lane",
+  "number": "26-29",
+  "material": "brick",
+  "roof": "",
+  "levels": 0,
+  "h": 14.42,
+  "ground": 23.4,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "King's College London"
+ },
+ {
+  "id": 148871654,
+  "name": "Regent's University London (Marylebone Site)",
+  "kind": "university",
+  "xy": [
+   -347.13,
+   -1341.51
+  ],
+  "street": "Paddington Street",
+  "number": "60",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 6.02,
+  "ground": 25.33,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": ""
+ },
+ {
+  "id": 161195701,
+  "name": "SOAS Gallery",
+  "kind": "university",
+  "xy": [
+   463.82,
+   115.49
+  ],
+  "street": "",
+  "number": "",
+  "material": "brick",
+  "roof": "",
+  "levels": 4.0,
+  "h": 9.08,
+  "ground": 25.57,
+  "basis": "DSM",
+  "ratio": 0.98,
+  "operator": "SOAS University of London"
+ },
+ {
+  "id": 161198499,
+  "name": "Faber Building",
+  "kind": "university",
+  "xy": [
+   447.3,
+   172.58
+  ],
+  "street": "Russell Square",
+  "number": "23-24",
+  "material": "brick",
+  "roof": "",
+  "levels": 4.0,
+  "h": 5.09,
+  "ground": 23.77,
+  "basis": "DSM",
+  "ratio": 0.99,
+  "operator": "SOAS"
+ },
+ {
+  "id": 174793673,
+  "name": "British Library of Political and Economic Science",
+  "kind": "university",
+  "xy": [
+   1620.63,
+   409.07
+  ],
+  "street": "Portugal Street",
+  "number": "10",
+  "material": "brick",
+  "roof": "flat",
+  "levels": 4.0,
+  "h": 20.73,
+  "ground": 19.47,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "London School of Economics and Political Science (LSE)"
+ },
+ {
+  "id": 174793674,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1600.19,
+   351.21
+  ],
+  "street": "Portugal Street",
+  "number": "6",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 18.44,
+  "ground": 19.15,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "London School of Economics and Political Science (LSE)"
+ },
+ {
+  "id": 174793682,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1611.47,
+   336.59
+  ],
+  "street": "Clare Market",
+  "number": "",
+  "material": "",
+  "roof": "flat",
+  "levels": 5.0,
+  "h": 21.11,
+  "ground": 18.57,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "London School of Economics and Political Science (LSE)"
+ },
+ {
+  "id": 174793684,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1593.42,
+   357.03
+  ],
+  "street": "",
+  "number": "",
+  "material": "brick",
+  "roof": "",
+  "levels": 4.0,
+  "h": 18.63,
+  "ground": 19.24,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "London School of Economics and Political Science (LSE)"
+ },
+ {
+  "id": 181939027,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1436.09,
+   300.18
+  ],
+  "street": "Lincoln's Inn Fields",
+  "number": "55-56",
+  "material": "sandstone",
+  "roof": "",
+  "levels": 6.0,
+  "h": 31.15,
+  "ground": 19.09,
+  "basis": "DSM",
+  "ratio": 0.98,
+  "operator": "London School of Economics and Political Science (LSE)"
+ },
+ {
+  "id": 181939032,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1510.26,
+   301.54
+  ],
+  "street": "Lincoln's Inn Fields",
+  "number": "52",
+  "material": "",
+  "roof": "",
+  "levels": 6.0,
+  "h": 27.66,
+  "ground": 20.01,
+  "basis": "DSM",
+  "ratio": 0.97,
+  "operator": "London School of Economics and Political Science (LSE)"
+ },
+ {
+  "id": 181939040,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1513.15,
+   316.38
+  ],
+  "street": "Lincoln's Inn Fields",
+  "number": "51",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 25.6,
+  "ground": 20.13,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": ""
+ },
+ {
+  "id": 181939041,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1533.01,
+   272.2
+  ],
+  "street": "Kingsway",
+  "number": "22",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 12.42,
+  "ground": 19.65,
+  "basis": "DSM",
+  "ratio": 0.99,
+  "operator": "King's College London"
+ },
+ {
+  "id": 181939047,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1511.53,
+   335.55
+  ],
+  "street": "Lincoln's Inn Fields",
+  "number": "50",
+  "material": "",
+  "roof": "",
+  "levels": 3.0,
+  "h": 10.89,
+  "ground": 20.31,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "London School of Economics and Political Science (LSE)"
+ },
+ {
+  "id": 204167221,
+  "name": "",
+  "kind": "yes",
+  "xy": [
+   -444.78,
+   -227.0
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 10.92,
+  "ground": 26.28,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "UCL"
+ },
+ {
+  "id": 222021570,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   -701.04,
+   1276.27
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 11.67,
+  "ground": 24.28,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": ""
+ },
+ {
+  "id": 222021576,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   -680.36,
+   1190.8
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 6.0,
+  "h": 21.49,
+  "ground": 24.25,
+  "basis": "DSM",
+  "ratio": 0.97,
+  "operator": ""
+ },
+ {
+  "id": 222021578,
+  "name": "University of the Arts London, Central Saint Martins",
+  "kind": "university",
+  "xy": [
+   -739.48,
+   1259.0
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 18.61,
+  "ground": 24.28,
+  "basis": "DSM",
+  "ratio": 0.91,
+  "operator": ""
+ },
+ {
+  "id": 224890376,
+  "name": "Henry Morley Building",
+  "kind": "yes",
+  "xy": [
+   145.64,
+   50.16
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 10.86,
+  "ground": 23.88,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "UCL"
+ },
+ {
+  "id": 248989218,
+  "name": "Rayne Building",
+  "kind": "university",
+  "xy": [
+   56.72,
+   -221.39
+  ],
+  "street": "University Street",
+  "number": "5",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 19.62,
+  "ground": 27.63,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "UCL"
+ },
+ {
+  "id": 258952140,
+  "name": "Birkbeck",
+  "kind": "university",
+  "xy": [
+   -257.55,
+   -560.98
+  ],
+  "street": "Euston Road",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 5.0,
+  "h": 19.25,
+  "ground": 28.57,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": ""
+ },
+ {
+  "id": 294886278,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   176.17,
+   -328.75
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 6.0,
+  "h": 13.45,
+  "ground": 27.57,
+  "basis": "DSM",
+  "ratio": 0.94,
+  "operator": ""
+ },
+ {
+  "id": 308811057,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1571.89,
+   339.24
+  ],
+  "street": "Portsmouth Street",
+  "number": "2–4",
+  "material": "",
+  "roof": "",
+  "levels": 4.0,
+  "h": 17.23,
+  "ground": 19.26,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "London School of Economics and Political Science (LSE)"
+ },
+ {
+  "id": 308816623,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1540.83,
+   297.22
+  ],
+  "street": "Sheffield Street",
+  "number": "1",
+  "material": "brick",
+  "roof": "",
+  "levels": 6.0,
+  "h": 22.23,
+  "ground": 13.29,
+  "basis": "DSM",
+  "ratio": 0.88,
+  "operator": "London School of Economics and Political Science (LSE)"
+ },
+ {
+  "id": 309488931,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1691.66,
+   289.44
+  ],
+  "street": "Aldwych",
+  "number": "69",
+  "material": "stone",
+  "roof": "mansard",
+  "levels": 7.0,
+  "h": 29.53,
+  "ground": 17.78,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "London School of Economics and Political Science (LSE)"
+ },
+ {
+  "id": 309558915,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1770.51,
+   361.6
+  ],
+  "street": "Aldwych",
+  "number": "97–99",
+  "material": "stone",
+  "roof": "mansard",
+  "levels": 7.0,
+  "h": 30.87,
+  "ground": 14.63,
+  "basis": "DSM",
+  "ratio": 0.97,
+  "operator": "London School of Economics and Political Science (LSE)"
+ },
+ {
+  "id": 309585526,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1685.86,
+   358.01
+  ],
+  "street": "Clement's Inn",
+  "number": "1",
+  "material": "",
+  "roof": "",
+  "levels": 13.0,
+  "h": 40.99,
+  "ground": 14.91,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "London School of Economics and Political Science (LSE)"
+ },
+ {
+  "id": 309585529,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1711.46,
+   369.09
+  ],
+  "street": "Clement's Inn",
+  "number": "2",
+  "material": "",
+  "roof": "",
+  "levels": 13.0,
+  "h": 40.85,
+  "ground": 15.18,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "London School of Economics and Political Science (LSE)"
+ },
+ {
+  "id": 309585532,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1738.61,
+   377.44
+  ],
+  "street": "Clement's Inn",
+  "number": "3",
+  "material": "concrete",
+  "roof": "flat",
+  "levels": 13.0,
+  "h": 41.91,
+  "ground": 15.27,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "London School of Economics and Political Science (LSE)"
+ },
+ {
+  "id": 310159572,
+  "name": "Plaza Café",
+  "kind": "university",
+  "xy": [
+   1638.23,
+   379.15
+  ],
+  "street": "John Watkins Plaza",
+  "number": "",
+  "material": "",
+  "roof": "flat",
+  "levels": 1.0,
+  "h": 3.58,
+  "ground": 19.3,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "London School of Economics and Political Science (LSE)"
+ },
+ {
+  "id": 331140098,
+  "name": "Old Building",
+  "kind": "university",
+  "xy": [
+   415.69,
+   103.41
+  ],
+  "street": "Thornhaugh Street",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 23.0,
+  "ground": 23.38,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "SOAS University of London"
+ },
+ {
+  "id": 338401316,
+  "name": "JCA London Fashion Academy",
+  "kind": "university",
+  "xy": [
+   584.46,
+   -1300.22
+  ],
+  "street": "Hanover Square",
+  "number": "20",
+  "material": "",
+  "roof": "",
+  "levels": 5.0,
+  "h": 20.41,
+  "ground": 22.94,
+  "basis": "DSM",
+  "ratio": 0.94,
+  "operator": ""
+ },
+ {
+  "id": 343250647,
+  "name": "Central House",
+  "kind": "university",
+  "xy": [
+   -49.42,
+   363.84
+  ],
+  "street": "Upper Woburn Place",
+  "number": "14",
+  "material": "",
+  "roof": "",
+  "levels": 5.0,
+  "h": 25.17,
+  "ground": 22.48,
+  "basis": "DSM",
+  "ratio": 0.99,
+  "operator": "University College London"
+ },
+ {
+  "id": 345692390,
+  "name": "University of Westminster - Little Titchfield Street",
+  "kind": "university",
+  "xy": [
+   299.58,
+   -824.65
+  ],
+  "street": "",
+  "number": "",
+  "material": "brick",
+  "roof": "",
+  "levels": 3.0,
+  "h": 17.04,
+  "ground": 28.11,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": ""
+ },
+ {
+  "id": 345753829,
+  "name": "University of Westminster",
+  "kind": "university",
+  "xy": [
+   451.92,
+   -692.37
+  ],
+  "street": "Wells Street",
+  "number": "32/38",
+  "material": "",
+  "roof": "",
+  "levels": 6.0,
+  "h": 7.87,
+  "ground": 27.63,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": ""
+ },
+ {
+  "id": 350328171,
+  "name": "Cross Keys Practice Centre (Royal Academy of Music)",
+  "kind": "university",
+  "xy": [
+   -88.96,
+   -1347.79
+  ],
+  "street": "Cross Keys Close",
+  "number": "11",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 11.58,
+  "ground": 21.88,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "Royal Academy of Music"
+ },
+ {
+  "id": 368973625,
+  "name": "Bidborough House",
+  "kind": "university",
+  "xy": [
+   -69.5,
+   610.82
+  ],
+  "street": "Bidborough Street",
+  "number": "38-50",
+  "material": "",
+  "roof": "",
+  "levels": 5.0,
+  "h": 18.36,
+  "ground": 20.4,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "UCL"
+ },
+ {
+  "id": 368973626,
+  "name": "John Dodgson House",
+  "kind": "dormitory",
+  "xy": [
+   -71.26,
+   676.6
+  ],
+  "street": "Bidborough Street",
+  "number": "24-36",
+  "material": "",
+  "roof": "",
+  "levels": 7.0,
+  "h": 22.41,
+  "ground": 20.85,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "UCL"
+ },
+ {
+  "id": 372771195,
+  "name": "95 Aldwych",
+  "kind": "university",
+  "xy": [
+   1752.36,
+   350.3
+  ],
+  "street": "Aldwych",
+  "number": "95",
+  "material": "stone",
+  "roof": "mansard",
+  "levels": 7.0,
+  "h": 25.45,
+  "ground": 14.67,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "London School of Economics and Political Science (LSE)"
+ },
+ {
+  "id": 383553353,
+  "name": "Bloomsbury Theatre",
+  "kind": "yes",
+  "xy": [
+   -1.06,
+   75.25
+  ],
+  "street": "Gordon Street",
+  "number": "15",
+  "material": "brick",
+  "roof": "flat",
+  "levels": 5.0,
+  "h": 19.94,
+  "ground": 24.34,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "UCL"
+ },
+ {
+  "id": 386209466,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1778.1,
+   237.84
+  ],
+  "street": "Strand",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 8.0,
+  "h": 32.44,
+  "ground": 14.68,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "King's College London"
+ },
+ {
+  "id": 386209467,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1727.52,
+   246.45
+  ],
+  "street": "Aldwych",
+  "number": "40",
+  "material": "",
+  "roof": "",
+  "levels": 9.0,
+  "h": 33.84,
+  "ground": 16.86,
+  "basis": "DSM",
+  "ratio": 0.98,
+  "operator": "King's College London"
+ },
+ {
+  "id": 386209468,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1748.25,
+   268.67
+  ],
+  "street": "Aldwych",
+  "number": "44–46",
+  "material": "",
+  "roof": "",
+  "levels": 8.0,
+  "h": 33.09,
+  "ground": 15.68,
+  "basis": "DSM",
+  "ratio": 0.99,
+  "operator": "King's College London"
+ },
+ {
+  "id": 413975405,
+  "name": "London School of Hygiene and Tropical Medicine",
+  "kind": "university",
+  "xy": [
+   478.32,
+   -41.83
+  ],
+  "street": "",
+  "number": "",
+  "material": "stone",
+  "roof": "",
+  "levels": 4.0,
+  "h": 22.93,
+  "ground": 25.14,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": ""
+ },
+ {
+  "id": 413975406,
+  "name": "Royal Academy of Dramatic Art",
+  "kind": "university",
+  "xy": [
+   352.91,
+   -41.32
+  ],
+  "street": "Gower Street",
+  "number": "62-64",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 20.78,
+  "ground": 24.56,
+  "basis": "DSM",
+  "ratio": 0.99,
+  "operator": ""
+ },
+ {
+  "id": 422540686,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   496.24,
+   -171.23
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "flat",
+  "levels": 4.0,
+  "h": 13.58,
+  "ground": 27.06,
+  "basis": "DSM",
+  "ratio": 0.87,
+  "operator": ""
+ },
+ {
+  "id": 424202423,
+  "name": "NYU London",
+  "kind": "university",
+  "xy": [
+   670.25,
+   -59.76
+  ],
+  "street": "Bedford Square",
+  "number": "6",
+  "material": "plaster",
+  "roof": "gambrel",
+  "levels": 4.0,
+  "h": 19.43,
+  "ground": 24.41,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": ""
+ },
+ {
+  "id": 431572012,
+  "name": "Maria Montessori Institute",
+  "kind": "university",
+  "xy": [
+   282.47,
+   -736.85
+  ],
+  "street": "Riding House Street",
+  "number": "37-49",
+  "material": "",
+  "roof": "",
+  "levels": 5.0,
+  "h": 17.16,
+  "ground": 27.72,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": ""
+ },
+ {
+  "id": 445266955,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1767.41,
+   145.46
+  ],
+  "street": "Strand",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 9.0,
+  "h": 30.19,
+  "ground": 14.81,
+  "basis": "DSM",
+  "ratio": 0.99,
+  "operator": "King's College London"
+ },
+ {
+  "id": 445266956,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1711.24,
+   165.75
+  ],
+  "street": "Aldwych",
+  "number": "57",
+  "material": "",
+  "roof": "",
+  "levels": 9.0,
+  "h": 33.17,
+  "ground": 17.66,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "King's College London"
+ },
+ {
+  "id": 483804431,
+  "name": "The Bartlett",
+  "kind": "university",
+  "xy": [
+   -68.85,
+   136.86
+  ],
+  "street": "Gordon Street",
+  "number": "22",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 24.69,
+  "ground": 24.8,
+  "basis": "DSM",
+  "ratio": 0.98,
+  "operator": "UCL"
+ },
+ {
+  "id": 500811947,
+  "name": "University College Hospital at Westmoreland Street",
+  "kind": "hospital",
+  "xy": [
+   -160.88,
+   -1230.73
+  ],
+  "street": "Westmoreland Street",
+  "number": "16-18",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 12.45,
+  "ground": 24.65,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "University College London Hospitals NHS Foundation Trust"
+ },
+ {
+  "id": 533831575,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1953.59,
+   188.2
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 5.0,
+  "h": 21.53,
+  "ground": 5.0,
+  "basis": "DSM",
+  "ratio": 0.73,
+  "operator": ""
+ },
+ {
+  "id": 557814835,
+  "name": "London International Development Centre",
+  "kind": "university",
+  "xy": [
+   89.06,
+   196.49
+  ],
+  "street": "",
+  "number": "",
+  "material": "brick",
+  "roof": "",
+  "levels": 4.0,
+  "h": 17.93,
+  "ground": 22.48,
+  "basis": "DSM",
+  "ratio": 0.98,
+  "operator": ""
+ },
+ {
+  "id": 557814844,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   173.56,
+   196.23
+  ],
+  "street": "Gordon Square",
+  "number": "48",
+  "material": "brick",
+  "roof": "",
+  "levels": 5.0,
+  "h": 20.26,
+  "ground": 23.41,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "University College London"
+ },
+ {
+  "id": 557814845,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   180.41,
+   195.34
+  ],
+  "street": "Gordon Square",
+  "number": "49",
+  "material": "brick",
+  "roof": "",
+  "levels": 5.0,
+  "h": 19.8,
+  "ground": 23.75,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "University College Hospital"
+ },
+ {
+  "id": 557814846,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   187.92,
+   196.18
+  ],
+  "street": "Gordon Square",
+  "number": "50",
+  "material": "brick",
+  "roof": "",
+  "levels": 5.0,
+  "h": 20.03,
+  "ground": 23.62,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "University College Hospital"
+ },
+ {
+  "id": 557814847,
+  "name": "UCL Institute of the Americas",
+  "kind": "university",
+  "xy": [
+   195.33,
+   196.38
+  ],
+  "street": "Gordon Square",
+  "number": "51",
+  "material": "brick",
+  "roof": "",
+  "levels": 5.0,
+  "h": 19.86,
+  "ground": 23.63,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "University College London"
+ },
+ {
+  "id": 557814878,
+  "name": "Social Science Research Unit",
+  "kind": "house",
+  "xy": [
+   259.43,
+   181.86
+  ],
+  "street": "Woburn Square",
+  "number": "18",
+  "material": "brick",
+  "roof": "gabled",
+  "levels": 4.0,
+  "h": 16.27,
+  "ground": 23.61,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "UCL"
+ },
+ {
+  "id": 557814879,
+  "name": "",
+  "kind": "house",
+  "xy": [
+   265.81,
+   181.71
+  ],
+  "street": "Woburn Square",
+  "number": "17",
+  "material": "brick",
+  "roof": "gabled",
+  "levels": 4.0,
+  "h": 17.5,
+  "ground": 23.16,
+  "basis": "DSM",
+  "ratio": 0.98,
+  "operator": "UCL"
+ },
+ {
+  "id": 557814880,
+  "name": "",
+  "kind": "house",
+  "xy": [
+   272.25,
+   181.82
+  ],
+  "street": "Woburn Square",
+  "number": "16",
+  "material": "brick",
+  "roof": "gabled",
+  "levels": 4.0,
+  "h": 17.56,
+  "ground": 23.1,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "UCL"
+ },
+ {
+  "id": 557814881,
+  "name": "IOE Confucius Institute",
+  "kind": "house",
+  "xy": [
+   278.62,
+   181.97
+  ],
+  "street": "Woburn Square",
+  "number": "15",
+  "material": "brick",
+  "roof": "gabled",
+  "levels": 4.0,
+  "h": 17.49,
+  "ground": 23.13,
+  "basis": "DSM",
+  "ratio": 0.98,
+  "operator": "UCL"
+ },
+ {
+  "id": 557814882,
+  "name": "",
+  "kind": "house",
+  "xy": [
+   285.01,
+   181.95
+  ],
+  "street": "Woburn Square",
+  "number": "14",
+  "material": "brick",
+  "roof": "gabled",
+  "levels": 4.0,
+  "h": 17.54,
+  "ground": 23.16,
+  "basis": "DSM",
+  "ratio": 0.98,
+  "operator": "UCL"
+ },
+ {
+  "id": 557814883,
+  "name": "",
+  "kind": "house",
+  "xy": [
+   291.47,
+   181.91
+  ],
+  "street": "Woburn Square",
+  "number": "13",
+  "material": "brick",
+  "roof": "gabled",
+  "levels": 4.0,
+  "h": 17.57,
+  "ground": 23.13,
+  "basis": "DSM",
+  "ratio": 0.98,
+  "operator": "UCL"
+ },
+ {
+  "id": 557814884,
+  "name": "",
+  "kind": "house",
+  "xy": [
+   297.91,
+   181.81
+  ],
+  "street": "Woburn Square",
+  "number": "12",
+  "material": "brick",
+  "roof": "gabled",
+  "levels": 4.0,
+  "h": 17.49,
+  "ground": 23.14,
+  "basis": "DSM",
+  "ratio": 0.98,
+  "operator": "UCL"
+ },
+ {
+  "id": 557814886,
+  "name": "",
+  "kind": "house",
+  "xy": [
+   304.81,
+   181.77
+  ],
+  "street": "Woburn Square",
+  "number": "11",
+  "material": "brick",
+  "roof": "gabled",
+  "levels": 4.0,
+  "h": 17.2,
+  "ground": 23.37,
+  "basis": "DSM",
+  "ratio": 0.98,
+  "operator": "UCL"
+ },
+ {
+  "id": 557814890,
+  "name": "Social Science Research Unit",
+  "kind": "house",
+  "xy": [
+   311.25,
+   181.61
+  ],
+  "street": "Woburn Square",
+  "number": "10",
+  "material": "brick",
+  "roof": "gabled",
+  "levels": 4.0,
+  "h": 16.04,
+  "ground": 24.42,
+  "basis": "DSM",
+  "ratio": 0.98,
+  "operator": "UCL"
+ },
+ {
+  "id": 557825734,
+  "name": "",
+  "kind": "yes",
+  "xy": [
+   59.23,
+   78.8
+  ],
+  "street": "Gordon Square",
+  "number": "26",
+  "material": "brick",
+  "roof": "",
+  "levels": 4.0,
+  "h": 17.39,
+  "ground": 24.08,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "UCL"
+ },
+ {
+  "id": 557825735,
+  "name": "",
+  "kind": "yes",
+  "xy": [
+   66.77,
+   78.93
+  ],
+  "street": "Gordon Square",
+  "number": "25",
+  "material": "",
+  "roof": "",
+  "levels": 4.0,
+  "h": 18.98,
+  "ground": 22.98,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "UCL"
+ },
+ {
+  "id": 557825736,
+  "name": "",
+  "kind": "yes",
+  "xy": [
+   73.91,
+   79.07
+  ],
+  "street": "Gordon Square",
+  "number": "24",
+  "material": "",
+  "roof": "",
+  "levels": 4.0,
+  "h": 19.29,
+  "ground": 22.98,
+  "basis": "DSM",
+  "ratio": 0.93,
+  "operator": "UCL"
+ },
+ {
+  "id": 557825737,
+  "name": "",
+  "kind": "yes",
+  "xy": [
+   80.81,
+   78.03
+  ],
+  "street": "Gordon Square",
+  "number": "23",
+  "material": "",
+  "roof": "",
+  "levels": 4.0,
+  "h": 19.28,
+  "ground": 23.01,
+  "basis": "DSM",
+  "ratio": 0.8,
+  "operator": "UCL"
+ },
+ {
+  "id": 557825738,
+  "name": "Department of Science and Technology Studies",
+  "kind": "yes",
+  "xy": [
+   87.77,
+   78.55
+  ],
+  "street": "Gordon Square",
+  "number": "22",
+  "material": "",
+  "roof": "",
+  "levels": 4.0,
+  "h": 18.77,
+  "ground": 23.07,
+  "basis": "DSM",
+  "ratio": 0.97,
+  "operator": "UCL"
+ },
+ {
+  "id": 557825739,
+  "name": "",
+  "kind": "yes",
+  "xy": [
+   94.93,
+   79.06
+  ],
+  "street": "Gordon Square",
+  "number": "21",
+  "material": "",
+  "roof": "",
+  "levels": 4.0,
+  "h": 18.92,
+  "ground": 23.05,
+  "basis": "DSM",
+  "ratio": 0.97,
+  "operator": "UCL"
+ },
+ {
+  "id": 557825740,
+  "name": "",
+  "kind": "yes",
+  "xy": [
+   103.01,
+   78.99
+  ],
+  "street": "Gordon Square",
+  "number": "20",
+  "material": "",
+  "roof": "",
+  "levels": 4.0,
+  "h": 19.08,
+  "ground": 23.05,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "UCL"
+ },
+ {
+  "id": 557825741,
+  "name": "Department of Philosophy",
+  "kind": "yes",
+  "xy": [
+   109.92,
+   78.48
+  ],
+  "street": "Gordon Square",
+  "number": "19",
+  "material": "",
+  "roof": "",
+  "levels": 4.0,
+  "h": 19.22,
+  "ground": 23.04,
+  "basis": "DSM",
+  "ratio": 0.99,
+  "operator": "UCL"
+ },
+ {
+  "id": 557825742,
+  "name": "",
+  "kind": "yes",
+  "xy": [
+   116.76,
+   78.37
+  ],
+  "street": "Gordon Square",
+  "number": "18",
+  "material": "",
+  "roof": "",
+  "levels": 4.0,
+  "h": 18.67,
+  "ground": 23.07,
+  "basis": "DSM",
+  "ratio": 0.96,
+  "operator": "UCL"
+ },
+ {
+  "id": 557825743,
+  "name": "",
+  "kind": "yes",
+  "xy": [
+   123.7,
+   76.61
+  ],
+  "street": "Gordon Square",
+  "number": "17",
+  "material": "",
+  "roof": "",
+  "levels": 4.0,
+  "h": 10.84,
+  "ground": 23.09,
+  "basis": "DSM",
+  "ratio": 0.99,
+  "operator": "UCL"
+ },
+ {
+  "id": 557825744,
+  "name": "",
+  "kind": "yes",
+  "xy": [
+   131.27,
+   76.93
+  ],
+  "street": "Gordon Square",
+  "number": "16",
+  "material": "",
+  "roof": "",
+  "levels": 4.0,
+  "h": 18.69,
+  "ground": 23.09,
+  "basis": "DSM",
+  "ratio": 0.99,
+  "operator": "UCL"
+ },
+ {
+  "id": 591527747,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   205.23,
+   2.16
+  ],
+  "street": "Torrington Place",
+  "number": "33",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 10.5,
+  "ground": 25.88,
+  "basis": "tag+DSM",
+  "ratio": 1.0,
+  "operator": "UCL"
+ },
+ {
+  "id": 591527748,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   222.75,
+   2.91
+  ],
+  "street": "Torrington Place",
+  "number": "34",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 10.5,
+  "ground": 25.94,
+  "basis": "tag",
+  "ratio": 0.87,
+  "operator": "UCL"
+ },
+ {
+  "id": 591527749,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   231.79,
+   2.83
+  ],
+  "street": "Torrington Place",
+  "number": "35",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 13.49,
+  "ground": 25.93,
+  "basis": "DSM",
+  "ratio": 0.99,
+  "operator": "UCL"
+ },
+ {
+  "id": 623417658,
+  "name": "Ulster University London (QABS)",
+  "kind": "university",
+  "xy": [
+   1055.17,
+   1134.4
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 12.57,
+  "ground": 18.68,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": ""
+ },
+ {
+  "id": 648355401,
+  "name": "Fashion Retail Academy",
+  "kind": "university",
+  "xy": [
+   703.95,
+   -437.35
+  ],
+  "street": "Moorgate",
+  "number": "84",
+  "material": "",
+  "roof": "",
+  "levels": 4.0,
+  "h": 17.5,
+  "ground": 26.61,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": ""
+ },
+ {
+  "id": 657183905,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1925.27,
+   223.44
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 6.0,
+  "h": 21.04,
+  "ground": 6.71,
+  "basis": "DSM",
+  "ratio": 0.92,
+  "operator": ""
+ },
+ {
+  "id": 657183909,
+  "name": "The Old Watch House",
+  "kind": "university",
+  "xy": [
+   1876.96,
+   216.62
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 11.33,
+  "ground": 9.5,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": ""
+ },
+ {
+  "id": 672437944,
+  "name": "European School of Economics in London",
+  "kind": "university",
+  "xy": [
+   98.35,
+   -1511.29
+  ],
+  "street": "Mandeville Place",
+  "number": "4",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 19.12,
+  "ground": 21.74,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": ""
+ },
+ {
+  "id": 677195628,
+  "name": "Marylebone Campus Building",
+  "kind": "university",
+  "xy": [
+   -581.08,
+   -1349.22
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 14.13,
+  "ground": 26.28,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": ""
+ },
+ {
+  "id": 680050665,
+  "name": "Wilkins Building",
+  "kind": "university",
+  "xy": [
+   1.18,
+   18.21
+  ],
+  "street": "Gower Street",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 15.63,
+  "ground": 24.16,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "UCL"
+ },
+ {
+  "id": 681098584,
+  "name": "Bernard Katz Building",
+  "kind": "university",
+  "xy": [
+   57.41,
+   42.78
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 20.55,
+  "ground": 24.01,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "UCL"
+ },
+ {
+  "id": 681098586,
+  "name": "Student Centre",
+  "kind": "university",
+  "xy": [
+   34.53,
+   71.66
+  ],
+  "street": "Gordon Square",
+  "number": "27-28",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 20.29,
+  "ground": 24.4,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "UCL"
+ },
+ {
+  "id": 684622789,
+  "name": "York Gate East",
+  "kind": "university",
+  "xy": [
+   -618.73,
+   -1143.1
+  ],
+  "street": "York Gate",
+  "number": "1-5",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 14.92,
+  "ground": 28.11,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": ""
+ },
+ {
+  "id": 748992327,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   130.73,
+   -135.23
+  ],
+  "street": "Chenies Mews",
+  "number": "69-75",
+  "material": "",
+  "roof": "",
+  "levels": 3.0,
+  "h": 9.1,
+  "ground": 26.44,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": ""
+ },
+ {
+  "id": 748992328,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   155.12,
+   -136.11
+  ],
+  "street": "Chenies Mews",
+  "number": "67",
+  "material": "",
+  "roof": "",
+  "levels": 3.0,
+  "h": 10.0,
+  "ground": 25.98,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": ""
+ },
+ {
+  "id": 748992329,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   146.64,
+   -111.51
+  ],
+  "street": "Chenies Mews",
+  "number": "86-96",
+  "material": "",
+  "roof": "",
+  "levels": 4.0,
+  "h": 5.52,
+  "ground": 26.91,
+  "basis": "DSM",
+  "ratio": 0.97,
+  "operator": ""
+ },
+ {
+  "id": 748992330,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   124.6,
+   -111.74
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 2.0,
+  "h": 6.31,
+  "ground": 26.72,
+  "basis": "DSM",
+  "ratio": 0.92,
+  "operator": ""
+ },
+ {
+  "id": 748992331,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   166.68,
+   -112.2
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "mansard",
+  "levels": 3.0,
+  "h": 4.07,
+  "ground": 27.19,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": ""
+ },
+ {
+  "id": 749898376,
+  "name": "188 Tottenham Court Road",
+  "kind": "university",
+  "xy": [
+   207.33,
+   -263.7
+  ],
+  "street": "Tottenham Court Road",
+  "number": "188",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 23.87,
+  "ground": 26.52,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "University College London"
+ },
+ {
+  "id": 750589882,
+  "name": "Maple House",
+  "kind": "university",
+  "xy": [
+   -87.14,
+   -236.19
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 25.82,
+  "ground": 27.23,
+  "basis": "DSM",
+  "ratio": 0.96,
+  "operator": ""
+ },
+ {
+  "id": 766878413,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1662.06,
+   338.86
+  ],
+  "street": "",
+  "number": "",
+  "material": "glass",
+  "roof": "flat",
+  "levels": 0,
+  "h": 23.86,
+  "ground": 18.04,
+  "basis": "DSM",
+  "ratio": 0.99,
+  "operator": "London School of Economics and Political Science (LSE)"
+ },
+ {
+  "id": 789265602,
+  "name": "UCL Institute of Education Library",
+  "kind": "university",
+  "xy": [
+   324.52,
+   204.46
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 9.13,
+  "ground": 23.68,
+  "basis": "DSM",
+  "ratio": 0.98,
+  "operator": "UCL Library Services"
+ },
+ {
+  "id": 800170200,
+  "name": "Neurology Education Unit",
+  "kind": "university",
+  "xy": [
+   713.06,
+   426.96
+  ],
+  "street": "Queen Square",
+  "number": "7",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 17.81,
+  "ground": 23.57,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": ""
+ },
+ {
+  "id": 800172165,
+  "name": "Queen Square Institute of Neurology",
+  "kind": "university",
+  "xy": [
+   627.68,
+   515.73
+  ],
+  "street": "Queen Square",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 42.87,
+  "ground": 22.85,
+  "basis": "DSM",
+  "ratio": 0.91,
+  "operator": "Faculty of Brain Sciences, School of Life and Medical Science UCL"
+ },
+ {
+  "id": 802236338,
+  "name": "Roberts Building",
+  "kind": "university",
+  "xy": [
+   212.39,
+   -33.19
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 42.93,
+  "ground": 25.7,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "UCL"
+ },
+ {
+  "id": 802236339,
+  "name": "Engineering Front Building",
+  "kind": "university",
+  "xy": [
+   228.82,
+   -28.19
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 18.78,
+  "ground": 25.99,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "UCL"
+ },
+ {
+  "id": 802240712,
+  "name": "Department of Psychology and Human Development",
+  "kind": "yes",
+  "xy": [
+   299.12,
+   116.14
+  ],
+  "street": "Woburn Square",
+  "number": "25",
+  "material": "brick",
+  "roof": "gabled",
+  "levels": 4.0,
+  "h": 17.02,
+  "ground": 23.66,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "UCL"
+ },
+ {
+  "id": 802240714,
+  "name": "Thomas Coram Research Unit",
+  "kind": "yes",
+  "xy": [
+   312.41,
+   116.48
+  ],
+  "street": "Woburn Square",
+  "number": "27",
+  "material": "brick",
+  "roof": "gabled",
+  "levels": 4.0,
+  "h": 16.82,
+  "ground": 23.96,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "UCL"
+ },
+ {
+  "id": 802240716,
+  "name": "Clore Management Centre",
+  "kind": "university",
+  "xy": [
+   318.32,
+   89.77
+  ],
+  "street": "Torrington Square",
+  "number": "",
+  "material": "brick",
+  "roof": "",
+  "levels": 0,
+  "h": 14.91,
+  "ground": 25.51,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "Birkbeck, University of London"
+ },
+ {
+  "id": 807397729,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1034.95,
+   853.15
+  ],
+  "street": "John Street",
+  "number": "37-38",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 18.11,
+  "ground": 21.58,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": ""
+ },
+ {
+  "id": 841298651,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   -853.27,
+   -1134.67
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 1.0,
+  "h": 3.38,
+  "ground": 32.79,
+  "basis": "DSM",
+  "ratio": 0.9,
+  "operator": ""
+ },
+ {
+  "id": 847530492,
+  "name": "Physics Building",
+  "kind": "university",
+  "xy": [
+   -53.19,
+   60.76
+  ],
+  "street": "Gower Street",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 4.0,
+  "h": 21.59,
+  "ground": 23.63,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "UCL"
+ },
+ {
+  "id": 848060317,
+  "name": "South Quad Pop Up Learning Hub",
+  "kind": "yes",
+  "xy": [
+   87.77,
+   -20.39
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 6.97,
+  "ground": 24.81,
+  "basis": "DSM",
+  "ratio": 0.95,
+  "operator": "UCL"
+ },
+ {
+  "id": 849005554,
+  "name": "DMS Watson Building",
+  "kind": "university",
+  "xy": [
+   151.32,
+   -29.3
+  ],
+  "street": "Malet Place",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 16.5,
+  "ground": 24.75,
+  "basis": "DSM",
+  "ratio": 0.98,
+  "operator": "UCL"
+ },
+ {
+  "id": 849005555,
+  "name": "",
+  "kind": "yes",
+  "xy": [
+   71.71,
+   -39.8
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 3.26,
+  "ground": 25.83,
+  "basis": "DSM",
+  "ratio": 0.74,
+  "operator": "UCL"
+ },
+ {
+  "id": 863409196,
+  "name": "Cruciform Building",
+  "kind": "university",
+  "xy": [
+   -2.28,
+   -118.89
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 5.0,
+  "h": 4.46,
+  "ground": 26.6,
+  "basis": "DSM",
+  "ratio": 0.94,
+  "operator": "UCL"
+ },
+ {
+  "id": 868884091,
+  "name": "26 Bedford Way",
+  "kind": "university",
+  "xy": [
+   253.7,
+   227.62
+  ],
+  "street": "Bedford Way",
+  "number": "26",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 22.24,
+  "ground": 24.59,
+  "basis": "DSM",
+  "ratio": 0.99,
+  "operator": "UCL"
+ },
+ {
+  "id": 868884094,
+  "name": "Institute of Advanced Legal Studies",
+  "kind": "university",
+  "xy": [
+   442.16,
+   226.66
+  ],
+  "street": "Russell Square",
+  "number": "17",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 22.81,
+  "ground": 24.18,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "School of Advanced Study, University of London"
+ },
+ {
+  "id": 875290551,
+  "name": "MRC Building",
+  "kind": "university",
+  "xy": [
+   105.86,
+   41.02
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "gabled",
+  "levels": 4.0,
+  "h": 18.4,
+  "ground": 24.56,
+  "basis": "DSM",
+  "ratio": 0.99,
+  "operator": "UCL"
+ },
+ {
+  "id": 875554592,
+  "name": "College Buildings",
+  "kind": "university",
+  "xy": [
+   386.11,
+   115.66
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 18.31,
+  "ground": 24.24,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "SOAS"
+ },
+ {
+  "id": 875554602,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   399.74,
+   105.69
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 5.0,
+  "h": 22.29,
+  "ground": 23.34,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": ""
+ },
+ {
+  "id": 877703027,
+  "name": "The Henry Wellcome Building",
+  "kind": "university",
+  "xy": [
+   326.64,
+   109.94
+  ],
+  "street": "Torrington Square",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 11.49,
+  "ground": 25.57,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "Birkbeck, University of London"
+ },
+ {
+  "id": 1050322259,
+  "name": "1-19 Torrington Place",
+  "kind": "university",
+  "xy": [
+   218.03,
+   -228.05
+  ],
+  "street": "Torrington Place",
+  "number": "1-19",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 9.4,
+  "ground": 26.69,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "UCL"
+ },
+ {
+  "id": 1107194844,
+  "name": "Slade Research Centre",
+  "kind": "university",
+  "xy": [
+   258.11,
+   106.32
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 15.19,
+  "ground": 25.27,
+  "basis": "inferred",
+  "ratio": 0.64,
+  "operator": ""
+ },
+ {
+  "id": 1182135377,
+  "name": "Tate Library",
+  "kind": "university",
+  "xy": [
+   -877.69,
+   -1139.6
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 3.0,
+  "h": 8.86,
+  "ground": 33.69,
+  "basis": "DSM",
+  "ratio": 0.99,
+  "operator": ""
+ },
+ {
+  "id": 1182135382,
+  "name": "Jebb",
+  "kind": "university",
+  "xy": [
+   -892.92,
+   -1132.1
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 3.0,
+  "h": 14.01,
+  "ground": 33.76,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": ""
+ },
+ {
+  "id": 1185513871,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   -586.63,
+   -1105.22
+  ],
+  "street": "Marylebone Road",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 24.92,
+  "ground": 27.08,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": ""
+ },
+ {
+  "id": 1185513872,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   -596.94,
+   -1120.75
+  ],
+  "street": "Marylebone Road",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 14.51,
+  "ground": 27.04,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": ""
+ },
+ {
+  "id": 1185513873,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   -604.3,
+   -1096.66
+  ],
+  "street": "Marylebone Road",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 16.63,
+  "ground": 27.15,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": ""
+ },
+ {
+  "id": 1185513874,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   -615.7,
+   -1094.33
+  ],
+  "street": "Marylebone Road",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 8.92,
+  "ground": 28.22,
+  "basis": "DSM",
+  "ratio": 0.98,
+  "operator": ""
+ },
+ {
+  "id": 1185513875,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   -626.49,
+   -1122.33
+  ],
+  "street": "Marylebone Road",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 9.87,
+  "ground": 28.43,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": ""
+ },
+ {
+  "id": 1335918466,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1566.32,
+   458.75
+  ],
+  "street": "Lincoln's Inn Fields",
+  "number": "35",
+  "material": "brick",
+  "roof": "",
+  "levels": 7.0,
+  "h": 17.61,
+  "ground": 19.69,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "London School of Economics and Political Science (LSE)"
+ },
+ {
+  "id": 1361142036,
+  "name": "31",
+  "kind": "university",
+  "xy": [
+   108.02,
+   234.31
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 17.97,
+  "ground": 22.45,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": ""
+ },
+ {
+  "id": 1361142037,
+  "name": "DPU",
+  "kind": "university",
+  "xy": [
+   129.33,
+   234.89
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 18.65,
+  "ground": 22.58,
+  "basis": "DSM",
+  "ratio": 0.98,
+  "operator": ""
+ },
+ {
+  "id": 1361142039,
+  "name": "Jill Dando Institute",
+  "kind": "university",
+  "xy": [
+   137.27,
+   234.89
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 19.48,
+  "ground": 22.57,
+  "basis": "DSM",
+  "ratio": 0.94,
+  "operator": ""
+ },
+ {
+  "id": 1366204934,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1829.53,
+   139.06
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 14.96,
+  "ground": 14.27,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": ""
+ },
+ {
+  "id": 1366204936,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   1876.35,
+   235.87
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 18.94,
+  "ground": 11.53,
+  "basis": "DSM",
+  "ratio": 0.98,
+  "operator": ""
+ },
+ {
+  "id": 1392117018,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   180.06,
+   -136.28
+  ],
+  "street": "Chenies Mews",
+  "number": "51",
+  "material": "",
+  "roof": "",
+  "levels": 3.0,
+  "h": 8.49,
+  "ground": 25.92,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": ""
+ },
+ {
+  "id": 1527797910,
+  "name": "UCL Ian Baker Hall",
+  "kind": "residential",
+  "xy": [
+   2.81,
+   -366.05
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 18.75,
+  "ground": 27.71,
+  "basis": "DSM",
+  "ratio": 0.97,
+  "operator": ""
+ },
+ {
+  "id": 1527797911,
+  "name": "UCL Ramsay Hall",
+  "kind": "residential",
+  "xy": [
+   18.04,
+   -410.93
+  ],
+  "street": "Maple Street",
+  "number": "20",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 19.28,
+  "ground": 26.86,
+  "basis": "DSM",
+  "ratio": 0.99,
+  "operator": ""
+ },
+ {
+  "id": -1398551,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   483.35,
+   49.96
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 15.19,
+  "ground": 22.12,
+  "basis": "inferred",
+  "ratio": 0.61,
+  "operator": ""
+ },
+ {
+  "id": -3528147,
+  "name": "",
+  "kind": "university",
+  "xy": [
+   -1108.85,
+   759.77
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 12.61,
+  "ground": 19.99,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": ""
+ },
+ {
+  "id": -11948662,
+  "name": "Senate House",
+  "kind": "university",
+  "xy": [
+   529.5,
+   54.35
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 0,
+  "h": 19.99,
+  "ground": 23.34,
+  "basis": "DSM",
+  "ratio": 0.77,
+  "operator": ""
+ },
+ {
+  "id": -20292805,
+  "name": "Astor College",
+  "kind": "dormitory",
+  "xy": [
+   199.73,
+   -459.67
+  ],
+  "street": "",
+  "number": "",
+  "material": "",
+  "roof": "",
+  "levels": 8.0,
+  "h": 25.61,
+  "ground": 26.41,
+  "basis": "DSM",
+  "ratio": 1.0,
+  "operator": "University College London"
+ },
+ {
+  "id": -20292806,
+  "name": "Sainsbury Wellcome Centre for Neural Circuits and Behaviour",
+  "kind": "university",
+  "xy": [
+   162.03,
+   -494.04
+  ],
+  "street": "Howland Street",
+  "number": "25",
+  "material": "",
+  "roof": "",
+  "levels": 5.0,
+  "h": 22.07,
+  "ground": 27.48,
+  "basis": "DSM",
+  "ratio": 0.92,
+  "operator": "University College London"
+ }
+]

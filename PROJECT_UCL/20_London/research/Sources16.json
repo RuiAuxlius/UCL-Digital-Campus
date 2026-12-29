@@ -1,0 +1,3748 @@
+{
+  "schema": 1,
+  "root": "PROJECT_UCL/20_London",
+  "note": "本机文件的尺寸和 SHA-256。公开网页可能更新。仅收录来源与观察记录，不附参考图片或图纸。",
+  "counts": {
+    "files": 141,
+    "distinct_sha256": 139,
+    "primary_by_place": {
+      "015 · 南门与 Malet Place": 9,
+      "016 · Student Centre": 7,
+      "016 · Jeremy Bentham Room": 4,
+      "016 · Bloomsbury Theatre": 4
+    },
+    "formats": {
+      "JPEG": 108,
+      "WebP": 17,
+      "PDF": 7,
+      "PNG": 9
+    },
+    "verified_against_existing_hash": 37,
+    "optical_resections": 7,
+    "circle_inputs": 5
+  },
+  "files": [
+    {
+      "path": "research/south15/gate.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "机位参照",
+      "title": "南门石刻",
+      "url": "https://commons.wikimedia.org/wiki/File:South_Gate,_Univ_Lond_Univ_Coll.jpg",
+      "credit": "Shadowssettle",
+      "use": "石墩、檐口与镂空门扇",
+      "limit": "防护网、路障和五金随年代变化。",
+      "evidence": [
+        "fronts/Registration.js"
+      ],
+      "bytes": 2467036,
+      "sha256": "18b46d7716056b6584678b06605f0c3ac57e3051676f6c2d9c01a6a77f571aae",
+      "format": "JPEG",
+      "size_px": [
+        3456,
+        4608
+      ],
+      "camera": 2520,
+      "crop_normalized": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "comparison_px": [
+        864,
+        1152
+      ],
+      "control_count": 22
+    },
+    {
+      "path": "research/lane15/gate4.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "机位参照",
+      "title": "从西看铁门",
+      "url": "https://commons.wikimedia.org/wiki/File:UCL_Engineering_and_Malet_Place.jpg",
+      "credit": "Shadowssettle",
+      "use": "门柱、车道和工程楼墙角",
+      "limit": "截取远处铁门，与 2522 联合估计。",
+      "evidence": [
+        "fronts/Registration.js"
+      ],
+      "bytes": 4676058,
+      "sha256": "201c614171e061ada6d5fbe168c76267057194d1a5c62f0adc784b4e8f478b04",
+      "format": "JPEG",
+      "size_px": [
+        4608,
+        3456
+      ],
+      "camera": 2521,
+      "crop_normalized": [
+        0.5186631944444444,
+        0.5237268518518519,
+        0.3190104166666667,
+        0.3472222222222222
+      ],
+      "comparison_px": [
+        1470,
+        1200
+      ],
+      "control_count": 20,
+      "asset_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/UCL_Engineering_and_Malet_Place.jpg"
+    },
+    {
+      "path": "research/lane15/gate9.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "机位参照",
+      "title": "从东看铁门",
+      "url": "https://www.ucl.ac.uk/arts-humanities/sites/arts_humanities/files/2025-08/33-35%20Torrington%20Place.jpg",
+      "credit": "UCL",
+      "use": "另一侧的铰轴及灯柱位置",
+      "limit": "仅用街景左下区域，门扇角度会变。",
+      "evidence": [
+        "fronts/Registration.js"
+      ],
+      "bytes": 1977349,
+      "sha256": "40905c3ef50a5f966825429aed4e257e1514cd7fed304f59919126f1a002207e",
+      "format": "JPEG",
+      "size_px": [
+        5705,
+        3999
+      ],
+      "camera": 2522,
+      "crop_normalized": [
+        0.0,
+        0.4926231557889472,
+        0.3908851884312007,
+        0.47261815453863465
+      ],
+      "comparison_px": [
+        2230,
+        1890
+      ],
+      "control_count": 20,
+      "asset_url": "https://www.ucl.ac.uk/arts-humanities/sites/arts_humanities/files/2025-08/33-35%20Torrington%20Place.jpg"
+    },
+    {
+      "path": "research/lane15/laneDetail1.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "机位参照",
+      "title": "医学楼砖拱",
+      "url": "https://londonwithlittles.com/visiting-the-petrie-museum/",
+      "credit": "London with Littles",
+      "use": "砖拱、檐线与展示窗",
+      "limit": "七个轮廓点均参与建模。",
+      "evidence": [
+        "fronts/Registration.js"
+      ],
+      "bytes": 418002,
+      "sha256": "1b50f9cef6470958a4de26a4364fea0d2ef7ca0c2255734ccbb17f3a8169742a",
+      "format": "JPEG",
+      "size_px": [
+        1600,
+        1200
+      ],
+      "camera": 2523,
+      "crop_normalized": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "comparison_px": [
+        1600,
+        1200
+      ],
+      "control_count": 7,
+      "asset_url": "https://londonwithlittles.com/wp-content/uploads/2025/02/London-With-Littles-Petrie-Museum-entrance.jpg"
+    },
+    {
+      "path": "tests/eng_dar59.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "机位参照",
+      "title": "Darwin 主入口",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/darwin-building",
+      "credit": "AccessAble",
+      "use": "主入口的门扇与踏步",
+      "limit": "分辨率低，踏步进深和廊高为估计。",
+      "evidence": [
+        "fronts/Registration.js",
+        "research/darwin15/references.json"
+      ],
+      "bytes": 28020,
+      "sha256": "9d266daabba110d6d07b5394c7c64782c584fd626ef2c95d054173c5696e19a3",
+      "format": "JPEG",
+      "size_px": [
+        200,
+        150
+      ],
+      "camera": 2524,
+      "crop_normalized": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "comparison_px": [
+        200,
+        150
+      ],
+      "control_count": 10,
+      "checked_hashes": [
+        "research/darwin15/references.json"
+      ]
+    },
+    {
+      "path": "research/making15/ML-overveiw_2024-03-27-104121_fkpk.webp",
+      "place": "015 · 南门与 Malet Place",
+      "type": "机位参照",
+      "title": "材料库长梯",
+      "url": "https://www.instituteofmaking.org.uk/materials-library/about",
+      "credit": "Institute of Making",
+      "use": "长梯、矮柜和行车",
+      "limit": "展品、反射和照明由场景设计。",
+      "evidence": [
+        "fronts/Registration.js",
+        "research/making15/room_refs.json"
+      ],
+      "bytes": 44168,
+      "sha256": "048bb03ef24ce8436c99084577144e22d5e8e7d707e21a6ebdcbca2709cb5b5c",
+      "format": "WebP",
+      "size_px": [
+        730,
+        476
+      ],
+      "camera": 2525,
+      "crop_normalized": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "comparison_px": [
+        506,
+        330
+      ],
+      "control_count": 8,
+      "asset_url": "https://cdn.instituteofmaking.org.uk/uploads/_gallery_preview/52964/ML-overveiw_2024-03-27-104121_fkpk.webp?v=1765963124"
+    },
+    {
+      "path": "research/lane15/laneNorth2.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "机位参照",
+      "title": "拱下坡道",
+      "url": "https://soundcloud.com/uclsound/malet-place-archway",
+      "credit": "UCL Sound",
+      "use": "坡道扶手、灯圈与检修盖",
+      "limit": "盖板位置也参考了本图。",
+      "evidence": [
+        "fronts/Registration.js"
+      ],
+      "bytes": 499467,
+      "sha256": "60554e066f9397d5de1a96d5ac311a320fdb33e604a524e81fbeb93693d1f0f4",
+      "format": "JPEG",
+      "size_px": [
+        1080,
+        1080
+      ],
+      "camera": 2526,
+      "crop_normalized": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "comparison_px": [
+        616,
+        616
+      ],
+      "control_count": 10,
+      "asset_url": "https://i1.sndcdn.com/artworks-000035633010-63niyw-t1080x1080.jpg"
+    },
+    {
+      "path": "research/darwin15/base0.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "机位参照",
+      "title": "Darwin 旧门廊",
+      "url": "https://viewer.mapme.com/d1ed4db2-1873-4dfb-b3b1-892a0e0341f4",
+      "credit": "Mapme · UCL",
+      "use": "临街石框、铭刻与门扇",
+      "limit": "徽章和雕塑只取主要形体。",
+      "evidence": [
+        "fronts/Registration.js",
+        "research/darwin15/references.json"
+      ],
+      "bytes": 405466,
+      "sha256": "34fcd19a8c3c3dec98cfc64bfb0010a24b84547ad7edf8d445fe8731d3ea8b16",
+      "format": "JPEG",
+      "size_px": [
+        1280,
+        855
+      ],
+      "camera": 2527,
+      "crop_normalized": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "comparison_px": [
+        640,
+        428
+      ],
+      "control_count": 12,
+      "checked_hashes": [
+        "research/darwin15/references.json"
+      ]
+    },
+    {
+      "path": "research/making15/090324_ucl_bloomsbury_overview_152_cabinet_2_square_2024-03-27-113737_rzhh.webp",
+      "place": "015 · 南门与 Malet Place",
+      "type": "机位参照",
+      "title": "材料柜近景",
+      "url": "https://www.instituteofmaking.org.uk/materials-library/about",
+      "credit": "Institute of Making",
+      "use": "四格展柜和两只手套",
+      "limit": "样本种类与排列未经逐件核实。",
+      "evidence": [
+        "fronts/Registration.js",
+        "research/making15/room_refs.json"
+      ],
+      "bytes": 45176,
+      "sha256": "3811d03213e3c0a245cf3d93a9f55941d6b8ffb484b0171b380d20c7e1b15de7",
+      "format": "WebP",
+      "size_px": [
+        730,
+        476
+      ],
+      "camera": 2528,
+      "crop_normalized": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "comparison_px": [
+        527,
+        344
+      ],
+      "control_count": 13,
+      "asset_url": "https://cdn.instituteofmaking.org.uk/uploads/_gallery_preview/53166/090324_ucl_bloomsbury_overview_152_cabinet_2_square_2024-03-27-113737_rzhh.webp?v=1765963661"
+    },
+    {
+      "path": "research/bartlett_survey.pdf",
+      "place": "015 · 南门与 Malet Place",
+      "type": "专项研究",
+      "title": "University College London · The Bloomsbury Campus",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10220500/1/University-College-London.pdf",
+      "credit": "UCL Press · Survey of London 19",
+      "use": "核对南门、Darwin、Wilkins 及剧场在不同年代的平面和剖面。",
+      "limit": "图 117 为历史平面，图 59 早于新门厅改造。图纸与照片的年份需分开看。",
+      "evidence": [
+        "fronts/south15.md"
+      ],
+      "bytes": 36721698,
+      "sha256": "2beecb6ff73452e790ed18f31238de4a7117f8c0a257e4a60c6576b3111de049",
+      "format": "PDF",
+      "page_count": 482,
+      "media_boxes": [
+        {
+          "size_pt": [
+            702.472,
+            909.402
+          ],
+          "count": 480
+        },
+        {
+          "size_pt": [
+            1368.9,
+            909.402
+          ],
+          "count": 2
+        }
+      ],
+      "rotation_deg": 0,
+      "pages": [
+        109,
+        179,
+        189,
+        190,
+        191,
+        193,
+        271,
+        272
+      ],
+      "figures": {
+        "109": [
+          59
+        ],
+        "179": [
+          112
+        ],
+        "189": [
+          117
+        ],
+        "191": [
+          119
+        ],
+        "271": [
+          168
+        ],
+        "272": [
+          169
+        ]
+      },
+      "related_places": [
+        "016 · Jeremy Bentham Room",
+        "016 · Bloomsbury Theatre"
+      ]
+    },
+    {
+      "path": "research/south15/threshold179.png",
+      "place": "015 · 南门与 Malet Place",
+      "type": "专项研究",
+      "title": "南门与 Anatomy 街墙",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10220500/1/University-College-London.pdf#page=179",
+      "credit": "UCL Press · Survey of London 19",
+      "use": "邻楼开间和南门门心",
+      "limit": "局部工作图，未按像素推算实物尺寸。",
+      "evidence": [
+        "fronts/south15.md"
+      ],
+      "bytes": 1540906,
+      "sha256": "bd2bfcb15526718d35f96271ef9f2e538dc6bbe6bd031a69cdd72c6db24a5931",
+      "format": "PNG",
+      "size_px": [
+        1478,
+        1452
+      ],
+      "parent_pdf": "research/bartlett_survey.pdf",
+      "page": 179,
+      "figure": 112
+    },
+    {
+      "path": "research/south15/gateway189.png",
+      "place": "015 · 南门与 Malet Place",
+      "type": "专项研究",
+      "title": "1924 年平面",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10220500/1/University-College-London.pdf#page=189",
+      "credit": "UCL Press · Survey of London 19",
+      "use": "历史平面中的入口位置",
+      "limit": "局部工作图，未按像素推算实物尺寸。",
+      "evidence": [
+        "fronts/south15.md"
+      ],
+      "bytes": 87416,
+      "sha256": "682126f6703192cbb78a2c3b8e2885c1507e117e29e723e37c100b6d66aa82b4",
+      "format": "PNG",
+      "size_px": [
+        1580,
+        1000
+      ],
+      "parent_pdf": "research/bartlett_survey.pdf",
+      "page": 189,
+      "figure": 117
+    },
+    {
+      "path": "research/south15/panel191.png",
+      "place": "015 · 南门与 Malet Place",
+      "type": "专项研究",
+      "title": "Anatomy Yard 屏风",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10220500/1/University-College-London.pdf#page=191",
+      "credit": "UCL Press · Survey of London 19",
+      "use": "金属板折线、开孔节奏与后方烟囱",
+      "limit": "局部工作图，未按像素推算实物尺寸。",
+      "evidence": [
+        "fronts/south15.md"
+      ],
+      "bytes": 1355063,
+      "sha256": "1e197a60396b3abf95876c2fff6d4fb8b5fd29f2689fe1d74890ef57d36db569",
+      "format": "PNG",
+      "size_px": [
+        1163,
+        1325
+      ],
+      "parent_pdf": "research/bartlett_survey.pdf",
+      "page": 191,
+      "figure": 119
+    },
+    {
+      "path": "research/darwin15/base1.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Darwin 正立面",
+      "url": "https://uclpimedia.com/online/professor-of-genetics-at-ucl-faces-accusations-of-scientific-misconduct",
+      "credit": "Pi Media",
+      "use": "临街立面的窗列与墙面比例",
+      "limit": "门廊进深、构件厚度和纪念牌定位仍有估算。",
+      "evidence": [
+        "research/darwin15/references.json"
+      ],
+      "bytes": 906349,
+      "sha256": "15285e96691e87f9f7ebc16480ed29dcd94a43ffe5d5a115c3962df85ebecbf8",
+      "format": "JPEG",
+      "size_px": [
+        1280,
+        1036
+      ],
+      "checked_hashes": [
+        "research/darwin15/references.json"
+      ]
+    },
+    {
+      "path": "research/darwin15/base2.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Darwin 旧入口门扇",
+      "url": "https://www.ucl.ac.uk/life-sciences/smb/facilities",
+      "credit": "UCL · Life Sciences",
+      "use": "石框、铜色推板与门扇分格",
+      "limit": "门廊进深、构件厚度和纪念牌定位仍有估算。",
+      "evidence": [
+        "research/darwin15/references.json"
+      ],
+      "bytes": 46412,
+      "sha256": "5cde333523f507c69aead64726b3199e9d2fe2f7b43d1ddcfb8925da6c3a30a6",
+      "format": "JPEG",
+      "size_px": [
+        672,
+        450
+      ],
+      "checked_hashes": [
+        "research/darwin15/references.json"
+      ]
+    },
+    {
+      "path": "research/darwin15/base3.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Biological Sciences 门楣",
+      "url": "https://www.ucl.ac.uk/life-sciences/gee/junior-fellowships/postdoctoral-researchers",
+      "credit": "UCL · GEE",
+      "use": "金属铭刻、玻璃反射与门扇上的展板",
+      "limit": "门廊进深、构件厚度和纪念牌定位仍有估算。",
+      "evidence": [
+        "research/darwin15/references.json"
+      ],
+      "bytes": 46506,
+      "sha256": "f014df396214502d12372aaa81e3ec1fcc2676fc9973208510435212e4c21fa4",
+      "format": "JPEG",
+      "size_px": [
+        672,
+        450
+      ],
+      "checked_hashes": [
+        "research/darwin15/references.json"
+      ]
+    },
+    {
+      "path": "research/darwin15/base4.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Darwin 玻璃展柜",
+      "url": "https://www.ucl.ac.uk/about/ucls-bicentenary/faces-ucl",
+      "credit": "UCL · Faces of UCL",
+      "use": "半身像、窗侧标牌与石材分缝",
+      "limit": "门廊进深、构件厚度和纪念牌定位仍有估算。",
+      "evidence": [
+        "research/darwin15/references.json"
+      ],
+      "bytes": 38295,
+      "sha256": "363e8f71fbf7c8f18e8cb697240a60f79fea31696a08d46f17e21a2a9af06a3d",
+      "format": "JPEG",
+      "size_px": [
+        672,
+        450
+      ],
+      "checked_hashes": [
+        "research/darwin15/references.json"
+      ]
+    },
+    {
+      "path": "research/darwin15/base10.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Darwin 蓝牌",
+      "url": "https://www.hmdb.org/m.asp?m=115339",
+      "credit": "Historical Marker Database",
+      "use": "核对纪念牌所在墙段",
+      "limit": "门廊进深、构件厚度和纪念牌定位仍有估算。",
+      "evidence": [
+        "research/darwin15/references.json"
+      ],
+      "bytes": 117033,
+      "sha256": "0d5fbc25c9fc354b6b878ce706aa4d62c1b7ae10b0dae735d252cd1d389f1f0d",
+      "format": "JPEG",
+      "size_px": [
+        1000,
+        750
+      ],
+      "checked_hashes": [
+        "research/darwin15/references.json"
+      ]
+    },
+    {
+      "path": "tests/eng_dar60.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Darwin 到达路线",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/darwin-building",
+      "credit": "AccessAble",
+      "use": "辨认主入口及内部通行构件",
+      "limit": "通行照片只显示局部，楼梯和连廊依模型衔接。",
+      "evidence": [
+        "research/darwin15/references.json"
+      ],
+      "bytes": 27580,
+      "sha256": "09320a189ecc93dfb68e01082a66a803cef4f42c9739f517c5b8656300221c6a",
+      "format": "JPEG",
+      "size_px": [
+        200,
+        150
+      ],
+      "checked_hashes": [
+        "research/darwin15/references.json"
+      ]
+    },
+    {
+      "path": "tests/eng_dar61.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Darwin 到达路线",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/darwin-building",
+      "credit": "AccessAble",
+      "use": "辨认主入口及内部通行构件",
+      "limit": "通行照片只显示局部，楼梯和连廊依模型衔接。",
+      "evidence": [
+        "research/darwin15/references.json"
+      ],
+      "bytes": 25647,
+      "sha256": "a152eed74fa63e643ee4f8481bf0a31de9017bfa06170f9878c1607a4147cdec",
+      "format": "JPEG",
+      "size_px": [
+        200,
+        150
+      ],
+      "checked_hashes": [
+        "research/darwin15/references.json"
+      ]
+    },
+    {
+      "path": "tests/eng_dar63.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Darwin 到达路线",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/darwin-building",
+      "credit": "AccessAble",
+      "use": "辨认主入口及内部通行构件",
+      "limit": "通行照片只显示局部，楼梯和连廊依模型衔接。",
+      "evidence": [
+        "research/darwin15/references.json"
+      ],
+      "bytes": 27223,
+      "sha256": "62d84b78424c233928a4cef550abd22dea05eb6da615430d48061c2ea9bd211a",
+      "format": "JPEG",
+      "size_px": [
+        200,
+        150
+      ],
+      "checked_hashes": [
+        "research/darwin15/references.json"
+      ]
+    },
+    {
+      "path": "tests/eng_dar64.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Darwin 到达路线",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/darwin-building",
+      "credit": "AccessAble",
+      "use": "辨认主入口及内部通行构件",
+      "limit": "通行照片只显示局部，楼梯和连廊依模型衔接。",
+      "evidence": [
+        "research/darwin15/references.json"
+      ],
+      "bytes": 25042,
+      "sha256": "872f0379f6c1c007313718bdee70081075734bc96ebd3f75bb28dbb283d631f8",
+      "format": "JPEG",
+      "size_px": [
+        200,
+        150
+      ],
+      "checked_hashes": [
+        "research/darwin15/references.json"
+      ]
+    },
+    {
+      "path": "tests/eng_dar75.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Darwin 到达路线",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/darwin-building",
+      "credit": "AccessAble",
+      "use": "辨认主入口及内部通行构件",
+      "limit": "通行照片只显示局部，楼梯和连廊依模型衔接。",
+      "evidence": [
+        "research/darwin15/references.json"
+      ],
+      "bytes": 26001,
+      "sha256": "281ace781b5e5216bfbcd4b992cb427f519d84c29111439787b7e144a58c0ff3",
+      "format": "JPEG",
+      "size_px": [
+        200,
+        150
+      ],
+      "checked_hashes": [
+        "research/darwin15/references.json"
+      ]
+    },
+    {
+      "path": "tests/eng_dar76.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Darwin 到达路线",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/darwin-building",
+      "credit": "AccessAble",
+      "use": "辨认主入口及内部通行构件",
+      "limit": "通行照片只显示局部，楼梯和连廊依模型衔接。",
+      "evidence": [
+        "research/darwin15/references.json"
+      ],
+      "bytes": 26192,
+      "sha256": "88c852f933899705bb4e4c0e7cd53adedfd7c25d6555c37ad37699ea0cdd9d76",
+      "format": "JPEG",
+      "size_px": [
+        200,
+        150
+      ],
+      "checked_hashes": [
+        "research/darwin15/references.json"
+      ]
+    },
+    {
+      "path": "tests/eng_dar77.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Darwin 到达路线",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/darwin-building",
+      "credit": "AccessAble",
+      "use": "辨认主入口及内部通行构件",
+      "limit": "通行照片只显示局部，楼梯和连廊依模型衔接。",
+      "evidence": [
+        "research/darwin15/references.json"
+      ],
+      "bytes": 26585,
+      "sha256": "5e0111f8b4e052b608b4f51b10ff0cd87106f1a717a4b367a374122731ff2609",
+      "format": "JPEG",
+      "size_px": [
+        200,
+        150
+      ],
+      "checked_hashes": [
+        "research/darwin15/references.json"
+      ]
+    },
+    {
+      "path": "tests/eng_dar78.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Darwin 到达路线",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/darwin-building",
+      "credit": "AccessAble",
+      "use": "辨认主入口及内部通行构件",
+      "limit": "通行照片只显示局部，楼梯和连廊依模型衔接。",
+      "evidence": [
+        "research/darwin15/references.json"
+      ],
+      "bytes": 26292,
+      "sha256": "c50e0bf2e3dd2e42db3a63a47eccee222e7e7027eaf18f75922c04988098c1de",
+      "format": "JPEG",
+      "size_px": [
+        200,
+        150
+      ],
+      "checked_hashes": [
+        "research/darwin15/references.json"
+      ]
+    },
+    {
+      "path": "research/lane15/lane47.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Malet Place 步行路线",
+      "url": "https://www.accessable.co.uk/ucl/ucl/access-guides/route-2-quad-to-malet-place",
+      "credit": "AccessAble",
+      "use": "入口、门柱和步行边界",
+      "limit": "局部视图不能确定完整平面和当前通行条件。",
+      "evidence": [
+        "research/lane15/route.json"
+      ],
+      "bytes": 32662,
+      "sha256": "8347259a65fa5d72687ae67e6849883896dde9d02434353813a1fdd42f63976a",
+      "format": "JPEG",
+      "size_px": [
+        200,
+        150
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/e828a130-fd5b-8f47-8149-ed5a9523dca5"
+    },
+    {
+      "path": "research/lane15/lane48.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Malet Place 步行路线",
+      "url": "https://www.accessable.co.uk/ucl/ucl/access-guides/route-2-quad-to-malet-place",
+      "credit": "AccessAble",
+      "use": "入口、门柱和步行边界",
+      "limit": "局部视图不能确定完整平面和当前通行条件。",
+      "evidence": [
+        "research/lane15/route.json"
+      ],
+      "bytes": 32327,
+      "sha256": "bceb0408d0852fb5f3859fb4004425b4aafbfab5423e25af6d9b4f6a124ae436",
+      "format": "JPEG",
+      "size_px": [
+        200,
+        150
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/2ee54717-2ad8-ed4d-ad67-d72049fc322d"
+    },
+    {
+      "path": "research/lane15/lane49.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Malet Place 步行路线",
+      "url": "https://www.accessable.co.uk/ucl/ucl/access-guides/route-2-quad-to-malet-place",
+      "credit": "AccessAble",
+      "use": "入口、门柱和步行边界",
+      "limit": "局部视图不能确定完整平面和当前通行条件。",
+      "evidence": [
+        "research/lane15/route.json"
+      ],
+      "bytes": 30345,
+      "sha256": "e5e8f75a74e63f5432e1d13f96d2eae9290f4bb8eb54a91385ef7700f1d5c1e3",
+      "format": "JPEG",
+      "size_px": [
+        200,
+        150
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/4b280324-2b2f-1641-8bb3-3def0127f67e"
+    },
+    {
+      "path": "research/lane15/lane50.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Malet Place 步行路线",
+      "url": "https://www.accessable.co.uk/ucl/ucl/access-guides/route-2-quad-to-malet-place",
+      "credit": "AccessAble",
+      "use": "入口、门柱和步行边界",
+      "limit": "局部视图不能确定完整平面和当前通行条件。",
+      "evidence": [
+        "research/lane15/route.json"
+      ],
+      "bytes": 33083,
+      "sha256": "703db4ed4297278e8ecc365c4cc0a439db0d19044ffc24f37133bd75c1cb44aa",
+      "format": "JPEG",
+      "size_px": [
+        200,
+        150
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/c83c01ba-5f14-d842-8f47-be8e58b69463"
+    },
+    {
+      "path": "research/lane15/lane51.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Malet Place 步行路线",
+      "url": "https://www.accessable.co.uk/ucl/ucl/access-guides/route-2-quad-to-malet-place",
+      "credit": "AccessAble",
+      "use": "入口、门柱和步行边界",
+      "limit": "局部视图不能确定完整平面和当前通行条件。",
+      "evidence": [
+        "research/lane15/route.json"
+      ],
+      "bytes": 30911,
+      "sha256": "c883bd7e1fb19d26bd2e2ed66492c0ce3a16c6550dd55be9d28698ad7cd46179",
+      "format": "JPEG",
+      "size_px": [
+        200,
+        150
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/a2e286a0-e600-6047-98ac-10b53e290303"
+    },
+    {
+      "path": "research/lane15/lane52.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Malet Place 步行路线",
+      "url": "https://www.accessable.co.uk/ucl/ucl/access-guides/route-2-quad-to-malet-place",
+      "credit": "AccessAble",
+      "use": "入口、门柱和步行边界",
+      "limit": "局部视图不能确定完整平面和当前通行条件。",
+      "evidence": [
+        "research/lane15/route.json"
+      ],
+      "bytes": 51603,
+      "sha256": "18bfee85c2ad788fb5833e4af1efe72eedbd1b0bbe1cd6e5fe5bbc6818e20468",
+      "format": "JPEG",
+      "size_px": [
+        200,
+        150
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/85fb1390-4749-064b-8299-bcb0e287ccf3"
+    },
+    {
+      "path": "research/lane15/lane53.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Malet Place 步行路线",
+      "url": "https://www.accessable.co.uk/ucl/ucl/access-guides/route-2-quad-to-malet-place",
+      "credit": "AccessAble",
+      "use": "入口、门柱和步行边界",
+      "limit": "局部视图不能确定完整平面和当前通行条件。",
+      "evidence": [
+        "research/lane15/route.json"
+      ],
+      "bytes": 75461,
+      "sha256": "eaa93b198e4985353b70df04af4606f108c27958e3f4231482f8a2fe75f7da00",
+      "format": "JPEG",
+      "size_px": [
+        200,
+        150
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/7ff2491c-ec9b-144d-a941-a4f9e2b5b975"
+    },
+    {
+      "path": "research/lane15/lane54.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Malet Place 步行路线",
+      "url": "https://www.accessable.co.uk/ucl/ucl/access-guides/route-2-quad-to-malet-place",
+      "credit": "AccessAble",
+      "use": "入口、门柱和步行边界",
+      "limit": "局部视图不能确定完整平面和当前通行条件。",
+      "evidence": [
+        "research/lane15/route.json"
+      ],
+      "bytes": 74144,
+      "sha256": "6b910e3275dcc31be118b45f865131a9206644d642c06f0930225530ee0682ce",
+      "format": "JPEG",
+      "size_px": [
+        200,
+        150
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/e8481023-4829-2049-83e9-6f0abc65dc57"
+    },
+    {
+      "path": "research/lane15/lane55.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Malet Place 步行路线",
+      "url": "https://www.accessable.co.uk/ucl/ucl/access-guides/route-2-quad-to-malet-place",
+      "credit": "AccessAble",
+      "use": "入口、门柱和步行边界",
+      "limit": "局部视图不能确定完整平面和当前通行条件。",
+      "evidence": [
+        "research/lane15/route.json"
+      ],
+      "bytes": 28338,
+      "sha256": "75f8b876b5e8f4de0337949f81b3e07d3dca221d289c53e3b2df6e00f4393622",
+      "format": "JPEG",
+      "size_px": [
+        200,
+        150
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/b2c50c74-2be8-d24f-92e3-d88f2ccc4559"
+    },
+    {
+      "path": "research/lane15/lane56.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Malet Place 步行路线",
+      "url": "https://www.accessable.co.uk/ucl/ucl/access-guides/route-2-quad-to-malet-place",
+      "credit": "AccessAble",
+      "use": "入口、门柱和步行边界",
+      "limit": "局部视图不能确定完整平面和当前通行条件。",
+      "evidence": [
+        "research/lane15/route.json"
+      ],
+      "bytes": 31368,
+      "sha256": "5831d3da631580fc9a49a296e5549ebfeb1b72de2e782e9249761e3688e3c7d7",
+      "format": "JPEG",
+      "size_px": [
+        200,
+        150
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/b60069b6-d816-7e4a-817d-40268fc2b282"
+    },
+    {
+      "path": "research/lane15/efb17.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Engineering Front Building",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/engineering-front-building",
+      "credit": "AccessAble",
+      "use": "工程楼临街入口",
+      "limit": "局部视图不能确定完整平面和当前通行条件。",
+      "evidence": [
+        "research/lane15/entrances.json"
+      ],
+      "bytes": 85007,
+      "sha256": "f235b1bc2170d3872c1f3966c3ba0cb4bfd06becf2331b2fb2c61cde9bce7353",
+      "format": "JPEG",
+      "size_px": [
+        200,
+        150
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/venueimages/bde22bf4-7427-894a-9ef1-e041a22c69d2"
+    },
+    {
+      "path": "research/lane15/efb18.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Engineering Front Building",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/engineering-front-building",
+      "credit": "AccessAble",
+      "use": "工程楼临街入口",
+      "limit": "局部视图不能确定完整平面和当前通行条件。",
+      "evidence": [
+        "research/lane15/entrances.json"
+      ],
+      "bytes": 85657,
+      "sha256": "ffe4ac1e44127cfcd7053e2bd324484d098ee0f8daa957d07a871e8691011655",
+      "format": "JPEG",
+      "size_px": [
+        200,
+        150
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/venueimages/fec84724-d42a-7e4f-b4dc-fa8d0d0e6e2a"
+    },
+    {
+      "path": "research/lane15/efb60.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Engineering Front Building",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/engineering-front-building",
+      "credit": "AccessAble",
+      "use": "工程楼临街入口",
+      "limit": "局部视图不能确定完整平面和当前通行条件。",
+      "evidence": [
+        "research/lane15/entrances.json"
+      ],
+      "bytes": 21485,
+      "sha256": "efb763959163849cd318a7ea7a3764242ee0eb099c211740f1def1c716457bba",
+      "format": "JPEG",
+      "size_px": [
+        200,
+        150
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/0b0071ae-480e-9148-ac76-588f76a25afe"
+    },
+    {
+      "path": "research/lane15/efb63.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Engineering Front Building",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/engineering-front-building",
+      "credit": "AccessAble",
+      "use": "工程楼临街入口",
+      "limit": "局部视图不能确定完整平面和当前通行条件。",
+      "evidence": [
+        "research/lane15/entrances.json"
+      ],
+      "bytes": 66678,
+      "sha256": "94f68ece7ab1caa63751d95a21c4209ad63206dfb2b813b18174de2ad369d569",
+      "format": "JPEG",
+      "size_px": [
+        200,
+        150
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/dac6e008-03aa-454f-8b80-f44f8571f29a"
+    },
+    {
+      "path": "research/lane15/efb64.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Engineering Front Building",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/engineering-front-building",
+      "credit": "AccessAble",
+      "use": "工程楼临街入口",
+      "limit": "局部视图不能确定完整平面和当前通行条件。",
+      "evidence": [
+        "research/lane15/entrances.json"
+      ],
+      "bytes": 53628,
+      "sha256": "289a853a8773ea800449a6ba5f7b5e67c36f640842c1febccf25bb6637a4313b",
+      "format": "JPEG",
+      "size_px": [
+        200,
+        150
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/f82c13eb-2de5-7147-9309-5842a562a6af"
+    },
+    {
+      "path": "research/lane15/efb65.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Engineering Front Building",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/engineering-front-building",
+      "credit": "AccessAble",
+      "use": "工程楼临街入口",
+      "limit": "局部视图不能确定完整平面和当前通行条件。",
+      "evidence": [
+        "research/lane15/entrances.json"
+      ],
+      "bytes": 50974,
+      "sha256": "31b4edc21b2f8ed4e12fbc7eb32c3ff86e15cea30f283ea19f5eae6b32196fe2",
+      "format": "JPEG",
+      "size_px": [
+        200,
+        150
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/f7ec2027-faa5-4148-a093-93bb123f226d"
+    },
+    {
+      "path": "research/lane15/efb67.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Engineering Front Building",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/engineering-front-building",
+      "credit": "AccessAble",
+      "use": "工程楼临街入口",
+      "limit": "局部视图不能确定完整平面和当前通行条件。",
+      "evidence": [
+        "research/lane15/entrances.json"
+      ],
+      "bytes": 51258,
+      "sha256": "6d5ceef952cc3883347e5ef33d3fa5886a4c57d5e7720be726726ba2c6c17999",
+      "format": "JPEG",
+      "size_px": [
+        200,
+        150
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/8fa7909b-b895-db41-8967-05680aa1496c"
+    },
+    {
+      "path": "research/lane15/efb68.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Engineering Front Building",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/engineering-front-building",
+      "credit": "AccessAble",
+      "use": "工程楼临街入口",
+      "limit": "局部视图不能确定完整平面和当前通行条件。",
+      "evidence": [
+        "research/lane15/entrances.json"
+      ],
+      "bytes": 49307,
+      "sha256": "9c7a548a80199e9034be36a1c8b1347e0129e9f84f0798ca15019296ff30a9f9",
+      "format": "JPEG",
+      "size_px": [
+        200,
+        150
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/d0b7ccb0-001f-564d-8eed-be7af9078ce4"
+    },
+    {
+      "path": "research/lane15/pet17.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Petrie Museum",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/petrie-museum-of-egyptian-archaeology",
+      "credit": "AccessAble",
+      "use": "博物馆入口与前院",
+      "limit": "局部视图不能确定完整平面和当前通行条件。",
+      "evidence": [
+        "research/lane15/entrances.json"
+      ],
+      "bytes": 32455,
+      "sha256": "ba046cf1ca860ebfa69a4e98b74f35411c584f14d62671f2210a941bb609ce92",
+      "format": "JPEG",
+      "size_px": [
+        200,
+        150
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/venueimages/1b326be0-1573-e54b-9ab6-6150d1b78d12"
+    },
+    {
+      "path": "research/lane15/pet26.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Petrie Museum",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/petrie-museum-of-egyptian-archaeology",
+      "credit": "AccessAble",
+      "use": "博物馆入口与前院",
+      "limit": "局部视图不能确定完整平面和当前通行条件。",
+      "evidence": [
+        "research/lane15/entrances.json"
+      ],
+      "bytes": 26795,
+      "sha256": "dcec8905531732e87d5b5471a80bfc2561a3d7a11d10f7a79535efe5c48feadb",
+      "format": "JPEG",
+      "size_px": [
+        200,
+        150
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/118df248-f895-4347-b21f-8f252e9b8b45"
+    },
+    {
+      "path": "research/lane15/pet27.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Petrie Museum",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/petrie-museum-of-egyptian-archaeology",
+      "credit": "AccessAble",
+      "use": "博物馆入口与前院",
+      "limit": "局部视图不能确定完整平面和当前通行条件。",
+      "evidence": [
+        "research/lane15/entrances.json"
+      ],
+      "bytes": 31990,
+      "sha256": "c5e2e9ecaaa22df99abb5dbbf49db8a82f89cab4e095f6b0f25254fa2d4e998f",
+      "format": "JPEG",
+      "size_px": [
+        200,
+        150
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/3a5e2b5e-e35a-1747-9e1a-453eea7e2068"
+    },
+    {
+      "path": "research/lane15/pet28.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Petrie Museum",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/petrie-museum-of-egyptian-archaeology",
+      "credit": "AccessAble",
+      "use": "博物馆入口与前院",
+      "limit": "局部视图不能确定完整平面和当前通行条件。",
+      "evidence": [
+        "research/lane15/entrances.json"
+      ],
+      "bytes": 30405,
+      "sha256": "ff1d614a3ad724ac4d85197d7f8fbb6329cd09c23228537c8197a57f275b2242",
+      "format": "JPEG",
+      "size_px": [
+        200,
+        150
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/947f4fcf-e530-ec48-a8db-f9d66e19d14d"
+    },
+    {
+      "path": "research/lane15/pet29.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Petrie Museum",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/petrie-museum-of-egyptian-archaeology",
+      "credit": "AccessAble",
+      "use": "博物馆入口与前院",
+      "limit": "局部视图不能确定完整平面和当前通行条件。",
+      "evidence": [
+        "research/lane15/entrances.json"
+      ],
+      "bytes": 28067,
+      "sha256": "6efb82ce11de66d6aac75d4685b1674b99f10b57cc3b8de1a8fe4bec226e1a99",
+      "format": "JPEG",
+      "size_px": [
+        200,
+        150
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/e0772fe4-a8b7-874f-8123-d077fce8b79d"
+    },
+    {
+      "path": "research/lane15/pet30.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Petrie Museum",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/petrie-museum-of-egyptian-archaeology",
+      "credit": "AccessAble",
+      "use": "博物馆入口与前院",
+      "limit": "局部视图不能确定完整平面和当前通行条件。",
+      "evidence": [
+        "research/lane15/entrances.json"
+      ],
+      "bytes": 27771,
+      "sha256": "280edd88a196133c5144c85d0b1a9687c9fffece2988ee9f37512a36287e40e1",
+      "format": "JPEG",
+      "size_px": [
+        200,
+        150
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/05e6f1fa-d863-3141-9a03-5dd96f378171"
+    },
+    {
+      "path": "research/lane15/pet31.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Petrie Museum",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/petrie-museum-of-egyptian-archaeology",
+      "credit": "AccessAble",
+      "use": "博物馆入口与前院",
+      "limit": "局部视图不能确定完整平面和当前通行条件。",
+      "evidence": [
+        "research/lane15/entrances.json"
+      ],
+      "bytes": 25461,
+      "sha256": "12e0cb6f62051cdfdcd3de4efd55e96b6e5ba6a496b07fb316efa243b94d8cfa",
+      "format": "JPEG",
+      "size_px": [
+        200,
+        150
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/fb9d1dcd-f0c0-8349-a52e-8042f9ef5b22"
+    },
+    {
+      "path": "research/lane15/pet32.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Petrie Museum",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/petrie-museum-of-egyptian-archaeology",
+      "credit": "AccessAble",
+      "use": "博物馆入口与前院",
+      "limit": "局部视图不能确定完整平面和当前通行条件。",
+      "evidence": [
+        "research/lane15/entrances.json"
+      ],
+      "bytes": 24043,
+      "sha256": "1a59df3ac9793e9f630a40c83536baf17c4d79538202a723615d82f0dc1476cc",
+      "format": "JPEG",
+      "size_px": [
+        200,
+        150
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/26ade542-af84-e445-ba43-8b5647612c77"
+    },
+    {
+      "path": "research/lane15/pet33.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Petrie Museum",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/petrie-museum-of-egyptian-archaeology",
+      "credit": "AccessAble",
+      "use": "博物馆入口与前院",
+      "limit": "局部视图不能确定完整平面和当前通行条件。",
+      "evidence": [
+        "research/lane15/entrances.json"
+      ],
+      "bytes": 25988,
+      "sha256": "e836347befcbee46cc58c0969c16bbf11bed2354116c4d448789a909aec50abe",
+      "format": "JPEG",
+      "size_px": [
+        200,
+        150
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/56363b0b-6d24-6841-939e-6f72dfc45c8c"
+    },
+    {
+      "path": "research/lane15/dms16.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "DMS Watson",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/dms-watson-science-library",
+      "credit": "AccessAble",
+      "use": "科学图书馆入口",
+      "limit": "局部视图不能确定完整平面和当前通行条件。",
+      "evidence": [
+        "research/lane15/entrances.json"
+      ],
+      "bytes": 29016,
+      "sha256": "548f89da4492a9a5370295658112162353c483814a626ca5d85723bfdbbc301b",
+      "format": "JPEG",
+      "size_px": [
+        200,
+        150
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/venueimages/a283d20e-e419-c248-ab64-8e44b165db79"
+    },
+    {
+      "path": "research/lane15/dms17.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "DMS Watson",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/dms-watson-science-library",
+      "credit": "AccessAble",
+      "use": "科学图书馆入口",
+      "limit": "局部视图不能确定完整平面和当前通行条件。",
+      "evidence": [
+        "research/lane15/entrances.json"
+      ],
+      "bytes": 29913,
+      "sha256": "bc5913e33a1e4e4958219b8af55104d830dee8d92c254ecd0be44dc56ec2aaca",
+      "format": "JPEG",
+      "size_px": [
+        200,
+        150
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/venueimages/288ae716-6f1c-cf43-9bbf-04ed108912c2"
+    },
+    {
+      "path": "research/lane15/dms58.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "DMS Watson",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/dms-watson-science-library",
+      "credit": "AccessAble",
+      "use": "科学图书馆入口",
+      "limit": "局部视图不能确定完整平面和当前通行条件。",
+      "evidence": [
+        "research/lane15/entrances.json"
+      ],
+      "bytes": 26795,
+      "sha256": "dcec8905531732e87d5b5471a80bfc2561a3d7a11d10f7a79535efe5c48feadb",
+      "format": "JPEG",
+      "size_px": [
+        200,
+        150
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/118df248-f895-4347-b21f-8f252e9b8b45"
+    },
+    {
+      "path": "research/lane15/dms59.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "DMS Watson",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/dms-watson-science-library",
+      "credit": "AccessAble",
+      "use": "科学图书馆入口",
+      "limit": "局部视图不能确定完整平面和当前通行条件。",
+      "evidence": [
+        "research/lane15/entrances.json"
+      ],
+      "bytes": 26922,
+      "sha256": "642779ab42f683b502997a2b830d51dd44be1a9f456d439f1c5ad7ffa75b9844",
+      "format": "JPEG",
+      "size_px": [
+        200,
+        150
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/2fee8435-7c91-4743-849a-d25df3072d77"
+    },
+    {
+      "path": "research/lane15/dms60.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "DMS Watson",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/dms-watson-science-library",
+      "credit": "AccessAble",
+      "use": "科学图书馆入口",
+      "limit": "局部视图不能确定完整平面和当前通行条件。",
+      "evidence": [
+        "research/lane15/entrances.json"
+      ],
+      "bytes": 73659,
+      "sha256": "db8eb8b5a5a9856331613333fac96af1298c097c6494a2e73c6b1c314a12ed28",
+      "format": "JPEG",
+      "size_px": [
+        200,
+        150
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/4ff58ab3-ef46-784c-9ff0-3874d8726a5a"
+    },
+    {
+      "path": "research/lane15/dms61.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "DMS Watson",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/dms-watson-science-library",
+      "credit": "AccessAble",
+      "use": "科学图书馆入口",
+      "limit": "局部视图不能确定完整平面和当前通行条件。",
+      "evidence": [
+        "research/lane15/entrances.json"
+      ],
+      "bytes": 73299,
+      "sha256": "34d6f38da13004d4ee5db023c19b183f4b719ddd54d16ea469df84b774a0f7a5",
+      "format": "JPEG",
+      "size_px": [
+        200,
+        150
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/6223d8e8-3b31-1244-bd19-8fba8bca8bfb"
+    },
+    {
+      "path": "research/lane15/dms62.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "DMS Watson",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/dms-watson-science-library",
+      "credit": "AccessAble",
+      "use": "科学图书馆入口",
+      "limit": "局部视图不能确定完整平面和当前通行条件。",
+      "evidence": [
+        "research/lane15/entrances.json"
+      ],
+      "bytes": 74444,
+      "sha256": "7838a7350a3e08fd883a1782dd8bb0d4b16de8e53a97f4fab909811f702901fe",
+      "format": "JPEG",
+      "size_px": [
+        200,
+        150
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/70c4f6bf-3bae-544c-95da-fe1685b4dead"
+    },
+    {
+      "path": "research/making15/a17.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Malet Place Engineering 楼宇指南",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/malet-place-engineering-building",
+      "credit": "AccessAble",
+      "use": "坡道、扶手及闸机",
+      "limit": "楼梯与连廊的完整关系由模型补齐。",
+      "evidence": [
+        "research/making15/geometry_sources.json"
+      ],
+      "bytes": 1931166,
+      "sha256": "2943c1b84e2265454a0a79ce79f5e972e0f6455044dfb86be2690d44e166b835",
+      "format": "PNG",
+      "size_px": [
+        1195,
+        900
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/venueimages/a2847eb3-21a6-d242-b7f4-0f908cc82bde"
+    },
+    {
+      "path": "research/making15/a18.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Malet Place Engineering 楼宇指南",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/malet-place-engineering-building",
+      "credit": "AccessAble",
+      "use": "坡道、扶手及闸机",
+      "limit": "楼梯与连廊的完整关系由模型补齐。",
+      "evidence": [
+        "research/making15/geometry_sources.json"
+      ],
+      "bytes": 1738044,
+      "sha256": "fc86df6bed8a870ea7a11b4231b3e045782e8c68e46c050c2d196e808db2a06b",
+      "format": "PNG",
+      "size_px": [
+        1195,
+        900
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/venueimages/713b0d4b-8c20-0841-ac66-f5736f8dcf81"
+    },
+    {
+      "path": "research/making15/a64.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Malet Place Engineering 楼宇指南",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/malet-place-engineering-building",
+      "credit": "AccessAble",
+      "use": "坡道、扶手及闸机",
+      "limit": "楼梯与连廊的完整关系由模型补齐。",
+      "evidence": [
+        "research/making15/geometry_sources.json"
+      ],
+      "bytes": 255233,
+      "sha256": "6b07400c4b2504af5949fcf95bdbf88a0fed47d9e59cfcbf07b192a1f516f45d",
+      "format": "JPEG",
+      "size_px": [
+        1195,
+        900
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/21e98cdb-b233-b54d-b0d0-1732a403c2e3"
+    },
+    {
+      "path": "research/making15/a65.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Malet Place Engineering 楼宇指南",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/malet-place-engineering-building",
+      "credit": "AccessAble",
+      "use": "坡道、扶手及闸机",
+      "limit": "楼梯与连廊的完整关系由模型补齐。",
+      "evidence": [
+        "research/making15/geometry_sources.json"
+      ],
+      "bytes": 287610,
+      "sha256": "74649d1dc5103767f3d0f309a525c0ece0825c72d2e7ef93a1d0d247d5330533",
+      "format": "JPEG",
+      "size_px": [
+        1195,
+        900
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/a2e7ace0-189b-244f-b8b7-0d78051a5a93"
+    },
+    {
+      "path": "research/making15/a66.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Malet Place Engineering 楼宇指南",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/malet-place-engineering-building",
+      "credit": "AccessAble",
+      "use": "坡道、扶手及闸机",
+      "limit": "楼梯与连廊的完整关系由模型补齐。",
+      "evidence": [
+        "research/making15/geometry_sources.json"
+      ],
+      "bytes": 267715,
+      "sha256": "95b1a7177bcf8a9366a62d9d1d35adf00b44e3e2c54175e92c4dec99c52cfd35",
+      "format": "JPEG",
+      "size_px": [
+        1195,
+        900
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/c7a724aa-5e35-5642-aed6-257c08582d61"
+    },
+    {
+      "path": "research/making15/a69.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Malet Place Engineering 楼宇指南",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/malet-place-engineering-building",
+      "credit": "AccessAble",
+      "use": "坡道、扶手及闸机",
+      "limit": "楼梯与连廊的完整关系由模型补齐。",
+      "evidence": [
+        "research/making15/geometry_sources.json"
+      ],
+      "bytes": 277241,
+      "sha256": "ea8263dc5d7bdfdc1d99abbf44585ec71078f0a5c1764c35c5b05ef713adcd5d",
+      "format": "JPEG",
+      "size_px": [
+        1195,
+        900
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/c94c397b-cf78-6243-94f2-9157e25e1c7c"
+    },
+    {
+      "path": "research/making15/a71.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Malet Place Engineering 楼宇指南",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/malet-place-engineering-building",
+      "credit": "AccessAble",
+      "use": "坡道、扶手及闸机",
+      "limit": "楼梯与连廊的完整关系由模型补齐。",
+      "evidence": [
+        "research/making15/geometry_sources.json"
+      ],
+      "bytes": 225290,
+      "sha256": "db9582e33e42756a0a62a40ad408ab913c5c09a623530e5fd49e4f3c87d4ea2d",
+      "format": "JPEG",
+      "size_px": [
+        1195,
+        900
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/4e0b2855-9ebc-cc4c-b097-597631437f5d"
+    },
+    {
+      "path": "research/making15/a73.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Malet Place Engineering 楼宇指南",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/malet-place-engineering-building",
+      "credit": "AccessAble",
+      "use": "坡道、扶手及闸机",
+      "limit": "楼梯与连廊的完整关系由模型补齐。",
+      "evidence": [
+        "research/making15/geometry_sources.json"
+      ],
+      "bytes": 460923,
+      "sha256": "c3814804fb28afa3525a0ae303bb00e76c34899b50898b3f5d76f184dbe22329",
+      "format": "JPEG",
+      "size_px": [
+        1195,
+        900
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/0586847f-82d8-a144-b117-8a435502040d"
+    },
+    {
+      "path": "research/making15/a74.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Malet Place Engineering 楼宇指南",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/malet-place-engineering-building",
+      "credit": "AccessAble",
+      "use": "坡道、扶手及闸机",
+      "limit": "楼梯与连廊的完整关系由模型补齐。",
+      "evidence": [
+        "research/making15/geometry_sources.json"
+      ],
+      "bytes": 465968,
+      "sha256": "8d877079a0c32a4c16c56f2cc591516de1664517f5a03ba339f3cc77b3fbf8d6",
+      "format": "JPEG",
+      "size_px": [
+        1195,
+        900
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/29d98a56-3682-fd44-8b7c-c2ffb4648b57"
+    },
+    {
+      "path": "research/making15/a75.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Malet Place Engineering 楼宇指南",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/malet-place-engineering-building",
+      "credit": "AccessAble",
+      "use": "坡道、扶手及闸机",
+      "limit": "楼梯与连廊的完整关系由模型补齐。",
+      "evidence": [
+        "research/making15/geometry_sources.json"
+      ],
+      "bytes": 397841,
+      "sha256": "34fc986c3754cb3cf624e262d640ffa1e185615306644bdc57623ef9b889bf11",
+      "format": "JPEG",
+      "size_px": [
+        1195,
+        900
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/26584804-ba67-de42-a69e-06bfc0f3700f"
+    },
+    {
+      "path": "research/making15/a76.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Malet Place Engineering 楼宇指南",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/malet-place-engineering-building",
+      "credit": "AccessAble",
+      "use": "坡道、扶手及闸机",
+      "limit": "楼梯与连廊的完整关系由模型补齐。",
+      "evidence": [
+        "research/making15/geometry_sources.json"
+      ],
+      "bytes": 337110,
+      "sha256": "d81a4d9f300cfbbdce7bf45f9b183b50639fb9ed4833cf80a224c90c421bb23b",
+      "format": "JPEG",
+      "size_px": [
+        1195,
+        900
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/c127f789-e0f6-4b4c-ba73-963d7e129ec3"
+    },
+    {
+      "path": "research/making15/a79.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Malet Place Engineering 楼宇指南",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/malet-place-engineering-building",
+      "credit": "AccessAble",
+      "use": "坡道、扶手及闸机",
+      "limit": "楼梯与连廊的完整关系由模型补齐。",
+      "evidence": [
+        "research/making15/geometry_sources.json"
+      ],
+      "bytes": 1018050,
+      "sha256": "847b935fdf9abfeb62ad38d5b1a221849dca3035669b2204023899add066e0ae",
+      "format": "PNG",
+      "size_px": [
+        1195,
+        900
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/040cd8f4-1df6-f84b-99dd-94ebf99ffa16"
+    },
+    {
+      "path": "research/making15/a80.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Malet Place Engineering 楼宇指南",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/malet-place-engineering-building",
+      "credit": "AccessAble",
+      "use": "坡道、扶手及闸机",
+      "limit": "楼梯与连廊的完整关系由模型补齐。",
+      "evidence": [
+        "research/making15/geometry_sources.json"
+      ],
+      "bytes": 211449,
+      "sha256": "c772f58da1aad9d9349d431c4312dec9b18aa60c79ff73162516581fd4111fef",
+      "format": "JPEG",
+      "size_px": [
+        1195,
+        900
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/48e9f67d-4a73-e54b-b16c-d04399812703"
+    },
+    {
+      "path": "research/making15/a81.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Malet Place Engineering 楼宇指南",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/malet-place-engineering-building",
+      "credit": "AccessAble",
+      "use": "坡道、扶手及闸机",
+      "limit": "楼梯与连廊的完整关系由模型补齐。",
+      "evidence": [
+        "research/making15/geometry_sources.json"
+      ],
+      "bytes": 250310,
+      "sha256": "9e336179159b0312a52471bc054f00aa697b6df3a6a9705bd83fe952e3ee3972",
+      "format": "JPEG",
+      "size_px": [
+        1195,
+        900
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/1867e517-2502-e94f-ac6c-91c6005200f4"
+    },
+    {
+      "path": "research/making15/a87.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Malet Place Engineering 楼宇指南",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/malet-place-engineering-building",
+      "credit": "AccessAble",
+      "use": "坡道、扶手及闸机",
+      "limit": "楼梯与连廊的完整关系由模型补齐。",
+      "evidence": [
+        "research/making15/geometry_sources.json"
+      ],
+      "bytes": 209078,
+      "sha256": "2ce65b391b947736390e2fd123c3a9b355429dc34300340f8b10001f656770e1",
+      "format": "JPEG",
+      "size_px": [
+        1195,
+        900
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/483f8d0c-e7d6-5445-aadb-fb889c695460"
+    },
+    {
+      "path": "research/making15/a89.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Malet Place Engineering 楼宇指南",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/malet-place-engineering-building",
+      "credit": "AccessAble",
+      "use": "坡道、扶手及闸机",
+      "limit": "楼梯与连廊的完整关系由模型补齐。",
+      "evidence": [
+        "research/making15/geometry_sources.json"
+      ],
+      "bytes": 1884615,
+      "sha256": "6e2412290fdd81a7d5bab522f4244ab3902e32c3399d1a0ee6df88a7c913e9fa",
+      "format": "PNG",
+      "size_px": [
+        1195,
+        900
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/a9d20195-1535-774b-8934-63eb957b326c"
+    },
+    {
+      "path": "research/making15/a91.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Malet Place Engineering 楼宇指南",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/malet-place-engineering-building",
+      "credit": "AccessAble",
+      "use": "坡道、扶手及闸机",
+      "limit": "楼梯与连廊的完整关系由模型补齐。",
+      "evidence": [
+        "research/making15/geometry_sources.json"
+      ],
+      "bytes": 333754,
+      "sha256": "3d364dd208fffd5a895a936852ecd8895cbd3a2950edc1a441f56144caf57d23",
+      "format": "JPEG",
+      "size_px": [
+        1195,
+        900
+      ],
+      "asset_url": "https://phoenixstoragelive.blob.core.windows.net/sectionimages/9d11b53d-9d79-ad43-96f6-e0ed6cb2385c"
+    },
+    {
+      "path": "research/making15/99058-n1-a3.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Grimshaw 工程楼图集",
+      "url": "https://grimshaw.global/projects/education-and-science/ucl-new-engineering-building/",
+      "credit": "Grimshaw",
+      "use": "以 N78 识别立面，其他图像作设计背景。",
+      "limit": "图集早于材料库改造，首层另参照近照。",
+      "evidence": [
+        "research/making15/geometry_sources.json"
+      ],
+      "bytes": 291129,
+      "sha256": "e6e0f99305ce2fbf30601fb531d02aa545935ca1391fd43741725d27f116f9bf",
+      "format": "JPEG",
+      "size_px": [
+        2400,
+        1801
+      ],
+      "asset_url": "https://grimshaw.global/assets/uploads/99058-n1-a3.jpg",
+      "drawing_file_id": "N1"
+    },
+    {
+      "path": "research/making15/99058-n36-a3-3.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Grimshaw 工程楼图集",
+      "url": "https://grimshaw.global/projects/education-and-science/ucl-new-engineering-building/",
+      "credit": "Grimshaw",
+      "use": "以 N78 识别立面，其他图像作设计背景。",
+      "limit": "图集早于材料库改造，首层另参照近照。",
+      "evidence": [
+        "research/making15/geometry_sources.json"
+      ],
+      "bytes": 242264,
+      "sha256": "c1f723c692391d0cb386fb10e4d586bce01654267ad456c7b06f05816a4235a1",
+      "format": "JPEG",
+      "size_px": [
+        2400,
+        2400
+      ],
+      "asset_url": "https://grimshaw.global/assets/uploads/99058-n36-a3-3.jpg",
+      "drawing_file_id": "N36"
+    },
+    {
+      "path": "research/making15/99058-n43-a3-2.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Grimshaw 工程楼图集",
+      "url": "https://grimshaw.global/projects/education-and-science/ucl-new-engineering-building/",
+      "credit": "Grimshaw",
+      "use": "以 N78 识别立面，其他图像作设计背景。",
+      "limit": "图集早于材料库改造，首层另参照近照。",
+      "evidence": [
+        "research/making15/geometry_sources.json"
+      ],
+      "bytes": 597262,
+      "sha256": "6876484c5656cdbc5a0079953851e62a7f10506008e90e9a4e71c936bd436214",
+      "format": "JPEG",
+      "size_px": [
+        2028,
+        2560
+      ],
+      "asset_url": "https://grimshaw.global/assets/uploads/99058-n43-a3-2.jpg",
+      "drawing_file_id": "N43"
+    },
+    {
+      "path": "research/making15/99058-n44-a3-2.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Grimshaw 工程楼图集",
+      "url": "https://grimshaw.global/projects/education-and-science/ucl-new-engineering-building/",
+      "credit": "Grimshaw",
+      "use": "以 N78 识别立面，其他图像作设计背景。",
+      "limit": "图集早于材料库改造，首层另参照近照。",
+      "evidence": [
+        "research/making15/geometry_sources.json"
+      ],
+      "bytes": 423886,
+      "sha256": "ab51bd3a3d517737d661867e42d0ad402f40aad13beee77ee402d0b41fc7dd48",
+      "format": "JPEG",
+      "size_px": [
+        2030,
+        2560
+      ],
+      "asset_url": "https://grimshaw.global/assets/uploads/99058-n44-a3-2.jpg",
+      "drawing_file_id": "N44"
+    },
+    {
+      "path": "research/making15/99058-n45-a3-1.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Grimshaw 工程楼图集",
+      "url": "https://grimshaw.global/projects/education-and-science/ucl-new-engineering-building/",
+      "credit": "Grimshaw",
+      "use": "以 N78 识别立面，其他图像作设计背景。",
+      "limit": "图集早于材料库改造，首层另参照近照。",
+      "evidence": [
+        "research/making15/geometry_sources.json"
+      ],
+      "bytes": 418360,
+      "sha256": "d257e2d28182c6b76b2fd0b9f0186cd591cf69cbfb7be4386585c0266567c1e6",
+      "format": "JPEG",
+      "size_px": [
+        2017,
+        2560
+      ],
+      "asset_url": "https://grimshaw.global/assets/uploads/99058-n45-a3-1.jpg",
+      "drawing_file_id": "N45"
+    },
+    {
+      "path": "research/making15/99058-n47-a3-1.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Grimshaw 工程楼图集",
+      "url": "https://grimshaw.global/projects/education-and-science/ucl-new-engineering-building/",
+      "credit": "Grimshaw",
+      "use": "以 N78 识别立面，其他图像作设计背景。",
+      "limit": "图集早于材料库改造，首层另参照近照。",
+      "evidence": [
+        "research/making15/geometry_sources.json"
+      ],
+      "bytes": 494831,
+      "sha256": "2783cde1b151ecfe6acfb8e7f9c50a4636564c8c61c0310f71d3dacc7faeef16",
+      "format": "JPEG",
+      "size_px": [
+        2400,
+        1899
+      ],
+      "asset_url": "https://grimshaw.global/assets/uploads/99058-n47-a3-1.jpg",
+      "drawing_file_id": "N47"
+    },
+    {
+      "path": "research/making15/99058-n49-a3-2.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Grimshaw 工程楼图集",
+      "url": "https://grimshaw.global/projects/education-and-science/ucl-new-engineering-building/",
+      "credit": "Grimshaw",
+      "use": "以 N78 识别立面，其他图像作设计背景。",
+      "limit": "图集早于材料库改造，首层另参照近照。",
+      "evidence": [
+        "research/making15/geometry_sources.json"
+      ],
+      "bytes": 295553,
+      "sha256": "ed057fa46a0630c39ec4432548c88c2454a99518864d1b452fcfac1ea4e0fb00",
+      "format": "JPEG",
+      "size_px": [
+        2400,
+        1898
+      ],
+      "asset_url": "https://grimshaw.global/assets/uploads/99058-n49-a3-2.jpg",
+      "drawing_file_id": "N49"
+    },
+    {
+      "path": "research/making15/99058-n61-a3-2.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Grimshaw 工程楼图集",
+      "url": "https://grimshaw.global/projects/education-and-science/ucl-new-engineering-building/",
+      "credit": "Grimshaw",
+      "use": "以 N78 识别立面，其他图像作设计背景。",
+      "limit": "图集早于材料库改造，首层另参照近照。",
+      "evidence": [
+        "research/making15/geometry_sources.json"
+      ],
+      "bytes": 291129,
+      "sha256": "e6e0f99305ce2fbf30601fb531d02aa545935ca1391fd43741725d27f116f9bf",
+      "format": "JPEG",
+      "size_px": [
+        2400,
+        1801
+      ],
+      "asset_url": "https://grimshaw.global/assets/uploads/99058-n61-a3-2.jpg",
+      "drawing_file_id": "N61"
+    },
+    {
+      "path": "research/making15/99058-n78-a3-2.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Grimshaw 工程楼图集",
+      "url": "https://grimshaw.global/projects/education-and-science/ucl-new-engineering-building/",
+      "credit": "Grimshaw",
+      "use": "以 N78 识别立面，其他图像作设计背景。",
+      "limit": "图集早于材料库改造，首层另参照近照。",
+      "evidence": [
+        "research/making15/geometry_sources.json"
+      ],
+      "bytes": 234173,
+      "sha256": "dd32613ebb3ad7426609bf3b76df0b2d7d29b42621b5fdcd2417a036c785f262",
+      "format": "JPEG",
+      "size_px": [
+        2400,
+        1408
+      ],
+      "asset_url": "https://grimshaw.global/assets/uploads/99058-n78-a3-2.jpg",
+      "drawing_file_id": "N78"
+    },
+    {
+      "path": "research/making15/making.webp",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Bloomsbury 所在地",
+      "url": "https://www.instituteofmaking.org.uk/about/locations/bloomsbury",
+      "credit": "Institute of Making",
+      "use": "材料库对外入口",
+      "limit": "照片只覆盖临街一面。",
+      "evidence": [
+        "research/making15/geometry_sources.json"
+      ],
+      "bytes": 114792,
+      "sha256": "1b04f65139656305c10c9d9a2dc9b59cc4d158ac37e4cdae4633a412773e2016",
+      "format": "WebP",
+      "size_px": [
+        1456,
+        979
+      ],
+      "asset_url": "https://cdn.instituteofmaking.org.uk/uploads/_article_image/54063/3X6A0251_ret_flat_exterior.webp?v=1765965546%2C0.5971%2C0.5685"
+    },
+    {
+      "path": "research/making15/090324_ucl_bloomsbury_overview_172_cabinet3.webp",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "材料库展柜",
+      "url": "https://www.instituteofmaking.org.uk/materials-library/about",
+      "credit": "Institute of Making",
+      "use": "玻璃瓶、木柜和活动梯",
+      "limit": "样本身份与摆放顺序为推断。",
+      "evidence": [
+        "research/making15/room_refs.json"
+      ],
+      "bytes": 40096,
+      "sha256": "0a49829a52fd77683edeaa06924dc60e69a4f1892fc724d7372b5a805b021189",
+      "format": "WebP",
+      "size_px": [
+        730,
+        476
+      ],
+      "asset_url": "https://cdn.instituteofmaking.org.uk/uploads/_gallery_preview/53007/090324_ucl_bloomsbury_overview_172_cabinet3.webp?v=1765963661%2C0.5264%2C0.4035"
+    },
+    {
+      "path": "research/making15/ML-exterior.webp",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "材料库展柜",
+      "url": "https://www.instituteofmaking.org.uk/materials-library/about",
+      "credit": "Institute of Making",
+      "use": "玻璃瓶、木柜和活动梯",
+      "limit": "样本身份与摆放顺序为推断。",
+      "evidence": [
+        "research/making15/room_refs.json"
+      ],
+      "bytes": 161366,
+      "sha256": "1c04080af6cd4705c781157b399bddde79206201504e481e3feed1876ed749e2",
+      "format": "WebP",
+      "size_px": [
+        1456,
+        1038
+      ],
+      "asset_url": "https://cdn.instituteofmaking.org.uk/uploads/_article_image/52962/ML-exterior.webp?v=1765963661"
+    },
+    {
+      "path": "research/making15/ML-glass-jars-1.webp",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "材料库展柜",
+      "url": "https://www.instituteofmaking.org.uk/materials-library/about",
+      "credit": "Institute of Making",
+      "use": "玻璃瓶、木柜和活动梯",
+      "limit": "样本身份与摆放顺序为推断。",
+      "evidence": [
+        "research/making15/room_refs.json"
+      ],
+      "bytes": 56430,
+      "sha256": "92c481d2ae2fc0d96da8328792a7f2a3ccc85d660e45bed269055c32202544cb",
+      "format": "WebP",
+      "size_px": [
+        730,
+        476
+      ],
+      "asset_url": "https://cdn.instituteofmaking.org.uk/uploads/_gallery_preview/52966/ML-glass-jars-1.webp?v=1765963661"
+    },
+    {
+      "path": "research/making15/ML-main-shelves-for-web_2024-03-27-113328_mmke.webp",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "材料库展柜",
+      "url": "https://www.instituteofmaking.org.uk/materials-library/about",
+      "credit": "Institute of Making",
+      "use": "玻璃瓶、木柜和活动梯",
+      "limit": "样本身份与摆放顺序为推断。",
+      "evidence": [
+        "research/making15/room_refs.json"
+      ],
+      "bytes": 106362,
+      "sha256": "6a15920f5d98f878f0f349a91a247790c8bea8979a0b99dc67fb144f41ff62df",
+      "format": "WebP",
+      "size_px": [
+        1456,
+        648
+      ],
+      "asset_url": "https://cdn.instituteofmaking.org.uk/uploads/_article_image/53127/ML-main-shelves-for-web_2024-03-27-113328_mmke.webp?v=1765963124"
+    },
+    {
+      "path": "research/making15/Bloom-band-saw.webp",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Bloomsbury 工坊",
+      "url": "https://www.instituteofmaking.org.uk/workshop/about",
+      "credit": "Institute of Making",
+      "use": "车床、陶艺区、带锯和工具墙",
+      "limit": "机床布局、高差和夹层深度为估计。",
+      "evidence": [
+        "research/making15/room_refs.json"
+      ],
+      "bytes": 38772,
+      "sha256": "e2ae8a695af1c1dc7dad100be4dfcdbc1c0c8252faf15f46fc99627ef94b9dd5",
+      "format": "WebP",
+      "size_px": [
+        730,
+        476
+      ],
+      "asset_url": "https://cdn.instituteofmaking.org.uk/uploads/_gallery_preview/53671/Bloom-band-saw.webp?v=1765962550"
+    },
+    {
+      "path": "research/making15/Bloom-ceramics-bench-and-sink.webp",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Bloomsbury 工坊",
+      "url": "https://www.instituteofmaking.org.uk/workshop/about",
+      "credit": "Institute of Making",
+      "use": "车床、陶艺区、带锯和工具墙",
+      "limit": "机床布局、高差和夹层深度为估计。",
+      "evidence": [
+        "research/making15/room_refs.json"
+      ],
+      "bytes": 52684,
+      "sha256": "ff7e65ead3a9fcca1135217e25dc3eefe633b1a66804f979951d5a20318965a0",
+      "format": "WebP",
+      "size_px": [
+        730,
+        476
+      ],
+      "asset_url": "https://cdn.instituteofmaking.org.uk/uploads/_gallery_preview/53673/Bloom-ceramics-bench-and-sink.webp?v=1765962549"
+    },
+    {
+      "path": "research/making15/Bloom-electronics.webp",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Bloomsbury 工坊",
+      "url": "https://www.instituteofmaking.org.uk/workshop/about",
+      "credit": "Institute of Making",
+      "use": "车床、陶艺区、带锯和工具墙",
+      "limit": "机床布局、高差和夹层深度为估计。",
+      "evidence": [
+        "research/making15/room_refs.json"
+      ],
+      "bytes": 50142,
+      "sha256": "74d9fb76ad064b6ab1a4701b2fad2503fae4338c7dcc223535068efae566a6d4",
+      "format": "WebP",
+      "size_px": [
+        730,
+        476
+      ],
+      "asset_url": "https://cdn.instituteofmaking.org.uk/uploads/_gallery_preview/53624/Bloom-electronics.webp?v=1765962551"
+    },
+    {
+      "path": "research/making15/Bloom-hot-corner-1.webp",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Bloomsbury 工坊",
+      "url": "https://www.instituteofmaking.org.uk/workshop/about",
+      "credit": "Institute of Making",
+      "use": "车床、陶艺区、带锯和工具墙",
+      "limit": "机床布局、高差和夹层深度为估计。",
+      "evidence": [
+        "research/making15/room_refs.json"
+      ],
+      "bytes": 57724,
+      "sha256": "b89783fb7cd58da369e36789abf89b4938e570bd0b3211931961901a1e5b1ffe",
+      "format": "WebP",
+      "size_px": [
+        730,
+        476
+      ],
+      "asset_url": "https://cdn.instituteofmaking.org.uk/uploads/_gallery_preview/53667/Bloom-hot-corner-1.webp?v=1765962549"
+    },
+    {
+      "path": "research/making15/Bloom-laser-and-electronics.webp",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Bloomsbury 工坊",
+      "url": "https://www.instituteofmaking.org.uk/workshop/about",
+      "credit": "Institute of Making",
+      "use": "车床、陶艺区、带锯和工具墙",
+      "limit": "机床布局、高差和夹层深度为估计。",
+      "evidence": [
+        "research/making15/room_refs.json"
+      ],
+      "bytes": 34860,
+      "sha256": "051bc92bd9fdbdc0c57932598f72c0c8b3dd4b4938806a5c37f0717ee47d0e39",
+      "format": "WebP",
+      "size_px": [
+        730,
+        476
+      ],
+      "asset_url": "https://cdn.instituteofmaking.org.uk/uploads/_gallery_preview/53622/Bloom-laser-and-electronics.webp?v=1765962551"
+    },
+    {
+      "path": "research/making15/Bloom-mill-and-lathes.webp",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Bloomsbury 工坊",
+      "url": "https://www.instituteofmaking.org.uk/workshop/about",
+      "credit": "Institute of Making",
+      "use": "车床、陶艺区、带锯和工具墙",
+      "limit": "机床布局、高差和夹层深度为估计。",
+      "evidence": [
+        "research/making15/room_refs.json"
+      ],
+      "bytes": 42714,
+      "sha256": "e46e0a32a8aaab878c2859219ef15e0e5a0cc7eb4d9482dc5f5c1a9846d59cb1",
+      "format": "WebP",
+      "size_px": [
+        730,
+        476
+      ],
+      "asset_url": "https://cdn.instituteofmaking.org.uk/uploads/_gallery_preview/53669/Bloom-mill-and-lathes.webp?v=1765962550"
+    },
+    {
+      "path": "research/making15/Bloom-printers.webp",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Bloomsbury 工坊",
+      "url": "https://www.instituteofmaking.org.uk/workshop/about",
+      "credit": "Institute of Making",
+      "use": "车床、陶艺区、带锯和工具墙",
+      "limit": "机床布局、高差和夹层深度为估计。",
+      "evidence": [
+        "research/making15/room_refs.json"
+      ],
+      "bytes": 40654,
+      "sha256": "c7ce8cb46bffb62efef02d1ec2d3a7ac2ff32ae4720d4c43d7a8dce414049382",
+      "format": "WebP",
+      "size_px": [
+        730,
+        476
+      ],
+      "asset_url": "https://cdn.instituteofmaking.org.uk/uploads/_gallery_preview/53626/Bloom-printers.webp?v=1765962550"
+    },
+    {
+      "path": "research/making15/Bloom-tool-wall-1.webp",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Bloomsbury 工坊",
+      "url": "https://www.instituteofmaking.org.uk/workshop/about",
+      "credit": "Institute of Making",
+      "use": "车床、陶艺区、带锯和工具墙",
+      "limit": "机床布局、高差和夹层深度为估计。",
+      "evidence": [
+        "research/making15/room_refs.json"
+      ],
+      "bytes": 101456,
+      "sha256": "14672b53098f82fff07d6e07953ca104d3a0986ff905cff93979601aa7f2fff6",
+      "format": "WebP",
+      "size_px": [
+        1456,
+        953
+      ],
+      "asset_url": "https://cdn.instituteofmaking.org.uk/uploads/_article_image/53715/Bloom-tool-wall-1.webp?v=1765962552"
+    },
+    {
+      "path": "research/making15/Bloom-vac-former.webp",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Bloomsbury 工坊",
+      "url": "https://www.instituteofmaking.org.uk/workshop/about",
+      "credit": "Institute of Making",
+      "use": "车床、陶艺区、带锯和工具墙",
+      "limit": "机床布局、高差和夹层深度为估计。",
+      "evidence": [
+        "research/making15/room_refs.json"
+      ],
+      "bytes": 32268,
+      "sha256": "c958bf544bab339c88b7751bc3964283f0334dd839c98fdad8fbe0ef54784c0b",
+      "format": "WebP",
+      "size_px": [
+        730,
+        476
+      ],
+      "asset_url": "https://cdn.instituteofmaking.org.uk/uploads/_gallery_preview/53620/Bloom-vac-former.webp?v=1765962550"
+    },
+    {
+      "path": "research/lane15/laneDetail3.webp",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Petrie Museum 补充视角",
+      "url": "https://theheritageguide.com/guide-to-the-petrie-museum-of-egyptian-archaeology-in-london/",
+      "credit": "The Heritage Guide",
+      "use": "入口与标识的背景参照",
+      "limit": "拍摄时间与临时标识未核实。",
+      "evidence": [
+        "research/lane15/detailspages.json"
+      ],
+      "bytes": 208684,
+      "sha256": "995067ed2db7ca5a0021d4d64489878bec8e68049c1df3db23455fe9d1459d7a",
+      "format": "WebP",
+      "size_px": [
+        1024,
+        771
+      ],
+      "asset_url": "https://theheritageguide.com/wp-content/uploads/2025/04/Petrie-Museum-of-Egyptian-Archaeology-London-2-1024x771.webp"
+    },
+    {
+      "path": "research/lane15/laneDetail10.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Petrie Museum 补充视角",
+      "url": "https://www.ucl.ac.uk/museums-collections/petrie-museum-egyptian-and-sudanese-archaeology",
+      "credit": "UCL Museums",
+      "use": "入口与标识的背景参照",
+      "limit": "拍摄时间与临时标识未核实。",
+      "evidence": [
+        "research/lane15/detailspages.json"
+      ],
+      "bytes": 118596,
+      "sha256": "61f2ec7ab0be42a5b9f42352c153cb0d4c3493eb1da5562626295aab05a42547",
+      "format": "JPEG",
+      "size_px": [
+        800,
+        500
+      ],
+      "asset_url": "https://www.ucl.ac.uk/museums-collections/sites/museums_collections/files/petrie-museum-exterior.jpg"
+    },
+    {
+      "path": "research/lane15/anatomyYard151.jpg",
+      "place": "015 · 南门与 Malet Place",
+      "type": "辅助资料",
+      "title": "Petrie Museum 补充视角",
+      "url": "https://whichmuseum.com/museum/petrie-museum-of-egyptian-archaeology-london-4445",
+      "credit": "WhichMuseum",
+      "use": "入口与标识的背景参照",
+      "limit": "拍摄时间与临时标识未核实。",
+      "evidence": [
+        "research/lane15/anatomyYardpages.json"
+      ],
+      "bytes": 242360,
+      "sha256": "6a66d5d6e182668fd92803f4b11494e5e9a80761c8664dd1b5eb9e7d8d665258",
+      "format": "JPEG",
+      "size_px": [
+        1280,
+        960
+      ],
+      "asset_url": "https://image.wmsm.co/860ed4d174151ae0d08ddb5a562af21d/petrie-museum-of-egyptian-archaeology-london-1.jpg?quality=80&width=1280"
+    },
+    {
+      "path": "research/Learn_sc.pdf",
+      "place": "016 · Student Centre",
+      "type": "专项研究",
+      "title": "UCL Student Centre 项目图册",
+      "url": "https://cdn.nicholashare.co.uk/uploads/downloads/689-UCL_StudentCentre_reduced.pdf?v=1554134871",
+      "credit": "Nicholas Hare Architects · Photography © Alan Williams",
+      "use": "追溯街面、阶梯、采光顶与学习空间的照片。",
+      "limit": "第 4、5 页为一张跨页照，单侧画面不含完整开间。",
+      "evidence": [
+        "fronts/student16_refs.json"
+      ],
+      "bytes": 3949590,
+      "sha256": "9a3fb0a0a466fdd6f5f4bffd1497b310321146d12b456f21feb7ed320901c383",
+      "format": "PDF",
+      "page_count": 20,
+      "media_boxes": [
+        {
+          "size_pt": [
+            595.276,
+            841.89
+          ],
+          "count": 20
+        }
+      ],
+      "rotation_deg": 0,
+      "pages": [
+        4,
+        5,
+        6,
+        10,
+        11,
+        13,
+        14,
+        16,
+        18,
+        20
+      ],
+      "checked_hashes": [
+        "fronts/student16_refs.json"
+      ]
+    },
+    {
+      "path": "tests/Student16/NHA-06.jpg",
+      "place": "016 · Student Centre",
+      "type": "机位参照",
+      "title": "Gordon Street 的三开间与七道折面",
+      "url": "https://cdn.nicholashare.co.uk/uploads/downloads/689-UCL_StudentCentre_reduced.pdf?v=1554134871#page=6",
+      "credit": "Nicholas Hare Architects · Photography © Alan Williams",
+      "use": "三开间、斜通风板与高窗折面",
+      "limit": "竖线经过校正，模型机位的仰角不同。",
+      "evidence": [
+        "fronts/student16_refs.json",
+        "logs/Halls16/Resections.json"
+      ],
+      "bytes": 607702,
+      "sha256": "3de6fc42d557bc7257b98f547d251794ec4e58bd77c0eca156b2cc97a59a0a32",
+      "format": "JPEG",
+      "size_px": [
+        1199,
+        1696
+      ],
+      "page": 6,
+      "camera": 2601,
+      "alternate_cameras": [
+        2600,
+        918,
+        900,
+        2610,
+        2602,
+        2632,
+        2633,
+        2635
+      ],
+      "parent_pdf": "research/Learn_sc.pdf",
+      "checked_hashes": [
+        "fronts/student16_refs.json",
+        "logs/Halls16/Resections.json"
+      ],
+      "resection_camera": 2701,
+      "resection_plate_px": [
+        1199,
+        1696
+      ]
+    },
+    {
+      "path": "tests/learn_ref-05.jpg",
+      "place": "016 · Student Centre",
+      "type": "机位参照",
+      "title": "论坛大阶梯与木席",
+      "url": "https://cdn.nicholashare.co.uk/uploads/downloads/689-UCL_StudentCentre_reduced.pdf?v=1554134871#page=5",
+      "credit": "Nicholas Hare Architects · Photography © Alan Williams",
+      "use": "右半幅的木席、插座、栏杆和吊灯",
+      "limit": "早期模型为 18 级，后续剖面研究另计。",
+      "evidence": [
+        "fronts/student16_refs.json",
+        "logs/Halls16/Resections.json"
+      ],
+      "bytes": 71448,
+      "sha256": "b794e4ef310db09949636ef46c07a95925299a1e290c85558905427d3679801f",
+      "format": "JPEG",
+      "size_px": [
+        538,
+        760
+      ],
+      "page": 5,
+      "camera": 2014,
+      "alternate_cameras": [
+        2001,
+        2603,
+        2604,
+        2612,
+        2631,
+        2638,
+        2637
+      ],
+      "parent_pdf": "research/Learn_sc.pdf",
+      "checked_hashes": [
+        "fronts/student16_refs.json",
+        "logs/Halls16/Resections.json"
+      ],
+      "resection_camera": 2702,
+      "resection_plate_px": [
+        1076,
+        760
+      ]
+    },
+    {
+      "path": "tests/learn_ref-04.jpg",
+      "place": "016 · Student Centre",
+      "type": "机位参照",
+      "title": "悬梯下的长凳和红色靠垫",
+      "url": "https://cdn.nicholashare.co.uk/uploads/downloads/689-UCL_StudentCentre_reduced.pdf?v=1554134871#page=4",
+      "credit": "Nicholas Hare Architects · Photography © Alan Williams",
+      "use": "左半幅的悬梯折板与靠墙长凳",
+      "limit": "与第 5 页合读才覆盖主阶梯。",
+      "evidence": [
+        "fronts/student16_refs.json",
+        "logs/Halls16/Resections.json"
+      ],
+      "bytes": 64117,
+      "sha256": "4fb720d0e670e38070197c12fea44d79f0c486150273ed4c869ef08d25811859",
+      "format": "JPEG",
+      "size_px": [
+        538,
+        760
+      ],
+      "page": 4,
+      "camera": 2005,
+      "alternate_cameras": [
+        2016,
+        2014,
+        2603,
+        2631,
+        2629
+      ],
+      "parent_pdf": "research/Learn_sc.pdf",
+      "checked_hashes": [
+        "fronts/student16_refs.json",
+        "logs/Halls16/Resections.json"
+      ],
+      "resection_camera": 2702,
+      "resection_plate_px": [
+        1076,
+        760
+      ]
+    },
+    {
+      "path": "tests/learn_ref-14.jpg",
+      "place": "016 · Student Centre",
+      "type": "机位参照",
+      "title": "坡向天光的高窗与木饰面",
+      "url": "https://cdn.nicholashare.co.uk/uploads/downloads/689-UCL_StudentCentre_reduced.pdf?v=1554134871#page=14",
+      "credit": "Nicholas Hare Architects · Photography © Alan Williams",
+      "use": "采光顶、木格栅和桥上栏杆",
+      "limit": "原相机更高，梁底截面依照片推定。",
+      "evidence": [
+        "fronts/student16_refs.json"
+      ],
+      "bytes": 86382,
+      "sha256": "0b60e02e123efd75cd1ef403a0cddb48f8fbceb30a33a86b7aadcb86bf6b670e",
+      "format": "JPEG",
+      "size_px": [
+        538,
+        760
+      ],
+      "page": 14,
+      "camera": 2605,
+      "alternate_cameras": [
+        904,
+        2604,
+        2615,
+        2608,
+        2625,
+        2639
+      ],
+      "parent_pdf": "research/Learn_sc.pdf",
+      "checked_hashes": [
+        "fronts/student16_refs.json"
+      ]
+    },
+    {
+      "path": "tests/Student16/NHA-16.jpg",
+      "place": "016 · Student Centre",
+      "type": "机位参照",
+      "title": "三层连续电脑桌和白色刃墙",
+      "url": "https://cdn.nicholashare.co.uk/uploads/downloads/689-UCL_StudentCentre_reduced.pdf?v=1554134871#page=16",
+      "credit": "Nicholas Hare Architects · Photography © Alan Williams",
+      "use": "电脑桌、刃墙和屏幕悬臂",
+      "limit": "桌位按建模空间重排。",
+      "evidence": [
+        "fronts/student16_refs.json"
+      ],
+      "bytes": 170903,
+      "sha256": "e2eb6ddd42d241d6a3deaf3907c1f705d491cf75874639a1de332ec13b247ad1",
+      "format": "JPEG",
+      "size_px": [
+        836,
+        1181
+      ],
+      "page": 16,
+      "camera": 2606,
+      "alternate_cameras": [
+        2616,
+        903,
+        2626
+      ],
+      "parent_pdf": "research/Learn_sc.pdf",
+      "checked_hashes": [
+        "fronts/student16_refs.json"
+      ]
+    },
+    {
+      "path": "tests/learn_ref-18.jpg",
+      "place": "016 · Student Centre",
+      "type": "机位参照",
+      "title": "庭院侧的通高玻璃与独立窄窗",
+      "url": "https://cdn.nicholashare.co.uk/uploads/downloads/689-UCL_StudentCentre_reduced.pdf?v=1554134871#page=18",
+      "credit": "Nicholas Hare Architects · Photography © Alan Williams",
+      "use": "庭院玻璃、窄窗与压顶",
+      "limit": "后门地坪和雨篷保留局部简化。",
+      "evidence": [
+        "fronts/student16_refs.json"
+      ],
+      "bytes": 79832,
+      "sha256": "cd5028590f89b7003fafd41bbc151e874e62fc45cc66fb9319737f102dbc249f",
+      "format": "JPEG",
+      "size_px": [
+        538,
+        760
+      ],
+      "page": 18,
+      "camera": 2607,
+      "alternate_cameras": [
+        2617,
+        2614
+      ],
+      "parent_pdf": "research/Learn_sc.pdf",
+      "checked_hashes": [
+        "fronts/student16_refs.json"
+      ]
+    },
+    {
+      "path": "tests/learn_ref-11.jpg",
+      "place": "016 · Student Centre",
+      "type": "机位参照",
+      "title": "红色小组讨论角",
+      "url": "https://cdn.nicholashare.co.uk/uploads/downloads/689-UCL_StudentCentre_reduced.pdf?v=1554134871#page=11",
+      "credit": "Nicholas Hare Architects · Photography © Alan Williams",
+      "use": "圆灯、吸音木条和软包",
+      "limit": "可辨认构造，无法核定桌椅所在楼层。",
+      "evidence": [
+        "fronts/student16_refs.json"
+      ],
+      "bytes": 68577,
+      "sha256": "1dfd74a615d39b2132b8df200d98f5ca4ac77619a004ac236fa3dbbeff840418",
+      "format": "JPEG",
+      "size_px": [
+        538,
+        760
+      ],
+      "page": 11,
+      "camera": 2609,
+      "alternate_cameras": [
+        2620
+      ],
+      "parent_pdf": "research/Learn_sc.pdf",
+      "checked_hashes": [
+        "fronts/student16_refs.json"
+      ]
+    },
+    {
+      "path": "tests/learn_ref-06.jpg",
+      "place": "016 · Student Centre",
+      "type": "辅助资料",
+      "title": "Gordon Street 小样",
+      "url": "https://cdn.nicholashare.co.uk/uploads/downloads/689-UCL_StudentCentre_reduced.pdf?v=1554134871#page=6",
+      "credit": "Nicholas Hare Architects · Photography © Alan Williams",
+      "use": "与图册相邻视角交叉观察",
+      "limit": "缩略工作图，接缝和五金取同类构造。",
+      "evidence": [
+        "fronts/student16.md"
+      ],
+      "bytes": 70939,
+      "sha256": "b3735174b4f55c84ecefbf14c4fcce70e65f463d9367f0e8661cb7f0223e919d",
+      "format": "JPEG",
+      "size_px": [
+        538,
+        760
+      ],
+      "parent_pdf": "research/Learn_sc.pdf",
+      "page": 6
+    },
+    {
+      "path": "tests/learn_ref-10.jpg",
+      "place": "016 · Student Centre",
+      "type": "辅助资料",
+      "title": "叠跑楼梯底板与扶手",
+      "url": "https://cdn.nicholashare.co.uk/uploads/downloads/689-UCL_StudentCentre_reduced.pdf?v=1554134871#page=10",
+      "credit": "Nicholas Hare Architects · Photography © Alan Williams",
+      "use": "与图册相邻视角交叉观察",
+      "limit": "缩略工作图，接缝和五金取同类构造。",
+      "evidence": [
+        "fronts/student16.md"
+      ],
+      "bytes": 71312,
+      "sha256": "bb6fa078aa10c1c31cf1842e4d85d183e03cc99283337867c34405b6d6a4b96e",
+      "format": "JPEG",
+      "size_px": [
+        538,
+        760
+      ],
+      "parent_pdf": "research/Learn_sc.pdf",
+      "page": 10
+    },
+    {
+      "path": "tests/learn_ref-13.jpg",
+      "place": "016 · Student Centre",
+      "type": "辅助资料",
+      "title": "绿色软包、吊灯与木格栅",
+      "url": "https://cdn.nicholashare.co.uk/uploads/downloads/689-UCL_StudentCentre_reduced.pdf?v=1554134871#page=13",
+      "credit": "Nicholas Hare Architects · Photography © Alan Williams",
+      "use": "与图册相邻视角交叉观察",
+      "limit": "缩略工作图，接缝和五金取同类构造。",
+      "evidence": [
+        "fronts/student16.md"
+      ],
+      "bytes": 59207,
+      "sha256": "22eb7176be7161c410ced08554dbfb3cb02c8b132b937fda85e3a310c107ba9b",
+      "format": "JPEG",
+      "size_px": [
+        538,
+        760
+      ],
+      "parent_pdf": "research/Learn_sc.pdf",
+      "page": 13
+    },
+    {
+      "path": "tests/learn_ref-20.jpg",
+      "place": "016 · Student Centre",
+      "type": "辅助资料",
+      "title": "半平台与木席俯视",
+      "url": "https://cdn.nicholashare.co.uk/uploads/downloads/689-UCL_StudentCentre_reduced.pdf?v=1554134871#page=20",
+      "credit": "Nicholas Hare Architects · Photography © Alan Williams",
+      "use": "与图册相邻视角交叉观察",
+      "limit": "缩略工作图，接缝和五金取同类构造。",
+      "evidence": [
+        "fronts/student16.md"
+      ],
+      "bytes": 51632,
+      "sha256": "a54ea96bd14f0c11cfa32b1a56916e247824827b491d0910a8a2c2c47ced4778",
+      "format": "JPEG",
+      "size_px": [
+        538,
+        760
+      ],
+      "parent_pdf": "research/Learn_sc.pdf",
+      "page": 20
+    },
+    {
+      "path": "research/Learn_sc_plan.pdf",
+      "place": "016 · Student Centre",
+      "type": "专项研究",
+      "title": "论坛平面与环境剖面",
+      "url": "https://atlive-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/ATWEB-NickHareArchitects-UCL-DRGS.pdf",
+      "credit": "Nicholas Hare Architects · Architecture Today",
+      "use": "第 1 页核对座阶和平台进深，第 2 页辨认两跑的级数。",
+      "limit": "剖面含楼板交界短线，末级高度和平台宽度仍需推定。",
+      "evidence": [
+        "fronts/forum_plan16.json",
+        "fronts/forum_section16.json"
+      ],
+      "bytes": 4732239,
+      "sha256": "5d88754bd81d72905b677a9365388dff17d218c9b8fc7faa9299a491c11ff337",
+      "format": "PDF",
+      "page_count": 2,
+      "media_boxes": [
+        {
+          "size_pt": [
+            613.276,
+            859.89
+          ],
+          "count": 2
+        }
+      ],
+      "rotation_deg": 0,
+      "pages": [
+        1,
+        2
+      ],
+      "going_intervals": 20,
+      "section_risers": [
+        9,
+        12
+      ],
+      "section_total": 21,
+      "checked_hashes": [
+        "fronts/forum_plan16.json",
+        "fronts/forum_section16.json"
+      ]
+    },
+    {
+      "path": "tests/Bentham16/wall.jpg",
+      "place": "016 · Jeremy Bentham Room",
+      "type": "机位参照",
+      "title": "Whistler 展柜与白色门套",
+      "url": "https://www.ucl.ac.uk/estates/our-work/capital-projects/main-quad-and-wilkins-building-upgrade",
+      "credit": "UCL Estates · Wilkins Building · 2026",
+      "use": "双层门套、展柜及托座",
+      "limit": "器皿为自绘，展品与柜位的对应为推断。",
+      "evidence": [
+        "fronts/bentham16_references.json",
+        "tests/Bentham16/public.json",
+        "logs/Halls16/Resections.json"
+      ],
+      "bytes": 90270,
+      "sha256": "2ae3049505bf681ac8e340ecad6e65cfdfda0f99f5e15287f12aae52c4b4aea3",
+      "format": "JPEG",
+      "size_px": [
+        1000,
+        666
+      ],
+      "camera": 2646,
+      "asset_url": "https://www.ucl.ac.uk/estates/sites/estates/files/2026-07/7.jpg",
+      "checked_hashes": [
+        "fronts/bentham16_references.json",
+        "logs/Halls16/Resections.json"
+      ],
+      "resection_camera": 2704,
+      "resection_plate_px": [
+        1000,
+        666
+      ]
+    },
+    {
+      "path": "tests/Bentham16/pi.jpg",
+      "place": "016 · Jeremy Bentham Room",
+      "type": "机位参照",
+      "title": "露台望向 Jeremy Bentham Room",
+      "url": "https://uclpimedia.com/online/inside-the-jbr-occupation-what-you-need-to-know",
+      "credit": "Pi Media · Wilkins Terrace · 2024",
+      "use": "中央两跨的起拱线与窗格",
+      "limit": "临时横幅和边跨细节没有照搬。",
+      "evidence": [
+        "fronts/bentham16_references.json",
+        "tests/Bentham16/public.json",
+        "logs/Halls16/Resections.json"
+      ],
+      "bytes": 131139,
+      "sha256": "cd5c4ae04387f42ee100dc3dc72aaf16b44524747b8fd734b6ce7e9f378c1c94",
+      "format": "JPEG",
+      "size_px": [
+        640,
+        480
+      ],
+      "camera": 2645,
+      "asset_url": "https://images.squarespace-cdn.com/content/v1/5d0dc22f70b70c00015d510a/e8d2397d-3609-463d-9f07-3ba811b7efcf/WhatsApp%2BImage%2B2024-03-19%2Bat%2B14.32.22%2B%281%29.jpeg",
+      "checked_hashes": [
+        "fronts/bentham16_references.json",
+        "logs/Halls16/Resections.json"
+      ],
+      "resection_camera": 2705,
+      "resection_plate_px": [
+        640,
+        480
+      ]
+    },
+    {
+      "path": "tests/Bentham16/lift4.jpg",
+      "place": "016 · Jeremy Bentham Room",
+      "type": "机位参照",
+      "title": "新中央升降机上层平台",
+      "url": "https://www.ucl.ac.uk/news/2026/may/ucl-completes-main-quad-and-wilkins-building-transformation-part-bicentennial-physical-legacy",
+      "credit": "UCL News · 20 May 2026",
+      "use": "铜门套、按钮和弧形护板",
+      "limit": "井道尺寸与楼梯转向未经实测。",
+      "evidence": [
+        "fronts/bentham16_references.json",
+        "tests/Bentham16/public.json",
+        "logs/Halls16/Resections.json"
+      ],
+      "bytes": 67778,
+      "sha256": "ee2cad7e9c6d00c44a1708040abc520afd6e5a65f918a1a929a56f186287eec0",
+      "format": "JPEG",
+      "size_px": [
+        1000,
+        666
+      ],
+      "camera": 2643,
+      "asset_url": "https://www.ucl.ac.uk/news/sites/news/files/4.jpg",
+      "checked_hashes": [
+        "fronts/bentham16_references.json",
+        "logs/Halls16/Resections.json"
+      ],
+      "resection_camera": 2703,
+      "resection_plate_px": [
+        1000,
+        666
+      ]
+    },
+    {
+      "path": "tests/Bentham16/event0.jpg",
+      "place": "016 · Jeremy Bentham Room",
+      "type": "机位参照",
+      "title": "立柱吸声板与活动桌",
+      "url": "https://www.east2046.com/2026-ucl-market",
+      "credit": "EAST2046 · Jeremy Bentham Room · 14 June 2026",
+      "use": "方柱、吸声板和活动摊桌",
+      "limit": "市集布置与影片讲座不同。",
+      "evidence": [
+        "fronts/bentham16_references.json",
+        "tests/Bentham16/public.json",
+        "fronts/bentham16_arc.json"
+      ],
+      "bytes": 118716,
+      "sha256": "c4e28c27a44fe9a7fb2b08782fd431b7249d0d6ed90d9007fe30b01cbcdada73",
+      "format": "JPEG",
+      "size_px": [
+        1000,
+        666
+      ],
+      "camera": 2661,
+      "asset_url": "https://framerusercontent.com/images/3PwGCj4f7u3ngGSj7eLK0cjNt9A.jpg",
+      "checked_hashes": [
+        "fronts/bentham16_references.json"
+      ]
+    },
+    {
+      "path": "tests/Bentham16/lift3.jpg",
+      "place": "016 · Jeremy Bentham Room",
+      "type": "专项研究",
+      "title": "中央升降机与弧窗",
+      "url": "https://www.ucl.ac.uk/estates/sites/estates/files/styles/lightbox_tablet/public/2026-07/_U8A4036.jpg.jpg?itok=UuBth6EM",
+      "credit": "UCL Estates",
+      "use": "镜头 2905 以门套和窗弧取点，与 2703 对照。",
+      "limit": "门洞进深、墙角及画外走廊均为估算。",
+      "evidence": [
+        "logs/Halls16/Recess.json",
+        "tests/Bentham16/public.json"
+      ],
+      "bytes": 19686,
+      "sha256": "9d2c39343de5890bdcd70e71867362ed3fe025627b3a0387a5934a68254e6efa",
+      "format": "JPEG",
+      "size_px": [
+        534,
+        378
+      ],
+      "camera": 2905,
+      "checked_hashes": [
+        "logs/Halls16/Recess.json"
+      ]
+    },
+    {
+      "path": "tests/Bentham16/dinner.jpg",
+      "place": "016 · Jeremy Bentham Room",
+      "type": "专项研究",
+      "title": "2015 年 Bentham Association 晚宴",
+      "url": "https://www.flickr.com/photos/ucllaws/16801208725",
+      "credit": "UCL Laws",
+      "use": "镜头 2804 对照内拱轮廓、外层扇窗与银色碗灯。",
+      "limit": "左侧两跨有轮廓依据，其他开间与灯位为外推。宴会陈设只适用于当晚。",
+      "evidence": [
+        "fronts/bentham16_arc.json",
+        "tests/Bentham16/public.json",
+        "logs/Halls16/ArcPrint.json"
+      ],
+      "bytes": 62521,
+      "sha256": "ea8feab3321225335570f72c634fddb681f8e360b21add4eb2dc60d5325775e8",
+      "format": "JPEG",
+      "size_px": [
+        498,
+        332
+      ],
+      "camera": 2804,
+      "asset_url": "https://live.staticflickr.com/8633/16801208725_d4b9640f19.jpg",
+      "checked_hashes": [
+        "fronts/bentham16_arc.json",
+        "logs/Halls16/ArcPrint.json"
+      ]
+    },
+    {
+      "path": "tests/Bentham16/event1.jpg",
+      "place": "016 · Jeremy Bentham Room",
+      "type": "辅助资料",
+      "title": "EAST2046 市集细部",
+      "url": "https://www.east2046.com/2026-ucl-market",
+      "credit": "EAST2046 · 2026 年 6 月 14 日",
+      "use": "摊桌、浅色椅背与桌缘纸张",
+      "limit": "活动配置会变，画面亮度不能换算为照度。",
+      "evidence": [
+        "tests/Bentham16/public.json"
+      ],
+      "bytes": 117030,
+      "sha256": "df9890b8824a313d8179d287d4cda1360a1a9df20cc5355b76267a697823d861",
+      "format": "JPEG",
+      "size_px": [
+        1000,
+        666
+      ],
+      "asset_url": "https://framerusercontent.com/images/x7kMoMCTjXIGOZEThVhLy4sQDNM.jpg"
+    },
+    {
+      "path": "tests/Bentham16/event2.jpg",
+      "place": "016 · Jeremy Bentham Room",
+      "type": "辅助资料",
+      "title": "EAST2046 市集细部",
+      "url": "https://www.east2046.com/2026-ucl-market",
+      "credit": "EAST2046 · 2026 年 6 月 14 日",
+      "use": "摊桌、浅色椅背与桌缘纸张",
+      "limit": "活动配置会变，画面亮度不能换算为照度。",
+      "evidence": [
+        "tests/Bentham16/public.json"
+      ],
+      "bytes": 100849,
+      "sha256": "0bbda03ff60ca3f9c1df55c6375630c0486b4c9a7ea85b231dfb49ed990ad8c0",
+      "format": "JPEG",
+      "size_px": [
+        1000,
+        666
+      ],
+      "asset_url": "https://framerusercontent.com/images/ScOuB1BMBEk5QInLbCerzFQnQh0.jpg"
+    },
+    {
+      "path": "tests/Bentham16/event3.jpg",
+      "place": "016 · Jeremy Bentham Room",
+      "type": "辅助资料",
+      "title": "EAST2046 市集细部",
+      "url": "https://www.east2046.com/2026-ucl-market",
+      "credit": "EAST2046 · 2026 年 6 月 14 日",
+      "use": "摊桌、浅色椅背与桌缘纸张",
+      "limit": "活动配置会变，画面亮度不能换算为照度。",
+      "evidence": [
+        "tests/Bentham16/public.json"
+      ],
+      "bytes": 126514,
+      "sha256": "bf6adcc699b3ab436ba9f095f5f7242ab3f73e1d6589f1deff704284fe725ccb",
+      "format": "JPEG",
+      "size_px": [
+        1000,
+        666
+      ],
+      "asset_url": "https://framerusercontent.com/images/z6t8tqtOjGiIIFGBFmDpBprEx44.jpg"
+    },
+    {
+      "path": "tests/maps_earth_p109.jpg",
+      "place": "016 · Jeremy Bentham Room",
+      "type": "专项研究",
+      "title": "Wilkins Building 2023 平面",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10220500/1/University-College-London.pdf#page=109",
+      "credit": "UCL Press · Survey of London 19",
+      "use": "图 59 下图，核对两列矩形墩与入口横梁下的两根小柱。",
+      "limit": "图纸早于新门厅改造，旧厨房与服务区没有逐室建模。",
+      "evidence": [
+        "fronts/bentham16_arc.json"
+      ],
+      "bytes": 160932,
+      "sha256": "2b67c69c03f8df7571ab76b29810dcbc66b11914d6c4c2c0c1d1a55ed1a8edfb",
+      "format": "JPEG",
+      "size_px": [
+        1035,
+        1395
+      ],
+      "page": 109,
+      "printed_page": 90,
+      "figure": 59,
+      "parent_pdf": "research/bartlett_survey.pdf"
+    },
+    {
+      "path": "tests/we_story.pdf",
+      "place": "016 · Bloomsbury Theatre",
+      "type": "专项研究",
+      "title": "剧院图像导览",
+      "url": "https://www.bloomsburytheatre.com/sites/default/files/2026-01/Bloomsbury%20Theatre%20Visual%20Story.pdf",
+      "credit": "Bloomsbury Theatre · Visual Story",
+      "use": "街面、楼梯、售票厅、观众厅及两层座位图。",
+      "limit": "标记数对应图示席位，实际演出可调整配置。",
+      "evidence": [
+        "tests/HouseReview17/CircleCamera.json"
+      ],
+      "bytes": 8797930,
+      "sha256": "de14db91d8d84f4e214d87ebf624d42b8e36b52b59e5c871f40dda25fda11e4e",
+      "format": "PDF",
+      "page_count": 16,
+      "media_boxes": [
+        {
+          "size_pt": [
+            595.32,
+            841.92
+          ],
+          "count": 16
+        }
+      ],
+      "rotation_deg": 0,
+      "pages": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13
+      ],
+      "checked_hashes": [
+        "tests/HouseReview17/CircleCamera.json"
+      ],
+      "circle_input": 1
+    },
+    {
+      "path": "tests/Before15/circle16.pdf",
+      "place": "016 · Bloomsbury Theatre",
+      "type": "专项研究",
+      "title": "Current Plans · 2018",
+      "url": "https://registers.camden.gov.uk/RegisterFiles/Licensing/CC/PREMISES%20LICENCE/BLOOMSBURY%20THEATRE/Current%20Plans.pdf",
+      "credit": "Camden",
+      "use": "第 3 页读池座与台口，第 5 页读楼座栏板和侧座回折。",
+      "limit": "线间标高靠插值，侧座步高另据照片推断。",
+      "evidence": [
+        "fronts/theatre16_arc.json",
+        "tests/HouseReview17/CircleCamera.json",
+        "tests/HouseReview17/Slips.json",
+        "tests/HouseReview17/Portal.json",
+        "tests/HouseReview17/Pivots.json"
+      ],
+      "bytes": 1824586,
+      "sha256": "cc3055c2195c7a6a5442f391a2aaf62ef2a4592a0e49e0a4f56c9345ec35aef2",
+      "format": "PDF",
+      "page_count": 9,
+      "media_boxes": [
+        {
+          "size_pt": [
+            1684.0,
+            2384.0
+          ],
+          "count": 9
+        }
+      ],
+      "rotation_deg": 90,
+      "pages": [
+        3,
+        5
+      ],
+      "drawing_scale": "1:100 A1",
+      "checked_hashes": [
+        "fronts/theatre16_arc.json",
+        "tests/HouseReview17/CircleCamera.json",
+        "tests/HouseReview17/Slips.json",
+        "tests/HouseReview17/Portal.json",
+        "tests/HouseReview17/Pivots.json"
+      ],
+      "circle_input": 5
+    },
+    {
+      "path": "tests/HouseReview17/Our-Seats.pdf",
+      "place": "016 · Bloomsbury Theatre",
+      "type": "专项研究",
+      "title": "Our Seats",
+      "url": "https://www.bloomsburytheatre.com/sites/default/files/2026-05/Our%20Seats.pdf",
+      "credit": "Bloomsbury Theatre",
+      "use": "第 2 页核对楼座靠背高度、侧座宽度和独立旋转底座。",
+      "limit": "转角由实景估计，未据此改变座位数量。",
+      "evidence": [
+        "tests/HouseReview17/CircleCamera.json",
+        "tests/HouseReview17/Pivots.json"
+      ],
+      "bytes": 2770349,
+      "sha256": "f0967f93ad9099d9b14f8d3f3832520da190bb845a752d8b23fd1956fe3a5713",
+      "format": "PDF",
+      "page_count": 4,
+      "media_boxes": [
+        {
+          "size_pt": [
+            595.5,
+            842.25
+          ],
+          "count": 4
+        }
+      ],
+      "rotation_deg": 0,
+      "pages": [
+        2
+      ],
+      "checked_hashes": [
+        "tests/HouseReview17/CircleCamera.json",
+        "tests/HouseReview17/Pivots.json"
+      ],
+      "circle_input": 4
+    },
+    {
+      "path": "research/recital_tech.pdf",
+      "place": "016 · Bloomsbury Theatre",
+      "type": "专项研究",
+      "title": "Technical Specifications · K (003)",
+      "url": "https://www.bloomsburytheatre.com/sites/default/files/2026-08/Technical%20specifications%20rev%20K%20June%202026%20%28003%29.pdf",
+      "credit": "Bloomsbury Theatre",
+      "use": "第 7 页核对台口与前台，另查照明、乐器和舞台资料。",
+      "limit": "乐池地坪、灯位和演奏道具包含推断，具体场次并不固定。",
+      "evidence": [
+        "research/Recital.md"
+      ],
+      "bytes": 702444,
+      "sha256": "b9a5dc2638af41a88ca9bfb9dd5d3867bb3fda5f0ad07b321dd78507e4fde154",
+      "format": "PDF",
+      "page_count": 12,
+      "media_boxes": [
+        {
+          "size_pt": [
+            595.32,
+            841.92
+          ],
+          "count": 12
+        }
+      ],
+      "rotation_deg": 0,
+      "pages": [
+        7,
+        8,
+        10,
+        11
+      ]
+    },
+    {
+      "path": "tests/Theatre16-VS-04-64.jpg",
+      "place": "016 · Bloomsbury Theatre",
+      "type": "机位参照",
+      "title": "Gordon Street 主入口",
+      "url": "https://www.bloomsburytheatre.com/sites/default/files/2026-01/Bloomsbury%20Theatre%20Visual%20Story.pdf#page=4",
+      "credit": "Bloomsbury Theatre · Visual Story",
+      "use": "门楣、分片玻璃雨棚和升降平台",
+      "limit": "竖幅参照，横幅保留了更多街景。",
+      "evidence": [
+        "fronts/theatre16_views.json"
+      ],
+      "bytes": 297944,
+      "sha256": "756e3a8b7ac046ac65c1a7c7e7bba5a168e6a64217c27106ab332c15e7fe7d5b",
+      "format": "JPEG",
+      "size_px": [
+        1080,
+        1350
+      ],
+      "page": 4,
+      "pdf_image": 64,
+      "camera": 2699,
+      "parent_pdf": "tests/we_story.pdf",
+      "checked_hashes": [
+        "fronts/theatre16_views.json"
+      ]
+    },
+    {
+      "path": "tests/Theatre16-VS-05-87.jpg",
+      "place": "016 · Bloomsbury Theatre",
+      "type": "机位参照",
+      "title": "售票窗口",
+      "url": "https://www.bloomsburytheatre.com/sites/default/files/2026-01/Bloomsbury%20Theatre%20Visual%20Story.pdf#page=5",
+      "credit": "Bloomsbury Theatre · Visual Story",
+      "use": "粉红灯箱、传递槽和格栅",
+      "limit": "票务道具、柜台进深和后墙位置为推定。",
+      "evidence": [
+        "fronts/theatre16_views.json",
+        "logs/Halls16/Resections.json"
+      ],
+      "bytes": 238237,
+      "sha256": "c70e09013705ce90d382a02c41efaca0ac1a7ee65ac379e8f91bb6cbbcee711e",
+      "format": "JPEG",
+      "size_px": [
+        1004,
+        1179
+      ],
+      "page": 5,
+      "pdf_image": 87,
+      "camera": 2698,
+      "parent_pdf": "tests/we_story.pdf",
+      "checked_hashes": [
+        "fronts/theatre16_views.json",
+        "logs/Halls16/Resections.json"
+      ],
+      "resection_camera": 2706,
+      "resection_plate_px": [
+        1004,
+        1179
+      ]
+    },
+    {
+      "path": "tests/Theatre16-VS-07-104.jpg",
+      "place": "016 · Bloomsbury Theatre",
+      "type": "机位参照",
+      "title": "池座与楼座挑台",
+      "url": "https://www.bloomsburytheatre.com/sites/default/files/2026-01/Bloomsbury%20Theatre%20Visual%20Story.pdf#page=7",
+      "credit": "Bloomsbury Theatre · Visual Story",
+      "use": "红色椅壳、楼座弧板和灯点",
+      "limit": "模型采用全乐池配置，移去前两排。",
+      "evidence": [
+        "fronts/theatre16_views.json",
+        "tests/HouseReview17/CircleCamera.json",
+        "tests/HouseReview17/Light.json",
+        "logs/Halls16/Resections.json"
+      ],
+      "bytes": 243177,
+      "sha256": "746aca2da23b790f94f1b59077a75f7edee0d4ac2eae6e6b11a6a1ed33a46790",
+      "format": "JPEG",
+      "size_px": [
+        1400,
+        933
+      ],
+      "page": 7,
+      "pdf_image": 104,
+      "camera": 2696,
+      "parent_pdf": "tests/we_story.pdf",
+      "checked_hashes": [
+        "fronts/theatre16_views.json",
+        "tests/HouseReview17/CircleCamera.json",
+        "logs/Halls16/Resections.json"
+      ],
+      "circle_input": 3,
+      "light_comparison_px": [
+        980,
+        653
+      ],
+      "resection_camera": 2707,
+      "resection_plate_px": [
+        1400,
+        933
+      ]
+    },
+    {
+      "path": "tests/Theatre16-VS-08-115.jpg",
+      "place": "016 · Bloomsbury Theatre",
+      "type": "机位参照",
+      "title": "楼座、侧座与台口",
+      "url": "https://www.bloomsburytheatre.com/sites/default/files/2026-01/Bloomsbury%20Theatre%20Visual%20Story.pdf#page=8",
+      "credit": "Bloomsbury Theatre · Visual Story",
+      "use": "侧座、黄铜扶手和木质台口",
+      "limit": "布景与照片不同，侧座落差不可仅凭一图认定。",
+      "evidence": [
+        "fronts/theatre16_views.json",
+        "tests/HouseReview17/CircleCamera.json",
+        "tests/HouseReview17/Pivots.json"
+      ],
+      "bytes": 241515,
+      "sha256": "94c412a25e6ae21cf28a27e01bf4b7243bfc767025431722c1107e626bbf7d99",
+      "format": "JPEG",
+      "size_px": [
+        1080,
+        810
+      ],
+      "page": 8,
+      "pdf_image": 115,
+      "camera": 2697,
+      "parent_pdf": "tests/we_story.pdf",
+      "checked_hashes": [
+        "fronts/theatre16_views.json",
+        "tests/HouseReview17/CircleCamera.json",
+        "tests/HouseReview17/Pivots.json"
+      ],
+      "circle_input": 2
+    },
+    {
+      "path": "tests/we_plan-12.png",
+      "place": "016 · Bloomsbury Theatre",
+      "type": "辅助资料",
+      "title": "池座席位图局部",
+      "url": "https://www.bloomsburytheatre.com/sites/default/files/2026-01/Bloomsbury%20Theatre%20Visual%20Story.pdf#page=12",
+      "credit": "Bloomsbury Theatre · Visual Story",
+      "use": "逐个核对平面座位符号",
+      "limit": "仅供计数，不按绝对页幅推算排距。",
+      "evidence": [
+        "tests/we_count.py"
+      ],
+      "bytes": 329896,
+      "sha256": "64b7a308c3a484dcee72b3ba6c533c54c5d2b6da510fa5c0dacced45d173d8ec",
+      "format": "PNG",
+      "size_px": [
+        915,
+        847
+      ],
+      "page": 12,
+      "parent_pdf": "tests/we_story.pdf"
+    },
+    {
+      "path": "tests/we_plan-13.png",
+      "place": "016 · Bloomsbury Theatre",
+      "type": "辅助资料",
+      "title": "楼座席位图局部",
+      "url": "https://www.bloomsburytheatre.com/sites/default/files/2026-01/Bloomsbury%20Theatre%20Visual%20Story.pdf#page=13",
+      "credit": "Bloomsbury Theatre · Visual Story",
+      "use": "逐个核对平面座位符号",
+      "limit": "仅供计数，不按绝对页幅推算排距。",
+      "evidence": [
+        "tests/we_count.py"
+      ],
+      "bytes": 185781,
+      "sha256": "126eb77aa07c3d077842b9bc1f0775068effb04e404cf538f6e55d3f943a89ab",
+      "format": "PNG",
+      "size_px": [
+        1350,
+        566
+      ],
+      "page": 13,
+      "parent_pdf": "tests/we_story.pdf"
+    },
+    {
+      "path": "tests/we_st-06.jpg",
+      "place": "016 · Bloomsbury Theatre",
+      "type": "辅助资料",
+      "title": "入口楼梯与黄铜扶手",
+      "url": "https://www.bloomsburytheatre.com/sites/default/files/2026-01/Bloomsbury%20Theatre%20Visual%20Story.pdf#page=6",
+      "credit": "Bloomsbury Theatre · Visual Story",
+      "use": "对照导览各页的观察顺序",
+      "limit": "此类缩略页不作尺寸定标。",
+      "evidence": [
+        "research/westend.md"
+      ],
+      "bytes": 38514,
+      "sha256": "d26fce6147e811745dfc538fa4be95d82f0c4abcfaedab0fae05895cba9a2175",
+      "format": "JPEG",
+      "size_px": [
+        419,
+        592
+      ],
+      "page": 6,
+      "parent_pdf": "tests/we_story.pdf"
+    },
+    {
+      "path": "tests/we_st-09.jpg",
+      "place": "016 · Bloomsbury Theatre",
+      "type": "辅助资料",
+      "title": "Studio 门厅与灵活座席",
+      "url": "https://www.bloomsburytheatre.com/sites/default/files/2026-01/Bloomsbury%20Theatre%20Visual%20Story.pdf#page=9",
+      "credit": "Bloomsbury Theatre · Visual Story",
+      "use": "对照导览各页的观察顺序",
+      "limit": "此类缩略页不作尺寸定标。",
+      "evidence": [
+        "research/westend.md"
+      ],
+      "bytes": 34930,
+      "sha256": "7cf977412cfc2a77b5acb3980e7068aeadb17a23be5eec7e4dab5c18d52b2858",
+      "format": "JPEG",
+      "size_px": [
+        419,
+        592
+      ],
+      "page": 9,
+      "parent_pdf": "tests/we_story.pdf"
+    },
+    {
+      "path": "tests/we_st-11.jpg",
+      "place": "016 · Bloomsbury Theatre",
+      "type": "辅助资料",
+      "title": "地下层动线示意图",
+      "url": "https://www.bloomsburytheatre.com/sites/default/files/2026-01/Bloomsbury%20Theatre%20Visual%20Story.pdf#page=11",
+      "credit": "Bloomsbury Theatre · Visual Story",
+      "use": "对照导览各页的观察顺序",
+      "limit": "此类缩略页不作尺寸定标。",
+      "evidence": [
+        "research/westend.md"
+      ],
+      "bytes": 19792,
+      "sha256": "34e2a42ddfdd39d3968c2069bfdb63520055132e67067fb453300b70a11110a9",
+      "format": "JPEG",
+      "size_px": [
+        419,
+        592
+      ],
+      "page": 11,
+      "parent_pdf": "tests/we_story.pdf"
+    },
+    {
+      "path": "tests/we_floor-271.jpg",
+      "place": "016 · Bloomsbury Theatre",
+      "type": "辅助资料",
+      "title": "门厅平面",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10220500/1/University-College-London.pdf#page=271",
+      "credit": "UCL Press · Survey of London 19",
+      "use": "核对门厅、观众厅与舞台塔的高差关系",
+      "limit": "沿用原楼层标高，局部构造有简化。",
+      "evidence": [
+        "research/Gym.md"
+      ],
+      "bytes": 90257,
+      "sha256": "ff71b80ccae1639c7e1ce0d5aade0f8741cd9012f92a8cfb090db1bedf45b835",
+      "format": "JPEG",
+      "size_px": [
+        1090,
+        830
+      ],
+      "page": 271,
+      "figure": 168,
+      "printed_page": 252,
+      "parent_pdf": "research/bartlett_survey.pdf"
+    },
+    {
+      "path": "tests/we_section-272.jpg",
+      "place": "016 · Bloomsbury Theatre",
+      "type": "辅助资料",
+      "title": "剧场剖面",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10220500/1/University-College-London.pdf#page=272",
+      "credit": "UCL Press · Survey of London 19",
+      "use": "核对门厅、观众厅与舞台塔的高差关系",
+      "limit": "沿用原楼层标高，局部构造有简化。",
+      "evidence": [
+        "research/Gym.md"
+      ],
+      "bytes": 123651,
+      "sha256": "54a6cf8819d6a6ac8618855b9bc2456906b04f0e1a10482a47faa0f621d2f9fb",
+      "format": "JPEG",
+      "size_px": [
+        690,
+        931
+      ],
+      "page": 272,
+      "figure": 169,
+      "printed_page": 253,
+      "parent_pdf": "research/bartlett_survey.pdf"
+    }
+  ],
+  "series": [
+    {
+      "place": "015 · 南门与 Malet Place",
+      "title": "Malet Place 步行路线",
+      "url": "https://www.accessable.co.uk/ucl/ucl/access-guides/route-2-quad-to-malet-place",
+      "use": "入口、门柱和步行边界",
+      "limit": "局部视图不能确定完整平面和当前通行条件。",
+      "files": [
+        "research/lane15/lane47.jpg",
+        "research/lane15/lane48.jpg",
+        "research/lane15/lane49.jpg",
+        "research/lane15/lane50.jpg",
+        "research/lane15/lane51.jpg",
+        "research/lane15/lane52.jpg",
+        "research/lane15/lane53.jpg",
+        "research/lane15/lane54.jpg",
+        "research/lane15/lane55.jpg",
+        "research/lane15/lane56.jpg"
+      ]
+    },
+    {
+      "place": "015 · 南门与 Malet Place",
+      "title": "Engineering Front Building",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/engineering-front-building",
+      "use": "工程楼临街入口",
+      "limit": "局部视图不能确定完整平面和当前通行条件。",
+      "files": [
+        "research/lane15/efb17.jpg",
+        "research/lane15/efb18.jpg",
+        "research/lane15/efb60.jpg",
+        "research/lane15/efb63.jpg",
+        "research/lane15/efb64.jpg",
+        "research/lane15/efb65.jpg",
+        "research/lane15/efb67.jpg",
+        "research/lane15/efb68.jpg"
+      ]
+    },
+    {
+      "place": "015 · 南门与 Malet Place",
+      "title": "Petrie Museum",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/petrie-museum-of-egyptian-archaeology",
+      "use": "博物馆入口与前院",
+      "limit": "局部视图不能确定完整平面和当前通行条件。",
+      "files": [
+        "research/lane15/pet17.jpg",
+        "research/lane15/pet26.jpg",
+        "research/lane15/pet27.jpg",
+        "research/lane15/pet28.jpg",
+        "research/lane15/pet29.jpg",
+        "research/lane15/pet30.jpg",
+        "research/lane15/pet31.jpg",
+        "research/lane15/pet32.jpg",
+        "research/lane15/pet33.jpg"
+      ]
+    },
+    {
+      "place": "015 · 南门与 Malet Place",
+      "title": "DMS Watson",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/dms-watson-science-library",
+      "use": "科学图书馆入口",
+      "limit": "局部视图不能确定完整平面和当前通行条件。",
+      "files": [
+        "research/lane15/dms16.jpg",
+        "research/lane15/dms17.jpg",
+        "research/lane15/dms58.jpg",
+        "research/lane15/dms59.jpg",
+        "research/lane15/dms60.jpg",
+        "research/lane15/dms61.jpg",
+        "research/lane15/dms62.jpg"
+      ]
+    },
+    {
+      "place": "015 · 南门与 Malet Place",
+      "title": "Malet Place Engineering 楼宇指南",
+      "url": "https://www.accessable.co.uk/ucl/access-guides/malet-place-engineering-building",
+      "use": "坡道、扶手及闸机",
+      "limit": "楼梯与连廊的完整关系由模型补齐。",
+      "files": [
+        "research/making15/a17.jpg",
+        "research/making15/a18.jpg",
+        "research/making15/a64.jpg",
+        "research/making15/a65.jpg",
+        "research/making15/a66.jpg",
+        "research/making15/a69.jpg",
+        "research/making15/a71.jpg",
+        "research/making15/a73.jpg",
+        "research/making15/a74.jpg",
+        "research/making15/a75.jpg",
+        "research/making15/a76.jpg",
+        "research/making15/a79.jpg",
+        "research/making15/a80.jpg",
+        "research/making15/a81.jpg",
+        "research/making15/a87.jpg",
+        "research/making15/a89.jpg",
+        "research/making15/a91.jpg"
+      ]
+    },
+    {
+      "place": "015 · 南门与 Malet Place",
+      "title": "Grimshaw 工程楼图集",
+      "url": "https://grimshaw.global/projects/education-and-science/ucl-new-engineering-building/",
+      "use": "以 N78 识别立面，其他图像作设计背景。",
+      "limit": "图集早于材料库改造，首层另参照近照。",
+      "files": [
+        "research/making15/99058-n1-a3.jpg",
+        "research/making15/99058-n36-a3-3.jpg",
+        "research/making15/99058-n43-a3-2.jpg",
+        "research/making15/99058-n44-a3-2.jpg",
+        "research/making15/99058-n45-a3-1.jpg",
+        "research/making15/99058-n47-a3-1.jpg",
+        "research/making15/99058-n49-a3-2.jpg",
+        "research/making15/99058-n61-a3-2.jpg",
+        "research/making15/99058-n78-a3-2.jpg"
+      ]
+    },
+    {
+      "place": "015 · 南门与 Malet Place",
+      "title": "材料库展柜",
+      "url": "https://www.instituteofmaking.org.uk/materials-library/about",
+      "use": "玻璃瓶、木柜和活动梯",
+      "limit": "样本身份与摆放顺序为推断。",
+      "files": [
+        "research/making15/090324_ucl_bloomsbury_overview_172_cabinet3.webp",
+        "research/making15/ML-exterior.webp",
+        "research/making15/ML-glass-jars-1.webp",
+        "research/making15/ML-main-shelves-for-web_2024-03-27-113328_mmke.webp"
+      ]
+    },
+    {
+      "place": "015 · 南门与 Malet Place",
+      "title": "Bloomsbury 工坊",
+      "url": "https://www.instituteofmaking.org.uk/workshop/about",
+      "use": "车床、陶艺区、带锯和工具墙",
+      "limit": "机床布局、高差和夹层深度为估计。",
+      "files": [
+        "research/making15/Bloom-band-saw.webp",
+        "research/making15/Bloom-ceramics-bench-and-sink.webp",
+        "research/making15/Bloom-electronics.webp",
+        "research/making15/Bloom-hot-corner-1.webp",
+        "research/making15/Bloom-laser-and-electronics.webp",
+        "research/making15/Bloom-mill-and-lathes.webp",
+        "research/making15/Bloom-printers.webp",
+        "research/making15/Bloom-tool-wall-1.webp",
+        "research/making15/Bloom-vac-former.webp"
+      ]
+    },
+    {
+      "place": "016 · Jeremy Bentham Room",
+      "title": "EAST2046 市集细部",
+      "url": "https://www.east2046.com/2026-ucl-market",
+      "use": "摊桌、浅色椅背与桌缘纸张",
+      "limit": "活动配置会变，画面亮度不能换算为照度。",
+      "files": [
+        "tests/Bentham16/event1.jpg",
+        "tests/Bentham16/event2.jpg",
+        "tests/Bentham16/event3.jpg"
+      ]
+    }
+  ],
+  "related_pages": [
+    {
+      "place": "016 · Student Centre",
+      "title": "建筑师的项目与摄影署名",
+      "url": "https://www.nicholashare.co.uk/projects/view/new-student-centre-ucl",
+      "use": "对照建筑师及摄影者信息。"
+    },
+    {
+      "place": "016 · Student Centre",
+      "title": "幕墙与开启扇",
+      "url": "https://www.nicholashare.co.uk/news/article/ucl-student-centre-wins-overall-winner-and-education-categories-at-2019-schueco-awards",
+      "use": "核对青铜色窗框、金属网与通风板。"
+    },
+    {
+      "place": "016 · Student Centre",
+      "title": "UCL Estates 案例",
+      "url": "https://www.ucl.ac.uk/estates/case-studies/2021/jun/ucl-student-centre",
+      "use": "复核项目背景和中庭用途。"
+    },
+    {
+      "place": "016 · Student Centre",
+      "title": "Dane Architectural",
+      "url": "https://danearchitectural.co.uk/projects/ucl-new-student-centre",
+      "use": "辨认楼梯扶手、栏杆和梯底金属板材料。"
+    },
+    {
+      "place": "016 · Jeremy Bentham Room",
+      "title": "UCL Art Museum · LDUCS-5616.g",
+      "url": "https://collections.ucl.ac.uk/Details/art/20010668",
+      "use": "比对壁画板尺寸，展柜与藏品的对应仍属推断。"
+    },
+    {
+      "place": "016 · Jeremy Bentham Room",
+      "title": "学生会场地表 · 2023–24 第二学期",
+      "url": "https://studentsunionucl.org/sites/default/files/inline-files/Club%20and%20Society%20Block%20Room%20Bookings%2023-24%20Term%202.pdf#page=2",
+      "use": "第 2 页列木地面、活动桌椅和投影设备，未给出固定讲台式样。"
+    },
+    {
+      "place": "016 · Bloomsbury Theatre",
+      "title": "剧场改造 · Nicholas Hare Architects",
+      "url": "https://www.nicholashare.co.uk/projects/view/bloomsbury-theatre",
+      "use": "比对观众厅与台口的材料。"
+    },
+    {
+      "place": "016 · Bloomsbury Theatre",
+      "title": "门厅与咖啡厅 · Nicholas Hare Architects",
+      "url": "https://www.nicholashare.co.uk/projects/view/bloomsbury-theatre-foyer-and-bloomsbury-caf%C3%A9",
+      "use": "区分门厅和剧场的改造阶段。"
+    },
+    {
+      "place": "016 · Bloomsbury Theatre",
+      "title": "UCL 开放报道",
+      "url": "https://www.ucl.ac.uk/news/2019/feb/bloomsbury-theatre-reopens-following-major-renovation",
+      "use": "核对黑漆木衬、胡桃木栏板和黄铜件。"
+    },
+    {
+      "place": "016 · Bloomsbury Theatre",
+      "title": "Charcoalblue",
+      "url": "https://www.charcoalblue.com/portfolio/bloomsbury-theatre/",
+      "use": "对照吸声衬面、反射板和剧院技术更新。"
+    }
+  ]
+}

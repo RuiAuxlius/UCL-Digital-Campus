@@ -1,0 +1,47 @@
+[
+  {
+    "file": "asphalt_03_Diffuse.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_03/asphalt_03_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/asphalt_03",
+    "rights": "CC0-1.0",
+    "authors": {
+      "Dario Barresi": "processing",
+      "Charlotte Baglioni": "photography"
+    },
+    "mm": [
+      2049.999713897705,
+      2049.999713897705
+    ],
+    "sha256": "12621c0ec24e4dd3c51a2598483b87a5925212b1db125dd5dfcfbd0226a06922"
+  },
+  {
+    "file": "asphalt_03_Rough.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_03/asphalt_03_rough_1k.jpg",
+    "source": "https://polyhaven.com/a/asphalt_03",
+    "rights": "CC0-1.0",
+    "authors": {
+      "Dario Barresi": "processing",
+      "Charlotte Baglioni": "photography"
+    },
+    "mm": [
+      2049.999713897705,
+      2049.999713897705
+    ],
+    "sha256": "069b6ea342aaad04fd1582f59c16fbbe5c7a6f0f3a87bc9d57648ed53336fb3a"
+  },
+  {
+    "file": "asphalt_03_Displacement.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_03/asphalt_03_disp_2k.jpg",
+    "source": "https://polyhaven.com/a/asphalt_03",
+    "rights": "CC0-1.0",
+    "authors": {
+      "Dario Barresi": "processing",
+      "Charlotte Baglioni": "photography"
+    },
+    "mm": [
+      2049.999713897705,
+      2049.999713897705
+    ],
+    "sha256": "2027188b40cd2d77c22bca2435cf83296bb43190b99ca1ffc016d736052cdca1"
+  }
+]

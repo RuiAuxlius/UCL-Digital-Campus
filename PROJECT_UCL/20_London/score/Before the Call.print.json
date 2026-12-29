@@ -1,0 +1,13 @@
+{
+  "levels": {
+    "i": -17.6,
+    "range": 4.6,
+    "tp": -4.2
+  },
+  "samples": 2016000,
+  "rate": 48000,
+  "peak_trim_db": -1.2000000000000028,
+  "sha256": "5bc319806b0dafdb51ff09cb22875d8c37ec72397d5d0b70fe36e945cce9527b",
+  "events": 202,
+  "tracks": 14
+}

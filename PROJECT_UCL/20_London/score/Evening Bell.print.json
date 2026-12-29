@@ -1,0 +1,255 @@
+{
+ "session": {
+  "notes": "7da7e43b523e3303d95dcb7b6f0032e054678b02853763ed6b5b5e6808d49d0d",
+  "mid": "02103f23977f820f8f2ca32ebeb47ebb66db50a9ceeb75a04a5afcda24f3a4e9",
+  "cues": [
+   {
+    "shot": 6023,
+    "part": 2,
+    "pitch": "A4",
+    "cut": 109,
+    "trigger_offset": 0.1939
+   },
+   {
+    "shot": 6034,
+    "part": 6,
+    "pitch": "A6",
+    "cut": 622,
+    "trigger_offset": -0.0384
+   },
+   {
+    "shot": 6103,
+    "part": 6,
+    "pitch": "B5",
+    "cut": 2125,
+    "trigger_offset": -0.047
+   },
+   {
+    "shot": 6097,
+    "part": 6,
+    "pitch": "A5",
+    "cut": 2269,
+    "trigger_offset": 0.4594
+   },
+   {
+    "shot": 3,
+    "part": 6,
+    "pitch": "A5",
+    "cut": 2494,
+    "trigger_offset": -0.529
+   },
+   {
+    "shot": 5,
+    "part": 2,
+    "pitch": "A5",
+    "cut": 2755,
+    "trigger_offset": -0.4495
+   },
+   {
+    "shot": 6115,
+    "part": 6,
+    "pitch": "D6",
+    "cut": 2980,
+    "trigger_offset": -0.5155
+   },
+   {
+    "shot": 7,
+    "part": 2,
+    "pitch": "D5",
+    "cut": 3205,
+    "trigger_offset": 0.1668
+   },
+   {
+    "shot": 8,
+    "part": 6,
+    "pitch": "A5",
+    "cut": 3277,
+    "trigger_offset": 0.149
+   },
+   {
+    "shot": 6126,
+    "part": 6,
+    "pitch": "D6",
+    "cut": 3349,
+    "trigger_offset": -0.0792
+   },
+   {
+    "shot": 6127,
+    "part": 0,
+    "pitch": "D4",
+    "cut": 3385,
+    "trigger_offset": 0.1908
+   }
+  ],
+  "parts": [
+   "Piano • melody",
+   "Piano • resonance",
+   "Harp",
+   "Cellos",
+   "Violas",
+   "Violins",
+   "Glockenspiel",
+   "Clarinet",
+   "Flute",
+   "Cellos • pizzicato",
+   "Violins • pizzicato",
+   "Bassoon",
+   "Horn in F • sounding",
+   "Suspended cymbal"
+  ],
+  "frames": 3456,
+  "sha": {
+   "evening17": "a8a7151b0f71a95066b7b9c783ea00ff88a0f55d624b298c63ace2de97b69f64",
+   "air": "d3b0d98df2b8682fcbcc6ffeaacec31b0470b4fca494c752af98177f3e0e0357",
+   "performance": "6f5e30fccdc07b60d20d0b726797de556e1b1b98ab0729529fb86ddcde11f078",
+   "chamber_play": "b96b5a6faa6518f5c5249fc1ea6a67715ac4b336e1a5d992f23f7e0b49a891ba",
+   "concerto_mix15": "5ca73a859b06c9262aae94c7a41b9305e966dc85241d11cee03bcac8e0e00e36"
+  },
+  "levels": [
+   0.56,
+   -0.97,
+   -1.02,
+   0.0,
+   -0.18,
+   -0.03,
+   -0.45,
+   0.16,
+   -0.5,
+   -0.41,
+   -1.489,
+   -0.905,
+   -1.56,
+   -1.86
+  ],
+  "beats": "4/4",
+  "bpm": 80
+ },
+ "mix": {
+  "joins": [
+   {
+    "at_sample": 576000,
+    "max_delta": 4.5299530029296875e-05,
+    "rms": 1.7284410205320455e-05
+   },
+   {
+    "at_sample": 1152000,
+    "max_delta": 4.1581690311431885e-05,
+    "rms": 1.6786025298642926e-05
+   },
+   {
+    "at_sample": 1728000,
+    "max_delta": 3.454089164733887e-05,
+    "rms": 1.2435804819688201e-05
+   },
+   {
+    "at_sample": 2304000,
+    "max_delta": 2.909824252128601e-05,
+    "rms": 9.80622735369252e-06
+   },
+   {
+    "at_sample": 2880000,
+    "max_delta": 5.472451448440552e-05,
+    "rms": 1.2477692507673055e-05
+   },
+   {
+    "at_sample": 3456000,
+    "max_delta": 4.9486756324768066e-05,
+    "rms": 1.5381971024908125e-05
+   },
+   {
+    "at_sample": 4032000,
+    "max_delta": 8.828192949295044e-05,
+    "rms": 2.8041393306921236e-05
+   },
+   {
+    "at_sample": 4608000,
+    "max_delta": 1.5079975128173828e-05,
+    "rms": 5.476968453876907e-06
+   },
+   {
+    "at_sample": 5184000,
+    "max_delta": 4.0903687477111816e-05,
+    "rms": 1.3927555301052053e-05
+   },
+   {
+    "at_sample": 5760000,
+    "max_delta": 5.5573880672454834e-05,
+    "rms": 2.2831784008303657e-05
+   },
+   {
+    "at_sample": 6336000,
+    "max_delta": 5.142390727996826e-05,
+    "rms": 2.01564598683035e-05
+   }
+  ],
+  "raw": {
+   "i": -16.6,
+   "range": 5.7,
+   "tp": -2.5
+  },
+  "details": {
+   "pre_gain_db": 5.139,
+   "soft_knee_fraction": 0.00086849
+  },
+  "gain": -0.12
+ },
+ "scenes": [
+  {
+   "title": "After rain",
+   "frame": 1,
+   "at_s": 0,
+   "rms_dbfs": -20.125,
+   "peak_dbfs": -5.324
+  },
+  {
+   "title": "Under the dome",
+   "frame": 577,
+   "at_s": 24,
+   "rms_dbfs": -20.97,
+   "peak_dbfs": -3.403
+  },
+  {
+   "title": "The south passage",
+   "frame": 1153,
+   "at_s": 48,
+   "rms_dbfs": -19.513,
+   "peak_dbfs": -3.792
+  },
+  {
+   "title": "Over the water",
+   "frame": 1729,
+   "at_s": 72,
+   "rms_dbfs": -18.367,
+   "peak_dbfs": -2.712
+  },
+  {
+   "title": "A ticket for tonight",
+   "frame": 2305,
+   "at_s": 96,
+   "rms_dbfs": -20.232,
+   "peak_dbfs": -4.188
+  },
+  {
+   "title": "House lights",
+   "frame": 2881,
+   "at_s": 120,
+   "rms_dbfs": -16.889,
+   "peak_dbfs": -2.572
+  }
+ ],
+ "measurements": {
+  "i": -16.7,
+  "range": 5.7,
+  "tp": -2.6
+ },
+ "aac": {
+  "i": -16.7,
+  "range": 5.7,
+  "tp": -2.6
+ },
+ "sha256": "c5805260ffa5a7cc9974b428bd3bd0c383630471028cf4080ca5e497ac68375f",
+ "audio": "40fe31d5181a239f2258e8c0c20ccdcf115284901c9f39a125f75982c1a12543",
+ "record": "a5fd915de23698e1a33993bd24a10f93e626cb152b17fcea381babe529995af0",
+ "notes": 1038,
+ "sources": 83
+}

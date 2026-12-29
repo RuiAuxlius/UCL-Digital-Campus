@@ -1,0 +1,10 @@
+{
+  "pose": "HSR0027-Body-006",
+  "locator": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/d4d8029fd97e4823573555a5812743d21553693a/data/HSR0027/HSR0027-Body-006/scans/HSR0027-Body-006-Scan-LOD2.zip",
+  "archive": "027006.zip",
+  "sha256": "f92c27228b3c03b3e56d0f7d153e4a89fb79e956b72e40723159ccfebbb82ebb",
+  "artist": "Digital Reality Lab",
+  "work": "HSRD-100",
+  "licence": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+}

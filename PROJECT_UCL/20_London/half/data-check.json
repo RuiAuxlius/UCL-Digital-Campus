@@ -1,0 +1,42 @@
+{
+  "sha256": "6fc7c73d853ce11a9b2de2334d6abde8113222610b177cba2d1c268f5f0bcc02",
+  "positions": 252573,
+  "triangles": 323152,
+  "occlusion_map": [
+    1664,
+    384
+  ],
+  "stations": 15,
+  "keys": 88,
+  "whites": 52,
+  "accidentals": 36,
+  "attacks": 198,
+  "physical_travel_mm": [
+    6.5342595854275265,
+    8.922299972210833
+  ],
+  "max_attack_error_rad": 4.9450007554019404e-8,
+  "repeaters": 6,
+  "display_states": 80,
+  "audio_sample_roots": [
+    29,
+    33,
+    37,
+    41,
+    45,
+    49,
+    53,
+    57,
+    61,
+    65,
+    69,
+    73,
+    77,
+    81,
+    85,
+    89,
+    93
+  ],
+  "min_sample_rms": 0.04273355147376925,
+  "peak_sample": 0.934967041015625
+}

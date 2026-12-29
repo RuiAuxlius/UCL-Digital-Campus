@@ -1,0 +1,15 @@
+[
+ {"label":"left","view":2,"key":0,"ticks":48,"checkSpeed":3.8,"ground":true},
+ {"label":"back","view":2,"key":1,"ticks":48,"checkSpeed":3.8,"ground":true},
+ {"label":"right","view":2,"key":2,"ticks":48,"checkSpeed":3.8,"ground":true},
+ {"label":"north-east","view":2,"key":13,"secondKey":2,"ticks":62,"checkSpeed":3.8,"ground":true},
+ {"label":"quick-W","view":2,"key":13,"ticks":88,"pace":1,"checkSpeed":6.2,"ground":true},
+ {"label":"fast-rain","view":2,"key":13,"ticks":64,"pace":1,"shift":true,"weather":6,"checkSpeed":14,"ground":true},
+ {"label":"forced-load","view":2,"key":13,"ticks":64,"pace":1,"shift":true,"drop":3,"checkSpeed":14,"ground":true},
+ {"label":"pit-W","route":1215,"at":90,"ticks":52,"key":13,"checkSpeed":3.8,"ground":true},
+ {"label":"threshold-W","route":116,"at":20,"ticks":52,"key":13,"checkSpeed":3.8,"ground":true},
+ {"label":"porch","route":2200,"at":223,"ticks":96},
+ {"label":"warehouse","route":2201,"at":444,"ticks":118,"weather":6},
+ {"label":"Gordon","route":2202,"at":1353,"ticks":124,"weather":1},
+ {"label":"Gordon-W","route":2202,"at":226,"key":13,"ticks":45,"checkSpeed":3.8,"ground":true}
+]

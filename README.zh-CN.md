@@ -1,8 +1,8 @@
 # UCL Digital Campus · 伦敦大学学院三维校园
 
-[English](README.md)　·　[下载中心](https://github.com/RuiAuxlius/UCL-Digital-Campus/releases)　·　[搭建与校验](docs/BUILD.md)　·　[资料来源](PROJECT_UCL/CREDITS.md)　·　[使用许可](LICENSING.md)
+[**直接逛校园 ↗**](https://ruiauxlius.github.io/UCL-Digital-Campus/)　·　[English](README.md)　·　[下载中心](docs/DOWNLOADS.md)　·　[影片目录](docs/FILMS.md)　·　[制作手记](docs/PROCESS.md)　·　[搭建与校验](docs/BUILD.md)　·　[使用许可](LICENSING.md)
 
-![雨后的主庭院](PROJECT_UCL/stills/quad.jpg)
+[![雨后的主庭院](PROJECT_UCL/stills/quad.jpg)](https://ruiauxlius.github.io/UCL-Digital-Campus/)
 
 最早只是想试试，用 GPT 6.3 的 Persistent Mode，能不能把站在 Gower Street 门口看到的 UCL 做进 Blender。
 
@@ -10,17 +10,17 @@
 
 ## 先去哪里逛
 
-把仓库下载到本地，打开 `PROJECT_UCL/index.html`。浏览器需要支持 WebGL 2。GitHub 网页上点开 HTML 会显示源代码。下面这些入口都是本地路径。
+用手机或电脑直接打开[在线导览](https://ruiauxlius.github.io/UCL-Digital-Campus/)。三维场景需要支持 WebGL 2 的浏览器。想从一栋楼一路走到下一栋，可以下载 [Mac 版 UCL London](docs/DESKTOP.md)。
 
 | 地方 | 可以试试 |
 | --- | --- |
-| [Student Centre](PROJECT_UCL/20_London/sections/rooms/index.html#3001) | 从平台回看门口，沿着木阶往上走。用 WASD 移动，拖动鼠标转身，按住 Shift 加速。 |
-| [Jeremy Bentham Room](PROJECT_UCL/20_London/sections/rooms/index.html#3109) | 站在露台上，隔着一排拱窗往大厅里看。 |
-| [Bloomsbury Theatre](PROJECT_UCL/20_London/sections/rooms/index.html#3209) | 在 3209 号机位按 **T**，看乐池收起后前两排座位的位置。 |
-| [主庭院的天气](PROJECT_UCL/20_London/windroom/index.html) | 调整时间和风向，观察门廊附近的风迹、日照和墙面温度。这里用的是数值实验，没有连接实时气象站。 |
-| [五处阅览室](PROJECT_UCL/21_Reading_Rooms) 和 [校址图集](PROJECT_UCL/22_Estates) | 翻看图书馆、宿舍和其他校址的独立研究。距离较远的校区分开建模。 |
+| [Student Centre](https://ruiauxlius.github.io/UCL-Digital-Campus/20_London/sections/rooms/index.html#3001) | 从平台回看门口，沿着木阶往上走。用 WASD 移动，拖动鼠标转身，按住 Shift 加速。 |
+| [Jeremy Bentham Room](https://ruiauxlius.github.io/UCL-Digital-Campus/20_London/sections/rooms/index.html#3109) | 站在露台上，隔着一排拱窗往大厅里看。 |
+| [Bloomsbury Theatre](https://ruiauxlius.github.io/UCL-Digital-Campus/20_London/sections/rooms/index.html#3209) | 在 3209 号机位按 **T**，看乐池收起后前两排座位的位置。 |
+| [主庭院的天气](https://ruiauxlius.github.io/UCL-Digital-Campus/20_London/windroom/) | 调整时间和风向，观察门廊附近的风迹、日照和墙面温度。这里用的是数值实验，没有连接实时气象站。 |
+| [五处阅览室](https://ruiauxlius.github.io/UCL-Digital-Campus/21_Reading_Rooms/) 和 [校址图集](https://ruiauxlius.github.io/UCL-Digital-Campus/22_Estates/) | 翻看图书馆、宿舍和其他校址的独立研究。距离较远的校区分开建模。 |
 
-如果本地浏览器限制文件加载，在仓库根目录运行下面的命令，再访问 [本机预览](http://127.0.0.1:8000/)。
+也可以把仓库下载到本地，在仓库根目录运行下面的命令，再访问 [本机预览](http://127.0.0.1:8000/)。
 
 ```sh
 python3 -m http.server 8000 --bind 127.0.0.1 --directory PROJECT_UCL
@@ -30,12 +30,12 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory PROJECT_UCL
 
 |  |  |
 | --- | --- |
-| ![Wilkins 门廊柱头的卷叶](PROJECT_UCL/stills/portico.jpg) | ![从下面看八角厅采光顶](PROJECT_UCL/stills/light.jpg) |
-| 主楼门廊的柱头 | 去主图书馆路上的八角厅 |
+| ![Wilkins 门廊柱头的卷叶](PROJECT_UCL/stills/portico.jpg) | ![图书馆的书架与红色走道](PROJECT_UCL/stills/light.jpg) |
+| 主楼门廊的柱头 | 主图书馆的书架之间 |
 | ![Student Centre 木阶](PROJECT_UCL/stills/stair.jpg) | ![剧院乐池](PROJECT_UCL/stills/theatre.jpg) |
-| Student Centre 的木台阶 | 从楼座看下去的乐池 |
+| Student Centre 的木台阶 | 乐池里的谱架和乐器 |
 | ![Institute of Making 工作台](PROJECT_UCL/stills/workshop.jpg) | ![UCL East](PROJECT_UCL/stills/east.jpg) |
-| Malet Place 的工坊 | 沿河展开的 UCL East |
+| Malet Place 的工坊 | Marshgate 中庭悬挂的地球 |
 
 主校区的 016 版有 99,423 个对象、33,537 个网格和 80 张打包图片。这个版本的导览数据收录 326 个地点和 359 条步行线。UCL East 用独立工程，围绕 Marshgate 和 One Pool Street 展开。导览地点包括室内房间、地标和机位，不能直接当作楼栋数。
 
@@ -43,7 +43,15 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory PROJECT_UCL
 - 想看建筑怎么搭起来，可以从 [主庭院](PROJECT_UCL/04_Scripts/REBUILD.md)、[分区建筑代码](PROJECT_UCL/20_London/architecture)、[场景组装](PROJECT_UCL/20_London/studio.py) 和 [三处室内精修](PROJECT_UCL/20_London/Study017.md) 看起。
 - 想研究实时漫游和天气，可以看 [Metal 渲染器](PROJECT_UCL/20_London/viewer)、[风场、日照和传热](PROJECT_UCL/20_London/climate)，以及 [地图与高程资料](PROJECT_UCL/20_London/CORE.md)。
 
+## 可以下载什么
+
+[下载中心](docs/DOWNLOADS.md)按用途列出了单独下载链接和文件大小。源码与附件合计有 **81 个不同的 Blender 文件**，含历次模型、组件库、灯光、场景研究和剪辑工程。另有 63 个 GLB 交换文件分装在两个压缩包里。桌面漫游内置主校区 014 和东校区 002，主校区的可编辑模型更新到 016。可以按需取用。
+
+[Mac 按键和重新编译](docs/DESKTOP.md) · [网站构建](docs/WEB.md) · [完整性校验表](docs/SHA256SUMS-All.txt) · [GitHub Release](https://github.com/RuiAuxlius/UCL-Digital-Campus/releases/tag/v1.1.0)
+
 ## 在校园里拍片
+
+[在线播放《课间 · 门里》](https://ruiauxlius.github.io/UCL-Digital-Campus/#cinema)　·　[30 个剪辑及各自画质选择](docs/FILMS.md)　·　[4K 母版合并方法](docs/FILMS.md#uhd)
 
 《课间 · 门里》是用这套模型拍摄的一部短片。4 分 48 秒，87 个镜头，经过 55 处地点。从 Ramsay Hall 出门，到剧院开场前的乐池。可以沿着 [地点清单](PROJECT_UCL/20_London/video/Campus/Release/沿途地点.md) 走，也可以翻 [镜头表](PROJECT_UCL/20_London/video/Campus/Release/镜头表.csv)、[双语字幕](PROJECT_UCL/20_London/video/Campus/Release/双语.srt) 和 [配乐工程](PROJECT_UCL/20_London/score)。
 

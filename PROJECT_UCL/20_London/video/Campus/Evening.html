@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+ <meta name="theme-color" content="#171917">
+ <title>晚场 · Project UCL</title>
+ <link rel="stylesheet" href="edition/projection.css">
+</head>
+<body>
+<svg aria-hidden="true" class="glyphs" xmlns="http://www.w3.org/2000/svg">
+ <symbol id="play" viewBox="0 0 24 24"><path d="M6 3.5v17l14-8.5z" fill="currentColor" stroke="none"/></symbol>
+ <symbol id="pause" viewBox="0 0 24 24"><path d="M6 3h4v18H6zM14 3h4v18h-4z" fill="currentColor" stroke="none"/></symbol>
+ <symbol id="prev" viewBox="0 0 24 24"><path d="M6 4v16M19 5 9 12l10 7z"/></symbol>
+ <symbol id="next" viewBox="0 0 24 24"><path d="M18 4v16M5 5l10 7-10 7z"/></symbol>
+ <symbol id="volume" viewBox="0 0 24 24"><path d="M3 9h4l6-5v16l-6-5H3ZM16 8q3.5 4 0 8m3-11q6 7 0 14"/></symbol>
+ <symbol id="mute" viewBox="0 0 24 24"><path d="M3 9h4l6-5v16l-6-5H3ZM17 9l5 6m-5 0 5-6"/></symbol>
+ <symbol id="larger" viewBox="0 0 24 24"><path d="M3 9V4h6m6 0h6v5m0 6v5h-6m-6 0H3v-5"/></symbol>
+ <symbol id="smaller" viewBox="0 0 24 24"><path d="M3 9h5V4m8 0v5h5m0 6h-5v5m-8 0v-5H3"/></symbol>
+ <symbol id="right" viewBox="0 0 24 24"><path d="M5 19 18.5 5.5M7 5.5h11.5V17"/></symbol>
+ <symbol id="down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+ <symbol id="less" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+ <symbol id="more" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+ <symbol id="x" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+ <symbol id="save" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol>
+ <symbol id="loupe" viewBox="0 0 24 24"><circle cx="10.5" cy="10" r="6.8"/><path d="m16 15.5 6 6M7 10h7m-3.5-3.5v7"/></symbol>
+ <symbol id="list" viewBox="0 0 24 24"><path d="M4 5h2m4 0h10M4 12h2m4 0h10M4 19h2m4 0h10"/></symbol>
+ <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+ <symbol id="logo" viewBox="0 0 44 36"><g fill="currentColor" stroke="none"><path d="M1 34V19Q1 6 21 1v33h-5V13l-3 3v18H8V19l-2 3v12zm22 0V1q20 5 20 18v15h-5V22l-2-3v15h-5V16l-3-3v21z"/></g></symbol>
+</svg>
+<header>
+ <a href="index.html" class="identity" title="返回校园影片"><svg><use href="#logo"/></svg><b>UCL</b> <span>晚场</span></a>
+ <nav id="bill" aria-label="选片"></nav>
+ <div id="side">
+  <a href="../../sections/rooms/index.html" class="walkto">室内漫游 <svg><use href="#right"/></svg></a>
+  <button id="issue"><svg><use href="#save"/></svg><span>发布素材</span></button>
+ </div>
+</header>
+<main>
+<section id="player" aria-label="放映厅">
+ <div id="frame">
+  <video playsinline id="reel" preload="metadata" tabindex="-1" disablepictureinpicture></video>
+  <div id="intro">
+   <div class="copy"><div class="edition" id="kicker"></div><h1 id="title"></h1>
+   <div class="lead"><button id="watch" aria-label="播放影片"><svg><use href="#play"/></svg></button><span id="name"></span><span id="runtime"></span></div>
+   </div>
+  </div>
+  <button id="tap" aria-label="暂停或继续" hidden><svg><use href="#play"/></svg></button>
+  <p id="problem" hidden>暂时无法解码。<a id="fallback">直接打开影片</a></p>
+ </div>
+ <div id="bar">
+  <div id="seek"><div id="fill"></div><div id="cuts"></div><input type="range" id="time" aria-label="影片位置" min="0" max="575" value="0" step="1"></div>
+  <div class="controls">
+   <div class="operate">
+    <button id="rewind" title="上一镜（[）" aria-label="上一镜"><svg><use href="#prev"/></svg></button>
+    <button id="toggle" title="播放或暂停（空格）" aria-label="播放或暂停"><svg><use href="#play"/></svg></button>
+    <button id="forward" title="下一镜（]）" aria-label="下一镜"><svg><use href="#next"/></svg></button>
+    <output id="tc" title="分 / 秒 / 帧">00:00:00</output><span class="fps">24 FPS</span>
+   </div>
+   <button id="locate" title="查看所有镜头"><svg><use href="#list"/></svg><span id="location"></span><svg><use href="#down"/></svg></button>
+   <div class="modes">
+    <button id="audio" title="静音（M）" aria-label="静音"><svg><use href="#volume"/></svg></button>
+    <button id="speed" title="改变播放速度">1×</button>
+    <button id="full" title="全屏（F）" aria-label="全屏"><svg><use href="#larger"/></svg></button>
+   </div>
+  </div>
+ </div>
+</section>
+<section class="paper" id="timeline" aria-label="镜头索引">
+ <div class="line">
+  <div id="counter"><span id="which"></span> <span id="outof"></span></div>
+  <div id="place"><h2 id="cue"></h2><span id="zh"></span></div>
+  <a id="enter" class="out" hidden>走进去 <svg><use href="#right"/></svg></a>
+  <button id="glass" hidden><svg><use href="#loupe"/></svg>看原帧</button>
+  <button id="find" aria-label="查找场所"><svg><use href="#list"/></svg><span>全部镜头</span></button>
+ </div>
+ <div id="strip" tabindex="0" role="group" aria-label="横向镜头表"></div>
+ <div class="bottom"><span id="details"></span><span class="shortcut">用 <kbd>←</kbd> <kbd>→</kbd> 逐帧查看，按空格继续播放</span><button id="files">影片与配乐 <svg><use href="#arrow"/></svg></button></div>
+</section>
+</main>
+<footer>
+ <div><a href="index.html">校园影片</a> <a href="../../fronts/Details.html">建筑机位</a> <a href="../../sections/rooms/index.html#3209">走近乐池</a></div>
+ <span>Project UCL　 /　 独立三维创作</span>
+</footer>
+<dialog id="sheet" aria-labelledby="sheetTitle">
+ <div class="holder">
+  <div class="top"><h2 id="sheetTitle">全部镜头</h2><button aria-label="关闭" data-dismiss><svg><use href="#x"/></svg></button></div>
+  <input type="search" id="query" placeholder="按地点、英文名或镜头序号查找" aria-label="查找镜头">
+  <div id="jump"></div><p id="none" hidden>没有匹配的镜头，换个名称试试。</p>
+ </div>
+</dialog>
+<dialog id="access" aria-labelledby="dTitle">
+ <div class="holder">
+  <div class="top"><span class="smallcap">PROJECT UCL　/　晚场</span><button data-dismiss aria-label="关闭"><svg><use href="#x"/></svg></button></div>
+  <h2 id="dTitle"></h2><p id="synopsis"></p>
+  <div id="downloads"></div>
+  <section id="post"><div class="top"><h3>发布文案与署名</h3><button id="copy">复制全文</button></div><textarea readonly rows="8" aria-label="发布文案" id="social"></textarea></section>
+  <p id="limits"></p>
+ </div>
+</dialog>
+<dialog id="inspection" aria-label="原始渲染帧">
+ <div id="head"><span id="original"></span>
+  <div id="twin" hidden><button id="rev" aria-pressed="false">初版</button><button id="second" aria-pressed="true">精修</button></div>
+  <button id="one">100%</button>
+  <a id="png" download aria-label="下载原始 PNG"><svg><use href="#save"/></svg></a>
+  <button data-dismiss aria-label="关闭"><svg><use href="#x"/></svg></button>
+ </div>
+ <div id="inspect"><img id="plate" alt="此时刻的 Cycles 原始图像" draggable="false"><span id="loading">正在读取…</span></div>
+ <div id="shuttle">
+  <button id="back" title="上一帧" aria-label="上一帧"><svg><use href="#less"/></svg></button>
+  <input type="range" id="shuttlebar" min="1" max="72" step="1" aria-label="在镜头内选帧">
+  <button id="ahead" title="下一帧" aria-label="下一帧"><svg><use href="#more"/></svg></button>
+  <output id="number"></output>
+ </div>
+</dialog>
+<script src="edition/programme.js"></script>
+<script src="edition/projection.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+ <meta name="color-scheme" content="dark">
+ <title>In Focus　·　逐帧看《课间》</title>
+ <link rel="stylesheet" href="focus.css">
+ <script defer src="focus/frames.js"></script><script defer src="focus.js"></script>
+</head>
+<body>
+ <header><a href="index.html">←&emsp;《课间》放映室</a><h1 lang="en">In <i>Focus</i></h1><div>PROJECT UCL <b>/</b> 016</div></header>
+ <main>
+  <div class="bench">
+   <section>
+    <div class="row">
+     <div id="compare" role="group" aria-label="选择左侧图像">
+       <button aria-pressed="true" type="button" data-h="540">540p 预览</button>
+       <button aria-pressed="false" type="button" data-h="1080">1080p 分享版</button>
+     </div>
+     <button id="size" type="button" aria-pressed="false">像素 1∶1</button>
+    </div>
+    <div id="table" tabindex="-1">
+     <div class="frame" id="images">
+      <img id="right" alt="4K 影片原始像素裁区">
+      <div id="leftbox"><img id="left" alt="较低分辨率相同位置"></div>
+     </div>
+     <div id="stroke"><span>‹&ensp;›</span></div>
+     <span class="tag l" id="low">540p</span><span class="tag r">4K</span>
+     <input id="slider" min="0" max="100" step="0.1" type="range" value="43" aria-label="拖动比较，向左看 4K，向右看预览">
+     <div role="alert" hidden id="error">未读到对应帧。请保留影片目录中的 focus 文件夹。</div>
+    </div>
+    <div class="foot">
+     <span id="pixels"></span><span>拖动分界线　·　双击重置</span>
+    </div>
+   </section>
+   <article>
+    <div class="cap"><span id="folio"></span><div><button id="prev" title="上一个镜头" aria-label="上一个镜头" type="button">←</button><button id="next" title="下一个镜头" aria-label="下一个镜头" type="button">→</button></div></div>
+    <div class="title" aria-live="polite"><h2 id="zh"></h2><p lang="en" id="en"></p></div>
+    <figure>
+     <div id="overview"><img id="small" alt="预览全幅和所选位置"><span id="box"></span></div>
+     <figcaption><span id="ident"></span><time></time></figcaption>
+    </figure>
+    <div class="files"><a id="play" href="../Between Lectures 4K.mp4">从这一帧看 4K 影片 ↗</a><a id="save" download>保存 4K 裁区 ↓</a></div>
+   </article>
+  </div>
+  <nav id="items" aria-label="选择镜头"></nav>
+  <footer>
+   <p>左侧可选为本次镜头重新绘制的 960 × 540 单次采样预览，或从 1920 × 1080 分享版解码的画面。右侧直接读取 3840 × 2160 成片。两版影片都保留了每帧 8 个快门时刻的合成结果。</p>
+   <p>三幅画面以相同相机在同一帧拍摄。浏览器将三个裁区对齐显示。选择「像素 1∶1」，一枚 4K 图像像素对应一枚屏幕像素。窄屏只显示裁区中央。用方向键调整分界线，按 J 或 K 换镜头。</p>
+  </footer>
+ </main>
+</body>
+</html>

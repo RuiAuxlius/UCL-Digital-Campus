@@ -4,7 +4,7 @@ The film, scene files and browser study have independent entry points. You can s
 
 ## Browser
 
-After downloading and extracting [Open-House.zip](https://github.com/RuiAuxlius/UCL-Digital-Campus/releases/download/v1.1.0/Open-House.zip), open `Open-House/index.html`. The same starting page is at `PROJECT_UCL/index.html` in a checkout. The repository viewer on GitHub displays source code. A local copy runs the experience.
+After downloading and extracting [Open-House.zip](https://github.com/RuiAuxlius/UCL-Digital-Campus/releases/download/v1.1.0/Open-House.zip), open `Open-House/index.html`. The [online campus](https://ruiauxlius.github.io/UCL-Digital-Campus/) and `PROJECT_UCL/index.html` in a checkout include further experiments. See [publishing the site](WEB.md).
 
 The rooms use WebGL 2 and load one set of geometry at a time. **WASD** walks, **Shift** accelerates, dragging turns, **Space** follows a path, and **C** selects a camera. At the theatre, **T** switches between camera 3209 looking down into the orchestra pit and 3303 with the front seats in place. People are posed in the browser models. The images in the gallery are test renders at their recorded resolutions.
 
@@ -20,7 +20,7 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory PROJECT_UCL
 
 The [release](https://github.com/RuiAuxlius/UCL-Digital-Campus/releases/tag/v1.1.0) distributes Bloomsbury and East as individual files. They use different local origins. Save edits in a working copy. For a small first test, open [Wilkins.blend](../PROJECT_UCL/17_Exports/London/Workshop/Wilkins.blend) from the checkout.
 
-All 16 core Blender files, including the cast libraries, were reopened using Blender 5.2.5 LTS with automatic script execution disabled. The [check report](blender-checks.json) records object and camera counts, missing image checks and file digests. The public copies have portable path fields. An archival digest from production may differ from the release digest even with matching scenes. Use [SHA256SUMS.txt](SHA256SUMS.txt) when checking release downloads.
+All 16 core Blender files, including the cast libraries, were reopened using Blender 5.2.5 LTS with automatic script execution disabled. The [check report](blender-checks.json) records object and camera counts, missing image checks and file digests. The public copies have portable path fields. An archival digest from production may differ from the release digest even with matching scenes. The [full checksum list](SHA256SUMS-All.txt) covers every archive, film and master file. The [smaller list](SHA256SUMS.txt) covers just the five core downloads. The [library inventory](blender-libraries.json) covers another 65 Blender files inspected at the data-block level.
 
 ## Check a checkout
 
@@ -28,10 +28,11 @@ With Python 3.13 and the standard library, run these commands from the repositor
 
 ```sh
 python3 -B docs/verify.py
+python3 -B tools/check_release.py
 python3 -B PROJECT_UCL/20_London/score/concerto15.py --check-score
 ```
 
-The first command checks the film timeline, links, render references, browser assets and file digests in this checkout. You can also supply the directory containing the five downloaded release files as a positional argument to verify them. The music check compares the supplied MIDI and score with their generator and instrument metadata. Playing the included M4A needs no sample library. The production commands `--check` and `--play` also require the original instrument samples.
+The first command checks the film timeline, links, render references, browser assets and file digests in this checkout. You can also supply the directory containing the five downloaded release files as a positional argument to verify them. The release check reconciles the catalogue, inventory, links and file sizes. The music check compares the supplied MIDI and score with their generator and instrument metadata. Playing the included M4A needs no sample library. The production commands `--check` and `--play` also require the instrument samples. See the [inputs bundle](DOWNLOADS.md) and [Mac guide](DESKTOP.md).
 
 ## Build a small campus from source
 

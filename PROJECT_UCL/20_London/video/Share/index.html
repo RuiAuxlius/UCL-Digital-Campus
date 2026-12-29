@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><title>两扇门之间 · A film of UCL</title>
+<link rel="stylesheet" href="print.css">
+</head><body>
+<header>
+ <a class="studio" href="../../fronts/South.html" aria-label="打开南区机位与实景对照">
+  <svg width="39" height="29" viewBox="0 0 39 29" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+   <path d="M2 28V11h35v17M0 8h39M12 8a7.5 7.5 0 0115 0M19.5 0v-1M7 11v17m5-17v17m15-17v17m5-17v17M0 28h13m13 0h13"/>
+  </svg>
+  <span>PROJECT UCL<small>BLOOMSBURY</small></span>
+ </a>
+ <nav><a href="#post">发布文案</a><a href="#posters">封面</a><a href="../../fronts/South.html">三维导览 ↗</a></nav>
+</header>
+<main>
+ <section class="hero" id="stage">
+  <div class="theatre">
+    <video id="feature" aria-label="两扇门之间 48 秒竖版" controls playsinline preload="metadata" poster="UCL Tall.jpg" src="UCL 48s.mp4"></video>
+  </div>
+  <div class="notes">
+   <div class="slug">A FILM OF UCL<span></span>LONDON</div>
+   <h1 lang="en">Between<br><i>Two</i> Gates</h1>
+   <h2>两扇门之间</h2>
+   <p class="synopsis">木门打开，Gower Street 的车声渐远。穿过砖拱，跟着 B40 的绿牌走下楼梯。等走到 Malet Place，铁门上的灯已经亮了。</p>
+   <div class="switch" role="group" aria-label="选择版本">
+    <button type="button" aria-pressed="true" data-i="0">竖版 · 中英</button>
+    <button type="button" aria-pressed="false" data-i="1">竖版 · EN</button>
+    <button type="button" aria-pressed="false" data-i="2">横版 · 4 章</button>
+    <button type="button" aria-pressed="false" data-i="3">15 秒循环</button>
+   </div>
+   <p id="details" aria-live="polite">48 秒　/　1080 × 1920　/　24 fps</p>
+   <div class="actions">
+    <a class="save" href="UCL 48s.mp4" download>保存竖版 <span>↓</span></a>
+    <a class="master" href="Refrain 4K.mp4">4K 无字版 ↗</a>
+   </div>
+   <div class="sound">
+    <button id="listen" type="button" aria-label="播放独立配乐" aria-pressed="false">
+     <svg viewBox="0 0 48 32" width="48" height="32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 14v4m5-9v14m5-18v22m5-15v8m5-18v28m5-23v18m5-12v6m5-10v14m5-10v6m5-5v4"/></svg>
+     <span id="playtext">听原创配乐</span>
+    </button>
+    <a id="song" href="../../score/Refrain.m4a" download>Refrain ↓</a>
+    <audio id="tune" preload="none" src="../../score/Refrain.m4a"></audio>
+   </div>
+  </div>
+ </section>
+ <section class="page" id="post">
+  <div>
+   <span class="slug">01　/　CAPTIONS</span><h3>发布文案</h3>
+   <div class="pills" role="group" aria-label="选择文案"></div>
+  </div>
+  <article>
+   <h4 id="headline"></h4>
+   <div id="words" aria-live="polite"></div>
+   <div class="links"><button id="copytext" type="button">复制文案</button><a href="发布文案.txt" download>全部文案 ↓</a><a href="UCL Social.zip" download>手机发布包 ↓</a></div>
+   <div id="status" role="status"></div>
+  </article>
+ </section>
+ <section id="posters">
+  <span class="slug">02　/　POSTERS</span><h3>影片封面</h3>
+  <div class="covers">
+   <a href="UCL Tall.jpg" download><img src="UCL Tall.jpg" width="1080" height="1920" loading="lazy" alt="雨后主楼竖版封面"><span>主楼　9∶16　↓</span></a>
+   <a href="UCL Lamp.jpg" download><img src="UCL Lamp.jpg" width="1080" height="1920" loading="lazy" alt="铁门灯柱竖版封面"><span>门灯　9∶16　↓</span></a>
+   <a href="UCL Feed.jpg" download><img src="UCL Feed.jpg" width="1200" height="1600" loading="lazy" alt="主楼三比四封面"><span>主楼　3∶4　↓</span></a>
+   <a href="UCL Wide.jpg" download><img src="UCL Wide.jpg" width="1920" height="1080" loading="lazy" alt="Torrington Place 横版封面"><span>街角　16∶9　↓</span></a>
+  </div>
+ </section>
+ <section class="page credits">
+  <div><span class="slug">03　/　CREDITS</span><h3>关于这支片子</h3></div>
+  <article>
+   <p>在可步行的 Blender 模型中取景，由本地 Metal 渲染器逐帧输出。两条片子的构图、时长和编曲各自独立。建筑依据公开资料重建，室内局部、人物、声景和天气经过创作处理。</p>
+   <p>分享时请把下方署名保留在发布简介或置顶评论中。</p>
+   <div id="byline"></div>
+   <div class="links"><button type="button" id="copycredit">复制署名</button><a href="../Footsteps.html">一镜到底 03′04″ ↗</a><a href="../../fronts/South.md">建模记录 ↗</a></div>
+   <div id="done" role="status"></div>
+  </article>
+ </section>
+</main>
+<footer><span>PROJECT UCL　　　015</span><a href="#stage">回到影片 ↑</a></footer>
+<script src="copy.js"></script><script src="share.js"></script></body></html>

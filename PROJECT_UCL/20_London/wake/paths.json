@@ -1,0 +1,57 @@
+{
+ "trajectory_csv": "f39656d8880db5a50e8c3e9572a3d5df15de13715b3511974c1a2b2a30330076",
+ "source": "ecf37825f5d3a5dbd7250953af7a942048ed0641f10c321db62c761199b0ae74",
+ "decoded_samples": 1107456,
+ "segments": 2438,
+ "max_probe_speed_error_ms": 0.0005004844665528196,
+ "summary": [
+  {
+   "group": 0,
+   "segments": 399,
+   "sample_count": 276864,
+   "peak_id": 368,
+   "first": 1,
+   "last": 721,
+   "vertical_m": 18.0908203125,
+   "longest_m": 47.15558555908501,
+   "mean_ms": 0.5789041519165039,
+   "speed90_ms": 1.0267876386642456
+  },
+  {
+   "group": 1,
+   "segments": 394,
+   "sample_count": 276864,
+   "peak_id": 684,
+   "first": 1,
+   "last": 721,
+   "vertical_m": 14.2431640625,
+   "longest_m": 51.44412736594677,
+   "mean_ms": 0.8521828055381775,
+   "speed90_ms": 1.4088107347488403
+  },
+  {
+   "group": 2,
+   "segments": 622,
+   "sample_count": 276864,
+   "peak_id": 1032,
+   "first": 1,
+   "last": 721,
+   "vertical_m": 16.3017578125,
+   "longest_m": 106.99547472596169,
+   "mean_ms": 2.4819037914276123,
+   "speed90_ms": 4.145213603973389
+  },
+  {
+   "group": 3,
+   "segments": 1023,
+   "sample_count": 276864,
+   "peak_id": 1451,
+   "first": 1,
+   "last": 386,
+   "vertical_m": 5.1162109375,
+   "longest_m": 89.97203028202057,
+   "mean_ms": 4.814286231994629,
+   "speed90_ms": 5.300487995147705
+  }
+ ]
+}

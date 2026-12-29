@@ -1,0 +1,303 @@
+{
+ "scene": "UCL_011",
+ "sha256": "4045f9bfc6104fdb7c08e7da3fb4a735fe4cb58297496cfa98b0f89c2cd536ef",
+ "input_meshes": 17350,
+ "triangles": 14041729,
+ "canopies": 6693,
+ "cloth_skipped": [
+  "University flag • ucl",
+  "Selvedge • lilac",
+  "Flag embroidery • inkwhite"
+ ],
+ "sheets": [
+  {
+   "region": "quad",
+   "frontage": {
+    "overhang": 188,
+    "columns": 192,
+    "gaps": 228
+   },
+   "fieldSize": [
+    1024,
+    768
+   ],
+   "lattice": [
+    256,
+    192,
+    52
+   ],
+   "metres": 1.0,
+   "xyz": [
+    -128.0,
+    -104.0,
+    0
+   ],
+   "samples": 10404146,
+   "intersections": 774180,
+   "withVoid": 279272,
+   "trees": 37,
+   "roofCells": 473301,
+   "maxHeight": 78.5,
+   "sha256": "13f72a9ed0e9344805325d75fbf0eddbd20bda70c07823c3c6c19b0b2b03d166",
+   "probes": {
+    "dome": [
+     31.266,
+     "metal",
+     "Torus • crDross"
+    ],
+    "Portico": [
+     19.467,
+     "metal",
+     "Gantry plate • flashClip"
+    ],
+    "Quad": [
+     0.0,
+     "stone",
+     "Sawn stone • york01"
+    ],
+    "Gower": [
+     0.0,
+     "tarmac",
+     "Cambered carriageway • chipAsh"
+    ],
+    "Lodge": [
+     5.938,
+     "metal",
+     "Lead cap · 1 • timeGutter.001"
+    ]
+   },
+   "materials": {
+    "stone": 279588,
+    "tarmac": 54448,
+    "turf": 12410,
+    "brick": 19691,
+    "slate": 294284,
+    "concrete": 37916,
+    "glass": 43834,
+    "metal": 42114,
+    "wood": 2147,
+    "water": 0
+   }
+  },
+  {
+   "region": "campus",
+   "frontage": {
+    "overhang": 31,
+    "columns": 25,
+    "gaps": 40
+   },
+   "fieldSize": [
+    1024,
+    768
+   ],
+   "lattice": [
+    256,
+    192,
+    32
+   ],
+   "metres": 3.0,
+   "xyz": [
+    -256.0,
+    -204.0,
+    0
+   ],
+   "samples": 4328384,
+   "intersections": 774319,
+   "withVoid": 445454,
+   "trees": 655,
+   "roofCells": 344407,
+   "maxHeight": 78.5,
+   "sha256": "897053f1b362903e6703496dd96bcf810e2d68e5ee07a8c4bf124057d5978fb5",
+   "probes": {
+    "dome": [
+     31.266,
+     "metal",
+     "Torus • crDross"
+    ],
+    "Portico": [
+     19.467,
+     "metal",
+     "Gantry plate • flashClip"
+    ],
+    "Quad": [
+     0.0,
+     "stone",
+     "Sawn stone • york01"
+    ],
+    "Gower": [
+     0.0,
+     "tarmac",
+     "Cambered carriageway • chipAsh"
+    ],
+    "Lodge": [
+     5.938,
+     "metal",
+     "Lead cap · 1 • timeGutter.001"
+    ],
+    "Cruciform": [
+     25.377,
+     "slate",
+     "Recessed ward slopes • slate"
+    ]
+   },
+   "materials": {
+    "stone": 330722,
+    "tarmac": 108616,
+    "turf": 22119,
+    "brick": 103466,
+    "slate": 174077,
+    "concrete": 22581,
+    "glass": 9677,
+    "metal": 14784,
+    "wood": 388,
+    "water": 2
+   }
+  },
+  {
+   "region": "london",
+   "frontage": {
+    "overhang": 0,
+    "columns": 8,
+    "gaps": 10
+   },
+   "fieldSize": [
+    1024,
+    768
+   ],
+   "lattice": [
+    256,
+    192,
+    28
+   ],
+   "metres": 6.0,
+   "xyz": [
+    -420.0,
+    -412.0,
+    0
+   ],
+   "samples": 2414889,
+   "intersections": 631899,
+   "withVoid": 439864,
+   "trees": 2513,
+   "roofCells": 354358,
+   "maxHeight": 123.76,
+   "sha256": "76b77e4bbcb7b8c9a091363afd128930b54eda1b56d7015f5e2039ad7d517424",
+   "probes": {
+    "dome": [
+     30.698,
+     "metal",
+     "Rake • crStud"
+    ],
+    "Portico": [
+     19.192,
+     "metal",
+     "Patinated sheet • copperNW"
+    ],
+    "Quad": [
+     0.0,
+     "stone",
+     "Sawn stone • york01"
+    ],
+    "Gower": [
+     0.0,
+     "tarmac",
+     "Cambered carriageway • chipAsh"
+    ],
+    "Lodge": [
+     5.833,
+     "metal",
+     "Lead cap · 8 • timeGutter.001"
+    ],
+    "Cruciform": [
+     25.01,
+     "slate",
+     "Recessed ward slopes • slate"
+    ]
+   },
+   "materials": {
+    "stone": 347523,
+    "tarmac": 70745,
+    "turf": 20897,
+    "brick": 159669,
+    "slate": 136991,
+    "concrete": 28719,
+    "glass": 4396,
+    "metal": 17270,
+    "wood": 207,
+    "water": 15
+   }
+  }
+ ],
+ "walls": {
+  "quad": {
+   "vertices": 276399,
+   "pitch_m": 0.5,
+   "levels": 104,
+   "lookup_size": 345556,
+   "max_elevation_m": 51.75,
+   "metric_bounds_m": [
+    -128.0,
+    -104.0,
+    128.0,
+    88.0
+   ],
+   "orientations": [
+    80363,
+    67405,
+    66313,
+    62318
+   ],
+   "assemblies": {
+    "3": 87077,
+    "5": 28121,
+    "6": 34251,
+    "7": 11248,
+    "8": 467,
+    "11": 115235
+   },
+   "sha256": "9bedfb37cb03c0059fa3d3b454625164fe1c4e1ed1cb570097fe0eeed474a0d5",
+   "air_offset_m": [
+    0.135,
+    0.3175,
+    0.805,
+    1.02
+   ],
+   "grid_sha256": "13f72a9ed0e9344805325d75fbf0eddbd20bda70c07823c3c6c19b0b2b03d166"
+  },
+  "campus": {
+   "vertices": 240023,
+   "pitch_m": 1.5,
+   "levels": 64,
+   "lookup_size": 250194,
+   "max_elevation_m": 77.25,
+   "metric_bounds_m": [
+    -256.0,
+    -204.0,
+    512.0,
+    372.0
+   ],
+   "orientations": [
+    53718,
+    54305,
+    66969,
+    65031
+   ],
+   "assemblies": {
+    "3": 125918,
+    "5": 34311,
+    "6": 18057,
+    "7": 6053,
+    "8": 147,
+    "11": 55537
+   },
+   "sha256": "2022de502f45f0eb35af984041e8edaf5aac4d771f31fb8a58f00f2ff47db723",
+   "air_offset_m": [
+    0.405,
+    0.4275,
+    0.9525,
+    3.06
+   ],
+   "grid_sha256": "897053f1b362903e6703496dd96bcf810e2d68e5ee07a8c4bf124057d5978fb5"
+  }
+ }
+}

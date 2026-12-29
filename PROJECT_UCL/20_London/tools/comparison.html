@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" href="data:,"><title>Wilkins Building │ 站在同一个位置</title>
+<style>
+:root{--violet:#47255e;--text:#241932;--slate:#64596d;--paper:#eae9f1;--plinth:#f9f8fb;--gold:#ffd777;--blue:#a7f0f3;--serif:Baskerville,'Hoefler Text','Songti SC',Georgia,serif;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;color:var(--text);background:var(--paper);font-size:15px}
+*{box-sizing:border-box}body{margin:0}a{color:inherit;text-underline-offset:4px}a:hover{color:#682a80}button,select,input{font:inherit;color:inherit;accent-color:var(--violet)}
+button{border:0;background:transparent;cursor:pointer;padding:0;text-align:inherit}
+button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #8157b1;outline-offset:5px}
+main{min-height:100svh;display:grid;grid-template-columns:minmax(0,1fr) clamp(316px,26vw,433px)}
+.stand{background:#191726;display:flex;justify-content:center;position:sticky;top:0;height:100svh;align-items:center;padding:44px 0 58px;overflow:hidden;color:#f5f4fb}
+#window{position:relative;width:min(100%,calc((100svh - 102px) * 4 / 3));overflow:hidden;aspect-ratio:1350/1012;background:#232035;cursor:ew-resize;touch-action:none;isolation:isolate;--part:48%}
+#window:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
+img,#overlay,.render,.pane{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none;user-select:none;-webkit-user-drag:none;transform-origin:0 0}
+#overlay{pointer-events:none;overflow:visible;z-index:3}
+.render{clip-path:inset(0 0 0 var(--part))}
+#thread{position:absolute;inset:0 auto 0 var(--part);width:2px;transform:translateX(-50%);background:white;z-index:4;box-shadow:0 0 4px #19132966;pointer-events:none}
+#thread::after{content:'‹ ›';display:grid;place-items:center;position:absolute;top:57%;left:50%;translate:-50% -50%;width:46px;aspect-ratio:1;font:600 21px/1 system-ui;border-radius:50%;background:#fcfbfc;color:var(--violet);box-shadow:0 2px 13px #1d16364d}
+#window.edge #thread{opacity:0}
+#rail,.toolbar{position:absolute;left:0;right:0;display:flex;align-items:center;gap:18px;justify-content:space-between;padding:0 clamp(14px,2vw,34px)}
+#rail{height:44px;top:0;font:500 13px system-ui;color:#d8d4e6}
+#rail i{font:italic 19px/1 var(--serif);color:#f6f3ff}
+#rail p{margin:0}
+.toolbar{bottom:0;height:58px;font-size:13px}
+.toolbar div{display:flex;align-items:center;gap:clamp(10px,1.4vw,29px)}
+.toolbar button[aria-pressed=true]{color:var(--gold)}
+.toolbar button:hover{color:var(--blue)}
+#zoom{width:130px;margin:0;accent-color:#c4b5ff}
+#zIn,#zOut{font-size:22px;line-height:32px;min-width:21px;text-align:center}
+#scale{font-variant-numeric:tabular-nums;min-width:41px;text-align:right}
+aside{padding:clamp(21px,2.2vw,40px);display:flex;flex-direction:column;min-height:100svh;gap:24px;position:relative;z-index:5}
+header{display:flex;justify-content:space-between;align-items:baseline;font-size:13px;color:var(--slate)}
+header a{text-decoration:none}header a:hover{text-decoration:underline}
+header a:first-child{font:500 19px/1 var(--serif);color:var(--violet)}
+h1{font:400 clamp(43px,4.4vw,76px)/.95 var(--serif);margin:0;letter-spacing:-.047em}
+h1 span{display:block}p{line-height:1.65;margin:0}
+.title p{margin-top:12px;font-size:14px}
+#chapters{position:relative;display:grid;gap:0}
+#chapters button{position:relative;display:flex;align-items:center;min-height:41px;gap:15px;padding:0 13px}
+#chapters button:before{content:'';width:12px;height:12px;border:1px solid #89769d;border-radius:50%;flex:none}
+#chapters button[aria-pressed=true]{background:var(--violet);color:white}
+#chapters button[aria-pressed=true]:before{background:var(--gold);border-color:var(--gold)}
+#chapters button:hover:not([aria-pressed=true]){background:#f7f7fb}
+#chapters em{margin-left:auto;font-style:normal;opacity:.8;font-size:13px;font-variant-numeric:tabular-nums}
+#caption{margin:14px 0 0;color:var(--slate);font-size:14px;min-height:4.8em}
+.meta{margin-top:auto;display:grid;gap:12px;font-size:13px;color:#4e4559}
+select{max-width:100%;border:1px solid #c1baca;background:var(--plinth);height:34px;font-size:14px;padding:0 8px;border-radius:5px}
+summary{cursor:pointer;color:var(--violet);font-size:14px;font-weight:520}
+details[open] summary{margin-bottom:10px}
+dl{display:grid;grid-template-columns:auto auto;gap:8px;margin:15px 0;font-variant-numeric:tabular-nums}
+dt,dd{margin:0}dd{text-align:right}
+.mark{display:flex;gap:10px;align-items:center;margin-bottom:7px}
+.mark input{margin:0}
+.mark label{cursor:pointer;color:var(--violet);font-size:14px}
+small{font:12px/1.55 system-ui;display:block}
+#credit{margin-top:8px}
+.error{background:var(--gold);color:#261437}
+@media(min-width:961px) and (max-height:820px){aside{gap:17px}#chapters button{min-height:36px}h1{font-size:46px}.title p{margin-top:8px}}
+@media(max-width:960px){
+main{display:flex;flex-direction:column}
+aside{min-height:0;gap:15px;padding:22px clamp(17px,5vw,32px) 38px}
+.stand{height:auto;position:relative;padding:38px 0 50px}
+#window{width:100%}#rail{height:38px;font-size:12px}.toolbar{height:50px}#zoom{display:none}
+#thread::after{width:36px;font-size:18px}
+#chapters{grid-template-columns:repeat(2,1fr);gap:3px}#chapters button{font-size:14px;padding:0 8px;gap:8px;background:#ffffff70}#chapters button:before{display:none}
+#caption{min-height:0}h1{font-size:clamp(36px,7.9vw,49px)}h1 span{display:inline}.title p{margin-top:8px}.meta{gap:12px}
+#scale{display:none}#zIn,#zOut{background:#3e3754;border-radius:5px;width:31px}
+#rail i{font-size:16px}
+}
+@media(max-width:370px){#rail i{display:none}.toolbar{gap:4px;font-size:12px}.toolbar div{gap:9px}#chapters em{display:none}}
+@media print{main{display:block}.stand{position:relative;height:auto}aside{min-height:0}#chapters,.toolbar,header,.mark{display:none}h1 span{display:inline}}
+</style>
+<main>
+<section class="stand" aria-label="实拍和渲染对照">
+ <div id="rail"><p>实拍　Matt Brown</p><i>27 April 2026</i><p>渲染　Blender</p></div>
+ <div id="window" role="slider" tabindex="0" aria-label="实拍占比，左右方向键切换，放大后可按住空格拖动" aria-valuemin="0" aria-valuemax="100" aria-valuenow="48">
+  <div class="pane"><img decoding="async" fetchpriority="high" id="photo" alt="Matt Brown 拍摄的 UCL 西柱廊" src="colonnade/commons.jpg"></div>
+  <div class="render"><img id="studio" alt="Blender 从估算机位渲染的 UCL 西柱廊" src="__CURRENT__"></div>
+  <svg id="overlay" viewBox="0 0 1350 1012" style="display:none" aria-hidden="true"></svg>
+  <div id="thread"></div>
+ </div>
+ <div class="toolbar">
+  <div id="modes"><button data-p="100">实拍</button><button data-p="50" aria-pressed="true">左右对照</button><button data-p="0">渲染</button></div>
+  <div><button id="zOut" aria-label="缩小">−</button><input id="zoom" aria-label="放大倍数" type="range" min="1" max="6" step=".05" value="1"><button id="zIn" aria-label="放大">+</button><span id="scale">1×</span><button id="reset">复位</button></div>
+ </div>
+</section>
+<aside>
+ <header><a href="../atlas/index.html">UCL Bloomsbury</a><a href="../atlas/index.html">校园地图 ↗</a></header>
+ <div class="title"><h1>Wilkins <span>Building</span></h1><p>同一机位下的实拍与三维重建。</p></div>
+ <div><div id="chapters" aria-label="对照部位"></div><p id="caption" aria-live="polite"></p></div>
+ <div class="meta">
+  <select id="take" aria-label="选择渲染版本"></select>
+  <div><div class="mark"><input id="marks" type="checkbox"><label for="marks">查看 32 个定位点</label></div>
+  <small id="tips">拖动白线比较。滚轮或双指放大后，可拖动图像。</small></div>
+  <details><summary>相机和偏差</summary>
+   <dl><dt>机位</dt><dd>293</dd><dt>焦距</dt><dd>31.93 mm</dd><dt>传感器宽度</dt><dd>36 mm</dd>
+   <dt>估算机位高度</dt><dd>2.15 m</dd><dt>拟合中位偏差</dt><dd>3.98 px</dd><dt>均方根误差</dt><dd>9.94 px</dd></dl>
+   <p>在 1350 × 1012 的基准图上人工标出柱头、柱脚、栏杆和标志。白圈为照片坐标，黄色点为模型控制点的投影。拟合与计算偏差用的是同一组点，只反映该视角的对齐程度。栏杆端点偏差最大，约 30 像素。相机、尺寸和镜头畸变都会影响结果。</p>
+   <p>按照片记录的当地时间 13:17 推定为英国夏令时。阴影方向按伦敦 12:17 UTC 估算。云量、材质、人物和旗面取向独立重建。</p>
+   <p><a href="../survey/portico.json">定位点与求解数据</a>　<a href="Order.md">柱式研究</a></p>
+  </details>
+  <small id="credit">实拍 © <a href="https://www.flickr.com/photos/londonmatt/55250827928/">Matt Brown</a>，<a href="https://commons.wikimedia.org/wiki/File:University_College_London_2026-04-27.jpg">Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。原图按画面比例显示。渲染由独立三维几何生成。</small>
+ </div>
+</aside>
+</main>
+<script id="record" type="application/json">__DATA__</script>
+<script>
+'use strict'
+const get=id=>document.getElementById(id), el=get('window'), photo=get('photo'), scene=get('studio'), layer=get('overlay'),zoom=get('zoom'), takes=get('take')
+const {editions,points,chapters}=JSON.parse(get('record').textContent)
+const bound=(x,a,b)=>Math.max(a,Math.min(b,x))
+let ratio=.48,x=.5,y=.5,mag=1,pick=0,drag=null,move=false
+const buttons=[...document.querySelectorAll('#modes button')]
+function focusText(){
+ const item=editions[+takes.value]||editions[0]
+ get('caption').textContent=item.notes[pick]
+ get('chapters').querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',String(i===pick)))
+}
+function display(){
+ x=bound(x,.5/mag,1-.5/mag);y=bound(y,.5/mag,1-.5/mag)
+ for (const c of layer.querySelectorAll('circle')){
+  c.setAttribute('r',c.dataset.r/Math.pow(mag,.68))
+  c.setAttribute('stroke-width',c.dataset.w/Math.pow(mag,.73))
+ }
+ const tr='translate('+((.5-x*mag)*100)+'%,'+((.5-y*mag)*100)+'%) scale('+mag+')'
+ for (const o of [photo,scene,layer])o.style.transform=tr
+ el.style.setProperty('--part',(ratio*100)+'%')
+ el.classList.toggle('edge',ratio===0||ratio===1)
+ el.setAttribute('aria-valuenow',String(Math.round(ratio*100)))
+ buttons.forEach(o=>o.setAttribute('aria-pressed',String(o.dataset.p===(ratio===0?'0':ratio===1?'100':'50'))))
+ get('scale').textContent=String(Math.round(mag*10)/10)+'×'
+ zoom.value=mag
+}
+function show(i){
+ pick=i
+ const [,px,py,n]=chapters[i]
+ x=px/1350;y=py/1012;mag=n;ratio=.5
+ focusText();display()
+}
+function magnify(value,u=.5,v=.5){
+ const prev=mag;mag=bound(value,1,6)
+ x+=(u-.5)*(1/prev-1/mag);y+=(v-.5)*(1/prev-1/mag)
+ display()
+}
+editions.forEach((r,i)=>{takes.add(new Option(r.title,String(i)))})
+takes.addEventListener('change',()=>{scene.src=editions[+takes.value].src;focusText()})
+chapters.forEach(([label,px,py,n],i)=>{
+ const b=document.createElement('button'),s=document.createElement('em')
+ b.textContent=label;s.textContent=n+'×';b.append(s);b.setAttribute('aria-label',label);b.addEventListener('click',()=>show(i));get('chapters').append(b)
+})
+function mark(tag,props){
+ const a=document.createElementNS('http://www.w3.org/2000/svg',tag)
+ for(const [k,v] of Object.entries(props))a.setAttribute(k,v)
+ if(tag==='circle'){a.dataset.r=props.r;a.dataset.w=props['stroke-width']}
+ a.setAttribute('vector-effect','non-scaling-stroke');layer.append(a)
+}
+points.forEach(({obs:[x,y],diff:[dx,dy]})=>{
+ mark('line',{x1:x,y1:y,x2:x+dx,y2:y+dy,stroke:'#2e1e44','stroke-width':2.8})
+ mark('circle',{cx:x,cy:y,r:6.9,fill:'#2e1e4466',stroke:'#fff','stroke-width':1.5})
+ mark('circle',{cx:x+dx,cy:y+dy,r:3.75,fill:'#ffd16e',stroke:'#281549','stroke-width':1})
+})
+get('marks').onchange=e=>{
+ layer.style.display=e.target.checked?'block':'none'
+ get('tips').textContent=e.target.checked?'白圈标出实拍位置，金色点标出模型投影。':'拖动白线比较。滚轮或加号可放大，拖图平移。'
+}
+get('zOut').onclick=()=>magnify(mag/1.4)
+get('zIn').onclick=()=>magnify(mag*1.4)
+get('reset').onclick=()=>show(0)
+buttons.forEach(b=>b.onclick=()=>{ratio=+b.dataset.p/100;display()})
+function coords(e){
+ const r=el.getBoundingClientRect();return [(e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height]
+}
+el.onwheel=e=>{
+ if(!e.ctrlKey&&Math.abs(e.deltaY)<1)return
+ e.preventDefault()
+ magnify(mag*Math.exp(-e.deltaY*.002),...coords(e))
+}
+const touch=new Map();let pair=null
+function span(){const [a,b]=Array.from(touch.values());return [Math.hypot(a[0]-b[0],(a[1]-b[1])*.75),(a[0]+b[0])/2,(a[1]+b[1])/2]}
+el.onpointerdown=e=>{
+ if(e.pointerType==='touch'){
+  touch.set(e.pointerId,coords(e));el.setPointerCapture(e.pointerId)
+  if(touch.size===2){pair=span();drag=null;return}
+ }
+ if(drag||e.button>1)return
+ const [u,v]=coords(e)
+ const pan=mag>1&&(move||Math.abs(ratio-u)*el.clientWidth>34||e.button===1)
+ drag={u,v,x,y,id:e.pointerId,pan}
+ el.setPointerCapture(e.pointerId)
+ if(pan)el.style.cursor='grabbing'
+ else{ratio=bound(u,0,1);display()}
+}
+el.onpointermove=e=>{
+ const [u,v]=coords(e)
+ if(touch.has(e.pointerId)){
+  touch.set(e.pointerId,[u,v])
+  if(touch.size===2&&pair){
+   const n=span()
+   if(pair[0]>.02)magnify(mag*n[0]/pair[0],n[1],n[2])
+   pair=n
+   return
+  }
+ }
+ if(!drag){el.style.cursor=mag>1&&Math.abs(ratio-u)*el.clientWidth>34?'grab':'ew-resize';return}
+ if(e.pointerId!==drag.id)return
+ if(drag.pan){x=drag.x-(u-drag.u)/mag;y=drag.y-(v-drag.v)/mag}
+ else ratio=bound(u,0,1)
+ display()
+}
+el.onlostpointercapture=e=>{touch.delete(e.pointerId);pair=null;drag=null;el.style.cursor='ew-resize'}
+el.ondblclick=e=>magnify(mag>1.3?1:2.35,...coords(e))
+el.onkeydown=e=>{
+ if(e.code==='Space'){move=true;e.preventDefault();return}
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight')ratio=bound(ratio+(e.key==='ArrowLeft'?-.025:.025),0,1)
+ else if(e.key==='Home'||e.key==='End')ratio=e.key==='Home'?0:1
+ else if('+-='.includes(e.key)){magnify(mag*(e.key==='-'?.8:1.25))}
+ else return
+ e.preventDefault();display()
+}
+el.onkeyup=el.onblur=()=>move=false
+function error(){get('tips').classList.add('error');get('tips').textContent='图像文件缺失。请保留 research 与 proofs 两个目录。'}
+for(const o of [scene,photo]){o.onerror=error;if(o.complete&&!o.naturalWidth)error()}
+focusText();display()
+</script>
+</html>

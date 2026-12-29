@@ -1,0 +1,30 @@
+{
+  "source": "4045f9bfc6104fdb7c08e7da3fb4a735fe4cb58297496cfa98b0f89c2cd536ef",
+  "sections": 22,
+  "routes": 103,
+  "samples": 67087,
+  "metres": 3428.36,
+  "position_mm": 0.85709,
+  "heading_deg": 0.004605,
+  "projection": 4.46e-05,
+  "vertices": 4764896,
+  "triangle_instances": 19500517,
+  "max_mesh_error_m": 0.00150852,
+  "files": {
+    "index.html": "759cec658657a384e39943469151cb192db5a7aa73f85bce5b9ff664201a77f8",
+    "folio.css": "aee10f59755b3f6f468135bdb63e739bd9a1240b4cd4097c3a379c98dd279d10",
+    "graph.js": "f0c9e2a42c258bd5c4aba3583591e7411931be6568c89899775b7e3007cc5cd6",
+    "reader.js": "f9d62bf736386c706dea330f1809e6416d1822b12ea9fa5e85ac4ccc94f98e3c",
+    "book.js": "cc0ac5e787cd41919f550ea00f1a1f3efd0d7956cfe277730ef095c1959a3a4c",
+    "parts/index.json": "e8f3fd92d28f65fbd168bdfed89c4b608a838aed70f6ad15680b4c9041b46ab5",
+    "parts/B05.js": "00ac7def50e7fd58d8c7eb8fb096e49b367414a19238b5e8baf59e3d016d8ca7",
+    "parts/B06.js": "a861c4ae2dc4535c05edfbf154cd08d93bfde5c63a2e8fccd0a3a81b04c397c8",
+    "parts/B07.js": "78db522ea115bdd602c1355a64f90d2dabf450cdf8766eae6e2e24687e47105e",
+    "parts/B08.js": "1a584766ea638fcfe8ba69e9729ab546b4dd1454501a6a089e0f9aacc9e02fb6",
+    "parts/B09.js": "0ddd258baf79b24f595fe2914c138e28a014aeb5d5ead52bd2f999365b38d453",
+    "parts/B10.js": "ef0eabdda0d3d1d6541ae440a78c127608bb000a3317d878c0de7c7a311e9852",
+    "parts/B11.js": "31ea01ba9eed20114d3057aa9433d5fafdeaf975e643f471845416b3bd518ea5",
+    "parts/B12.js": "e85fb0357645ce1dc5bf5519bad0e1ae9fe5e2554ec92284a485decbec6047bf",
+    "parts/B13.js": "bc45a6928ecd342cec7998eec242cc725d3e3b8cac808ffe3f6a2fc56489b433"
+  }
+}

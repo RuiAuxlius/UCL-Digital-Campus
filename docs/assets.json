@@ -1,0 +1,690 @@
+{
+ "schema": 1,
+ "downloads": [
+  {
+   "name": "UCL_016.blend",
+   "tag": "v1.1.0",
+   "bytes": 517931976,
+   "sha256": "7db82ea5c62ec6df411a42de00df0dd0c8850e10b595a004a434ce571df9af59",
+   "groups": [
+    "core",
+    "models",
+    "london"
+   ],
+   "path": "PROJECT_UCL/10_Master_Scenes/UCL_016.blend"
+  },
+  {
+   "name": "UCL_East_002.blend",
+   "tag": "v1.1.0",
+   "bytes": 55838528,
+   "sha256": "83b4952ee1c58fc8aa1c39f65c00a7d69f406de5c4f0aab42fc2968df9f1757d",
+   "groups": [
+    "core",
+    "models",
+    "east-campus"
+   ],
+   "path": "PROJECT_UCL/10_Master_Scenes/UCL_East_002.blend"
+  },
+  {
+   "name": "UCL-Studios.zip",
+   "tag": "v1.1.0",
+   "bytes": 427919652,
+   "sha256": "eee729e4c91c394c885c5977fce893a71382dd8685d48348af2ea7b6b7d71cab",
+   "groups": [
+    "core",
+    "models",
+    "studios"
+   ]
+  },
+  {
+   "name": "Between-Lectures-1080p.mp4",
+   "tag": "v1.1.0",
+   "bytes": 336250824,
+   "sha256": "a4b45808cde51ebdcf7a09126dd94f3898a6885322f327b32cdc8960583d140b",
+   "groups": [
+    "core",
+    "films",
+    "cinema",
+    "release"
+   ],
+   "path": "PROJECT_UCL/20_London/video/Campus/Release/课间 · 门里.mp4"
+  },
+  {
+   "name": "Open-House.zip",
+   "tag": "v1.1.0",
+   "bytes": 162528377,
+   "sha256": "5386d01faeefc629c090bbd8fd15c2416ce4c3dc13f4ac9a7aa9af8bc0e539c8",
+   "groups": [
+    "core",
+    "tour"
+   ]
+  },
+  {
+   "name": "SHA256SUMS.txt",
+   "tag": "v1.1.0",
+   "bytes": 421,
+   "sha256": "dfea7198c65496aa718cbcc1f989bc29bd0af628279021a383769ca93418168c",
+   "groups": [
+    "checksums"
+   ]
+  },
+  {
+   "name": "Between-Lectures-4K.mp4.001",
+   "tag": "v1.1.0",
+   "bytes": 1480124173,
+   "sha256": "85604aae4396342e038579e5360c28391712812a4db9de3d21f34b1a1ae4b400",
+   "groups": [
+    "masters",
+    "cinema",
+    "release"
+   ],
+   "volume": true
+  },
+  {
+   "name": "Between-Lectures-4K.mp4.002",
+   "tag": "v1.1.0",
+   "bytes": 1480124173,
+   "sha256": "04686cf5a844f3794b1cf44214ad7e4f93fdb94acefd49f0926b2295ad0a167b",
+   "groups": [
+    "masters",
+    "cinema",
+    "release"
+   ],
+   "volume": true
+  },
+  {
+   "name": "Between-Lectures-Original-Web.mp4",
+   "tag": "v1.1.0",
+   "bytes": 332973823,
+   "sha256": "d5dceb1da42a72563445a032cc71e82164c834bfbd4c719f697afe8d2c54b0a9",
+   "groups": [
+    "films",
+    "cinema",
+    "quad"
+   ],
+   "path": "PROJECT_UCL/20_London/video/Campus/UCL Between Lectures.mp4"
+  },
+  {
+   "name": "Between-Lectures-Original-4K.mp4.001",
+   "tag": "v1.1.0",
+   "bytes": 1474859079,
+   "sha256": "40d9e9509506ea765f26685011440661f5bb1efb530c3e80daed8170046f730e",
+   "groups": [
+    "masters",
+    "cinema",
+    "quad"
+   ],
+   "volume": true
+  },
+  {
+   "name": "Between-Lectures-Original-4K.mp4.002",
+   "tag": "v1.1.0",
+   "bytes": 1474859078,
+   "sha256": "22af0b3af0bede4e0ec3761ee4b0c9750fd73c507c44211b34abd46995273948",
+   "groups": [
+    "masters",
+    "cinema",
+    "quad"
+   ],
+   "volume": true
+  },
+  {
+   "name": "Intermezzo-Web.mp4",
+   "tag": "v1.1.0",
+   "bytes": 116045932,
+   "sha256": "4bb8b636a019d6264d233be820b4ae9ab99ceb7a093147075c134cdc91c565a2",
+   "groups": [
+    "films",
+    "cinema",
+    "tall"
+   ],
+   "path": "PROJECT_UCL/20_London/video/Campus/UCL Between Lectures Tall.mp4"
+  },
+  {
+   "name": "Intermezzo-4K.mp4",
+   "tag": "v1.1.0",
+   "bytes": 1017539684,
+   "sha256": "0af4180f9e4c6b6f0ac26f75e385a8177594d8f057e285828318e55a2d503abe",
+   "groups": [
+    "films",
+    "cinema",
+    "tall"
+   ],
+   "path": "PROJECT_UCL/20_London/video/Between Lectures Tall 4K.mp4"
+  },
+  {
+   "name": "Before-the-Curtain-Web.mp4",
+   "tag": "v1.1.0",
+   "bytes": 43986106,
+   "sha256": "91c69df2da11bad0d411f58de6aab2aa29a827ff8da1010404807d138538ede5",
+   "groups": [
+    "films",
+    "cinema",
+    "house"
+   ],
+   "path": "PROJECT_UCL/20_London/video/Campus/Before the Curtain.mp4"
+  },
+  {
+   "name": "Before-the-Curtain-4K.mp4",
+   "tag": "v1.1.0",
+   "bytes": 456491852,
+   "sha256": "65185906b8216c72f2c7e8584810832363baf63841ae9186157935a5e7b91d12",
+   "groups": [
+    "films",
+    "cinema",
+    "house"
+   ],
+   "path": "PROJECT_UCL/20_London/video/Before the Curtain 4K.mp4"
+  },
+  {
+   "name": "A-Seat-in-Bloomsbury-Web.mp4",
+   "tag": "v1.1.0",
+   "bytes": 30349058,
+   "sha256": "f16c1131213f81717371f5bfc6c74f877bf4daf1fdffb40915cbc37958884692",
+   "groups": [
+    "films",
+    "cinema",
+    "c8"
+   ],
+   "path": "PROJECT_UCL/20_London/video/Campus/C8/一张票.mp4"
+  },
+  {
+   "name": "A-Seat-in-Bloomsbury-Master.mp4",
+   "tag": "v1.1.0",
+   "bytes": 55119339,
+   "sha256": "de57e8b975ea26504034098166b0474e02ba645ce11bcfb9fcd4855f9daacaeb",
+   "groups": [
+    "films",
+    "cinema",
+    "c8"
+   ],
+   "path": "PROJECT_UCL/20_London/video/C8.mp4"
+  },
+  {
+   "name": "Between-Two-Gates-Web.mp4",
+   "tag": "v1.1.0",
+   "bytes": 100422866,
+   "sha256": "3e69b9ed7ce00c9cbede2425e2c5ef9a1ad0fb6b1a19da29b297fc49324a2951",
+   "groups": [
+    "films",
+    "cinema",
+    "passage"
+   ],
+   "path": "PROJECT_UCL/20_London/video/Share/UCL 96s.mp4"
+  },
+  {
+   "name": "Between-Two-Gates-4K.mp4",
+   "tag": "v1.1.0",
+   "bytes": 877582821,
+   "sha256": "7fac9e615666a7dd6c9ddf6f8896b705656f5515962c964cd2c3ef26519cc9b4",
+   "groups": [
+    "films",
+    "cinema",
+    "passage"
+   ],
+   "path": "PROJECT_UCL/20_London/video/Between Two Gates 4K.mp4"
+  },
+  {
+   "name": "Refrain-Web.mp4",
+   "tag": "v1.1.0",
+   "bytes": 49447429,
+   "sha256": "51e752dfac6054d4063b2b1aa3a104c3365bd6474a9c8c38f4a50fcfe40825ed",
+   "groups": [
+    "films",
+    "cinema",
+    "refrain"
+   ],
+   "path": "PROJECT_UCL/20_London/video/Share/UCL 48s.mp4"
+  },
+  {
+   "name": "Refrain-4K.mp4",
+   "tag": "v1.1.0",
+   "bytes": 439227917,
+   "sha256": "15f2c6d2e436bbe7e9dddc7a61be70749b58d94c5b88ce976d633d3982e7b2c0",
+   "groups": [
+    "films",
+    "cinema",
+    "refrain"
+   ],
+   "path": "PROJECT_UCL/20_London/video/Share/Refrain 4K.mp4"
+  },
+  {
+   "name": "Walking-In-4K.mp4",
+   "tag": "v1.1.0",
+   "bytes": 484246140,
+   "sha256": "c498f272e0710abed4289ffa90fb34a374d98e3d241714641bc96ab0afa6b5fd",
+   "groups": [
+    "films",
+    "cinema",
+    "arrival"
+   ],
+   "path": "PROJECT_UCL/20_London/video/Walking In 4K.mp4"
+  },
+  {
+   "name": "Before-the-Call-Master.mp4",
+   "tag": "v1.1.0",
+   "bytes": 85394882,
+   "sha256": "97c96e0017e40b0dbf301be51f8f45e25b672454fec2df0dd87efce4f170d62b",
+   "groups": [
+    "films",
+    "cinema",
+    "call"
+   ],
+   "path": "PROJECT_UCL/20_London/video/Before the Call.mp4"
+  },
+  {
+   "name": "Weather-in-the-Quad-4K.mp4",
+   "tag": "v1.1.0",
+   "bytes": 230622739,
+   "sha256": "3c8c60ab95632a6397bfa01be176d3cbe9fc6df704e67a0bc7774ffc41f42bb3",
+   "groups": [
+    "films",
+    "cinema",
+    "fields"
+   ],
+   "path": "PROJECT_UCL/20_London/video/Weather in the Quad 4K.mp4"
+  },
+  {
+   "name": "Gower-to-Donaldson-4K.mp4",
+   "tag": "v1.1.0",
+   "bytes": 569389785,
+   "sha256": "3ed05afb7d677336dbe70b509a2e7c3043a83069526ed1fa5bbb22b15d247b08",
+   "groups": [
+    "films",
+    "cinema",
+    "walk"
+   ],
+   "path": "PROJECT_UCL/20_London/video/Gower to Donaldson 4K.mp4"
+  },
+  {
+   "name": "From-Bedford-Way-4K.mp4",
+   "tag": "v1.1.0",
+   "bytes": 430899282,
+   "sha256": "bb754b0ba35d4e14c9afaa8dac29725097915f63ee3606215256cddc999fdb6a",
+   "groups": [
+    "films",
+    "cinema",
+    "bedford"
+   ],
+   "path": "PROJECT_UCL/20_London/video/From Bedford Way 4K.mp4"
+  },
+  {
+   "name": "Above-the-College-4K.mp4",
+   "tag": "v1.1.0",
+   "bytes": 287472489,
+   "sha256": "ed57d9a1cad32cfa53c70b67abc9a9b35b8a297146943462abbd9fcd515c28d8",
+   "groups": [
+    "films",
+    "cinema",
+    "orbit"
+   ],
+   "path": "PROJECT_UCL/20_London/video/Above the College 4K.mp4"
+  },
+  {
+   "name": "One-Day-4K.mp4",
+   "tag": "v1.1.0",
+   "bytes": 230177304,
+   "sha256": "1a50f4acf0b81c58aa5a697dd0fb9f1ab45ff17d77ac55810a5c378a05c17333",
+   "groups": [
+    "films",
+    "cinema",
+    "day"
+   ],
+   "path": "PROJECT_UCL/20_London/video/One Day 4K.mp4"
+  },
+  {
+   "name": "On-the-Steps-4K.mp4",
+   "tag": "v1.1.0",
+   "bytes": 143940793,
+   "sha256": "ff5a9f316b711590e0b439e53dac04d58b5e29c24cd149a8049ca3a422354e4b",
+   "groups": [
+    "films",
+    "cinema",
+    "turn"
+   ],
+   "path": "PROJECT_UCL/20_London/video/On the Steps 4K.mp4"
+  },
+  {
+   "name": "The-Two-Atria-4K.mp4",
+   "tag": "v1.1.0",
+   "bytes": 876218780,
+   "sha256": "61cea1b2d9112a6fff0d39a7e70e1bfd11932ecdc5a8843861b3951d94d50fd5",
+   "groups": [
+    "films",
+    "cinema",
+    "east"
+   ],
+   "path": "PROJECT_UCL/20_London/video/The Two Atria 4K.mp4"
+  },
+  {
+   "name": "Waterworks-River-4K.mp4",
+   "tag": "v1.1.0",
+   "bytes": 781947486,
+   "sha256": "ee906a1455d0acbb504ad4bec8660d6cc32a2b8adbb5126d2e734bc5437829d3",
+   "groups": [
+    "films",
+    "cinema",
+    "thornton"
+   ],
+   "path": "PROJECT_UCL/20_London/video/Waterworks River 4K.mp4"
+  },
+  {
+   "name": "Main-Quad-4K.mp4",
+   "tag": "v1.1.0",
+   "bytes": 868947923,
+   "sha256": "da74e5cf7bd2253f32559ec6982aa061d28889d97e5b3a5e275926ac0ea135fc",
+   "groups": [
+    "shorts",
+    "cinema",
+    "s01"
+   ],
+   "path": "PROJECT_UCL/13_Animation/01_Main_Quad_4K.mp4"
+  },
+  {
+   "name": "South-Gate-4K.mp4",
+   "tag": "v1.1.0",
+   "bytes": 1044024400,
+   "sha256": "432999e2397e71ca57b1585b4506a6ec124d339be80709dd9d66791f82341eee",
+   "groups": [
+    "shorts",
+    "cinema",
+    "s02"
+   ],
+   "path": "PROJECT_UCL/13_Animation/02_South_Gate_4K.mp4"
+  },
+  {
+   "name": "After-Rain-4K.mp4",
+   "tag": "v1.1.0",
+   "bytes": 507292194,
+   "sha256": "743a638517df8860a8946a4e15f0d0da5a4011e656a005f8cea485f8c4d4fd4c",
+   "groups": [
+    "shorts",
+    "cinema",
+    "s03"
+   ],
+   "path": "PROJECT_UCL/13_Animation/03_After_Rain_4K.mp4"
+  },
+  {
+   "name": "Street-to-Desk-4K.mp4",
+   "tag": "v1.1.0",
+   "bytes": 825203978,
+   "sha256": "50d9792bf5d6efb0ec86ddc96549198cc3be4746793afd36e9dc907426fbd365",
+   "groups": [
+    "shorts",
+    "cinema",
+    "s04"
+   ],
+   "path": "PROJECT_UCL/19_Campus/Street_to_Desk_4K.mp4"
+  },
+  {
+   "name": "Inside-Bloomsbury-4K.mp4",
+   "tag": "v1.1.0",
+   "bytes": 491102949,
+   "sha256": "14e67b8c759b7b00f0b88a8b521ec9b3990b0e557005b91fc2d32d1b596b8e69",
+   "groups": [
+    "shorts",
+    "cinema",
+    "s05"
+   ],
+   "path": "PROJECT_UCL/19_Campus/Inside_Bloomsbury_4K.mp4"
+  },
+  {
+   "name": "Thornton-Bridge-4K.mp4",
+   "tag": "v1.1.0",
+   "bytes": 1123562296,
+   "sha256": "27fdc90406289a6185e607c61cad60952d411600439cea39c1eaffe6faaaf685",
+   "groups": [
+    "shorts",
+    "cinema",
+    "s06"
+   ],
+   "path": "PROJECT_UCL/19_Campus/east/Thornton_Bridge_4K.mp4"
+  },
+  {
+   "name": "First-Light-4K.mp4",
+   "tag": "v1.1.0",
+   "bytes": 369166326,
+   "sha256": "01816923355810275da26ed42165643323bf549b49c9325865cf9a44b43ef0bf",
+   "groups": [
+    "shorts",
+    "cinema",
+    "s07"
+   ],
+   "path": "PROJECT_UCL/20_London/video/Campus/First Light 4K.mp4"
+  },
+  {
+   "name": "Main-Quad-Study-4K.mp4",
+   "tag": "v1.1.0",
+   "bytes": 289399013,
+   "sha256": "d459d8ede3f71a9b262cb666778ca65a593daa4a3bb303726980f67b38be579b",
+   "groups": [
+    "shorts",
+    "cinema",
+    "s08"
+   ],
+   "path": "PROJECT_UCL/20_London/video/Campus/Main Quad 4K.mp4"
+  },
+  {
+   "name": "Student-Centre-4K.mp4",
+   "tag": "v1.1.0",
+   "bytes": 252103554,
+   "sha256": "5ce9c3b1ad5436318a288194edd0f839b98f75f39dcaf7915b06f81c8d2fc48c",
+   "groups": [
+    "shorts",
+    "cinema",
+    "s09"
+   ],
+   "path": "PROJECT_UCL/20_London/video/Campus/Student Centre 4K.mp4"
+  },
+  {
+   "name": "The-Orchestra-Pit-4K.mp4",
+   "tag": "v1.1.0",
+   "bytes": 276750947,
+   "sha256": "29fd3b7b4ccefc74f6f1a6028c33278e7d4048fdff58c3af44062f29c9e8eaca",
+   "groups": [
+    "shorts",
+    "cinema",
+    "s10"
+   ],
+   "path": "PROJECT_UCL/20_London/video/Campus/The orchestra pit 4K.mp4"
+  },
+  {
+   "name": "Inside-the-Theatre.mp4",
+   "tag": "v1.1.0",
+   "bytes": 40011656,
+   "sha256": "92ed8da4cab04e8d7cd8861d7755dfe9b6a9244c1dd9b7e8072961a55fd1b8ce",
+   "groups": [
+    "shorts",
+    "cinema",
+    "s11"
+   ],
+   "path": "PROJECT_UCL/20_London/video/Inside the Theatre.mp4"
+  },
+  {
+   "name": "UCL-15s.mp4",
+   "tag": "v1.1.0",
+   "bytes": 19760496,
+   "sha256": "326f7f853e1299300b3f2e63430d260c2ab37d3ff3bd2de102a95a5042addbfb",
+   "groups": [
+    "shorts",
+    "cinema",
+    "s12"
+   ],
+   "path": "PROJECT_UCL/20_London/video/Share/UCL 15s.mp4"
+  },
+  {
+   "name": "UCL-48s-EN.mp4",
+   "tag": "v1.1.0",
+   "bytes": 49374774,
+   "sha256": "28ce3fe5d7bd6e30895673f668f5f036814466524d5c70eed341708457d6a089",
+   "groups": [
+    "shorts",
+    "cinema",
+    "s13"
+   ],
+   "path": "PROJECT_UCL/20_London/video/Share/UCL 48s EN.mp4"
+  },
+  {
+   "name": "A-Seat-in-Bloomsbury-ProRes.mov",
+   "tag": "v1.1.0",
+   "bytes": 637151654,
+   "sha256": "135785decfc55d34a401af6d60cdbf0d3482f2b9b4a752e7e09235cdc6939f73",
+   "groups": [
+    "films",
+    "cinema",
+    "c8"
+   ],
+   "path": "PROJECT_UCL/20_London/video/C8 ProRes 4444.mov"
+  },
+  {
+   "name": "UCL-Chapters-01.zip",
+   "tag": "v1.1.0",
+   "bytes": 490726912,
+   "sha256": "a0f985d9caf86d1a2373e197cd407b072a3b11367d2852432cdd46ec5c367666",
+   "groups": [
+    "history"
+   ]
+  },
+  {
+   "name": "UCL-Chapters-02.zip",
+   "tag": "v1.1.0",
+   "bytes": 872833176,
+   "sha256": "020437b33f904ede78bc8352b7366ce809333f0bd849143437bc1261f95f6164",
+   "groups": [
+    "history"
+   ]
+  },
+  {
+   "name": "UCL-Chapters-03.zip",
+   "tag": "v1.1.0",
+   "bytes": 1429526344,
+   "sha256": "1049dea9779f0690d8d8aa9b6a991882f2476ba5a2a4b920180b1a70e653ac08",
+   "groups": [
+    "history"
+   ]
+  },
+  {
+   "name": "UCL-Libraries.zip",
+   "tag": "v1.1.0",
+   "bytes": 172969860,
+   "sha256": "f949847f3e262527509582deec516572b7580c775a79c8cc1453bae4b25b54b8",
+   "groups": [
+    "models",
+    "libraries"
+   ]
+  },
+  {
+   "name": "UCL-Studies.zip",
+   "tag": "v1.1.0",
+   "bytes": 1379295613,
+   "sha256": "7f6ec520d9f9ca684706c1826bffd7c46d71d0b7028d7307461d492de74b7228",
+   "groups": [
+    "models",
+    "studies"
+   ]
+  },
+  {
+   "name": "UCL-Film-Edits.zip",
+   "tag": "v1.1.0",
+   "bytes": 1243609925,
+   "sha256": "9421c42f946852facda42f0b625551afaf4091a827f0e43d089ce8b99a5b83d3",
+   "groups": [
+    "edits"
+   ]
+  },
+  {
+   "name": "UCL-District-GLB.zip",
+   "tag": "v1.1.0",
+   "bytes": 474978969,
+   "sha256": "26bc3b9fd54e5934c070e974bf5f8e7acd2429889745cc7554a772359a3da229",
+   "groups": [
+    "glb"
+   ]
+  },
+  {
+   "name": "UCL-Rooms-GLB.zip",
+   "tag": "v1.1.0",
+   "bytes": 558123703,
+   "sha256": "7482ed5f34516c8b8f9d969f50b9ac1acef445439c9d816b238873683148fdb9",
+   "groups": [
+    "glb"
+   ]
+  },
+  {
+   "name": "UCL-Concerts.zip",
+   "tag": "v1.1.0",
+   "bytes": 551814150,
+   "sha256": "48c1983df02e605a24e6a7b9e8af6a0a4dbd51709e8425a3dc172ae59bde082d",
+   "groups": [
+    "music"
+   ]
+  },
+  {
+   "name": "UCL-Render-Gallery.zip",
+   "tag": "v1.1.0",
+   "bytes": 404644227,
+   "sha256": "f197ed2bebf25a3465247a7b4cab20c214427178bdabf5e6c8325f2704e7e51a",
+   "groups": [
+    "gallery"
+   ]
+  },
+  {
+   "name": "UCL-Sections.zip",
+   "tag": "v1.1.0",
+   "bytes": 123453234,
+   "sha256": "15a7ffe1a0548fc071f63b1e232bafdc82fad77271f9f61b6aa27fe5c994f647",
+   "groups": [
+    "sections"
+   ]
+  },
+  {
+   "name": "UCL-Desktop.zip",
+   "tag": "v1.1.0",
+   "bytes": 746088181,
+   "sha256": "2cc3402305d22dabb0851351d821e62c3a6ea107026e77338bdf7507e6e8eae3",
+   "groups": [
+    "apps"
+   ]
+  },
+  {
+   "name": "UCL-Archive.zip",
+   "tag": "v1.1.0",
+   "bytes": 382424294,
+   "sha256": "45a083f0c6db3be45fa39678203c96e7ad597510792e6ac2290199c6e934d2e3",
+   "groups": [
+    "archive"
+   ]
+  },
+  {
+   "name": "UCL-Inputs.zip",
+   "tag": "v1.1.0",
+   "bytes": 352066964,
+   "sha256": "dcaad9ca1934771468d10b442d961244648b40174195fc60db9b13ce586e43d7",
+   "groups": [
+    "inputs"
+   ]
+  }
+ ],
+ "combined": [
+  {
+   "name": "Between-Lectures-4K.mp4",
+   "sha256": "fdff76a76de6e277ea318dd12bc26049105fd1e751f3d1be8853c2ac26edbbd3",
+   "bytes": 2960248346,
+   "path": "PROJECT_UCL/20_London/video/Between Lectures - Release UHD.mp4",
+   "parts": [
+    "Between-Lectures-4K.mp4.001",
+    "Between-Lectures-4K.mp4.002"
+   ]
+  },
+  {
+   "name": "Between-Lectures-Original-4K.mp4",
+   "sha256": "b16b59769d19fb3f22dfbb8ca28c42f2bb4c644f1a03dd7bb25481b87f2f0e36",
+   "bytes": 2949718157,
+   "path": "PROJECT_UCL/20_London/video/Between Lectures 4K.mp4",
+   "parts": [
+    "Between-Lectures-Original-4K.mp4.001",
+    "Between-Lectures-Original-4K.mp4.002"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+ <meta name="color-scheme" content="light dark">
+ <title>课间 · Between Lectures · UCL</title>
+ <meta name="description" content="从 Bloomsbury 走到 UCL East，又回到剧院第一排。12 章，4 分 48 秒。">
+ <link rel="stylesheet" href="cinema.css">
+ <script defer src="places.js"></script><script defer src="posts.js"></script><script defer src="stills.js"></script><script defer src="vistapoints.js"></script><script defer src="cinema.js"></script>
+</head>
+<body id="top">
+ <svg style="display:none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="building" viewBox="0 0 56 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round">
+    <path d="M2 39h52M4 35h48M8 18v17m7-17v17m8-17v17m10-17v17m8-17v17m7-17v17M3 18v-2l25-8 25 8v2zM18 11q2-8 10-8t10 8M28 3V0"/>
+  </symbol>
+  <symbol id="find" viewBox="0 0 24 24"><circle cx="10.2" cy="10.2" r="7.2"/><path d="m16 16 5 5"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h20m-7-7 7 7-7 7"/></symbol>
+  <symbol id="go" viewBox="0 0 24 24"><path d="M7 4.7v14.6l12-7.3z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 2v15m-6-6 6 6 6-6M3 21h18"/></symbol>
+  <symbol id="note" viewBox="0 0 24 24"><path d="M2 10v5M6 6v12M10 2v20M14 7v10M18 4v16M22 10v4"/></symbol>
+ </svg>
+ <div class="theatre">
+  <header class="bound">
+   <a class="identity" href="#top"><svg><use href="#building"/></svg><span>PROJECT UCL<small>London &nbsp; / &nbsp; 3D film</small></span></a>
+   <nav aria-label="导览"><a href="#chapters">章节</a><a href="#desk">发布文案</a><a href="#beyond">全景漫游</a>
+    <button type="button" class="search" id="findBtn" aria-haspopup="dialog"><svg><use href="#find"/></svg>找地点</button>
+   </nav>
+  </header>
+  <main class="bound">
+   <div class="house">
+    <div class="player">
+     <div class="screen">
+      <video id="film" controls playsinline preload="metadata" src="UCL Between Lectures.mp4" poster="frames/House.jpg" aria-label="课间，UCL 三维校园影片，4 分 48 秒"></video>
+      <button class="front" id="start" aria-label="播放课间，4 分 48 秒" type="button">
+       <span class="bill">
+        <span class="eyebrow">BLOOMSBURY &nbsp; + &nbsp; STRATFORD</span>
+        <span class="h1" role="heading" aria-level="1" lang="en">Between <i>Lectures</i></span>
+        <span class="open"><span class="circle"><svg><use href="#go"/></svg></span><span>播放《课间》</span><span class="runtime">04′48″</span></span>
+       </span>
+      </button>
+      <p id="error" role="alert" hidden>请把 MP4 与页面放在一起。<a href="UCL Between Lectures.mp4">打开影片 ↗</a></p>
+     </div>
+     <div id="meter" aria-label="分章进度，可点击跳转"></div>
+     <div class="rail">
+      <span class="now"><time id="elapsed">00:00</time><span> / 04:48</span></span>
+      <div class="quality" role="group" aria-label="播放画质">
+       <button type="button" aria-pressed="true" data-src="UCL Between Lectures.mp4">1080p</button>
+       <button type="button" aria-pressed="false" data-src="../Between Lectures 4K.mp4">4K</button>
+      </div>
+      <button type="button" class="score" id="solo" aria-pressed="false"><svg><use href="#note"/></svg><span>只听配乐</span></button>
+      <a class="save" id="save" href="UCL Between Lectures.mp4" download><svg><use href="#down"/></svg><span>保存影片</span></a>
+      <audio id="music" preload="none" src="Concertino.m4a"></audio>
+     </div>
+     <div class="extras">
+      <button id="openMini" type="button" aria-haspopup="dialog"><svg><use href="#go"/></svg>看竖版 <small>01′36″</small></button>
+      <button id="gallery" type="button" aria-haspopup="dialog">4K 剧照 <small>30</small></button>
+      <button id="originBtn" type="button" aria-haspopup="dialog"><span id="currentLens">机位</span> ↗</button>
+     </div>
+    </div>
+    <aside class="live" aria-label="这一章">
+     <div class="spine">
+      <span class="folio">CHAPTER &nbsp; <b id="chap">01</b> <span>/ 12</span></span>
+      <div class="turn"><button id="prev" type="button" aria-label="上一章"><svg><use href="#arrow"/></svg></button>
+       <button id="next" type="button" aria-label="下一章"><svg><use href="#arrow"/></svg></button></div>
+     </div>
+     <div class="chapterText" aria-live="polite" aria-atomic="true">
+      <h2 id="title">从宿舍出发</h2><p id="line"></p>
+     </div>
+     <div id="stops" aria-label="本章地点"></div>
+    </aside>
+   </div>
+  </main>
+ </div>
+ <section class="bound prints" id="chapters">
+  <div class="headline"><h2>沿途十二章 <i lang="en">Chapters</i></h2><button class="all" type="button" id="all" aria-haspopup="dialog">地点索引 <svg><use href="#arrow"/></svg></button></div>
+  <div id="cards"></div>
+ </section>
+ <section class="bound" id="beyond" aria-label="探索三维场景">
+  <div class="headline"><h2>走到镜头外 <i lang="en">After the film</i></h2><a href="../../atlas/index.html" class="all">校园地图 <svg><use href="#arrow"/></svg></a></div>
+  <div class="outside">
+   <a href="UCL in the Round.html#6021" class="quad">
+    <img src="frames/02.jpg" alt="主庭院穹顶和柱廊" loading="lazy">
+    <div><span>01 &ensp; / &ensp; 360° &nbsp; · &nbsp; 两个校区</span><b>UCL <i>in the Round</i></b><p>从庭院出发，拖动环顾四周。<svg><use href="#arrow"/></svg></p></div>
+   </a>
+   <a href="../../fronts/Three Halls.html#2604" class="halls">
+    <img src="frames/09.jpg" alt="学生中心大阶梯" loading="lazy">
+    <div><span>02 &ensp; / &ensp; 室内细节</span><b>Three <i>Halls</i></b><p>对照照片看学生中心、边沁厅与剧院。<svg><use href="#arrow"/></svg></p></div>
+   </a>
+   <a href="../Footsteps.html" class="steps">
+    <img src="frames/06.jpg" alt="南门至 Malet Place" loading="lazy">
+    <div><span>03 &ensp; / &ensp; 一镜到底</span><b><i>Flagstones</i></b><p>跟着地图走过南门和马利特巷。<svg><use href="#arrow"/></svg></p></div>
+   </a>
+  </div>
+ </section>
+ <section id="desk">
+  <div class="bound">
+   <div class="headline"><h2>发布文案 <i lang="en">Press kit</i></h2><a class="all" href="UCL Film Kit.zip" download><span>保存发片包</span><svg><use href="#down"/></svg></a></div>
+   <div class="editions">
+    <figure><a href="Between Lectures Feed.jpg"><img src="Between Lectures Feed.jpg" alt="《课间》竖封，威尔金斯楼与三个镜头"></a>
+     <figcaption><a href="Between Lectures.jpg" download>横封 ↓</a><a href="Between Lectures Feed.jpg" download>竖封 ↓</a><a href="Twelve Chapters.jpg" download>十二章 ↓</a></figcaption></figure>
+    <div class="writer">
+     <div id="outlets" role="group" aria-label="选择平台"></div>
+     <div id="text" tabindex="0"></div>
+     <div class="office"><button id="copy" type="button">复制文案</button><span id="status" role="status"></span><a href="发布文案.txt" download>存为文本 ↓</a></div>
+    </div>
+   </div>
+   <div class="links">
+    <div><h3>影片与原声</h3><a href="../Between Lectures 4K.mp4">横屏 4K 母版 ↗</a><a href="../Between Lectures Tall 4K.mp4">竖屏 4K 母版 ↗</a><a href="UCL Between Lectures.mp4" download>1080p 分享版 ↓</a><a href="UCL Between Lectures Tall.mp4" download>96 秒竖版 ↓</a><a href="Concertino.m4a" download>长片配乐 ↓</a><a href="Intermezzo.m4a" download>竖版配乐 ↓</a></div>
+    <div><h3>沿途资料</h3><a href="../../fronts/Viewfinder.html#2702">三处场馆 · 实景对照 ↗</a><a href="In Focus.html#6093">逐帧对照预览和 4K ↗</a><a href="沿途地点.md">地点与参考 ↗</a><a download href="UCL.srt">双语地名字幕 ↓</a><a download href="Shots.csv">分镜表 ↓</a><a href="../../../10_Master_Scenes/UCL_016.blend">Blender 主工程 ↗</a><a href="../../../17_Exports/London/Workshop/Between Lectures Encore Edit.blend">剪辑与摄影机 ↗</a></div>
+    <div><h3>继续漫游</h3><a href="C8/index.html">一张票 · 24 秒 ↗</a><a href="../../fronts/Horseshoe.html#C8">在剧场里找 C8 ↗</a><a href="../../fronts/Three Halls.html#screening">开场前 · 48 秒 ↗</a><a href="../Share/index.html">两扇门之间 ↗</a><a href="../Footsteps.html">南门长镜头 ↗</a><a href="../../fronts/Registration.html">南区实景 ↗</a><a href="../../windroom/index.html">风、日照和温度 ↗</a><a href="../../London.html">往期影集 ↗</a></div>
+   </div>
+  </div>
+ </section>
+ <footer class="bound">
+  <div>个人三维重建作品。部分室内布局与陈设根据公开资料推定，剪辑顺序不作导航。</div>
+  <a href="发布文案.txt">素材署名 ↗</a><a href="#top">回到片头 ↑</a>
+ </footer>
+ <dialog id="reel" aria-labelledby="smallTitle">
+  <div class="reelbar"><span id="smallTitle">课间 &nbsp; / &nbsp; 竖版</span><button type="button" data-dismiss aria-label="关闭竖版">×</button></div>
+  <video playsinline preload="none" id="mini" controls aria-label="课间，96 秒竖版，配乐 Intermezzo" poster="Between Lectures Tall.jpg" src="UCL Between Lectures Tall.mp4"></video>
+  <div class="savebar"><a href="UCL Between Lectures Tall.mp4" download>保存影片 ↓</a><a href="../Between Lectures Tall 4K.mp4">竖屏 4K ↗</a><a href="Between Lectures Tall.jpg" download>封面 ↓</a><a href="Intermezzo.m4a" download>配乐 ↓</a></div>
+ </dialog>
+ <dialog id="lightbox" aria-labelledby="printTitle">
+  <div class="reelbar">
+   <span id="negative">PLATE &nbsp; 01 / 30</span>
+   <div class="turn">
+    <button id="older" type="button" aria-label="上一张"><svg><use href="#arrow"/></svg></button>
+    <button id="newer" type="button" aria-label="下一张"><svg><use href="#arrow"/></svg></button>
+   </div>
+   <button type="button" data-dismiss aria-label="关闭剧照">×</button>
+  </div>
+  <a id="printLink" target="_blank" rel="noopener" aria-label="在新标签页看全尺寸剧照"><img alt="" id="plate"></a>
+  <div class="plateFooter">
+   <div class="mark" aria-live="polite"><h2 id="printTitle"></h2><p id="printInfo"></p></div>
+   <div class="commands">
+    <button id="jumpPlate" type="button"><svg><use href="#go"/></svg><span></span></button>
+    <a id="saveFrame" download><svg><use href="#down"/></svg>4K 原图</a>
+   </div>
+  </div>
+ </dialog>
+ <dialog id="origin" aria-labelledby="originTitle">
+   <div class="reelbar"><span id="originTitle">在 UCL London 找到这里</span><button type="button" data-dismiss aria-label="关闭机位说明">×</button></div>
+   <h2 id="waypoint"></h2>
+   <p id="howTo"></p>
+   <p id="firstFrame"></p><p class="take360"><a id="openSphere" href="UCL in the Round.html">打开全景 ↗</a> <a id="openHalls" href="../../fronts/Three Halls.html" hidden>模型对照 ↗</a> <a id="openCut" href="../../sections/Halls.html" hidden>在剖面中看这一帧 ↗</a> <a id="openFinder" href="../../fronts/Viewfinder.html" hidden>同一场馆 · 实景与修订稿 ↗</a></p>
+   <div class="savebar"><button id="takeNumber" type="button">复制编号</button><a href="../../viewer/guide3.md">漫游说明 ↗</a><a href="../../tools/LectureCameras.md">编辑镜头 ↗</a></div>
+ </dialog>
+ <dialog id="directory" aria-label="查找影片中的地点">
+  <div class="head">
+   <label for="query">地点索引</label><button type="button" id="close" aria-label="关闭">×</button>
+  </div>
+  <div class="box"><svg><use href="#find"/></svg><input id="query" type="search" placeholder="找主庭院、B40 或 IOE" autocomplete="off" aria-label="搜索地点"></div>
+  <div class="results"><span id="count" role="status"></span><span>选地点播放　↗ 查看出处</span></div>
+  <div id="list"></div>
+ </dialog>
+</body></html>

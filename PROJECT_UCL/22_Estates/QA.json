@@ -1,0 +1,208 @@
+{
+ "check": "CPU · binary + geospatial · v2",
+ "plates": {
+  "north": {
+   "triangles": 119236,
+   "area_m2": 14745.99,
+   "max_base_area_residual_m2": 0.000231,
+   "minimum_triangle_m2": 0.0008139652272758987,
+   "uncoupled_vertices_3m": 0,
+   "cards": 13
+  },
+  "east": {
+   "triangles": 52580,
+   "area_m2": 13216.13,
+   "max_base_area_residual_m2": 0.000131,
+   "minimum_triangle_m2": 0.0008139772244786318,
+   "uncoupled_vertices_3m": 0,
+   "cards": 13
+  },
+  "west": {
+   "triangles": 31802,
+   "area_m2": 6524.24,
+   "max_base_area_residual_m2": 8.5e-05,
+   "minimum_triangle_m2": 0.0014109561577476093,
+   "uncoupled_vertices_3m": 0,
+   "cards": 9
+  },
+  "cross": {
+   "triangles": 58802,
+   "area_m2": 9261.83,
+   "max_base_area_residual_m2": 6.8e-05,
+   "minimum_triangle_m2": 0.0014109008882013181,
+   "uncoupled_vertices_3m": 0,
+   "cards": 6
+  },
+  "here": {
+   "triangles": 20350,
+   "area_m2": 32145.16,
+   "max_base_area_residual_m2": 0.000624,
+   "minimum_triangle_m2": 0.001410781345612606,
+   "uncoupled_vertices_3m": 0,
+   "cards": 1
+  },
+  "stratford": {
+   "triangles": 4226,
+   "area_m2": 1089.75,
+   "max_base_area_residual_m2": 1e-05,
+   "minimum_triangle_m2": 0.0014109972697725383,
+   "uncoupled_vertices_3m": 0,
+   "cards": 1
+  },
+  "camden": {
+   "triangles": 27568,
+   "area_m2": 4501.91,
+   "max_base_area_residual_m2": 0.001479,
+   "minimum_triangle_m2": 0.0004943976239246695,
+   "uncoupled_vertices_3m": 0,
+   "cards": 5
+  },
+  "cal": {
+   "triangles": 11662,
+   "area_m2": 1754.19,
+   "max_base_area_residual_m2": 0.000115,
+   "minimum_triangle_m2": 0.0014108284679044398,
+   "uncoupled_vertices_3m": 0,
+   "cards": 1
+  },
+  "fortis": {
+   "triangles": 1130,
+   "area_m2": 206.6,
+   "max_base_area_residual_m2": 4e-06,
+   "minimum_triangle_m2": 0.0014110109460972904,
+   "uncoupled_vertices_3m": 0,
+   "cards": 1
+  },
+  "mill": {
+   "triangles": 7142,
+   "area_m2": 525.51,
+   "max_base_area_residual_m2": 3e-06,
+   "minimum_triangle_m2": 0.0020479558200945294,
+   "uncoupled_vertices_3m": 0,
+   "cards": 1
+  },
+  "stan": {
+   "triangles": 1648,
+   "area_m2": 1691.62,
+   "max_base_area_residual_m2": 3.3e-05,
+   "minimum_triangle_m2": 0.021789746434917594,
+   "uncoupled_vertices_3m": 0,
+   "cards": 1
+  },
+  "free": {
+   "triangles": 25926,
+   "area_m2": 24023.39,
+   "max_base_area_residual_m2": 0.003728,
+   "minimum_triangle_m2": 0.001410858954907158,
+   "uncoupled_vertices_3m": 0,
+   "cards": 2
+  },
+  "arch": {
+   "triangles": 46422,
+   "area_m2": 14078.22,
+   "max_base_area_residual_m2": 0.000195,
+   "minimum_triangle_m2": 0.0014109628062561037,
+   "uncoupled_vertices_3m": 0,
+   "cards": 1
+  },
+  "old": {
+   "triangles": 35934,
+   "area_m2": 6341.69,
+   "max_base_area_residual_m2": 0.000105,
+   "minimum_triangle_m2": 0.001410989175315163,
+   "uncoupled_vertices_3m": 0,
+   "cards": 2
+  },
+  "shore": {
+   "triangles": 1636,
+   "area_m2": 520.63,
+   "max_base_area_residual_m2": 8e-06,
+   "minimum_triangle_m2": 0.001410957970762691,
+   "uncoupled_vertices_3m": 0,
+   "cards": 1
+  },
+  "may": {
+   "triangles": 8616,
+   "area_m2": 820.62,
+   "max_base_area_residual_m2": 2e-06,
+   "minimum_triangle_m2": 0.00281929114862578,
+   "uncoupled_vertices_3m": 0,
+   "cards": 1
+  },
+  "victoria": {
+   "triangles": 5144,
+   "area_m2": 535.91,
+   "max_base_area_residual_m2": 1.1e-05,
+   "minimum_triangle_m2": 0.0014109864706303853,
+   "uncoupled_vertices_3m": 0,
+   "cards": 1
+  },
+  "wharf": {
+   "triangles": 4126,
+   "area_m2": 3614.26,
+   "max_base_area_residual_m2": 1.7e-05,
+   "minimum_triangle_m2": 0.0424556305151782,
+   "uncoupled_vertices_3m": 0,
+   "cards": 1
+  },
+  "dagenham": {
+   "triangles": 8088,
+   "area_m2": 4854.15,
+   "max_base_area_residual_m2": 0.000335,
+   "minimum_triangle_m2": 0.0014109813350662347,
+   "uncoupled_vertices_3m": 0,
+   "cards": 2
+  },
+  "blakeney": {
+   "triangles": 1278,
+   "area_m2": 68.32,
+   "max_base_area_residual_m2": 4e-06,
+   "minimum_triangle_m2": 0.002879987303528223,
+   "uncoupled_vertices_3m": 0,
+   "cards": 1
+  }
+ },
+ "triangles": 473316,
+ "max_base_area_residual_m2": 0.003728,
+ "counts": {
+  "all": {
+   "合用或近似": 23,
+   "沿用前卷": 80,
+   "未分栋": 8,
+   "轮廓核对": 44,
+   "仅登记": 8,
+   "仅示街廓": 3,
+   "前卷确认": 2,
+   "专题补建": 2,
+   "待核名称": 1
+  },
+  "investigated": {
+   "未分栋": 8,
+   "轮廓核对": 27,
+   "合用或近似": 18,
+   "仅登记": 8,
+   "仅示街廓": 3,
+   "前卷确认": 2,
+   "专题补建": 2,
+   "待核名称": 1
+  }
+ },
+ "site_count": 20,
+ "card_count": 64,
+ "input_features": 85,
+ "maxRSS_MiB": 59.5,
+ "native_camera_max_obscured_fraction": 0.001171,
+ "camera_proof_px": [
+  352,
+  264
+ ],
+ "optional_011_masks": 48,
+ "cross_entry_base_overlaps_gt_0_1_m2": [],
+ "legacy_SHA": "ccc8945357647372e7b8efa106f45f114b0148900e3a1eed8c90d562bb10ed4c",
+ "index_SHA": "b8b5e2703fa74c818dfb3410f988fa200f18e0a826e2a3549c56076c110246e3",
+ "camera_SHA": "ec14f4fa995e461a58f53d0a0e94b3553196875c40f47f28ffb92b3830f408f6",
+ "blender_verified": true,
+ "web_command_contract": true,
+ "blend_sha256": "17d8f300b15d3b44c41af1f16ebf240caa50bec74d8656b548371ac079f46379",
+ "blend_version": "5.2.5 LTS"
+}

@@ -1,0 +1,42 @@
+{
+  "motion": {
+    "frames": 1008,
+    "liftErrorMetres": 5.887863419040684e-08,
+    "travel": 1.196,
+    "pianoAttacks": 76,
+    "activeMidiNotes": 25,
+    "dipMM": [
+      7.8789,
+      9.75148
+    ]
+  },
+  "views": 37,
+  "shots": 13,
+  "lights": {
+    "AREA": 47,
+    "SPOT": 18
+  },
+  "seats": {
+    "circle": 156,
+    "rows": 48,
+    "A": 22,
+    "B": 26,
+    "stalls": 341
+  },
+  "optionalOuterPositions": 4,
+  "players": 17,
+  "movingKeys": 88,
+  "uniqueGeometry": 138,
+  "batches": 146,
+  "materials": 188,
+  "trianglesByState": {
+    "rows": 1075840,
+    "empty": 1018080,
+    "band": 1907456
+  },
+  "vertices": 1077135,
+  "triangles": 763656,
+  "payloadBytes": 30706572,
+  "payloadSHA256": "cf8f643fcebb18093e98231d3941425160833bc5f3b671cf76eee124181a3126",
+  "maxNormalLengthError": 2.5221436650291196e-05
+}

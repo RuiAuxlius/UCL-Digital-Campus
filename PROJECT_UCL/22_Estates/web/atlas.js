@@ -188,7 +188,7 @@
     $('address').innerHTML=v.ids.map(i=>tagged('#'+i,i+' · '+records[i].title)).join('');
     $('asset').href='model/'+v.site+'.glb';
     $('asset').textContent=`本组 GLB · ${site.entries.length} 卡 · ${fmt(site.bytes/1e6,2)} MB`;
-    if(db.blend){ $('allBlend').hidden=false; $('allBlend').href=db.blend; }
+    if(db.blend){ $('allBlend').hidden=false; $('allBlend').href='https://github.com/RuiAuxlius/UCL-Digital-Campus/releases/download/v1.1.0/UCL-Libraries.zip'; $('allBlend').textContent='Blender 组件包（含 Estates）'; }
     const [x,y]=v.point;
     const coord=`${Math.abs(y).toFixed(5)}°${y<0?'S':'N'}<br>${Math.abs(x).toFixed(5)}°${x<0?'W':'E'}`;
     $('stats').innerHTML=[['轮廓面积',fmt(v.groundArea)+' m²'],['模型总高',fmt(v.height,1)+' m'],
@@ -209,8 +209,8 @@
     const v=records[i];
     const sub=v.entry?entries[v.entry]:null;
     let jump=sub?tagged('#'+v.entry,sub.en):'';
-    if(i==='A107')jump+=tagged('../20_London/fronts/Malet.md','1–4 Malet Place · 厂房与排屋')+tagged('../17_Exports/London/Workshop/Malet%20Place.glb','街面模型 GLB');
-    if(i==='A114')jump+=tagged('../20_London/fronts/index.html','74 Huntley Street · 三维和日照');
+    if(i==='A107')jump+=tagged('../20_London/fronts/Malet.md','1–4 Malet Place · 厂房与排屋')+tagged('https://github.com/RuiAuxlius/UCL-Digital-Campus/releases/download/v1.1.0/UCL-Rooms-GLB.zip','街面模型合集 GLB');
+    if(i==='A114')jump+=tagged('https://github.com/RuiAuxlius/UCL-Digital-Campus/releases/download/v1.1.0/UCL-Studios.zip','Huntley Street · Blender 分场景');
     if(v.ref)jump+=v.ref.startsWith('@')?place(v.ref.slice(1)):tagged('#'+v.ref,'周边 · '+entries[v.ref].en);
     jump+=v.places.map(place).join(' ');
     if(!jump&&v.atlas?.length)jump+=v.atlas.map(id=>tagged(parent+id,'前卷轮廓 '+id)).join('');
@@ -257,7 +257,7 @@
       <h2>上游资料和归属</h2>
       <p>地图数据 © ${external('https://www.openstreetmap.org/copyright','OpenStreetMap contributors')} · ${external('https://opendatacommons.org/licenses/odbl/1-0/','ODbL 1.0')}。采用 ${external('https://download.geofabrik.de/europe/united-kingdom/england/greater-london.html','Geofabrik Greater London')} 前卷快照和单独的 Norfolk 地图轮廓。下载 ${link('geo/exterior.geojson','外观数据库')} 或 ${link('geo/register.json','证据索引')}。</p>
       <p>© Environment Agency 2022 · 1 m LiDAR composite · ${external('https://environment.data.gov.uk/dataset/9ba4d5ac-d596-445a-9056-dae3ddec0178','DSM')} · ${external('https://environment.data.gov.uk/dataset/13787b9a-26a4-4775-8523-806d13af58fc','DTM')} · ${external('https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/','OGL v3')}。Contains OS data © Crown copyright and database right. 合成版本年份与各地实际测量日期不完全相同。</p>
-      <p>${link('../Start.html','项目首页')} · ${link('../20_London/atlas/index.html','校园与城市图集')} · ${link('../20_London/east/README.md','东校区')} · ${link('../21_Reading_Rooms/README.md','阅览室')} · ${link('../00_Project_Management/LONDON_REGISTRY.md','前卷登记')} · ${link('QA.json','几何检查')}</p>
+      <p>${link('../index.html','项目首页')} · ${link('../20_London/atlas/index.html','校园与城市图集')} · ${link('../20_London/east/README.md','东校区')} · ${link('../21_Reading_Rooms/README.md','阅览室')} · ${link('../00_Project_Management/LONDON_REGISTRY.md','前卷登记')} · ${link('QA.json','几何检查')}</p>
     `;
     $('sources').innerHTML=Object.keys(refs).map(cite).join('');
   }

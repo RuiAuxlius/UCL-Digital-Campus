@@ -19,3 +19,14 @@
 *.geojson linguist-vendored=true
 *.json linguist-generated=true
 *.csv linguist-generated=true
+*.csv whitespace=cr-at-eol
+*.svg linguist-generated=true
+PROJECT_UCL/20_London/acoustics/SeatingAudio.js binary linguist-generated=true
+PROJECT_UCL/20_London/half/piano.js binary linguist-generated=true
+PROJECT_UCL/20_London/half/section.js binary linguist-generated=true
+PROJECT_UCL/20_London/observatory/snapshots/vertices.js binary linguist-generated=true
+PROJECT_UCL/20_London/sections/book.js binary linguist-generated=true
+PROJECT_UCL/20_London/stage/geometry.b64.js binary linguist-generated=true
+PROJECT_UCL/20_London/wake/portico.js binary linguist-generated=true
+PROJECT_UCL/20_London/wake/tracks.js binary linguist-generated=true
+PROJECT_UCL/22_Estates/plates/north.js binary linguist-generated=true

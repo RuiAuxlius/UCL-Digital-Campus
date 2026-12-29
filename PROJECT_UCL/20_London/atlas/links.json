@@ -1,0 +1,31 @@
+{
+ "scene": "UCL_011",
+ "sceneSHA256": "4045f9bfc6104fdb7c08e7da3fb4a735fe4cb58297496cfa98b0f89c2cd536ef",
+ "catalogueSHA256": "855906f7af3e3497a3c014f4622ce72efa871696c75b275e3b5456ffd9045b95",
+ "fieldSHA256": "c6bb783bcf3d002dad6d7239c43e7bc241a394144a076a4758e04e038f2ff262",
+ "indexSHA256": "080edc6aaea65b6e2a886c7c79d622bc59479cf0244834a54b961ba95a6481b9",
+ "counts": {
+  "links": 604,
+  "mapAnchors": 97,
+  "scanAnchors": 2,
+  "modelAnchors": 294,
+  "sectionAnchors": 57,
+  "modelFiles": 38,
+  "uniqueLinks": 225
+ },
+ "sources": {
+  "20_London/atlas/index.html": 366,
+  "20_London/atlas/print.html": 10,
+  "20_London/atlas/London.svg": 40,
+  "20_London/atlas/Wilkins.svg": 40,
+  "17_Exports/London/index.html": 9,
+  "17_Exports/London/Field/align.html": 5,
+  "20_London/atlas/README.md": 39,
+  "20_London/exchange/README.md": 30,
+  "17_Exports/London/README.md": 10,
+  "17_Exports/London/Field/README.md": 17,
+  "17_Exports/London/index.json": 34,
+  "17_Exports/London/Field/index.json": 4
+ },
+ "scope": "Local paths, target IDs, manifest hashes and GLB byte lengths. External links excluded."
+}

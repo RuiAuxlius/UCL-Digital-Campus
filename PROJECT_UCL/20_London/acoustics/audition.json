@@ -1,0 +1,977 @@
+{
+ "metadata": {
+  "master": "4045f9bfc6104fdb7c08e7da3fb4a735fe4cb58297496cfa98b0f89c2cd536ef",
+  "glb": "46f4459f78571c9e3a5d8855da1b8004b049de8d1e5b4a4c93f6731c23c9f431",
+  "room": "e547c3b4bac4d8f26125e193b26fda2cace09815c90b7af892026a5c687730c3",
+  "triangles": 459320,
+  "seats": 497,
+  "bins_ms": 1400,
+  "samples": 12288,
+  "speed_m_s": 343.2,
+  "material_model": "Seven broad surface families. Estimated three-band reflectances and scattering.",
+  "carrier": "B13 pit open; relative reflected energy, twelve horizontal direction bins, 1 ms bins, low/mid/high",
+  "solver": "330cb855bc6b51511d1d23a9432ded88f0812f6f72f6a525c5c94454b3d3eece",
+  "energy": "77b50eeaced77645f966f306ca68a0d28297d4081873de6091492f887d70bfef",
+  "receivers": [
+   {
+    "location": "pit",
+    "receiver": {
+     "eye": [
+      -0.405,
+      72.217,
+      2.555
+     ],
+     "right": [
+      0.8915447,
+      0.4529328,
+      0.0
+     ]
+    },
+    "statistics": {
+     "interactions": 525412,
+     "escaped": 4863,
+     "tests": 4031915,
+     "visible": 1389344,
+     "very_near": 0
+    },
+    "desks": [
+     {
+      "source": "grand",
+      "at": [
+       -1.5388,
+       76.6739,
+       4.6625
+      ],
+      "length": 5.058756,
+      "direct_blocked": true,
+      "side": 0.1992274,
+      "free_ms": 14.74,
+      "first_energy_bin_ms": 22,
+      "integrated_indirect": [
+       0.03656223,
+       0.03274222,
+       0.02224115
+      ]
+     },
+     {
+      "source": "cello",
+      "at": [
+       -5.4325,
+       71.294,
+       2.2485
+      ],
+      "length": 5.120706,
+      "direct_blocked": false,
+      "side": -0.9569575,
+      "free_ms": 14.9205,
+      "first_energy_bin_ms": 15,
+      "integrated_indirect": [
+       0.18753199,
+       0.18354013,
+       0.13972538
+      ]
+     },
+     {
+      "source": "violin",
+      "at": [
+       -3.9719,
+       71.3977,
+       2.3134
+      ],
+      "length": 3.667751,
+      "direct_blocked": false,
+      "side": -0.968206,
+      "free_ms": 10.6869,
+      "first_energy_bin_ms": 11,
+      "integrated_indirect": [
+       0.28281568,
+       0.27989022,
+       0.2227712
+      ]
+     },
+     {
+      "source": "viola",
+      "at": [
+       -2.7915,
+       73.052,
+       2.1834
+      ],
+      "length": 2.555522,
+      "direct_blocked": false,
+      "side": -0.6845851,
+      "free_ms": 7.4462,
+      "first_energy_bin_ms": 7,
+      "integrated_indirect": [
+       0.43998549,
+       0.44465691,
+       0.36067861
+      ]
+     },
+     {
+      "source": "horn",
+      "at": [
+       1.0082,
+       73.1163,
+       2.4985
+      ],
+      "length": 1.676027,
+      "direct_blocked": false,
+      "side": 0.9947652,
+      "free_ms": 4.8835,
+      "first_energy_bin_ms": 5,
+      "integrated_indirect": [
+       0.54025486,
+       0.54045976,
+       0.44700491
+      ]
+     },
+     {
+      "source": "flute",
+      "at": [
+       1.609,
+       72.932,
+       2.3234
+      ],
+      "length": 2.149665,
+      "direct_blocked": false,
+      "side": 0.9859294,
+      "free_ms": 6.2636,
+      "first_energy_bin_ms": 7,
+      "integrated_indirect": [
+       0.47782022,
+       0.4750099,
+       0.39093046
+      ]
+     },
+     {
+      "source": "reed",
+      "at": [
+       0.992,
+       71.277,
+       2.3834
+      ],
+      "length": 1.692529,
+      "direct_blocked": false,
+      "side": 0.4843231,
+      "free_ms": 4.9316,
+      "first_energy_bin_ms": 7,
+      "integrated_indirect": [
+       0.46895197,
+       0.46413932,
+       0.38994957
+      ]
+     },
+     {
+      "source": "drums",
+      "at": [
+       -6.4835,
+       73.6022,
+       2.4288
+      ],
+      "length": 6.235613,
+      "direct_blocked": true,
+      "side": -0.7684653,
+      "free_ms": 18.169,
+      "first_energy_bin_ms": 18,
+      "integrated_indirect": [
+       0.23948945,
+       0.26478227,
+       0.19900595
+      ]
+     },
+     {
+      "source": "keyboard",
+      "at": [
+       -0.5467,
+       73.7126,
+       2.0735
+      ],
+      "length": 1.577574,
+      "direct_blocked": true,
+      "side": 0.3493176,
+      "free_ms": 4.5967,
+      "first_energy_bin_ms": 5,
+      "integrated_indirect": [
+       0.56375904,
+       0.56629377,
+       0.46999492
+      ]
+     },
+     {
+      "source": "stage",
+      "at": [
+       -1.8,
+       74.12,
+       4.6
+      ],
+      "length": 3.122412,
+      "direct_blocked": false,
+      "side": -0.1222688,
+      "free_ms": 9.0979,
+      "first_energy_bin_ms": 15,
+      "integrated_indirect": [
+       0.08373375,
+       0.0763536,
+       0.05497863
+      ]
+     },
+     {
+      "source": "lift",
+      "at": [
+       -2.1,
+       71.42,
+       1.71
+      ],
+      "length": 2.054814,
+      "direct_blocked": false,
+      "side": -0.9111073,
+      "free_ms": 5.9872,
+      "first_energy_bin_ms": 7,
+      "integrated_indirect": [
+       0.49880819,
+       0.49780947,
+       0.41560578
+      ]
+     },
+     {
+      "source": "chair",
+      "at": [
+       2.0,
+       69.72,
+       3.88
+      ],
+      "length": 3.711423,
+      "direct_blocked": false,
+      "side": 0.2729928,
+      "free_ms": 10.8142,
+      "first_energy_bin_ms": 11,
+      "integrated_indirect": [
+       0.13734401,
+       0.12555087,
+       0.09584053
+      ]
+     }
+    ]
+   },
+   {
+    "location": "stalls",
+    "receiver": {
+     "eye": [
+      -2.018,
+      65.7625,
+      4.207
+     ],
+     "right": [
+      1.0,
+      -0.0,
+      0.0
+     ]
+    },
+    "statistics": {
+     "interactions": 523166,
+     "escaped": 4625,
+     "tests": 3838999,
+     "visible": 1168089,
+     "very_near": 0
+    },
+    "desks": [
+     {
+      "source": "grand",
+      "at": [
+       -1.5388,
+       76.6739,
+       4.6625
+      ],
+      "length": 10.931412,
+      "direct_blocked": false,
+      "side": 0.043837,
+      "free_ms": 31.8514,
+      "first_energy_bin_ms": 32,
+      "integrated_indirect": [
+       0.03474347,
+       0.0283881,
+       0.02091341
+      ]
+     },
+     {
+      "source": "cello",
+      "at": [
+       -5.4325,
+       71.294,
+       2.2485
+      ],
+      "length": 6.789111,
+      "direct_blocked": true,
+      "side": -0.5029377,
+      "free_ms": 19.7818,
+      "first_energy_bin_ms": 28,
+      "integrated_indirect": [
+       0.04004029,
+       0.03000746,
+       0.01900363
+      ]
+     },
+     {
+      "source": "violin",
+      "at": [
+       -3.9719,
+       71.3977,
+       2.3134
+      ],
+      "length": 6.257709,
+      "direct_blocked": true,
+      "side": -0.3122389,
+      "free_ms": 18.2334,
+      "first_energy_bin_ms": 21,
+      "integrated_indirect": [
+       0.04451992,
+       0.03537146,
+       0.0234368
+      ]
+     },
+     {
+      "source": "viola",
+      "at": [
+       -2.7915,
+       73.052,
+       2.1834
+      ],
+      "length": 7.604608,
+      "direct_blocked": false,
+      "side": -0.1017146,
+      "free_ms": 22.1579,
+      "first_energy_bin_ms": 23,
+      "integrated_indirect": [
+       0.04027741,
+       0.03346407,
+       0.02217228
+      ]
+     },
+     {
+      "source": "horn",
+      "at": [
+       1.0082,
+       73.1163,
+       2.4985
+      ],
+      "length": 8.133587,
+      "direct_blocked": false,
+      "side": 0.3720622,
+      "free_ms": 23.6993,
+      "first_energy_bin_ms": 24,
+      "integrated_indirect": [
+       0.04043909,
+       0.03236873,
+       0.02103712
+      ]
+     },
+     {
+      "source": "flute",
+      "at": [
+       1.609,
+       72.932,
+       2.3234
+      ],
+      "length": 8.252564,
+      "direct_blocked": false,
+      "side": 0.4394998,
+      "free_ms": 24.0459,
+      "first_energy_bin_ms": 24,
+      "integrated_indirect": [
+       0.04371727,
+       0.03532107,
+       0.02381551
+      ]
+     },
+     {
+      "source": "reed",
+      "at": [
+       0.992,
+       71.277,
+       2.3834
+      ],
+      "length": 6.541814,
+      "direct_blocked": true,
+      "side": 0.460117,
+      "free_ms": 19.0612,
+      "first_energy_bin_ms": 24,
+      "integrated_indirect": [
+       0.04223302,
+       0.03397609,
+       0.02267204
+      ]
+     },
+     {
+      "source": "drums",
+      "at": [
+       -6.4835,
+       73.6022,
+       2.4288
+      ],
+      "length": 9.195846,
+      "direct_blocked": false,
+      "side": -0.4855997,
+      "free_ms": 26.7944,
+      "first_energy_bin_ms": 33,
+      "integrated_indirect": [
+       0.04168194,
+       0.04015438,
+       0.02870724
+      ]
+     },
+     {
+      "source": "keyboard",
+      "at": [
+       -0.5467,
+       73.7126,
+       2.0735
+      ],
+      "length": 8.361856,
+      "direct_blocked": true,
+      "side": 0.1759538,
+      "free_ms": 24.3644,
+      "first_energy_bin_ms": 29,
+      "integrated_indirect": [
+       0.03006641,
+       0.0253487,
+       0.01679883
+      ]
+     },
+     {
+      "source": "stage",
+      "at": [
+       -1.8,
+       74.12,
+       4.6
+      ],
+      "length": 8.369575,
+      "direct_blocked": false,
+      "side": 0.0260467,
+      "free_ms": 24.3869,
+      "first_energy_bin_ms": 24,
+      "integrated_indirect": [
+       0.04304267,
+       0.03116348,
+       0.02104633
+      ]
+     },
+     {
+      "source": "lift",
+      "at": [
+       -2.1,
+       71.42,
+       1.71
+      ],
+      "length": 6.184581,
+      "direct_blocked": true,
+      "side": -0.0132588,
+      "free_ms": 18.0203,
+      "first_energy_bin_ms": 26,
+      "integrated_indirect": [
+       0.04456499,
+       0.03530831,
+       0.02258014
+      ]
+     },
+     {
+      "source": "chair",
+      "at": [
+       2.0,
+       69.72,
+       3.88
+      ],
+      "length": 5.649164,
+      "direct_blocked": false,
+      "side": 0.7112556,
+      "free_ms": 16.4603,
+      "first_energy_bin_ms": 16,
+      "integrated_indirect": [
+       0.04727043,
+       0.03332867,
+       0.02240369
+      ]
+     }
+    ]
+   },
+   {
+    "location": "circle",
+    "receiver": {
+     "eye": [
+      -2.003,
+      64.576,
+      8.594
+     ],
+     "right": [
+      0.999999,
+      0.0013868,
+      0.0
+     ]
+    },
+    "statistics": {
+     "interactions": 548993,
+     "escaped": 4433,
+     "tests": 4045929,
+     "visible": 1183506,
+     "very_near": 0
+    },
+    "desks": [
+     {
+      "source": "grand",
+      "at": [
+       -1.5388,
+       76.6739,
+       4.6625
+      ],
+      "length": 12.729154,
+      "direct_blocked": false,
+      "side": 0.0377855,
+      "free_ms": 37.0896,
+      "first_energy_bin_ms": 37,
+      "integrated_indirect": [
+       0.02767297,
+       0.02364207,
+       0.01545198
+      ]
+     },
+     {
+      "source": "cello",
+      "at": [
+       -5.4325,
+       71.294,
+       2.2485
+      ],
+      "length": 9.856894,
+      "direct_blocked": false,
+      "side": -0.3469835,
+      "free_ms": 28.7206,
+      "first_energy_bin_ms": 28,
+      "integrated_indirect": [
+       0.04926722,
+       0.04333634,
+       0.02831087
+      ]
+     },
+     {
+      "source": "violin",
+      "at": [
+       -3.9719,
+       71.3977,
+       2.3134
+      ],
+      "length": 9.479351,
+      "direct_blocked": false,
+      "side": -0.2067059,
+      "free_ms": 27.6205,
+      "first_energy_bin_ms": 28,
+      "integrated_indirect": [
+       0.05035333,
+       0.04424874,
+       0.02882999
+      ]
+     },
+     {
+      "source": "viola",
+      "at": [
+       -2.7915,
+       73.052,
+       2.1834
+      ],
+      "length": 10.656458,
+      "direct_blocked": false,
+      "side": -0.0728896,
+      "free_ms": 31.0503,
+      "first_energy_bin_ms": 32,
+      "integrated_indirect": [
+       0.06275928,
+       0.05819407,
+       0.04097358
+      ]
+     },
+     {
+      "source": "horn",
+      "at": [
+       1.0082,
+       73.1163,
+       2.4985
+      ],
+      "length": 10.916005,
+      "direct_blocked": false,
+      "side": 0.2769365,
+      "free_ms": 31.8065,
+      "first_energy_bin_ms": 32,
+      "integrated_indirect": [
+       0.05379636,
+       0.04799811,
+       0.03143664
+      ]
+     },
+     {
+      "source": "flute",
+      "at": [
+       1.609,
+       72.932,
+       2.3234
+      ],
+      "length": 11.053945,
+      "direct_blocked": false,
+      "side": 0.3278092,
+      "free_ms": 32.2085,
+      "first_energy_bin_ms": 32,
+      "integrated_indirect": [
+       0.05952038,
+       0.05379943,
+       0.03601439
+      ]
+     },
+     {
+      "source": "reed",
+      "at": [
+       0.992,
+       71.277,
+       2.3834
+      ],
+      "length": 9.614831,
+      "direct_blocked": false,
+      "side": 0.3124641,
+      "free_ms": 28.0152,
+      "first_energy_bin_ms": 28,
+      "integrated_indirect": [
+       0.05228297,
+       0.04585452,
+       0.02965362
+      ]
+     },
+     {
+      "source": "drums",
+      "at": [
+       -6.4835,
+       73.6022,
+       2.4288
+      ],
+      "length": 11.813419,
+      "direct_blocked": false,
+      "side": -0.3782121,
+      "free_ms": 34.4214,
+      "first_energy_bin_ms": 35,
+      "integrated_indirect": [
+       0.04732405,
+       0.04657777,
+       0.02889487
+      ]
+     },
+     {
+      "source": "keyboard",
+      "at": [
+       -0.5467,
+       73.7126,
+       2.0735
+      ],
+      "length": 11.318798,
+      "direct_blocked": false,
+      "side": 0.1297814,
+      "free_ms": 32.9802,
+      "first_energy_bin_ms": 33,
+      "integrated_indirect": [
+       0.04591992,
+       0.04343485,
+       0.02915578
+      ]
+     },
+     {
+      "source": "stage",
+      "at": [
+       -1.8,
+       74.12,
+       4.6
+      ],
+      "length": 10.348004,
+      "direct_blocked": false,
+      "side": 0.0208963,
+      "free_ms": 30.1515,
+      "first_energy_bin_ms": 31,
+      "integrated_indirect": [
+       0.04732627,
+       0.03915416,
+       0.02586767
+      ]
+     },
+     {
+      "source": "lift",
+      "at": [
+       -2.1,
+       71.42,
+       1.71
+      ],
+      "length": 9.707688,
+      "direct_blocked": true,
+      "side": -0.0090144,
+      "free_ms": 28.2858,
+      "first_energy_bin_ms": 31,
+      "integrated_indirect": [
+       0.04372508,
+       0.038162,
+       0.02345877
+      ]
+     },
+     {
+      "source": "chair",
+      "at": [
+       2.0,
+       69.72,
+       3.88
+      ],
+      "length": 8.044038,
+      "direct_blocked": false,
+      "side": 0.498522,
+      "free_ms": 23.4383,
+      "first_energy_bin_ms": 24,
+      "integrated_indirect": [
+       0.05359,
+       0.04237566,
+       0.02793499
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "recordings": {
+  "performance": "0345559c59545ab40884c8fc00446d25cb9f71f8b75b5bc660a997cd5e7adb7c",
+  "frames": 2016000,
+  "mapping": [
+   "grand",
+   "grand",
+   "keyboard",
+   "cello",
+   "viola",
+   "violin",
+   "drums",
+   "reed",
+   "flute",
+   "cello",
+   "violin",
+   "reed",
+   "horn",
+   "drums"
+  ],
+  "sha256": [
+   "dc9debbb7f3187babb62d9d890894085396b87ccb5ae3c1a942713ac70d33263",
+   "0cbe61590c6cccedf40748715ca087da435d81a4d3bfbd31aab981d76944a84f",
+   "f0091d58690aaae2942008afd4e5606018a7e68a046c5565163c518715fc4d44",
+   "a2aa5719da3aa31677b09b0ee75eaa80b026300245865f8626b75c13d68a7306",
+   "022bb62c05abbb0f2895cc61126a75ba6fcc8f90f3dbf80437b4bec2b437232b",
+   "61a4a85a6ea505557f053ca87ce9ac6555e0a2906ed4d9641650eb5d0bc5e06b",
+   "817b61dad6d0ae0841475b3cbdb2f4e23c77f9ff956136f8b88ac4971b78f18b",
+   "27df26417e41acef365befe9c27992652f1cfb9ce22c47fbda4939778da4c326",
+   "5d44512e2e1624641a2e6f799bc12f7c0c15ae6725935031f02c18a8ba8e8f5b",
+   "e8d9000ec33f608d80808bde7a2b078a749763f1dd821f7ec1ef00d9a6b0b26d",
+   "07ea9d366deb86237fad54a0768d7ea71c5fc4924ae4120c4f3f1d4100a19519",
+   "7a4903928bca2c2ffc15294d16bde6394bdc74225db4a98c24edeb46ba4f05bf",
+   "fff2ff63fb15c19ea5f4c600f5e39cb17a9069c420eebb76fc2c33178b45bf16",
+   "00dd82e7f315339c9c500431626361937b0cd1931c558da2c86cdfd9ced5b308"
+  ]
+ },
+ "prints": [
+  {
+   "key": "pit",
+   "filename": "Before the Call · Pit.m4a",
+   "sha256": "8d639b51b9be4454d4dbf1a5326348ee43ae1e5b9caec62a53890b6cc58efe33",
+   "levels": {
+    "i": -17.6,
+    "range": 5.9,
+    "tp": -4.1
+   },
+   "trim_db": -1.1,
+   "parts": {
+    "grand": {
+     "gain": 0.901286,
+     "direct_blocked": true,
+     "early_db": -40.563,
+     "reflected_db": -18.516
+    },
+    "keyboard": {
+     "gain": 0.620762,
+     "direct_blocked": true,
+     "early_db": -30.41,
+     "reflected_db": -5.284
+    },
+    "cello": {
+     "gain": 0.904803,
+     "direct_blocked": false,
+     "early_db": -17.574,
+     "reflected_db": -10.965
+    },
+    "viola": {
+     "gain": 0.724373,
+     "direct_blocked": false,
+     "early_db": -9.198,
+     "reflected_db": -6.508
+    },
+    "violin": {
+     "gain": 0.813161,
+     "direct_blocked": false,
+     "early_db": -12.254,
+     "reflected_db": -8.862
+    },
+    "drums": {
+     "gain": 0.963674,
+     "direct_blocked": true,
+     "early_db": -42.255,
+     "reflected_db": -9.487
+    },
+    "reed": {
+     "gain": 0.634892,
+     "direct_blocked": false,
+     "early_db": -8.117,
+     "reflected_db": -5.945
+    },
+    "flute": {
+     "gain": 0.685373,
+     "direct_blocked": false,
+     "early_db": -10.619,
+     "reflected_db": -6.575
+    },
+    "horn": {
+     "gain": 0.632905,
+     "direct_blocked": false,
+     "early_db": -6.703,
+     "reflected_db": -5.694
+    }
+   }
+  },
+  {
+   "key": "stalls",
+   "filename": "Before the Call · Stalls.m4a",
+   "sha256": "07537dc29e7a1df0ef97677ed8a143eb8641582a2a27302b4432e0e48b70b0e0",
+   "levels": {
+    "i": -17.6,
+    "range": 5.0,
+    "tp": -4.1
+   },
+   "trim_db": -1.1,
+   "parts": {
+    "grand": {
+     "gain": 1.15,
+     "direct_blocked": false,
+     "early_db": -25.283,
+     "reflected_db": -18.696
+    },
+    "keyboard": {
+     "gain": 1.058536,
+     "direct_blocked": true,
+     "early_db": -44.914,
+     "reflected_db": -19.717
+    },
+    "cello": {
+     "gain": 0.990259,
+     "direct_blocked": true,
+     "early_db": -43.055,
+     "reflected_db": -19.197
+    },
+    "viola": {
+     "gain": 1.026865,
+     "direct_blocked": false,
+     "early_db": -21.134,
+     "reflected_db": -18.376
+    },
+    "violin": {
+     "gain": 0.964765,
+     "direct_blocked": true,
+     "early_db": -42.381,
+     "reflected_db": -18.268
+    },
+    "drums": {
+     "gain": 1.091234,
+     "direct_blocked": false,
+     "early_db": -21.574,
+     "reflected_db": -17.581
+    },
+    "reed": {
+     "gain": 0.97857,
+     "direct_blocked": true,
+     "early_db": -42.744,
+     "reflected_db": -18.523
+    },
+    "flute": {
+     "gain": 1.054089,
+     "direct_blocked": false,
+     "early_db": -21.752,
+     "reflected_db": -18.37
+    },
+    "horn": {
+     "gain": 1.049202,
+     "direct_blocked": false,
+     "early_db": -19.664,
+     "reflected_db": -18.757
+    }
+   }
+  },
+  {
+   "key": "circle",
+   "filename": "Before the Call · Circle.m4a",
+   "sha256": "9c4d9216b19966f4adcf31aa94637687a31eb1e3795d16533b17fe1a2549e905",
+   "levels": {
+    "i": -17.6,
+    "range": 6.5,
+    "tp": -4.3
+   },
+   "trim_db": -1.0,
+   "parts": {
+    "grand": {
+     "gain": 1.15,
+     "direct_blocked": false,
+     "early_db": -25.151,
+     "reflected_db": -19.982
+    },
+    "keyboard": {
+     "gain": 1.15,
+     "direct_blocked": false,
+     "early_db": -25.775,
+     "reflected_db": -17.236
+    },
+    "cello": {
+     "gain": 1.115746,
+     "direct_blocked": false,
+     "early_db": -23.29,
+     "reflected_db": -17.557
+    },
+    "viola": {
+     "gain": 1.143944,
+     "direct_blocked": false,
+     "early_db": -25.112,
+     "reflected_db": -15.593
+    },
+    "violin": {
+     "gain": 1.101889,
+     "direct_blocked": false,
+     "early_db": -23.297,
+     "reflected_db": -17.419
+    },
+    "drums": {
+     "gain": 1.15,
+     "direct_blocked": false,
+     "early_db": -25.115,
+     "reflected_db": -17.34
+    },
+    "reed": {
+     "gain": 1.106904,
+     "direct_blocked": false,
+     "early_db": -22.577,
+     "reflected_db": -17.224
+    },
+    "flute": {
+     "gain": 1.15,
+     "direct_blocked": false,
+     "early_db": -22.12,
+     "reflected_db": -16.519
+    },
+    "horn": {
+     "gain": 1.15,
+     "direct_blocked": false,
+     "early_db": -24.013,
+     "reflected_db": -17.014
+    }
+   }
+  }
+ ]
+}

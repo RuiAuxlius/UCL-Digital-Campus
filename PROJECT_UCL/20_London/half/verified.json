@@ -1,0 +1,118 @@
+{
+  "seats": [
+    497,
+    545,
+    497,
+    545,
+    0
+  ],
+  "rays": {
+    "audience": {
+      "rays": 8175,
+      "eyes": 545,
+      "visible": 0,
+      "hits": [
+        [
+          "Face curtain • weMask",
+          7328
+        ],
+        [
+          "Face rail • orShadow",
+          374
+        ],
+        [
+          "First lift • apron • weDance",
+          348
+        ],
+        [
+          "Rolled coping • orBaffle",
+          70
+        ],
+        [
+          "Buff edge • orGrip",
+          26
+        ],
+        [
+          "Lip plate • orRolled",
+          23
+        ],
+        [
+          "End grain gap • orFace",
+          5
+        ],
+        [
+          "Profile • orPlate",
+          1
+        ]
+      ],
+      "examples": []
+    },
+    "stage": {
+      "rays": 1260,
+      "eyes": 84,
+      "visible": 0,
+      "hits": [
+        [
+          "First lift • apron • weDance",
+          934
+        ],
+        [
+          "Stage floor • weDance",
+          287
+        ],
+        [
+          "End grain gap • orFace",
+          24
+        ],
+        [
+          "Floor board • weWear",
+          7
+        ],
+        [
+          "Return wall • weMask.001",
+          4
+        ],
+        [
+          "Contrast nosing • weBrass",
+          2
+        ],
+        [
+          "Panel • orDeck",
+          2
+        ]
+      ],
+      "examples": []
+    },
+    "polygons": 7951
+  },
+  "keys": 88,
+  "attacks": 198,
+  "motion_error_rad": 3.568309661639013e-09,
+  "stroke_mm": [
+    6.226972156323492,
+    8.803192044240765
+  ],
+  "clock_switches": 21,
+  "clock_frames_tested": 160,
+  "views": [
+    2121,
+    2122,
+    2123,
+    2124,
+    2125,
+    2126,
+    2127,
+    2128,
+    2130,
+    2131,
+    2132,
+    2133,
+    2134,
+    2135
+  ],
+  "score": "Borrowed Light",
+  "duration_s": 60,
+  "objects": 2169,
+  "bpy": "5.2.5 LTS",
+  "sha256": "8609a0ab64d09aeba5ceb303fdf37297624ac16ac35f7a7093a69cd1f45e18a1"
+}

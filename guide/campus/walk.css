@@ -54,13 +54,13 @@ header>*,#base>*:not(#hint){pointer-events:auto}
 #status{position:absolute;top:calc(var(--gutter) + 70px);left:50%;transform:translateX(-50%);padding:8px 14px;background:#152039d9;border-radius:14px;margin:0;text-align:center;max-width:90vw}
 footer{position:absolute;left:var(--gutter);bottom:max(8px,calc(var(--edge) - 8px));font-size:10px}
 footer a{pointer-events:auto}
-#how{border:none;border-radius:20px;background:#fafafa;color:inherit;width:min(90vw,425px);max-height:87vh;overflow:auto;padding:30px 30px 24px}
-#how::backdrop{background:#18233888;backdrop-filter:blur(5px)}
-#how form{float:right;margin-right:-10px;margin-top:-12px}
-#how form button{height:42px}
-#how h1{font-size:26px;letter-spacing:-.025em;margin:.2em 0 .6em}
-#how p{font-size:15px;line-height:1.65;margin:.9em 0}
-#how p.where{font-size:11px}
+:is(#how,#copy){border:none;border-radius:20px;background:#fafafa;color:inherit;width:min(90vw,425px);max-height:87vh;overflow:auto;padding:30px 30px 24px}
+:is(#how,#copy)::backdrop{background:#18233888;backdrop-filter:blur(5px)}
+:is(#how,#copy) form{float:right;margin-right:-10px;margin-top:-12px}
+:is(#how,#copy) form button{height:42px}
+:is(#how,#copy) h1{font-size:26px;letter-spacing:-.025em;margin:.2em 0 .6em}
+:is(#how,#copy) p{font-size:15px;line-height:1.65;margin:.9em 0}
+:is(#how,#copy) p.where{font-size:11px}
 #language{height:36px;color:var(--purple);text-decoration:underline}
 #load,noscript{position:fixed;inset:0;display:grid;z-index:10;place-items:center;align-content:center;gap:10px;background:#f6f5f1}
 #load p{font-size:26px;font-weight:620;letter-spacing:-.04em;margin:0}
@@ -111,3 +111,18 @@ footer a{pointer-events:auto}
  #picker{flex:0 1 315px}
 }
 @media(prefers-reduced-motion:reduce){.line:after{animation:none;width:100%}}
+#count{padding:8px 13px;font-size:14px;letter-spacing:.05em;font-variant-numeric:tabular-nums;color:var(--purple)}
+#copyUrl{width:100%;font:14px/1.5 DM,system-ui;padding:10px;border:1px solid #d3cbe7;background:#f5f3fa;border-radius:9px;color:#332e48}
+#copyAction{border-radius:24px;min-height:43px;padding-inline:18px;margin-top:16px;background:var(--purple);color:#fff}
+.visit #name{font-size:15px}
+.visit .where{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:.065em}
+@media(max-width:970px),(pointer:coarse){#count{display:none}}
+@media(max-width:620px) and (max-height:515px){
+  #tools{position:absolute;top:51px;right:0;flex-direction:row}
+  #picker{flex:1}
+}
+@media(max-width:345px){
+  #buttons{gap:4px}
+  #route,#into{font-size:12px;padding-inline:8px}
+  #buttons .surface{padding:0}
+}

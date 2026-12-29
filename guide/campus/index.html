@@ -6,11 +6,14 @@
 <meta name="theme-color" content="#192943">
 <meta name="description" content="Walk across the Main Quad and take flight above Bloomsbury and UCL East. A WebGL study from UCL Digital Campus.">
 <meta property="og:image" content="https://ruiauxlius.github.io/UCL-Digital-Campus/stills/aerial.jpg">
-<title>UCL Digital Campus · 室外漫游</title>
+<title>UCL Digital Campus · 三维漫游</title>
+<meta property="og:title" content="UCL Digital Campus · 三维漫游">
+<meta property="og:description" content="从主庭院到东校区，走进楼里。Explore Bloomsbury and UCL East in 3D.">
 <link rel="icon" href="../portico.svg">
-<link rel="stylesheet" href="walk.css">
-<script defer src="render.js"></script>
-<script defer src="walk.js"></script>
+<link rel="stylesheet" href="walk.css?v=2">
+<script defer src="data/visits.js"></script>
+<script defer src="render.js?v=2"></script>
+<script defer src="walk.js?v=2"></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:fixed" aria-hidden="true">
@@ -26,6 +29,7 @@
   <symbol viewBox="0 0 24 24" id="close"><path d="m6 6 12 12M6 18 18 6"/></symbol>
   <symbol viewBox="0 0 24 24" id="enter"><path d="M5 19 19 5M6 5h13v13"/></symbol>
   <symbol viewBox="0 0 24 24" id="reset"><path d="M4 11a8 8 0 1 1 2.5 7M4 5v6h6"/></symbol>
+  <symbol id="shareIcon" viewBox="0 0 24 24"><path d="M12 15V3m-4 4 4-4 4 4M7 10H4v11h16V10h-3"/></symbol>
 </svg>
 <canvas id="world" tabindex="0" aria-label="3D campus"></canvas>
 <div id="load" role="status">
@@ -50,6 +54,7 @@
   <div id="tools" class="surface">
     <button id="light" aria-label="Light"><svg><use href="#sun"/></svg><span id="lightName">午后</span></button>
     <button id="screen" aria-label="Fullscreen"><svg><use href="#full"/></svg></button>
+    <button id="share" aria-label="Share"><svg><use href="#shareIcon"/></svg></button>
     <button id="help" aria-label="Help"><svg><use href="#question"/></svg></button>
   </div>
 </header>
@@ -62,6 +67,7 @@
     <button id="lower" aria-label="Down"><svg><use href="#alt"/></svg></button>
   </div>
   <div id="base">
+    <output id="count" class="surface" hidden></output>
     <canvas id="map" width="360" height="240" class="surface" aria-label="Local map"></canvas>
     <div id="buttons">
       <div class="surface">
@@ -74,6 +80,14 @@
   </div>
 </main>
 <footer><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a><span> · </span><a href="https://github.com/RuiAuxlius/UCL-Digital-Campus/blob/main/PROJECT_UCL/CREDITS.md" id="credits">资料来源</a></footer>
+<dialog id="copy" class="surface">
+  <form method="dialog"><button aria-label="Close"><svg><use href="#close"/></svg></button></form>
+  <p class="where">UCL Digital Campus</p>
+  <h1 id="copyTitle"></h1>
+  <p id="copyNote"></p>
+  <input id="copyUrl" type="url" readonly aria-label="URL">
+  <button id="copyAction"></button>
+</dialog>
 <dialog id="how" class="surface">
   <form method="dialog"><button aria-label="Close"><svg><use href="#close"/></svg></button></form>
   <p class="where">UCL Digital Campus</p><h1 id="howTitle">怎样逛校园</h1>

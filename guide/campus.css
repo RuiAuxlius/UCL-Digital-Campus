@@ -114,3 +114,21 @@ footer span{margin-right:auto}
  #enter:hover svg{transform:translateX(3px)}
  #places button{transition:background-color .16s ease}
 }
+#visits{border-top:1px solid var(--rule);padding:clamp(26px,3.4vw,56px) 0 clamp(34px,4vw,65px)}
+.visit-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.6rem clamp(18px,2.7vw,50px)}
+.visit-grid h2,.visit-grid a{display:flex;flex-direction:column;gap:.33em;justify-content:center}
+.visit-grid h2{font-size:clamp(24px,2.1vw,39px);letter-spacing:-.035em;font-weight:580}
+.visit-grid small{color:var(--slate);font-size:clamp(13px,1vw,16px);font-weight:430;letter-spacing:0;line-height:1.4}
+.visit-grid a{text-decoration:none;align-items:flex-start;font-weight:600;font-size:clamp(17px,1.4vw,23px);line-height:1.24;letter-spacing:-.018em}
+.visit-grid a span span{font-size:.83em;font-weight:500;color:var(--blue)}
+.visit-grid a:hover>span{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:1130px){header nav a[href="#visits"]{display:none}}
+@media(max-width:945px){.visit-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.4rem 1rem}}
+@media(max-width:570px){
+  .visit-grid{grid-template-columns:1fr;gap:0}
+  .visit-grid h2{padding:0 0 19px}
+  .visit-grid a{flex-direction:row;align-items:center;justify-content:space-between;border-top:1px solid var(--rule);padding:16px 0;gap:12px}
+  .visit-grid a span{max-width:56%}
+  .visit-grid small{max-width:44%;text-align:right}
+  .visit-grid h2 small{max-width:none;text-align:left}
+}

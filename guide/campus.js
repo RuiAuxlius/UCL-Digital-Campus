@@ -108,6 +108,12 @@
     $('lang').textContent = english ? '中文' : 'English'
     $('lang').setAttribute('aria-label',english ? '切换为中文' : 'Switch to English')
     $('filter').placeholder = english ? 'Search films or places' : '按片名或地点查找'
+    for (const a of document.querySelectorAll('#visits a')) {
+      const url = new URL(a.href)
+      if (english) url.searchParams.set('lang','en')
+      else url.searchParams.delete('lang')
+      a.href = url.href
+    }
     const movie = document.querySelector('.screening video')
     if (movie) {
       for (const track of movie.textTracks) track.mode = track.language === (english ? 'en' : 'zh') ? 'showing' : 'disabled'

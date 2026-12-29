@@ -4,9 +4,9 @@
   const repository = 'https://github.com/RuiAuxlius/UCL-Digital-Campus/'
   const releases = repository + 'releases/download/v1.1.0/'
   const stops = [
-    ['20_London/windroom/index.html', '去看庭院天气', 'Weather Room',
-      '雨刚停。从 Gower Street 走到柱廊前，看看风怎样绕过这些石柱。',
-      'After the rain on Gower Street. Follow the wind as it moves between the columns.'],
+    ['guide/campus/index.html#quad', '开始三维漫游', 'Walk the campus',
+      '从 Gower Street 走进主庭院，也可以从穹顶上方俯瞰整片街区。',
+      'Walk in from Gower Street or fly over the dome to see the streets of Bloomsbury.'],
     ['20_London/sections/rooms/index.html#3001', '从平台出发', 'Walk inside',
       '从木阶中间的平台出发。沿扶手向上，或转身望向大门。',
       'Start on the landing. Follow the handrail upstairs or turn back towards the entrance.'],
@@ -19,9 +19,9 @@
     ['21_Reading_Rooms/index.html', '找一张书桌', 'Choose a desk',
       '穿过一排排书架，去五间不同的阅览室找一个靠窗的座位。',
       'Follow the shelves to five collections and study spaces across London.'],
-    [releases + 'UCL_East_002.blend', '下载东校区模型', 'Get the East model',
-      '跨过 Waterworks River，看看 Marshgate 和 One Pool Street。这里有一份独立的 Blender 工程。',
-      'Cross the Waterworks River to Marshgate and One Pool Street in a separate Blender scene.']
+    ['guide/campus/index.html#east', '去东校区', 'Visit UCL East',
+      '从河岸上方飞向 Marshgate，沿着 Thornton Bridge 去对岸的 One Pool Street。',
+      'Fly over Marshgate, then cross Thornton Bridge to One Pool Street.']
   ]
   const tracks = ['Concertino','After the Shower','Borrowed Light','College Air','Before the Call','Counterfoil','Crossing','Evening Bell','Flagstones','Intermezzo','Landings','Lanterns','Meridian','Overtones','Refrain','The Weatherglass']
   const translations = [...document.querySelectorAll('[data-en]')].map(el => [el,el.textContent])
@@ -38,10 +38,19 @@
     }
     $('scene').setAttribute('aria-labelledby',tab.id)
     $('place').textContent = tab.lastElementChild.textContent
-    $('cover').src = tab.firstElementChild.src
+    const photo = tab.firstElementChild.dataset.photo
+    const base = 'guide/stills/' + photo
+    const cover = $('cover')
+    if (photo === 'bentham') {
+      cover.removeAttribute('srcset')
+      cover.src = '20_London/tests/Prints17/3101-C.png'
+    } else {
+      cover.srcset = base+'-sm.webp 928w, '+base+'-lg.webp 1792w, stills/'+photo+'.jpg 3840w'
+      cover.src = base+'-lg.webp'
+    }
     $('cover').alt = $('place').textContent
     $('blurb').textContent = english ? captionEN : caption
-    $('enter').href = href
+    $('enter').href = english && href.startsWith('guide/campus/') ? href.replace('#','?lang=en#') : href
     $('enter').querySelector('span').textContent = english ? actionEN : action
   }
   buttons.forEach((button,i) => {
@@ -112,6 +121,12 @@
     $('player').addEventListener('play',() => movie.pause())
   }
   $('filter').addEventListener('input',showFilms)
-  $('lang').addEventListener('click',() => { english = !english; language() })
+  $('lang').addEventListener('click',() => { english = !english; language()
+    if (location.protocol.startsWith('http')) {
+      const url = new URL(location.href)
+      if (english) url.searchParams.set('lang','en')
+      else url.searchParams.delete('lang')
+      history.replaceState(null,'',url)
+    } })
   language()
 })()

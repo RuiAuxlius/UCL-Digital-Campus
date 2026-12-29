@@ -17,6 +17,28 @@ Visit [the local homepage](http://127.0.0.1:8000/). The export checks the relati
 
 If you want just three indoor walks and a climate experiment, get [Open-House.zip](https://github.com/RuiAuxlius/UCL-Digital-Campus/releases/download/v1.1.0/Open-House.zip), extract the folder and open `index.html`. It can run offline with its own bundled data.
 
+## Walk across campus · 室外漫游
+
+[Main Quad](https://ruiauxlius.github.io/UCL-Digital-Campus/guide/campus/index.html#quad) · [South Gate](https://ruiauxlius.github.io/UCL-Digital-Campus/guide/campus/index.html#south) · [Student Centre](https://ruiauxlius.github.io/UCL-Digital-Campus/guide/campus/index.html#student) · [IOE](https://ruiauxlius.github.io/UCL-Digital-Campus/guide/campus/index.html#ioe) · [UCL East](https://ruiauxlius.github.io/UCL-Digital-Campus/guide/campus/index.html#east)
+
+The outdoor viewer has 22 starting views and two 43-second aerial routes. The districts have independent coordinates. Choose a view in the menu or share its URL with the `#` fragment. A free camera can pass through walls. For interiors, use the purple links to the detailed studies. The four light settings are artistic choices. The separate Weather Room runs the numerical experiments.
+
+The initial Main Quad uses about 13.6 MB of geometry data. Approaching the edge of the inner campus or flying above it loads another 27.4 MB for surrounding streets. UCL East uses about 6.7 MB including its shared tree library. These are approximate file sizes before HTTP compression. GPU memory use is higher.
+
+The [packer](../tools/pack_campus.py) builds 48 m tiles from the two Field studies. It clips the old Chadwick end bay, adds the South Gate walk and theatre lettering from the Workshop models, and recovers tree positions from the scale study. The [renderer](../PROJECT_UCL/guide/campus/render.js) selects a level of detail per tree and uses WebGL instanced draws. The trees share templates and approximate the original canopies. Detailed district, street and room geometry lives in the full GLBs and Blender scenes.
+
+To regenerate the outdoor assets, install NumPy in a Python environment and run these commands. This overwrites only the generated banks in `PROJECT_UCL/guide/campus/data`.
+
+```sh
+python3 tools/campus.py fetch glb
+python3 tools/pack_campus.py --dir downloads
+python3 tools/check_walk.py
+```
+
+The source images remain at their original sizes. To regenerate the responsive copies, run `sh tools/web_stills.sh` using FFmpeg with libwebp. Both sets of generated files are already included.
+
+两个校区各有一条 43 秒的空中路线。菜单可跳转地点，分享链接时保留末尾的机位名。室外是简化比例模型，自由相机可以穿墙。打开紫色入口可以切换到独立的精细室内或天气实验。手机如果浏览器不支持三维显示，可以从首页直接看影片。
+
 ## Add video playback
 
 Install FFmpeg locally, or use the `imageio-ffmpeg` package from the [production environment](../PROJECT_UCL/20_London/requirements-apple.txt). This step needs only three specific source files from the release.
@@ -32,6 +54,7 @@ The script verifies original film digests, creates 1280-pixel-wide H.264/AAC fil
 
 ## Browser controls
 
+- **Outdoor walk** · drag to turn, use WASD or the joystick, hold Shift to run and use Q / E to descend or rise. R returns to the start, Space follows a tour and L changes the light. The mouse wheel changes the field of view. Click the map to jump above a point.
 - **Student Centre, Jeremy Bentham Room and Bloomsbury Theatre** · drag to look, WASD to move, Shift for faster movement, Space for a route, C for cameras. Use the on-screen controls on a touch device. T switches theatre layouts.
 - **Weather Room** · select wind, sunlight, temperature or heat flow. Change time, wind and conditions and compare the two probes. The simulation runs locally. Background tabs can pause.
 - **Film gallery** · use the search box to look up a location in English or Chinese. The list groups different formats of the same edit. Some earlier views have no audio.

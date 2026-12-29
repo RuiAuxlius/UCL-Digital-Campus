@@ -11,7 +11,8 @@ P = ROOT / 'PROJECT_UCL'
 GIT = 'https://github.com/RuiAuxlius/UCL-Digital-Campus'
 RESOURCES = (
     'index.html', 'CREDITS.md', 'guide/campus.css', 'guide/campus.js', 'guide/portico.svg',
-    'guide/films.js', 'stills/*.jpg', '20_London/data/type/DM_Sans.ttf',
+    'guide/films.js', 'guide/stills/*.webp', 'guide/campus/index.html',
+    'guide/campus/*.js', 'guide/campus/walk.css', 'guide/campus/data/*.js', 'stills/*.jpg', '20_London/data/type/DM_Sans.ttf',
     '20_London/data/type/OFL.txt', '20_London/score/*.m4a', '20_London/score/Borrowed Light.mid', '20_London/score/Before the Call.mid',
     '20_London/sections/rooms/index.html', '20_London/sections/rooms/*.js',
     '20_London/sections/rooms/*.css', '20_London/sections/rooms/banks/*.js',
@@ -66,7 +67,7 @@ def export_html(src, videos):
     txt = re.sub(r'href="([^"]{1,360})"', docs, src.read_text(encoding='utf-8'))
     if videos and src == P / 'index.html':
         txt = txt.replace('<!-- Campus film -->', '''<div class="screening">
-        <video controls playsinline preload="none" poster="stills/aerial.jpg" src="guide/Open-House.mp4" aria-label="Between Lectures · 课间 · 门里">
+        <video controls playsinline preload="none" poster="guide/stills/aerial.webp" src="guide/Open-House.mp4" aria-label="Between Lectures · 课间 · 门里">
           <track src="guide/zh.vtt" label="中文" srclang="zh" kind="subtitles" default>
           <track src="guide/en.vtt" label="English" srclang="en" kind="subtitles">
         </video>

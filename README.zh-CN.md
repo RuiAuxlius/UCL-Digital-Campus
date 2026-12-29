@@ -1,6 +1,6 @@
 # UCL Digital Campus · 伦敦大学学院三维校园
 
-[**直接逛校园 ↗**](https://ruiauxlius.github.io/UCL-Digital-Campus/)　·　[English](README.md)　·　[下载中心](docs/DOWNLOADS.md)　·　[影片目录](docs/FILMS.md)　·　[制作手记](docs/PROCESS.md)　·　[搭建与校验](docs/BUILD.md)　·　[使用许可](LICENSING.md)
+[**直接逛三维校园 ↗**](https://ruiauxlius.github.io/UCL-Digital-Campus/guide/campus/index.html#quad)　·　[在线导览](https://ruiauxlius.github.io/UCL-Digital-Campus/)　·　[English](README.md)　·　[下载中心](docs/DOWNLOADS.md)　·　[影片目录](docs/FILMS.md)　·　[制作手记](docs/PROCESS.md)　·　[搭建与校验](docs/BUILD.md)　·　[使用许可](LICENSING.md)
 
 [![雨后的主庭院](PROJECT_UCL/stills/quad.jpg)](https://ruiauxlius.github.io/UCL-Digital-Campus/)
 
@@ -10,10 +10,11 @@
 
 ## 先去哪里逛
 
-用手机或电脑直接打开[在线导览](https://ruiauxlius.github.io/UCL-Digital-Campus/)。三维场景需要支持 WebGL 2 的浏览器。想从一栋楼一路走到下一栋，可以下载 [Mac 版 UCL London](docs/DESKTOP.md)。
+用手机或电脑直接打开[在线导览](https://ruiauxlius.github.io/UCL-Digital-Campus/)。三维场景需要支持 WebGL 2 的浏览器。室外可以从一栋楼走到另一栋。更多室内路线和气候实验也收录在 [Mac 版 UCL London](docs/DESKTOP.md)。
 
 | 地方 | 可以试试 |
 | --- | --- |
+| [主庭院](https://ruiauxlius.github.io/UCL-Digital-Campus/guide/campus/index.html#quad) · [南门](https://ruiauxlius.github.io/UCL-Digital-Campus/guide/campus/index.html#south) · [东校区](https://ruiauxlius.github.io/UCL-Digital-Campus/guide/campus/index.html#east) | 拖动转身，左下角摇杆或 WASD 移动。按 Q / E 升降，按空格跟着镜头看一圈，按 L 切换晨光、午后、黄昏和阴天。 |
 | [Student Centre](https://ruiauxlius.github.io/UCL-Digital-Campus/20_London/sections/rooms/index.html#3001) | 从平台回看门口，沿着木阶往上走。用 WASD 移动，拖动鼠标转身，按住 Shift 加速。 |
 | [Jeremy Bentham Room](https://ruiauxlius.github.io/UCL-Digital-Campus/20_London/sections/rooms/index.html#3109) | 站在露台上，隔着一排拱窗往大厅里看。 |
 | [Bloomsbury Theatre](https://ruiauxlius.github.io/UCL-Digital-Campus/20_London/sections/rooms/index.html#3209) | 在 3209 号机位按 **T**，看乐池收起后前两排座位的位置。 |

@@ -1,6 +1,6 @@
 # UCL Digital Campus
 
-[**Walk the campus ↗**](https://ruiauxlius.github.io/UCL-Digital-Campus/?lang=en)　·　[中文介绍](README.zh-CN.md)　·　[Downloads](docs/DOWNLOADS.md)　·　[Film archive](docs/FILMS.md)　·　[Build](docs/BUILD.md)　·　[Making of](docs/PROCESS.md)　·　[Licences](LICENSING.md)
+[**Explore in 3D ↗**](https://ruiauxlius.github.io/UCL-Digital-Campus/guide/campus/index.html?lang=en#quad)　·　[Campus guide](https://ruiauxlius.github.io/UCL-Digital-Campus/?lang=en)　·　[中文介绍](README.zh-CN.md)　·　[Downloads](docs/DOWNLOADS.md)　·　[Film archive](docs/FILMS.md)　·　[Build](docs/BUILD.md)　·　[Making of](docs/PROCESS.md)　·　[Licences](LICENSING.md)
 
 [![The Wilkins Building across the wet paving of UCL’s Main Quad](PROJECT_UCL/stills/quad.jpg)](https://ruiauxlius.github.io/UCL-Digital-Campus/?lang=en)
 
@@ -12,6 +12,7 @@ This is my independent 3D study of **University College London**. It covers the 
 
 | I want to… | Start here |
 | --- | --- |
+| Explore outdoors | Open the [Main Quad](https://ruiauxlius.github.io/UCL-Digital-Campus/guide/campus/index.html?lang=en#quad), [South Gate](https://ruiauxlius.github.io/UCL-Digital-Campus/guide/campus/index.html?lang=en#south) or [UCL East](https://ruiauxlius.github.io/UCL-Digital-Campus/guide/campus/index.html?lang=en#east). Choose a view or press **Space** for an aerial tour. Drag to look, use **WASD** or the touch joystick to move, and **Q / E** to change height. |
 | Walk through a building | Try the [Student Centre stair](https://ruiauxlius.github.io/UCL-Digital-Campus/20_London/sections/rooms/index.html#3001), the [Jeremy Bentham Room](https://ruiauxlius.github.io/UCL-Digital-Campus/20_London/sections/rooms/index.html#3109) and the [theatre](https://ruiauxlius.github.io/UCL-Digital-Campus/20_London/sections/rooms/index.html#3209). Use **WASD**, drag to look around and hold **Shift** to run. Press **T** over the pit to bring back the seats. |
 | Edit the campus | Start small with [Wilkins.blend](PROJECT_UCL/17_Exports/London/Workshop/Wilkins.blend). Get the [Bloomsbury and East master scenes](docs/DOWNLOADS.md). The sites have separate coordinate systems. |
 | Change the weather | Open the [Weather Room](https://ruiauxlius.github.io/UCL-Digital-Campus/20_London/windroom/). Change the hour or wind direction and compare a sunny wall with a shaded one. [Numerical methods](PROJECT_UCL/20_London/climate) |

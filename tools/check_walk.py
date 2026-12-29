@@ -61,7 +61,25 @@ def main():
     for key in ('quad', 'south', 'ioe', 'student', 'east'):
         if key not in dict(views):
             raise ValueError('Missing public viewpoint ' + key)
-    print(len(views), 'unique starting views and', len(links), 'destinations')
+    raw = (viewer / 'data' / 'visits.js').read_text(encoding='utf-8')
+    rooms = json.loads(raw.removeprefix('window.uclVisits='))
+    home = (root / 'index.html').read_text(encoding='utf-8')
+    entries = dict(re.findall(r'guide/campus/index\.html\?visit=(\w+)#(\d+)', home))
+    if not raw.startswith('window.uclVisits=') or set(rooms) != set(entries):
+        raise ValueError('Building links do not match the guide')
+    ids = set()
+    for key, room in rooms.items():
+        if room['street'] not in dict(views) or entries[key] not in {s[0] for s in room['views']}:
+            raise ValueError('Broken entrance or return link ' + key)
+        for num, en, zh, eye, target, lens in room['views']:
+            if not en or not zh or not num.isdecimal() or num in ids or not 5 < lens < 150:
+                raise ValueError((key, num, 'camera'))
+            if math.dist(eye, target) < .02 or not all(math.isfinite(x) for x in eye + target):
+                raise ValueError((key, num, 'position'))
+            ids.add(num)
+    print(len(views), 'outdoor views,', len(rooms), 'building studies,', len(ids), 'detail views')
+    for key in rooms:
+        check_bank(viewer / 'data' / ('visit-' + key + '.js'))
     for name in ('grove', 'quad', 'london', 'east'):
         check_bank(viewer / 'data' / (name + '.js'))
 

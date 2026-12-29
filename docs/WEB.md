@@ -21,23 +21,42 @@ If you want just three indoor walks and a climate experiment, get [Open-House.zi
 
 [Main Quad](https://ruiauxlius.github.io/UCL-Digital-Campus/guide/campus/index.html#quad) · [South Gate](https://ruiauxlius.github.io/UCL-Digital-Campus/guide/campus/index.html#south) · [Student Centre](https://ruiauxlius.github.io/UCL-Digital-Campus/guide/campus/index.html#student) · [IOE](https://ruiauxlius.github.io/UCL-Digital-Campus/guide/campus/index.html#ioe) · [UCL East](https://ruiauxlius.github.io/UCL-Digital-Campus/guide/campus/index.html#east)
 
-The outdoor viewer has 22 starting views and two 43-second aerial routes. The districts have independent coordinates. Choose a view in the menu or share its URL with the `#` fragment. A free camera can pass through walls. For interiors, use the purple links to the detailed studies. The four light settings are artistic choices. The separate Weather Room runs the numerical experiments.
+The outdoor viewer has 23 starting views and two 43-second aerial routes. The districts have independent coordinates. Choose a view in the menu or share its URL with the `#` fragment. A free camera can pass through walls. For interiors, use the purple links to the detailed studies. The four light settings are artistic choices. The separate Weather Room runs the numerical experiments.
 
 The initial Main Quad uses about 13.6 MB of geometry data. Approaching the edge of the inner campus or flying above it loads another 27.4 MB for surrounding streets. UCL East uses about 6.7 MB including its shared tree library. These are approximate file sizes before HTTP compression. GPU memory use is higher.
 
 The [packer](../tools/pack_campus.py) builds 48 m tiles from the two Field studies. It clips the old Chadwick end bay, adds the South Gate walk and theatre lettering from the Workshop models, and recovers tree positions from the scale study. The [renderer](../PROJECT_UCL/guide/campus/render.js) selects a level of detail per tree and uses WebGL instanced draws. The trees share templates and approximate the original canopies. Detailed district, street and room geometry lives in the full GLBs and Blender scenes.
 
-To regenerate the outdoor assets, install NumPy in a Python environment and run these commands. This overwrites only the generated banks in `PROJECT_UCL/guide/campus/data`.
+To regenerate the outdoor and building assets, install NumPy in a Python environment and run these commands. This overwrites only the generated banks in `PROJECT_UCL/guide/campus/data`.
 
 ```sh
 python3 tools/campus.py fetch glb
 python3 tools/pack_campus.py --dir downloads
+python3 tools/pack_visits.py --dir downloads
 python3 tools/check_walk.py
 ```
 
 The source images remain at their original sizes. To regenerate the responsive copies, run `sh tools/web_stills.sh` using FFmpeg with libwebp. Both sets of generated files are already included.
 
 两个校区各有一条 43 秒的空中路线。菜单可跳转地点，分享链接时保留末尾的机位名。室外是简化比例模型，自由相机可以穿墙。打开紫色入口可以切换到独立的精细室内或天气实验。手机如果浏览器不支持三维显示，可以从首页直接看影片。
+
+## Building studies · 走进楼里
+
+Seven optional scenes provide 77 further starting points. For the source of these scenes, use `main`. They were added after the `v1.1.0` release. Select a building in the menu, use the purple link at its street entrance, or start with the [building directory](https://ruiauxlius.github.io/UCL-Digital-Campus/#visits). Each visit loads a single building group (about 3.9–17.1 MB) and the shared plane-tree templates. Use the arrows to switch views. Space starts a sequence. The share button copies a link to a selected starting point. Back outside returns to the associated street.
+
+| Building · 建筑 | View · 机位 |
+| --- | --- |
+| [IOE](https://ruiauxlius.github.io/UCL-Digital-Campus/guide/campus/index.html?visit=ioe#2300) | 接待厅和 Newsam 图书馆 · Reception and Newsam Library |
+| [Mathematics](https://ruiauxlius.github.io/UCL-Digital-Campus/guide/campus/index.html?visit=maths#2364) | 双曲面模型和四层走廊 · The hyperboloid and fourth floor |
+| [Ramsay Hall](https://ruiauxlius.github.io/UCL-Digital-Campus/guide/campus/index.html?visit=ramsay#2322) | 门廊、餐厅和琴房 · Passage, refectory and piano room |
+| [Institute of Making](https://ruiauxlius.github.io/UCL-Digital-Campus/guide/campus/index.html?visit=making#2452) | 材料图书馆和工作台 · Materials Library and benches |
+| [Darwin Building](https://ruiauxlius.github.io/UCL-Digital-Campus/guide/campus/index.html?visit=darwin#413) | 坐进 B40 阶梯教室 · A seat in B40 |
+| [South Gate](https://ruiauxlius.github.io/UCL-Digital-Campus/guide/campus/index.html?visit=south#2400) | 从刻字门楣走到南院 · From the frieze to South Quad |
+| [Malet Place](https://ruiauxlius.github.io/UCL-Digital-Campus/guide/campus/index.html?visit=malet#2460) | 从门柱灯走向拱门 · Lanterns and the archway |
+
+The [building packer](../tools/pack_visits.py) places each Workshop component using its original glTF hierarchy and adds the adjoining rooms, street and paving needed at the door. Its camera coordinates come from the [016 ledger](../PROJECT_UCL/20_London/logs/UCL_016.json), with a small aisle adjustment in the Ramsay refectory. More distant surfaces and some neighbouring spaces are omitted. Independent scenes do not simulate collisions or form a continuous route between all rooms.
+
+首页的「走进楼里」可以直达上表的七个地点。七组网页细模在 `v1.1.0` 发布后加入，下载源码请选 `main` 分支。每组按需载入，保留了对应的门厅、楼梯或周边街景。点箭头换机位，点「依次看」自动浏览。分享链接会打开所选机位的起点。部分外围空间做了简化，室内与街区通过链接切换。
 
 ## Add video playback
 

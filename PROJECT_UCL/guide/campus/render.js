@@ -93,7 +93,7 @@
     uniform mat3 lightFrame;
     uniform vec2 radii;
     uniform sampler2DShadow nearSun,farSun;
-    uniform float shadowPixel;
+    uniform float shadowPixel, study;
     uniform int glass;
     out vec4 frag;
   ` + atmosphere + `
@@ -123,7 +123,9 @@
       vec3 ambient=mix(vec3(.26,.32,.42),vec3(.235,.233,.29),dusk);
       ambient=mix(ambient,vec3(.43,.49,.57),cloud);
       vec3 beam=mix(vec3(.89,.79,.65),vec3(1.07,.50,.22),dusk);
-      float hemi=.83+.39*n.y;
+      // Approximate a warm diffuse return inside the isolated cutaways.
+      ambient+=study*mix(vec3(.164,.136,.10),vec3(.092,.086,.072),cloud);
+      float hemi=mix(.83+.39*n.y,.95+.20*n.y,study);
       vec3 base=max(vec3(.009),colour.rgb);
       vec3 reflected=sky(reflect(dir,n));
       if(glass!=0) {
@@ -461,12 +463,12 @@
       }
       const cp=Math.cos(pitch),forward=[Math.sin(yaw)*cp,Math.sin(pitch),-Math.cos(yaw)*cp]
       const frame=basis(forward),aspect=w/h
-      const factor=1/Math.tan(Math.min(1.65,fov*(1+.36*Math.max(0,1-aspect)))/2)
+      const factor=1/Math.tan(Math.min(1.65,fov*(1+(cam.study ? .59 : .36)*Math.max(0,1-aspect)))/2)
       const lens=[factor/aspect,factor]
       const sunframe=basis(sun[light].map(q=>-q))
-      if(changed||(!chart&&map.offsetWidth))bakeMap(east)
-      const height=Math.max(eye[1],0), span=Math.max(51,height*1.38)
-      const desired=[eye[0],Math.min(12,eye[1]),eye[2]]
+      if(map.offsetWidth&&(changed||!chart))bakeMap(east)
+      const height=Math.max(eye[1],0), span=cam.study?27:Math.max(51,height*1.38)
+      const desired=[eye[0],cam.study?eye[1]:Math.min(12,eye[1]),eye[2]]
       if(changed || lastTime!==light || !shadowAt || Math.hypot(...sub(desired,shadowAt))>.51*radius ||
         span<radius*.64 || span>radius*1.42){
         shadowAt=desired;radius=span;lastTime=light
@@ -490,6 +492,7 @@
       gl.uniformMatrix3fv(landscape.lightFrame,false,sunframe)
       gl.uniform2f(landscape.radii,radius,Math.max(297,radius*3.25))
       gl.uniform1f(landscape.shadowPixel,1/size)
+      gl.uniform1f(landscape.study,cam.study?1:0)
       bind(landscape.nearSun,0,nearSun.z);bind(landscape.farSun,1,farSun.z)
       const visible=[[],[]]
       const reach=Math.max(touch?304:448,eye[1]*6.5)

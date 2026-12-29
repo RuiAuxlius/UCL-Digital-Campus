@@ -29,10 +29,11 @@ With Python 3.13 and the standard library, run these commands from the repositor
 ```sh
 python3 -B docs/verify.py
 python3 -B tools/check_release.py
+python3 -B tools/check_walk.py
 python3 -B PROJECT_UCL/20_London/score/concerto15.py --check-score
 ```
 
-The first command checks the film timeline, links, render references, browser assets and file digests in this checkout. You can also supply the directory containing the five downloaded release files as a positional argument to verify them. The release check reconciles the catalogue, inventory, links and file sizes. The music check compares the supplied MIDI and score with their generator and instrument metadata. Playing the included M4A needs no sample library. The production commands `--check` and `--play` also require the instrument samples. See the [inputs bundle](DOWNLOADS.md) and [Mac guide](DESKTOP.md).
+The first command checks the film timeline, links, render references, browser assets and file digests in this checkout. You can also supply the directory containing the five downloaded release files as a positional argument to verify them. The release check reconciles the catalogue, inventory, links and file sizes. The walk check validates all scene banks, camera lists and links in the browser edition. The music check compares the supplied MIDI and score with their generator and instrument metadata. Playing the included M4A needs no sample library. The production commands `--check` and `--play` also require the instrument samples. See the [inputs bundle](DOWNLOADS.md) and [Mac guide](DESKTOP.md).
 
 ## Build a small campus from source
 

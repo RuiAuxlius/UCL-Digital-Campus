@@ -10,11 +10,15 @@
 
 ## 先去哪里逛
 
+网页版有 23 个室外起点和[七组建筑细模](https://ruiauxlius.github.io/UCL-Digital-Campus/#visits)的 77 个机位。右上角的分享按钮可以复制所选机位的起点链接。
+
 用手机或电脑直接打开[在线导览](https://ruiauxlius.github.io/UCL-Digital-Campus/)。三维场景需要支持 WebGL 2 的浏览器。室外可以从一栋楼走到另一栋。更多室内路线和气候实验也收录在 [Mac 版 UCL London](docs/DESKTOP.md)。
 
 | 地方 | 可以试试 |
 | --- | --- |
 | [主庭院](https://ruiauxlius.github.io/UCL-Digital-Campus/guide/campus/index.html#quad) · [南门](https://ruiauxlius.github.io/UCL-Digital-Campus/guide/campus/index.html#south) · [东校区](https://ruiauxlius.github.io/UCL-Digital-Campus/guide/campus/index.html#east) | 拖动转身，左下角摇杆或 WASD 移动。按 Q / E 升降，按空格跟着镜头看一圈，按 L 切换晨光、午后、黄昏和阴天。 |
+| [IOE](https://ruiauxlius.github.io/UCL-Digital-Campus/guide/campus/index.html?visit=ioe#2300) · [数学楼](https://ruiauxlius.github.io/UCL-Digital-Campus/guide/campus/index.html?visit=maths#2364) · [Ramsay Hall](https://ruiauxlius.github.io/UCL-Digital-Campus/guide/campus/index.html?visit=ramsay#2322) | 在 IOE 看折返楼梯，去数学楼四层找双曲面模型，或从 Maple Street 走到 Ramsay 的接待厅。 |
+| [Darwin B40](https://ruiauxlius.github.io/UCL-Digital-Campus/guide/campus/index.html?visit=darwin#413) · [Institute of Making](https://ruiauxlius.github.io/UCL-Digital-Campus/guide/campus/index.html?visit=making#2452) · [South Gate](https://ruiauxlius.github.io/UCL-Digital-Campus/guide/campus/index.html?visit=south#2400) · [Malet Place](https://ruiauxlius.github.io/UCL-Digital-Campus/guide/campus/index.html?visit=malet#2460) | 点「依次看」浏览各处，或用箭头自己选机位。「回到街上」返回室外场景。 |
 | [Student Centre](https://ruiauxlius.github.io/UCL-Digital-Campus/20_London/sections/rooms/index.html#3001) | 从平台回看门口，沿着木阶往上走。用 WASD 移动，拖动鼠标转身，按住 Shift 加速。 |
 | [Jeremy Bentham Room](https://ruiauxlius.github.io/UCL-Digital-Campus/20_London/sections/rooms/index.html#3109) | 站在露台上，隔着一排拱窗往大厅里看。 |
 | [Bloomsbury Theatre](https://ruiauxlius.github.io/UCL-Digital-Campus/20_London/sections/rooms/index.html#3209) | 在 3209 号机位按 **T**，看乐池收起后前两排座位的位置。 |

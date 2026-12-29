@@ -8,19 +8,20 @@
   const touch=matchMedia('(pointer:coarse)').matches
   // Camera positions and aim points in the glTF frame, converted from the
   // Bloomsbury scene ledger and the separate East guide. Distances in metres.
-  const views=[
+  const outside=[
     ['quad','Main Quad',[0,2.16,49],[0,11.9,-.5],'weather'],
     ['portico','Wilkins Portico',[-15.2,1.8,22.5],[1,9.9,3.8],'hall'],
     ['overhead','Bloomsbury · aerial',[73,87,123],[0,4,5],'atlas'],
     ['cruciform','Cruciform Building',[9.12,1.76,69.26],[-1.1,6.26,91.1],'atlas'],
     ['huntley','The Huntley',[-111.05,2.66,44.34],[-101.26,4.73,45.36],'atlas'],
     ['physics','Physics · Gower Court',[-70.24,1.74,-59.6],[-60.68,3.25,-60.06],'atlas'],
-    ['union','Gordon Street',[-78.5,1.7,-99.8],[-76.1,2.3,-92.2],'atlas'],
+    ['union','Mathematics · Gordon St',[-78.5,1.7,-99.8],[-76.1,2.3,-92.2],'atlas'],
     ['theatre','Bloomsbury Theatre',[14.65,1.88,-100.61],[11.43,3.66,-92.31],'theatre'],
     ['student','Student Centre',[40.39,2.43,-101.53],[34.83,8.88,-88.33],'student'],
     ['garden','Garden Room',[41.14,2.36,-29.86],[48.13,2.48,-36.55],'hall'],
     ['south','South Gate',[74.56,1.55,69.78],[74.98,2.29,65.25],'atlas'],
     ['darwin','Darwin Building',[146.39,1.73,83.13],[168.47,8.67,66.15],'atlas'],
+    ['malet','Malet Place',[246.6,1.9,9.2],[235.24,3.2,7.88],'atlas'],
     ['making','Institute of Making',[177.78,1.55,5.92],[176.55,2.45,12.45],'atlas'],
     ['gordon','Gordon Square',[189,1.7,-165],[210,4.5,-184],'library'],
     ['ioe','IOE · Bedford Way',[393.65,2.19,-251.95],[378.26,8.38,-234.17],'library'],
@@ -32,7 +33,30 @@
     ['pool','One Pool Street',[-11.74,4.79,-5.62],[74.27,30.76,7.98],'film'],
     ['park','Olympic Park',[-64.6,146,-136.3],[2.5,12,41.2],'film']
   ]
-  const eastAt=views.findIndex(x=>x[0]==='east')
+  const rooms=window.uclVisits||{}
+  const visits=Object.keys(rooms)
+  const studyKey=visits.includes(params.get('visit'))?params.get('visit'):''
+  const study=rooms[studyKey]
+  const doors=Object.fromEntries(visits.map(k=>[rooms[k].street,k]))
+  function visitURL(key,street='quad'){
+    const url=new URL(location.href)
+    url.search=''
+    if(key)url.searchParams.set('visit',key)
+    if(english)url.searchParams.set('lang','en')
+    url.hash=key?rooms[key].views[0][0]:street
+    return url.href
+  }
+  function viewLabel(i){
+    return study?study.views[i][english?1:2]:views[i][1]
+  }
+  const views=study?study.views.map(([id,en,zh,eye,target,lens])=>[id,en,eye,target,'out',lens]):outside
+  const eastAt=study?views.length:views.findIndex(x=>x[0]==='east')
+  if(study){
+    document.body.classList.add('visit')
+    document.title=study.title+' · UCL Digital Campus'
+    $('map').hidden=true
+    $('count').hidden=false
+  }
   const links={
     atlas:['20_London/atlas/index.html','校园地图','Campus atlas'],
     weather:['20_London/windroom/index.html','庭院天气','Weather Room'],
@@ -64,7 +88,7 @@
     [35, -5.4,9,-5,10,15,25],
     [43, -11.74,12,-5.62,74,25,8]
   ]
-  const cam={eye:[0,2,48],yaw:0,pitch:0,light:1,east:false,fov:1.03}
+  const cam={study:!!study,eye:[0,2,48],yaw:0,pitch:0,light:1,east:false,fov:1.03}
   const clamp=(x,lo,hi)=>Math.max(lo,Math.min(hi,x))
   const match=()=>Math.max(0,views.findIndex(v=>v[0]===location.hash.slice(1)))
   let index=match(), loadedSite=null, renderer, ready=false, viewSerial=0
@@ -104,32 +128,70 @@
       '左上角选择地点，电脑上可点小地图飞到上空。R 回到所选机位，L 换光线。按空格看 43 秒空中导览，随时可以自己接着走。',
       '两个校区分别建模。室外用的是简化的比例模型，自由相机可以穿过建筑。紫色按钮能带你进入精细室内或切换到天气实验。'
     ]
+    if(study){
+      lines[1]=say('点箭头或从左上角菜单选机位，也可以选择另一栋楼。空格键依次看各处，拖动就能停下来。按 R 回到当前位置，按 L 换光线。',
+        'Use the arrows or choose a view or another building in the menu. Space shows each stop in sequence. Drag to take control. R resets the camera and L changes the light.')
+      lines[2]=say('这里单独加载了建筑细模。部分楼层、外围街道和家具没有建模。自由相机可以穿墙。点「回到街上」返回室外漫游。',
+        'This is a separate building study. Some floors, adjacent buildings and furniture are omitted. The camera can pass through walls. Back outside returns you to the district.')
+    }
+    const group=$('buildingList')
+    group.label=say('建筑细部','Building studies')
+    if(study){
+      for(let i=0;i<views.length;i++)menu.options[i].text=viewLabel(i)
+      $('outsideOption').text=say('回到街上','Back outside')
+    }
+    for(const k of visits){
+      const item=$('door-'+k)
+      if(item)item.text=say('细看 · ','Explore · ')+rooms[k].title
+    }
+    label('share','分享所选机位','Share this viewpoint')
+    text('copyTitle',say('分享所选机位','Share this viewpoint'))
+    text('copyAction',say('复制链接','Copy link'))
+    text('copyNote',say('打开后会回到当前机位的起点。','This link opens the starting camera for the selected view.'))
     $('howText').replaceChildren(...lines.map(s=>{const p=document.createElement('p');p.textContent=s;return p}))
     syncRoute()
     activeLink=''
     updateUI()
   }
   function syncRoute(){
-    $('route').querySelector('span').textContent=route?say('停止导览','Stop tour'):say('空中导览','Aerial tour')
+    $('route').querySelector('span').textContent=route?say('停止导览','Stop tour'):
+      study?say('依次看','Play views'):say('空中导览','Aerial tour')
     $('route').querySelector('use').setAttribute('href',route?'#stop':'#run')
     $('route').setAttribute('aria-pressed',route?'true':'false')
   }
   function updateUI(){
-    text('name',views[index][1])
-    text('where',cam.east?'Stratford':'Bloomsbury')
+    text('name',viewLabel(index))
+    if(study)text('count',(index+1)+' / '+views.length)
+    text('where',study?study.title:cam.east?'Stratford':'Bloomsbury')
     text('lightName',times[cam.light][english?1:0])
     text('altitude',Math.round(cam.eye[1])+' m')
     menu.value=String(index)
     let key=views[index][4]
+    if(study){
+      if(activeLink!=='out'){
+        activeLink='out'
+        $('into').href=visitURL('',study.street)
+        $('into').querySelector('span').textContent=say('回到街上','Back outside')
+      }
+      return
+    }
+    let door=doors[views[index][0]]
     if(!cam.east && !route){
       const [x,y,z]=cam.eye
       let score=Infinity
       for(const view of views.slice(0,eastAt)){
         const [a,b,c]=view[2], dist=Math.hypot(x-a,z-c)
         if(dist<Math.min(21,score) && y<16 && b<16){
-          key=view[4];score=dist
+          key=view[4];door=doors[view[0]];score=dist
         }
       }
+    }
+    if(door){
+      if(activeLink===door)return
+      activeLink=door
+      $('into').href=visitURL(door)
+      $('into').querySelector('span').textContent=['south','malet'].includes(door)?say('细看门廊','Gate details'):say('走进楼里','Go inside')
+      return
     }
     if(activeLink!==key){
       activeLink=key
@@ -149,14 +211,30 @@
   function toggleTour(){
     if(!ready)return
     if(route){stopTour();return}
-    route={nodes:cam.east?river:steps,elapsed:0}
+    route=study?{start:index,elapsed:0}: {nodes:cam.east?river:steps,elapsed:0}
     cam.fov=1.02
     syncRoute();requestDraw()
   }
   function stopTour(){
     if(route){route=null;syncRoute();requestDraw()}
   }
+  const focal=v=>study?clamp(2*Math.atan(11.1/v[5]),.52,1.3):1.03
   function travel(dt){
+    if(study){
+      route.elapsed+=dt
+      const n=Math.floor(route.elapsed/5.5)
+      if(n>=views.length){stopTour();return}
+      const next=(n+route.start)%views.length
+      if(index!==next){
+        index=next
+        if(location.protocol.startsWith('http'))history.replaceState(null,'','#'+views[index][0])
+      }
+      const v=views[index]
+      aim(v[2],v[3])
+      const u=(route.elapsed/5.5)%1
+      cam.fov=focal(v)*(1.04-.08*u*u*(3-2*u))
+      return
+    }
     const n=route.nodes
     route.elapsed+=dt
     const time=Math.min(route.elapsed,n[n.length-1][0])
@@ -184,18 +262,18 @@
     const active=!!(dx||dz||dy||ay||ap||route)
     if(route)travel(dt)
     else if(active){
-      const speed=clamp(cam.eye[1]*.62+3.6,4.5,55)*(held('shift')?3.25:1)
+      const speed=(study?2.2:clamp(cam.eye[1]*.62+3.6,4.5,55))*(held('shift')?3.25:1)
       const unit=dt*speed/Math.max(1,Math.hypot(dx,dz))
       cam.yaw+=ay*dt*1.75
       cam.pitch=clamp(cam.pitch+ap*dt*1.48,-1.52,1.52)
       cam.eye[0]+=unit*(dz*Math.sin(cam.yaw)+dx*Math.cos(cam.yaw))
       cam.eye[2]+=unit*(-dz*Math.cos(cam.yaw)+dx*Math.sin(cam.yaw))
-      cam.eye[1]=clamp(cam.eye[1]+dy*speed*1.5*dt,.5,345)
+      cam.eye[1]=clamp(cam.eye[1]+dy*speed*1.5*dt,study?-5.25:.5,345)
     }
     const bounds=cam.east?[-350,328,-304,344]:[-420,962,-771,587]
     cam.eye[0]=clamp(cam.eye[0],bounds[0],bounds[1])
     cam.eye[2]=clamp(cam.eye[2],bounds[2],bounds[3])
-    if(!cam.east && (Math.max(Math.abs(cam.eye[0]),Math.abs(cam.eye[2]))>58||cam.eye[1]>14))ensureOuter()
+    if(!study && !cam.east && (Math.max(Math.abs(cam.eye[0]),Math.abs(cam.eye[2]))>58||cam.eye[1]>14))ensureOuter()
     const low=active||drag!==null
     renderer.render(cam,low?(touch ? .68 : .73):1)
     updateUI()
@@ -286,17 +364,17 @@
       tasks.clear()
     }
     cam.east=east
-    cam.fov=1.03
+    cam.fov=focal(v)
     aim(v[2],v[3])
     updateUI()
-    const outer=!east&&(Math.max(Math.abs(v[2][0]),Math.abs(v[2][2]))>97||v[2][1]>30)
+    const outer=!study&&!east&&(Math.max(Math.abs(v[2][0]),Math.abs(v[2][2]))>97||v[2][1]>30)
     ready=false
     $('load').hidden=false
     $('load').querySelector('.line').hidden=false
     $('back').hidden=true
-    text('loadMsg',say('正在载入','Opening ')+v[1]+'…')
+    text('loadMsg',say('正在载入','Opening ')+viewLabel(index)+'…')
     try {
-      const jobs=[ensure('grove'),ensure(east?'east':'quad')]
+      const jobs=study?[ensure('grove'),ensure('visit-'+studyKey)]:[ensure('grove'),ensure(east?'east':'quad')]
       if(outer)jobs.push(ensure('london'))
       await Promise.all(jobs)
       if(outer&&serial===viewSerial)loadedOuter=true
@@ -331,12 +409,52 @@
     else document.documentElement.requestFullscreen?.().catch(()=>{})
   }
   function setup(){
-    for(const [start,end,area] of [[0,eastAt,'Bloomsbury'],[eastAt,views.length,'UCL East']]){
+    const districts=study?[[0,views.length,study.title]]:[[0,eastAt,'Bloomsbury'],[eastAt,views.length,'UCL East']]
+    for(const [start,end,area] of districts){
       const op=document.createElement('optgroup');op.label=area
       for(let i=start;i<end;i++)op.append(new Option(views[i][1],String(i)))
       menu.append(op)
     }
-    menu.addEventListener('change',()=>{moveView(Number(menu.value));menu.blur()})
+    const doorsGroup=document.createElement('optgroup')
+    doorsGroup.id='buildingList'
+    if(study) {
+      const out=new Option('Back outside','street')
+      out.id='outsideOption'
+      doorsGroup.append(out)
+    }
+    for(const key of visits){
+      if(key===studyKey)continue
+      const item=new Option(rooms[key].title,'visit-'+key)
+      item.id='door-'+key
+      doorsGroup.append(item)
+    }
+    menu.append(doorsGroup)
+    menu.addEventListener('change',()=>{
+      const id=menu.value
+      menu.blur()
+      if(id==='street'||id.startsWith('visit-')){
+        menu.value=String(index)
+        location.assign(id==='street'?visitURL('',study.street):visitURL(id.slice(6)))
+      }else moveView(Number(id))
+    })
+    $('share').onclick=()=>{
+      clearMotion();stopTour()
+      const url=new URL(location.href)
+      url.hash=views[index][0]
+      $('copyUrl').value=url.href
+      $('copyAction').textContent=say('复制链接','Copy link')
+      $('copy').showModal()
+    }
+    $('copyAction').onclick=async()=>{
+      const field=$('copyUrl')
+      try{
+        await navigator.clipboard.writeText(field.value)
+        text('copyAction',say('已复制','Copied'))
+      }catch{
+        field.focus();field.select()
+        text('copyAction',say('请手动复制','Copy manually'))
+      }
+    }
     $('prev').onclick=()=>moveView(index-1)
     $('next').onclick=()=>moveView(index+1)
     $('restore').onclick=()=>moveView(index)
@@ -360,7 +478,7 @@
     document.addEventListener('visibilitychange',clearMotion)
     addEventListener('blur',clearMotion)
     addEventListener('keydown',e=>{
-      if($('how').open||e.altKey||e.ctrlKey||e.metaKey||e.target===menu)return
+      if($('how').open||$('copy').open||e.altKey||e.ctrlKey||e.metaKey||e.target===menu)return
       const k=e.key.toLowerCase()
       if(k===' '&&e.target.closest?.('button,a'))return
       if(['w','a','s','d','q','e','shift','arrowleft','arrowright','arrowup','arrowdown'].includes(k)){
